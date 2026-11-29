@@ -9,7 +9,7 @@ const speedInput = document.getElementById("solarSpeed");
 const scaleInput = document.getElementById("solarScale");
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x01030a);
+scene.background = null; // transparent: the page's starfield shows through
 
 const camera = new THREE.PerspectiveCamera(
     50,
@@ -19,7 +19,7 @@ const camera = new THREE.PerspectiveCamera(
 );
 camera.position.set(0, 115, 185);
 
-const renderer = new THREE.WebGLRenderer({ antialias: true });
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 renderer.setSize(container.clientWidth, container.clientHeight);
 container.appendChild(renderer.domElement);
@@ -29,7 +29,7 @@ controls.enableDamping = true;
 controls.minDistance = 25;
 controls.maxDistance = 850;
 
-scene.add(new THREE.AmbientLight(0x667799, 0.7));
+scene.add(new THREE.AmbientLight(0x8a80c0, 1.25));
 
 const sunLight = new THREE.PointLight(0xffffff, 4.5, 1500);
 scene.add(sunLight);
@@ -120,7 +120,7 @@ function createOrbit(distanceAu) {
 
     const geometry = new THREE.BufferGeometry().setFromPoints(points);
     const material = new THREE.LineBasicMaterial({
-        color: 0x2f3b5e,
+        color: 0x4b3d8c,
         transparent: true,
         opacity: 0.55,
     });

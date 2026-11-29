@@ -1,88 +1,56 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Launch Vehicles | Sohogi</title>
-<link rel="stylesheet" href="/static/knowledge.css">
-</head>
-<body>
-<header class="knowledge-header">
-<a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a>
-<nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-<a href="/missions-view">Missions</a>
-<a class="active" href="/launch-vehicles-view">Launch Vehicles</a>
-<a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a>
-<a href="/docs">API</a>
-</nav>
-</header>
-<main class="knowledge-main">
-<section class="hero-card">
-<span class="eyebrow">SPACE TRANSPORTATION SYSTEMS</span>
-<h1>Launch vehicles</h1>
-<p class="summary">Rocket families, stage architecture, propulsion systems and orbit-specific payload capacity.</p>
-<div class="stat-row">
-<div><strong>{{ statistics.launch_vehicle_count }}</strong><span>vehicles</span></div>
-<div><strong>{{ statistics.active_launch_vehicle_count }}</strong><span>active</span></div>
-<div><strong>{{ statistics.engine_count }}</strong><span>engines and motors</span></div>
-<div><strong>{{ statistics.agency_count_with_launchers }}</strong><span>agencies represented</span></div>
-</div>
+{% extends "base.html" %}
+{% from "partials/macros.html" import search, stat, status_chip, arrow %}
+{% block title %}Launch Vehicles{% endblock %}
+{% block description %}Rockets of the world: stages, engines and payload capacity for {{ statistics.launch_vehicle_count }} launch vehicles.{% endblock %}
+{% block main_class %}page wide{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+<section class="hero reveal">
+  <div>
+    <span class="eyebrow">Space transportation</span>
+    <h1>Rockets that <span class="grad-text">reach orbit</span></h1>
+    <p class="lead">Rocket families, how their stages stack up, what powers them and how much they can lift to each orbit.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="/engines-view">Explore the engines</a></div>
+  </div>
+  <div class="stats">
+    {{ stat(statistics.launch_vehicle_count, "Vehicles") }}
+    {{ stat(statistics.active_launch_vehicle_count, "Flying today") }}
+    {{ stat(statistics.engine_count, "Engines") }}
+    {{ stat(statistics.agency_count_with_launchers, "Agencies") }}
+  </div>
 </section>
-<section class="filter-bar">
-<input id="vehicleSearch" placeholder="Search PSLV, GSLV, LVM3, SLS, Ariane, H3...">
-<select id="vehicleAgency">
-<option value="">All agencies</option>
-{% for agency in agencies %}
-<option value="{{ agency.id }}">{{ agency.short_name }}</option>
-{% endfor %}
-</select>
-<select id="vehicleStatus">
-<option value="">All statuses</option>
-<option value="active">Active</option>
-<option value="retired">Retired</option>
-</select>
-</section>
-<section id="vehicleGrid" class="mission-grid">
-{% for vehicle in launch_vehicles %}
-<a class="mission-card launch-vehicle-card"
-   href="/launch-vehicles-view/{{ vehicle.id }}"
-   data-search="{{ vehicle.name|lower }} {{ vehicle.short_name|lower }} {{ vehicle.country|lower }}"
-   data-agencies="{{ vehicle.agency_ids|join(',') }}"
-   data-status="{{ vehicle.status }}">
-<div class="meta">
-<span class="badge">{{ vehicle.status }}</span>
-<span class="badge">{{ vehicle.country }}</span>
+
+<div class="section" data-catalog="vehicles">
+  <div class="section-head">
+    <div><span class="eyebrow">Catalogue</span><h2>Every launcher</h2></div>
+    <p class="muted"><strong class="grad-text mono" data-count>{{ launch_vehicles|length }}</strong> shown</p>
+  </div>
+  <div class="toolbar sticky">
+    {{ search("Search PSLV, LVM3, Falcon 9, Ariane, H3…") }}
+    <select data-filter="agencies" aria-label="Agency"><option value="">All agencies</option>{% for agency in agencies %}<option value="{{ agency.id }}">{{ agency.short_name }}</option>{% endfor %}</select>
+    <select data-filter="status" aria-label="Status"><option value="">All statuses</option><option value="active">Active</option><option value="retired">Retired</option></select>
+  </div>
+  <div class="grid auto" style="margin-top:22px" data-grid data-stagger>
+    {% for vehicle in launch_vehicles %}
+    <a class="card reveal" href="/launch-vehicles-view/{{ vehicle.id }}"
+       data-status="{{ vehicle.status }}" data-agencies="{{ vehicle.agency_ids|join(' ') }}"
+       data-search="{{ vehicle.name|lower }} {{ vehicle.short_name|lower }} {{ vehicle.country|lower }}">
+      <div class="chips">{{ status_chip(vehicle.status) }}<span class="chip">{{ vehicle.country }}</span></div>
+      <h3>{{ vehicle.short_name }}</h3>
+      <p class="dim" style="margin-top:-4px">{{ vehicle.name }}</p>
+      <p>{{ vehicle.summary }}</p>
+      {% if vehicle.payload_capacity %}
+      <div class="specs">
+        {% for capacity in vehicle.payload_capacity[:2] %}<div class="spec"><span>{{ capacity.orbit }}</span><strong>{{ capacity.mass_kg|int }} kg</strong></div>{% endfor %}
+      </div>
+      {% endif %}
+      <div class="card-foot">{{ arrow() }}</div>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="empty" data-empty hidden>No launch vehicles match these filters.</div>
 </div>
-<h2>{{ vehicle.short_name }}</h2>
-<p>{{ vehicle.name }}</p>
-<p class="summary">{{ vehicle.summary }}</p>
-<div class="vehicle-capacity-preview">
-{% for capacity in vehicle.payload_capacity[:2] %}
-<span>{{ capacity.mass_kg }} kg · {{ capacity.orbit }}</span>
-{% endfor %}
-</div>
-</a>
-{% endfor %}
-</section>
-</main>
-<script>
-const cards=[...document.querySelectorAll(".launch-vehicle-card")];
-function filterVehicles(){
- const q=document.getElementById("vehicleSearch").value.toLowerCase();
- const agency=document.getElementById("vehicleAgency").value;
- const status=document.getElementById("vehicleStatus").value;
- cards.forEach(card=>{
-   const visible=(!q||card.dataset.search.includes(q))
-     &&(!agency||card.dataset.agencies.split(",").includes(agency))
-     &&(!status||card.dataset.status===status);
-   card.hidden=!visible;
- });
-}
-["vehicleSearch","vehicleAgency","vehicleStatus"].forEach(
- id=>document.getElementById(id).addEventListener("input",filterVehicles)
-);
-</script>
-</body>
-</html>
+{% endblock %}
+
+{% block scripts %}<script src="/static/js/catalog.js?v={{ app_version }}" defer></script>{% endblock %}

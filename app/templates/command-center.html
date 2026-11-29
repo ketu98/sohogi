@@ -1,396 +1,275 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sohogi Space Intelligence Command Center</title>
-    <link rel="stylesheet" href="/static/v8-command-center.css">
-</head>
-<body>
-<div class="command-shell">
-    <header class="top-header">
-        <a class="brand" href="/">
-            <strong>SOHOGI</strong>
-            <span>SPACE INTELLIGENCE PLATFORM</span>
-        </a>
+{% extends "base.html" %}
+{% from "partials/macros.html" import stat, status_chip, arrow %}
+{% block title %}The universe, live{% endblock %}
+{% block main_class %}page wide home{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/command-center.css?v={{ app_version }}">{% endblock %}
 
-        <nav class="top-nav">
-            <a class="active" href="/">Dashboard</a>
-        <a href="/learning-hub">Space Learning Hub</a><a href="/learning-hub">Learn Space</a>
-            <a href="/solar-system-view">3D Solar System</a>
-            <a href="/earth-view">3D Earth</a>
-            <a href="/moon-view">3D Moon</a>
-            <a href="/local-sky-view">Local Sky</a>
-            <a href="/stars-view">Stars</a>
-            <a href="#objects-panel">Objects</a>
-            <a href="/missions-view">Missions</a>
-            <a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-            <a href="/launch-vehicles-view">Launchers</a>
-            <a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a><a href="/organizations-view">Ecosystem</a>
-            <a href="/docs">API</a>
-        </nav>
-
-        <div class="global-controls">
-            <label>
-                <span>Location</span>
-                <select id="locationPreset">
-                    <option value="12.9716,77.5946">Bengaluru, India</option>
-                    <option value="22.5726,88.3639">Kolkata, India</option>
-                    <option value="28.6139,77.2090">New Delhi, India</option>
-                    <option value="40.7128,-74.0060">New York, USA</option>
-                    <option value="51.5072,-0.1276">London, UK</option>
-                </select>
-            </label>
-
-            <label>
-                <span>Date and time</span>
-                <input id="globalDateTime" type="datetime-local">
-            </label>
-
-            <button id="refreshDashboard" type="button">Refresh</button>
-        </div>
-    </header>
-
-    <aside class="side-navigation">
-        <p class="section-label">EXPLORATION</p>
-        <a class="active" href="/">Dashboard</a>
-        <a href="/solar-system-view">3D Solar System</a>
-        <a href="/earth-view">3D Earth</a>
-        <a href="/moon-view">3D Moon</a>
-        <a href="/local-sky-view">Local Sky</a>
-        <a href="/stars-view">Stars Explorer</a>
-        <a href="#objects-panel">Objects & Tracking</a>
-        <a href="/missions-view">Mission Explorer</a>
-        <a href="/agencies-view">Space Agencies</a>
-        <a href="/launch-vehicles-view">Launch Vehicles</a>
-        <a href="/engines-view">Rocket Engines</a>
-        <a href="/spacecraft-view">Spacecraft</a>
-
-        <p class="section-label tools-label">TOOLS</p>
-        <button id="timeMachineButton" type="button">Time Machine</button>
-        <button id="nowButton" type="button">Current Time</button>
-        <a href="/docs">Scientific API</a>
-
-        <section class="system-status">
-            <p class="section-label">SYSTEM STATUS</p>
-            <div><i></i><span>API online</span></div>
-            <div><i></i><span>Astronomy engine active</span></div>
-            <div><i></i><span id="lastUpdated">Waiting for data</span></div>
-        </section>
-    </aside>
-
-    <main class="dashboard-content">
-        <section class="dashboard-panel solar-panel">
-            <header class="panel-heading">
-                <div>
-                    <p class="panel-kicker">3D SOLAR SYSTEM <span>LIVE</span></p>
-                    <p>Calculated planetary positions with enhanced visual scaling</p>
-                </div>
-
-                <div class="panel-actions">
-                    <label><input id="toggleOrbits" type="checkbox" checked> Orbits</label>
-                    <label><input id="toggleLabels" type="checkbox" checked> Labels</label>
-                    <label><input id="toggleObjects" type="checkbox" checked> Objects</label>
-                </div>
-            </header>
-
-            <div id="dashboardSolarScene" class="three-canvas"></div>
-
-            <div class="timeline-bar">
-                <button id="solarStepBack" type="button">◀</button>
-                <button id="solarPlayPause" type="button">▶</button>
-                <button id="solarStepForward" type="button">▶</button>
-
-                <label>
-                    Speed
-                    <select id="solarPlaybackSpeed">
-                        <option value="0.25">0.25×</option>
-                        <option value="1" selected>1×</option>
-                        <option value="5">5×</option>
-                        <option value="20">20×</option>
-                    </select>
-                </label>
-
-                <input id="solarTimeline" type="range" min="-365" max="365" step="1" value="0">
-                <span id="solarTimeLabel">Reference time</span>
-            </div>
-
-            <div id="planetSummary" class="data-card-row"></div>
-        </section>
-
-        <section class="dashboard-panel moon-panel">
-            <header class="panel-heading">
-                <div>
-                    <p class="panel-kicker">3D MOON VIEW <span>LIVE</span></p>
-                    <p>Calculated Moon phase and lunar geometry</p>
-                </div>
-            </header>
-
-            <div class="moon-content">
-                <aside class="moon-summary">
-                    <div>
-                        <span>Phase</span>
-                        <strong id="moonPhase">Loading...</strong>
-                    </div>
-                    <div>
-                        <span>Illumination</span>
-                        <strong id="moonIllumination">—</strong>
-                    </div>
-                    <div>
-                        <span>Distance</span>
-                        <strong id="moonDistance">—</strong>
-                    </div>
-                </aside>
-
-                <div id="dashboardMoonScene" class="moon-canvas"></div>
-
-                <aside class="moon-coordinates">
-                    <p class="section-label">COORDINATES</p>
-                    <div><span>RA</span><strong id="moonRa">—</strong></div>
-                    <div><span>Dec</span><strong id="moonDec">—</strong></div>
-                    <div><span>Waxing</span><strong id="moonWaxing">—</strong></div>
-                    <div><span>Elongation</span><strong id="moonElongation">—</strong></div>
-                </aside>
-            </div>
-
-            <div class="timeline-bar">
-                <button id="moonStepBack" type="button">◀</button>
-                <button id="moonPlayPause" type="button">▶</button>
-                <button id="moonStepForward" type="button">▶</button>
-                <input id="moonTimeline" type="range" min="-30" max="30" step="1" value="0">
-                <span id="moonTimeLabel">Reference time</span>
-            </div>
-        </section>
-
-        <section class="dashboard-panel sky-panel">
-            <header class="panel-heading">
-                <div>
-                    <p class="panel-kicker">LOCAL SKY EXPLORER <span>LIVE</span></p>
-                    <p id="skyLocationLabel">Your current selected location</p>
-                </div>
-
-                <div class="panel-actions">
-                    <label><input id="toggleConstellations" type="checkbox" checked> Constellations</label>
-                    <label><input id="toggleSkyLabels" type="checkbox" checked> Labels</label>
-                </div>
-            </header>
-
-            <div class="sky-layout">
-                <aside class="sky-counts">
-                    <div><span>Visible Objects</span><strong id="visibleObjectCount">—</strong></div>
-                    <div><span>Planets</span><strong id="visiblePlanetCount">—</strong></div>
-                    <div><span>Bright Stars</span><strong id="visibleStarCount">—</strong></div>
-                    <div><span>Moon</span><strong id="visibleMoonValue">—</strong></div>
-                </aside>
-
-                <canvas id="dashboardSkyCanvas"></canvas>
-            </div>
-
-            <div class="timeline-bar">
-                <label>
-                    Min altitude
-                    <input id="skyMinAltitude" type="range" min="0" max="60" step="5" value="0">
-                </label>
-                <button id="skyStepBack" type="button">◀</button>
-                <button id="skyPlayPause" type="button">▶</button>
-                <button id="skyStepForward" type="button">▶</button>
-                <input id="skyTimeline" type="range" min="-12" max="12" step="0.5" value="0">
-                <span id="skyTimeLabel">Reference time</span>
-            </div>
-        </section>
-
-        <section id="objects-panel" class="dashboard-panel objects-panel">
-            <header class="panel-heading">
-                <div>
-                    <p class="panel-kicker">OBJECTS & TRACKING</p>
-                    <p>Near-Earth objects, comets, satellites and mission markers</p>
-                </div>
-            </header>
-
-            <div class="object-tabs">
-                <button class="active" data-tab="asteroids" type="button">Near-Earth Objects</button>
-                <button data-tab="comets" type="button">Comets</button>
-                <button data-tab="satellites" type="button">ISS & Satellites</button>
-            </div>
-
-            <div class="objects-content">
-                <section id="asteroidTab" class="object-tab active">
-                    <div class="table-shell">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Object</th>
-                                    <th>Miss distance</th>
-                                    <th>Velocity</th>
-                                    <th>Estimated size</th>
-                                    <th>Hazardous</th>
-                                </tr>
-                            </thead>
-                            <tbody id="asteroidTableBody">
-                                <tr><td colspan="5">Loading asteroid data...</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </section>
-
-                <section id="cometsTab" class="object-tab">
-                    <article class="tracked-object-card">
-                        <div class="object-icon comet-icon"></div>
-                        <div>
-                            <strong>Comet C/2023 A3</strong>
-                            <span>Educational orbital marker in current V8</span>
-                        </div>
-                    </article>
-                    <article class="tracked-object-card">
-                        <div class="object-icon comet-icon"></div>
-                        <div>
-                            <strong>Halley's Comet</strong>
-                            <span>Catalogue object · future trajectory integration planned</span>
-                        </div>
-                    </article>
-                </section>
-
-                <section id="satellitesTab" class="object-tab">
-                    <div id="satelliteCards" class="tracking-grid"></div>
-                </section>
-            </div>
-        </section>
-
-        <section class="dashboard-panel launch-systems-panel">
-            <header class="panel-heading launch-heading">
-                <div>
-                    <p class="panel-kicker">LAUNCH SYSTEMS <span>KNOWLEDGE</span></p>
-                    <p>Launch vehicles, propulsion stages, engines and payload capacity</p>
-                </div>
-                <div class="launch-heading-actions">
-                    <a href="/launch-vehicles-view">Explore all launch vehicles</a>
-                    <a href="/engines-view">Explore rocket engines</a>
-                </div>
-            </header>
-
-            <div class="launch-stat-strip">
-                <article><strong>{{ launch_statistics.launch_vehicle_count }}</strong><span>Launch vehicles</span></article>
-                <article><strong>{{ launch_statistics.active_launch_vehicle_count }}</strong><span>Active systems</span></article>
-                <article><strong>{{ launch_statistics.engine_count }}</strong><span>Engines and motors</span></article>
-                <article><strong>{{ launch_statistics.payload_manifest_count }}</strong><span>Mission payloads</span></article>
-            </div>
-
-            <div class="launch-dashboard-layout">
-                <section class="featured-launchers">
-                    <div class="launch-section-title">
-                        <div><span>GLOBAL LAUNCH PROVIDERS</span><strong>ISRO and SpaceX launch families</strong></div>
-                        <span class="provider-links"><a href="/agencies-view/isro">ISRO ↗</a><a href="/agencies-view/spacex">SpaceX ↗</a></span>
-                    </div>
-                    <div class="launcher-quick-grid">
-                    {% for vehicle in featured_launch_vehicles %}
-                        <a class="launcher-quick-card" href="/launch-vehicles-view/{{ vehicle.id }}">
-                            <div class="launcher-card-top">
-                                <span class="launcher-status">{{ vehicle.status }}</span>
-                                <span>{{ vehicle.stages }} stages</span>
-                            </div>
-                            <h3>{{ vehicle.short_name }}</h3>
-                            <p>{{ vehicle.name }}</p>
-                            <div class="launcher-metrics">
-                                <div><span>Height</span><strong>{{ vehicle.height_m or '—' }} m</strong></div>
-                                <div><span>Liftoff</span><strong>{{ vehicle.liftoff_mass_t or '—' }} t</strong></div>
-                            </div>
-                            {% if vehicle.payload_capacity %}
-                            <div class="launcher-capacity">
-                                <span>Payload capacity</span>
-                                <strong>{{ vehicle.payload_capacity[0].mass_kg|int }} kg</strong>
-                                <small>{{ vehicle.payload_capacity[0].orbit }}</small>
-                            </div>
-                            {% endif %}
-                        </a>
-                    {% endfor %}
-                    </div>
-                </section>
-
-                <aside class="featured-propulsion">
-                    <div class="launch-section-title">
-                        <div><span>PROPULSION</span><strong>ISRO and SpaceX engines</strong></div>
-                    </div>
-                    <div class="engine-quick-list">
-                    {% for engine in featured_engines %}
-                        <a href="/engines-view/{{ engine.id }}">
-                            <div><strong>{{ engine.name }}</strong><span>{{ engine.type }}</span></div>
-                            <small>{{ engine.propellant }}</small>
-                        </a>
-                    {% endfor %}
-                    </div>
-                </aside>
-            </div>
-
-<div class="commercial-spacecraft-strip">
-    <div class="launch-section-title">
-        <div><span>COMMERCIAL SPACECRAFT</span><strong>SpaceX vehicles and satellite systems</strong></div>
-        <a href="/spacecraft-view">Explore spacecraft ↗</a>
+{% block content %}
+{# ------------------------------------------------------------ landing hero #}
+<section class="landing">
+  <div class="landing-copy reveal">
+    <span class="eyebrow">Sohogi space intelligence</span>
+    <h1>The universe,<br><span class="grad-text">live and explained.</span></h1>
+    <p class="lead">Watch the planets in their real positions right now, find out what's in your sky tonight, and learn how every rocket, mission and agency fits together.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#command-center">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+        Launch the live dashboard
+      </a>
+      <a class="btn" href="/space-question-desk">Ask a space question</a>
     </div>
-    <div class="spacecraft-quick-grid">
-    {% for craft in featured_spacecraft %}
-        <a class="spacecraft-quick-card" href="{{ craft.official_url }}" target="_blank" rel="noopener noreferrer">
-            <span>{{ craft.status }}</span>
-            <h3>{{ craft.short_name }}</h3>
-            <p>{{ craft.type }}</p>
-            {% if craft.crew_capacity %}<strong>Up to {{ craft.crew_capacity }} crew</strong>{% endif %}
-        </a>
+    <div class="landing-stats">
+      {{ stat(mission_statistics.total, "Missions") }}
+      {{ stat(launch_statistics.launch_vehicle_count, "Rockets") }}
+      {{ stat(organization_statistics.organization_count, "Organizations") }}
+      {{ stat(learning_statistics.topic_count or 12, "Lessons") }}
+    </div>
+  </div>
+
+  <div class="orrery reveal" aria-hidden="true" style="--d:.15s">
+    <div class="orrery-sun"></div>
+    {% for planet in [("mercury", 18, 6), ("venus", 27, 10), ("earth", 37, 15), ("mars", 47, 22), ("jupiter", 62, 38), ("saturn", 78, 56)] %}
+    <div class="orbit-ring" style="--size:{{ planet[1] }}%;--period:{{ planet[2] }}s"><span class="planet {{ planet[0] }}"></span></div>
     {% endfor %}
-    </div>
-</div>
-        </section>
-
-<section class="dashboard-panel ecosystem-panel">
-<header class="panel-heading">
-<div>
-<p class="panel-kicker">GLOBAL SPACE ECOSYSTEM <span>EXPANDED</span></p>
-<p>
-Commercial companies, research institutes, contractors, observatories,
-universities and regulators connected to space activity.
-</p>
-</div>
-<a class="panel-header-link" href="/organizations-view">Explore all organizations ↗</a>
-</header>
-
-<div class="ecosystem-stat-grid">
-<div><strong>{{ organization_statistics.organization_count }}</strong><span>organizations</span></div>
-<div><strong>{{ organization_statistics.commercial_count }}</strong><span>commercial and industrial</span></div>
-<div><strong>{{ organization_statistics.research_count }}</strong><span>research and academic</span></div>
-<div><strong>{{ organization_statistics.role_count }}</strong><span>ecosystem roles</span></div>
-</div>
-
-<div class="ecosystem-dashboard-grid">
-{% for organization in featured_organizations %}
-<a class="ecosystem-dashboard-card"
-   href="/organizations-view/{{ organization.id }}">
-<span>{{ organization.organization_type|replace('_',' ') }}</span>
-<h3>{{ organization.short_name }}</h3>
-<p>{{ organization.summary }}</p>
-<div>
-<small>{{ organization.country }}</small>
-<small>{{ organization.roles[0]|replace('_',' ') }}</small>
-</div>
-</a>
-{% endfor %}
-</div>
+    <div class="orrery-label l1"><span class="live">LIVE</span> Real positions, every second</div>
+    <div class="orrery-label l2"><strong id="heroMoonPhase">Moon</strong><small>phase tonight</small></div>
+  </div>
 </section>
 
-    </main>
+{# ------------------------------------------------------------ explore #}
+<section class="section">
+  <div class="section-head reveal">
+    <div><span class="eyebrow">Start exploring</span><h2>Pick a corner of the cosmos</h2></div>
+  </div>
+  <div class="grid cols-4 explore-grid" data-stagger>
+    {% for item in [
+      ("/solar-system-view", "3D Solar System", "Fly around the planets in their true positions, today or any date.", "solar"),
+      ("/earth-view", "3D Earth", "Day and night, seasons and our place in orbit.", "earth"),
+      ("/moon-view", "3D Moon", "Tonight's phase, distance and lunar geometry.", "moon"),
+      ("/local-sky-view", "Local Sky", "What's above your head right now, wherever you are.", "sky"),
+      ("/learning-hub", "Learn Space", "Illustrated lessons from 'what is a rocket?' up.", "learn"),
+      ("/advanced-space-academy", "Space Academy", "Deep, multi-chapter courses on orbital mechanics and more.", "academy"),
+      ("/missions-view", "Missions", "Every landmark mission from Sputnik to Artemis.", "missions"),
+      ("/space-question-desk", "Ask Space", "Ask anything. Get a researched answer with sources.", "ask"),
+    ] %}
+    <a class="card explore-card reveal" href="{{ item[0] }}">
+      <span class="explore-icon icon-{{ item[3] }}"></span>
+      <h3>{{ item[1] }}</h3>
+      <p>{{ item[2] }}</p>
+      <div class="card-foot">{{ arrow() }}</div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
 
-    <footer class="command-footer">
-        <span>Sources: Astropy, NASA JPL NeoWs, Sohogi object catalogue</span>
-        <span>Sohogi Space Intelligence Platform V9.1</span>
-        <span>Scientific values carry source and freshness metadata</span>
-    </footer>
-</div>
+{# ------------------------------------------------------------ live command center #}
+<section class="section" id="command-center">
+  <div class="section-head reveal">
+    <div><span class="eyebrow">Command center</span><h2>Live from the Solar System</h2><p>Calculated positions for the moment and place you choose. Rewind or fast-forward with the timelines.</p></div>
+    <span class="chip green" id="lastUpdated"><span class="dot"></span>Waiting for data</span>
+  </div>
 
+  <div class="toolbar control-bar reveal">
+    <label class="control"><span>Location</span>
+      <select id="locationPreset">
+        <option value="12.9716,77.5946">Bengaluru, India</option>
+        <option value="22.5726,88.3639">Kolkata, India</option>
+        <option value="28.6139,77.2090">New Delhi, India</option>
+        <option value="19.0760,72.8777">Mumbai, India</option>
+        <option value="40.7128,-74.0060">New York, USA</option>
+        <option value="51.5072,-0.1276">London, UK</option>
+        <option value="35.6762,139.6503">Tokyo, Japan</option>
+      </select>
+    </label>
+    <label class="control"><span>Date and time</span><input id="globalDateTime" type="datetime-local"></label>
+    <div class="control-actions">
+      <button class="btn btn-sm" id="nowButton" type="button">Now</button>
+      <button class="btn btn-sm" id="timeMachineButton" type="button">Time machine</button>
+      <button class="btn btn-sm btn-primary" id="refreshDashboard" type="button">Refresh</button>
+    </div>
+  </div>
+
+  <div class="dash-grid">
+    <article class="dash-panel solar-panel reveal">
+      <header class="dash-head">
+        <div><h3>3D Solar System <span class="live">LIVE</span></h3><p>Calculated planet positions, visually scaled</p></div>
+        <div class="dash-toggles">
+          <label><input id="toggleOrbits" type="checkbox" checked> Orbits</label>
+          <label><input id="toggleLabels" type="checkbox" checked> Labels</label>
+          <label><input id="toggleObjects" type="checkbox" checked> Objects</label>
+        </div>
+      </header>
+      <div id="dashboardSolarScene" class="three-canvas"></div>
+      <div class="timeline-bar">
+        <button class="icon-btn" id="solarStepBack" type="button" aria-label="Step back">◀◀</button><button class="icon-btn" id="solarPlayPause" type="button" aria-label="Play or pause">▶</button><button class="icon-btn" id="solarStepForward" type="button" aria-label="Step forward">▶▶</button>
+        <label class="speed">Speed
+          <select id="solarPlaybackSpeed"><option value="0.25">0.25×</option><option value="1" selected>1×</option><option value="5">5×</option><option value="20">20×</option></select>
+        </label>
+        <input id="solarTimeline" type="range" min="-365" max="365" step="1" value="0" aria-label="Days from now">
+        <span class="time-label" id="solarTimeLabel">Reference time</span>
+      </div>
+      <div id="planetSummary" class="data-card-row"></div>
+    </article>
+
+    <article class="dash-panel moon-panel reveal">
+      <header class="dash-head"><div><h3>The Moon <span class="live">LIVE</span></h3><p>Phase, distance and lunar geometry</p></div></header>
+      <div id="dashboardMoonScene" class="moon-canvas"></div>
+      <div class="moon-facts">
+        <div class="fact"><span>Phase</span><strong id="moonPhase">Loading…</strong></div>
+        <div class="fact"><span>Illumination</span><strong id="moonIllumination">—</strong></div>
+        <div class="fact"><span>Distance</span><strong id="moonDistance">—</strong></div>
+        <div class="fact"><span>Waxing</span><strong id="moonWaxing">—</strong></div>
+        <div class="fact"><span>Right ascension</span><strong id="moonRa">—</strong></div>
+        <div class="fact"><span>Declination</span><strong id="moonDec">—</strong></div>
+        <div class="fact wide"><span>Elongation</span><strong id="moonElongation">—</strong></div>
+      </div>
+      <div class="timeline-bar">
+        <button class="icon-btn" id="moonStepBack" type="button" aria-label="Step back">◀◀</button><button class="icon-btn" id="moonPlayPause" type="button" aria-label="Play or pause">▶</button><button class="icon-btn" id="moonStepForward" type="button" aria-label="Step forward">▶▶</button>
+        <input id="moonTimeline" type="range" min="-30" max="30" step="1" value="0" aria-label="Days from now">
+        <span class="time-label" id="moonTimeLabel">Reference time</span>
+      </div>
+    </article>
+
+    <article class="dash-panel sky-panel reveal">
+      <header class="dash-head">
+        <div><h3>Your sky tonight <span class="live">LIVE</span></h3><p id="skyLocationLabel">Your selected location</p></div>
+        <div class="dash-toggles">
+          <label><input id="toggleConstellations" type="checkbox" checked> Constellations</label>
+          <label><input id="toggleSkyLabels" type="checkbox" checked> Labels</label>
+        </div>
+      </header>
+      <div class="sky-layout">
+        <div class="sky-counts">
+          <div class="stat"><strong id="visibleObjectCount">—</strong><span>Visible</span></div>
+          <div class="stat"><strong id="visiblePlanetCount">—</strong><span>Planets</span></div>
+          <div class="stat"><strong id="visibleStarCount">—</strong><span>Bright stars</span></div>
+          <div class="stat"><strong id="visibleMoonValue">—</strong><span>Moon</span></div>
+        </div>
+        <canvas id="dashboardSkyCanvas"></canvas>
+      </div>
+      <div class="timeline-bar">
+        <label class="speed">Min altitude <input id="skyMinAltitude" type="range" min="0" max="60" step="5" value="0"></label>
+        <button class="icon-btn" id="skyStepBack" type="button" aria-label="Step back">◀◀</button><button class="icon-btn" id="skyPlayPause" type="button" aria-label="Play or pause">▶</button><button class="icon-btn" id="skyStepForward" type="button" aria-label="Step forward">▶▶</button>
+        <input id="skyTimeline" type="range" min="-12" max="12" step="0.5" value="0" aria-label="Hours from now">
+        <span class="time-label" id="skyTimeLabel">Reference time</span>
+      </div>
+    </article>
+
+    <article class="dash-panel objects-panel reveal" id="objects-panel">
+      <header class="dash-head"><div><h3>Objects and tracking</h3><p>Near-Earth asteroids, comets and satellites</p></div></header>
+      <div class="tabs object-tabs">
+        <button class="tab active" data-tab="asteroids" type="button">Near-Earth objects</button>
+        <button class="tab" data-tab="comets" type="button">Comets</button>
+        <button class="tab" data-tab="satellites" type="button">ISS and satellites</button>
+      </div>
+      <div class="objects-content">
+        <section id="asteroidTab" class="object-tab active">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Object</th><th>Miss distance</th><th>Velocity</th><th>Size</th><th>Hazardous</th></tr></thead>
+              <tbody id="asteroidTableBody"><tr><td colspan="5">Loading asteroid data…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+        <section id="cometsTab" class="object-tab">
+          <article class="tracked-object-card"><div class="object-icon comet-icon"></div><div><strong>Comet C/2023 A3</strong><span>Tsuchinshan–ATLAS · orbital marker</span></div></article>
+          <article class="tracked-object-card"><div class="object-icon comet-icon"></div><div><strong>Halley's Comet</strong><span>Returns in 2061 · trajectory coming soon</span></div></article>
+        </section>
+        <section id="satellitesTab" class="object-tab"><div id="satelliteCards" class="tracking-grid"></div></section>
+      </div>
+    </article>
+  </div>
+</section>
+
+{# ------------------------------------------------------------ launch systems #}
+<section class="section">
+  <div class="section-head reveal">
+    <div><span class="eyebrow">Launch systems</span><h2>Rockets of India and SpaceX</h2><p>Stages, engines and how much each can lift.</p></div>
+    <div class="chips"><a class="btn btn-sm" href="/launch-vehicles-view">All launch vehicles</a><a class="btn btn-sm" href="/engines-view">All rocket engines</a></div>
+  </div>
+  <div class="stats row reveal" style="margin-bottom:18px">
+    {{ stat(launch_statistics.launch_vehicle_count, "Launch vehicles") }}
+    {{ stat(launch_statistics.active_launch_vehicle_count, "Flying today") }}
+    {{ stat(launch_statistics.engine_count, "Engines and motors") }}
+    {{ stat(launch_statistics.payload_manifest_count, "Mission payloads") }}
+  </div>
+  <div class="launch-layout">
+    <div class="grid auto-sm" data-stagger>
+      {% for vehicle in featured_launch_vehicles %}
+      <a class="card reveal rocket-card" href="/launch-vehicles-view/{{ vehicle.id }}">
+        <div class="chips">{{ status_chip(vehicle.status) }}<span class="chip">{{ vehicle.stages }} stages</span></div>
+        <h3>{{ vehicle.short_name }}</h3>
+        <p class="dim" style="margin-top:-4px">{{ vehicle.name }}</p>
+        <div class="specs">
+          <div class="spec"><span>Height</span><strong>{{ vehicle.height_m or '—' }} m</strong></div>
+          <div class="spec"><span>Liftoff</span><strong>{{ vehicle.liftoff_mass_t or '—' }} t</strong></div>
+        </div>
+        {% if vehicle.payload_capacity %}<p class="rocket-capacity"><strong class="grad-text">{{ vehicle.payload_capacity[0].mass_kg|int }} kg</strong> to {{ vehicle.payload_capacity[0].orbit }}</p>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+    <aside class="panel reveal">
+      <h3>Propulsion</h3>
+      <div class="link-list">
+        {% for engine in featured_engines %}
+        <a href="/engines-view/{{ engine.id }}"><span><strong>{{ engine.name }}</strong><br><small>{{ engine.type }} · {{ engine.propellant }}</small></span>{{ arrow() }}</a>
+        {% endfor %}
+      </div>
+    </aside>
+  </div>
+</section>
+
+{# ------------------------------------------------------------ spacecraft #}
+{% if featured_spacecraft %}
+<section class="section">
+  <div class="section-head reveal">
+    <div><span class="eyebrow">Commercial spacecraft</span><h2>SpaceX ships and satellites</h2></div>
+    <a class="btn btn-sm" href="/spacecraft-view">All spacecraft</a>
+  </div>
+  <div class="grid auto-sm" data-stagger>
+    {% for craft in featured_spacecraft %}
+    <a class="card reveal" href="{{ craft.official_url }}" target="_blank" rel="noopener noreferrer">
+      <div class="chips">{{ status_chip(craft.status) }}</div>
+      <h3>{{ craft.short_name }}</h3>
+      <p>{{ craft.type }}</p>
+      {% if craft.crew_capacity %}<div class="card-foot"><span class="chip cyan">Up to {{ craft.crew_capacity }} crew</span></div>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{# ------------------------------------------------------------ ecosystem #}
+<section class="section">
+  <div class="section-head reveal">
+    <div><span class="eyebrow">Global space ecosystem</span><h2>The organizations behind it all</h2><p>Companies, research institutes, contractors, observatories, universities and regulators.</p></div>
+    <a class="btn btn-sm" href="/organizations-view">All organizations</a>
+  </div>
+  <div class="grid auto-sm" data-stagger>
+    {% for organization in featured_organizations %}
+    <a class="card reveal" href="/organizations-view/{{ organization.id }}">
+      <span class="eyebrow" style="font-size:.62rem">{{ organization.organization_type|replace('_', ' ') }}</span>
+      <h3>{{ organization.short_name }}</h3>
+      <p>{{ organization.summary|truncate(120) }}</p>
+      <div class="card-foot"><span class="chip cyan">{{ organization.country }}</span>{% if organization.roles %}<span class="chip">{{ organization.roles[0]|replace('_', ' ') }}</span>{% endif %}</div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+{# ------------------------------------------------------------ closing call to action #}
+<section class="section cta-band reveal">
+  <div>
+    <h2>Curious about something up there?</h2>
+    <p class="lead">Ask Space reads trusted sources and writes you a clear, cited answer in seconds.</p>
+  </div>
+  <a class="btn btn-primary" href="/space-question-desk">Ask Space now</a>
+</section>
+{% endblock %}
+
+{% block scripts %}
 <script type="importmap">
-{
-  "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
-  }
-}
+{ "imports": { "three": "/static/vendor/three/three.module.min.js", "three/addons/": "/static/vendor/three/addons/" } }
 </script>
-<script type="module" src="/static/v8-command-center.js"></script>
-</body>
-</html>
+<script type="module" src="/static/js/command-center.js?v={{ app_version }}"></script>
+{% endblock %}

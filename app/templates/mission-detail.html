@@ -1,90 +1,116 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ mission.name }} | Sohogi</title><link rel="stylesheet" href="/static/knowledge.css"></head><body><header class="knowledge-header"><a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a><nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-<a href="/missions-view">Missions</a>
-<a href="/launch-vehicles-view">Launch Vehicles</a>
-<a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a>
-<a href="/docs">API</a>
-</nav></header><main class="knowledge-main"><section class="detail-hero hero-card"><span class="eyebrow">{% for agency in mission.agencies %}{{ agency.short_name }}{% if not loop.last %} · {% endif %}{% endfor %} · {{ mission.status }}</span><h1>{{ mission.name }}</h1><p>{{ mission.summary }}</p><div class="meta"><span class="badge">Launch {{ mission.launch_date }}</span><span class="badge">{{ mission.target }}</span><span class="badge">{{ mission.launch_vehicle }}</span></div></section><div class="detail-grid"><div><section class="panel"><h2>Why this mission matters</h2><p class="summary">{{ mission.importance }}</p></section><section class="panel" style="margin-top:18px"><h2>Mission timeline</h2><div class="timeline">{% for item in mission.milestones %}<article class="timeline-item"><time>{{ item.date }}</time><h3>{{ item.title }}</h3><p>{{ item.description }}</p></article>{% endfor %}</div></section>{% if launch_vehicle %}
-<section class="panel" style="margin-top:18px">
-<h2>Launch vehicle</h2>
-<a class="linked-launcher" href="/launch-vehicles-view/{{ launch_vehicle.id }}">
-<div>
-<span class="badge">{{ launch_vehicle.status }}</span>
-<h3>{{ launch_vehicle.short_name }}</h3>
-<p>{{ launch_vehicle.name }}</p>
-</div>
-<span>Stages {{ launch_vehicle.stages }} · {{ launch_vehicle.country }}</span>
-</a>
-<div class="capacity-list compact-capacity">
-{% for capacity in launch_vehicle.payload_capacity[:3] %}
-<article>
-<strong>{{ capacity.mass_kg|int }} kg</strong>
-<span>{{ capacity.orbit }}</span>
-<small>{{ capacity.qualifier }}</small>
-</article>
-{% endfor %}
-</div>
-</section>
-{% elif mission.launch_vehicle %}
-<section class="panel" style="margin-top:18px">
-<h2>Launch vehicle</h2>
-<p class="summary">
-{{ mission.launch_vehicle }} is recorded for this mission, but its detailed
-launcher profile has not yet been mapped into the launch-system catalogue.
-</p>
-</section>
-{% endif %}
+{% extends "base.html" %}
+{% from "partials/macros.html" import breadcrumb, status_chip %}
+{% block title %}{{ mission.name }}{% endblock %}
+{% block description %}{{ mission.name }}: {{ mission.summary }}{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
 
-{% if payload %}
-<section class="panel" style="margin-top:18px">
-<h2>Mission payload</h2>
-<div class="fact-grid">
-<div class="fact"><span>Payload</span><strong>{{ payload.name }}</strong></div>
-<div class="fact"><span>Type</span><strong>{{ payload.type }}</strong></div>
-<div class="fact"><span>Mass</span><strong>{% if payload.mass_kg %}{{ payload.mass_kg }} kg{% else %}Not registered{% endif %}</strong></div>
-<div class="fact"><span>Launcher</span><strong>{% if payload.launcher %}{{ payload.launcher.short_name }}{% else %}Not mapped{% endif %}</strong></div>
-</div>
-{% if payload.components %}
-<h3>Components</h3>
-<ul class="objective-list">
-{% for component in payload.components %}
-<li><strong>{{ component.name }}:</strong> {{ component.role }}</li>
-{% endfor %}
-</ul>
-{% endif %}
-{% if payload.instruments %}
-<h3>Scientific instruments</h3>
-<div class="instrument-grid">
-{% for instrument in payload.instruments %}
-<span>{{ instrument }}</span>
-{% endfor %}
-</div>
-{% endif %}
-<a class="official-link" href="{{ payload.official_url }}" target="_blank" rel="noopener noreferrer">Official payload source ↗</a>
+{% block content %}
+{{ breadcrumb([("Missions", "/missions-view"), (mission.name, None)]) }}
+<section class="hero solo detail-hero reveal">
+  <div>
+    <span class="eyebrow">{% for agency in mission.agencies %}{{ agency.short_name }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+    <h1>{{ mission.name }}</h1>
+    <p class="lead">{{ mission.summary }}</p>
+    <div class="chips" style="margin-bottom:24px">
+      {{ status_chip(mission.status) }}
+      <span class="chip mono">Launch {{ mission.launch_date }}</span>
+      <span class="chip cyan">{{ mission.target }}</span>
+      {% if mission.launch_vehicle %}<span class="chip">{{ mission.launch_vehicle }}</span>{% endif %}
+    </div>
+    <div class="hero-actions">
+      {% if mission.official_link.url %}<a class="btn btn-primary" href="{{ mission.official_link.url }}" target="_blank" rel="noopener noreferrer">{{ mission.official_link.label }} ↗</a>{% endif %}
+      <a class="btn" href="/space-question-desk">Ask about this mission</a>
+    </div>
+  </div>
 </section>
-{% endif %}</div><aside><section class="panel"><h2>Mission facts</h2><div class="fact-grid"><div class="fact"><span>Status</span><strong>{{ mission.status }}</strong></div><div class="fact"><span>Target</span><strong>{{ mission.target }}</strong></div><div class="fact"><span>Category</span><strong>{{ mission.category|replace('_',' ') }}</strong></div><div class="fact"><span>Launch vehicle</span><strong>{{ mission.launch_vehicle }}</strong></div></div><h2 style="margin-top:24px">Objectives</h2><ul class="objective-list">{% for objective in mission.objectives %}<li>{{ objective }}</li>{% endfor %}</ul>{% if mission.official_link.url %}
-<a class="official-link{% if mission.official_link.is_fallback %} fallback-link{% endif %}"
-   href="{{ mission.official_link.url }}"
-   target="_blank"
-   rel="noopener noreferrer">
-    {{ mission.official_link.label }} ↗
-</a>
-{% if mission.official_link.is_fallback %}
-<p class="link-disclaimer">
-    A mission-specific official page is not yet available in the catalogue.
-    This link opens the primary agency's official website.
-</p>
-{% elif mission.official_link.verified_at_utc %}
-<p class="link-disclaimer">
-    Link verified in the Sohogi source registry.
-</p>
-{% endif %}
-{% else %}
-<span class="official-link unavailable-link" aria-disabled="true">
-    Official source unavailable
-</span>
-<p class="link-disclaimer">
-    This mission record does not yet have a validated official source.
-</p>
-{% endif %}</section></aside></div></main></body></html>
+
+<div class="split section" style="margin-top:22px">
+  <div class="detail-body">
+    <section class="panel reveal">
+      <h2>Why this mission matters</h2>
+      <p>{{ mission.importance }}</p>
+    </section>
+
+    {% if mission.milestones %}
+    <section class="panel reveal">
+      <h2>Mission timeline</h2>
+      <ol class="timeline">
+        {% for item in mission.milestones %}
+        <li><time>{{ item.date }}</time><h4>{{ item.title }}</h4><p>{{ item.description }}</p></li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+
+    {% if launch_vehicle %}
+    <section class="panel reveal">
+      <h2>Launch vehicle</h2>
+      <a class="card" href="/launch-vehicles-view/{{ launch_vehicle.id }}" style="box-shadow:none">
+        <div class="chips">{{ status_chip(launch_vehicle.status) }}<span class="chip">{{ launch_vehicle.stages }} stages</span><span class="chip">{{ launch_vehicle.country }}</span></div>
+        <h3>{{ launch_vehicle.short_name }}</h3>
+        <p>{{ launch_vehicle.name }}</p>
+        <div class="specs">
+          {% for capacity in launch_vehicle.payload_capacity[:3] %}
+          <div class="spec"><span>{{ capacity.orbit }}</span><strong>{{ capacity.mass_kg|int }} kg</strong></div>
+          {% endfor %}
+        </div>
+      </a>
+    </section>
+    {% elif mission.launch_vehicle %}
+    <section class="panel reveal">
+      <h2>Launch vehicle</h2>
+      <p>{{ mission.launch_vehicle }} carried this mission. Its full rocket profile isn't in the launch catalogue yet.</p>
+    </section>
+    {% endif %}
+
+    {% if payload %}
+    <section class="panel reveal">
+      <h2>Mission payload</h2>
+      <div class="facts">
+        <div class="fact"><span>Payload</span><strong>{{ payload.name }}</strong></div>
+        <div class="fact"><span>Type</span><strong>{{ payload.type }}</strong></div>
+        <div class="fact"><span>Mass</span><strong>{% if payload.mass_kg %}{{ payload.mass_kg }} kg{% else %}Not registered{% endif %}</strong></div>
+        <div class="fact"><span>Launcher</span><strong>{% if payload.launcher %}{{ payload.launcher.short_name }}{% else %}Not mapped{% endif %}</strong></div>
+      </div>
+      {% if payload.components %}
+      <h3 style="margin-top:22px">Components</h3>
+      <ul class="list-check">{% for component in payload.components %}<li><strong style="color:var(--text)">{{ component.name }}</strong> · {{ component.role }}</li>{% endfor %}</ul>
+      {% endif %}
+      {% if payload.instruments %}
+      <h3 style="margin-top:22px">Scientific instruments</h3>
+      <div class="chips">{% for instrument in payload.instruments %}<span class="chip violet">{{ instrument }}</span>{% endfor %}</div>
+      {% endif %}
+      {% if payload.official_url %}<p style="margin-top:20px"><a class="btn btn-sm" href="{{ payload.official_url }}" target="_blank" rel="noopener noreferrer">Official payload source ↗</a></p>{% endif %}
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="detail-side">
+    <section class="panel reveal">
+      <h3>Mission facts</h3>
+      <div class="facts" style="grid-template-columns:1fr 1fr">
+        <div class="fact"><span>Status</span><strong>{{ mission.status|title }}</strong></div>
+        <div class="fact"><span>Target</span><strong>{{ mission.target }}</strong></div>
+        <div class="fact"><span>Category</span><strong>{{ mission.category|replace('_', ' ')|replace('-', ' ')|title }}</strong></div>
+        <div class="fact"><span>Rocket</span><strong>{{ mission.launch_vehicle or "—" }}</strong></div>
+      </div>
+    </section>
+    {% if mission.objectives %}
+    <section class="panel reveal">
+      <h3>Objectives</h3>
+      <ul class="list-check">{% for objective in mission.objectives %}<li>{{ objective }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+    <section class="panel reveal">
+      <h3>Official source</h3>
+      {% if mission.official_link.url %}
+        <a class="btn btn-sm" href="{{ mission.official_link.url }}" target="_blank" rel="noopener noreferrer">{{ mission.official_link.label }} ↗</a>
+        {% if mission.official_link.is_fallback %}<p class="note">No mission-specific page is catalogued yet, so this opens the lead agency's website.</p>
+        {% elif mission.official_link.verified_at_utc %}<p class="note">Link verified in the Sohogi source registry.</p>{% endif %}
+      {% else %}
+        <p class="note">This record doesn't have a validated official source yet.</p>
+      {% endif %}
+    </section>
+  </aside>
+</div>
+{% endblock %}

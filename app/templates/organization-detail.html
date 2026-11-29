@@ -1,167 +1,98 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ organization.short_name }} | Sohogi</title>
-<link rel="stylesheet" href="/static/knowledge.css">
-</head>
-<body>
-<header class="knowledge-header">
-<a class="brand" href="/">
-<strong>SOHOGI</strong>
-<span>SPACE INTELLIGENCE PLATFORM</span>
-</a>
-<nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a>
-<a class="active" href="/organizations-view">Organizations</a>
-<a href="/missions-view">Missions</a>
-<a href="/launch-vehicles-view">Launch Vehicles</a>
-<a href="/engines-view">Engines</a>
-<a href="/spacecraft-view">Spacecraft</a>
-<a href="/docs">API</a>
-</nav>
-</header>
+{% extends "base.html" %}
+{% from "partials/macros.html" import breadcrumb, status_chip, arrow %}
+{% block title %}{{ organization.short_name }}{% endblock %}
+{% block description %}{{ organization.name }}: {{ organization.summary }}{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+{% set relevance = organization.space_relevance or 'direct' %}
 
-<main class="knowledge-main">
-<section class="detail-hero hero-card">
-<span class="eyebrow">
-{{ organization.organization_type|replace('_',' ')|upper }} · {{ organization.space_relevance|default('direct')|upper }} CONNECTION · {{ organization.status|upper }}
-</span>
-<h1>{{ organization.short_name }}</h1>
-<p>{{ organization.name }}</p>
-<p class="summary">{{ organization.summary }}</p>
-<div class="meta">
-<span class="badge">{{ organization.country }}</span>
-<span class="badge">{{ organization.region }}</span>
-<span class="badge">{{ organization.ownership|replace('_',' ') }}</span>
-{% if organization.founded %}
-<span class="badge">Founded {{ organization.founded }}</span>
-{% endif %}
-</div>
+{% block content %}
+{{ breadcrumb([("Organizations", "/organizations-view"), (organization.short_name, None)]) }}
+<section class="hero solo detail-hero reveal">
+  <div>
+    <span class="eyebrow">{{ organization.organization_type|replace('_', ' ') }} · {{ relevance }} connection</span>
+    <h1><span class="grad-text">{{ organization.short_name }}</span></h1>
+    <p class="lead"><strong style="color:var(--text)">{{ organization.name }}</strong><br>{{ organization.summary }}</p>
+    <div class="chips" style="margin-bottom:24px">
+      {{ status_chip(organization.status) }}
+      <a class="chip cyan" href="/organizations-view?country={{ organization.country|urlencode }}">{{ organization.country }}</a>
+      <span class="chip">{{ organization.region }}</span>
+      <span class="chip">{{ organization.ownership|replace('_', ' ') }}</span>
+      {% if organization.founded %}<span class="chip mono">Founded {{ organization.founded }}</span>{% endif %}
+    </div>
+    {% if organization.official_url %}<div class="hero-actions"><a class="btn btn-primary" href="{{ organization.official_url }}" target="_blank" rel="noopener noreferrer">Official website ↗</a></div>{% endif %}
+  </div>
 </section>
 
-<div class="detail-grid ecosystem-detail-grid">
-<div>
-<section class="panel">
-<h2>Ecosystem roles</h2>
-<div class="instrument-grid">
-{% for role in organization.roles %}
-<span>{{ role|replace('_',' ')|title }}</span>
-{% endfor %}
-</div>
+<div class="split section" style="margin-top:22px">
+  <div class="detail-body">
+    <section class="panel reveal">
+      <h2>Roles in the space ecosystem</h2>
+      <div class="chips">{% for role in organization.roles %}<span class="chip violet">{{ role|replace('_', ' ')|title }}</span>{% endfor %}</div>
+      <h3 style="margin-top:24px;font-size:1.05rem">Primary sectors</h3>
+      <div class="chips">{% for sector in organization.sectors %}<span class="chip">{{ sector|replace('_', ' ')|title }}</span>{% endfor %}</div>
+    </section>
+    {% if launch_vehicles %}
+    <section class="panel reveal">
+      <h2>Launch vehicles</h2>
+      <div class="grid auto-sm">
+        {% for vehicle in launch_vehicles %}
+        <a class="card" href="/launch-vehicles-view/{{ vehicle.id }}"><div class="chips">{{ status_chip(vehicle.status) }}</div><h3>{{ vehicle.short_name }}</h3><p>{{ vehicle.name }}</p></a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% if engines %}
+    <section class="panel reveal">
+      <h2>Rocket engines and motors</h2>
+      <div class="grid auto-sm">
+        {% for engine in engines %}
+        <a class="card" href="/engines-view/{{ engine.id }}"><h3>{{ engine.name }}</h3><p>{{ engine.type }}</p><p class="mono dim" style="font-size:.78rem">{{ engine.propellant }}</p></a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% if spacecraft %}
+    <section class="panel reveal">
+      <h2>Spacecraft and satellites</h2>
+      <div class="grid auto-sm">
+        {% for craft in spacecraft %}
+        <a class="card" href="{{ craft.official_url }}" target="_blank" rel="noopener noreferrer"><div class="chips">{{ status_chip(craft.status) }}</div><h3>{{ craft.short_name }}</h3><p>{{ craft.type }}</p></a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </div>
 
-<h2>Primary sectors</h2>
-<div class="instrument-grid">
-{% for sector in organization.sectors %}
-<span>{{ sector|replace('_',' ')|title }}</span>
-{% endfor %}
+  <aside class="detail-side">
+    <section class="panel reveal">
+      <h3>Key facts</h3>
+      <div class="facts" style="grid-template-columns:1fr">
+        {% if organization.headquarters %}<div class="fact"><span>Headquarters</span><strong>{{ organization.headquarters }}</strong></div>{% endif %}
+        <div class="fact"><span>Type</span><strong>{{ organization.organization_type|replace('_', ' ')|title }}</strong></div>
+        <div class="fact"><span>Ownership</span><strong>{{ organization.ownership|replace('_', ' ')|title }}</strong></div>
+        <div class="fact"><span>Space connection</span><strong>{{ relevance|title }}</strong></div>
+      </div>
+    </section>
+    {% if missions %}
+    <section class="panel reveal">
+      <h3>Linked missions</h3>
+      <div class="link-list">
+        {% for mission in missions[:10] %}
+        <a href="/missions-view/{{ mission.id }}"><span><strong>{{ mission.name }}</strong><br><small>{{ mission.status|title }} · {{ mission.launch_year }}</small></span>{{ arrow() }}</a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% if organization.relationships %}
+    <section class="panel reveal">
+      <h3>Known relationships</h3>
+      <div class="link-list">
+        {% for relationship in organization.relationships %}
+        <a href="/organizations-view/{{ relationship.target_id }}"><span><strong>{{ relationship.relationship|replace('_', ' ')|title }}</strong><br><small>{{ relationship.target_type|replace('_', ' ')|title }} · {{ relationship.target_id }}</small></span>{{ arrow() }}</a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </aside>
 </div>
-
-{% if organization.headquarters %}
-<div class="fact-grid">
-<div class="fact"><span>Headquarters</span><strong>{{ organization.headquarters }}</strong></div>
-<div class="fact"><span>Country</span><strong>{{ organization.country }}</strong></div>
-<div class="fact"><span>Ownership</span><strong>{{ organization.ownership|replace('_',' ')|title }}</strong></div>
-<div class="fact"><span>Status</span><strong>{{ organization.status|title }}</strong></div>
-</div>
-{% endif %}
-
-<a class="official-link"
-   href="{{ organization.official_url }}"
-   target="_blank"
-   rel="noopener noreferrer">
-Official organization website ↗
-</a>
-</section>
-
-{% if launch_vehicles %}
-<section class="panel ecosystem-linked-section">
-<h2>Launch vehicles</h2>
-<div class="compact-card-grid">
-{% for vehicle in launch_vehicles %}
-<a class="compact-system-card" href="/launch-vehicles-view/{{ vehicle.id }}">
-<span class="badge">{{ vehicle.status }}</span>
-<h3>{{ vehicle.short_name }}</h3>
-<p>{{ vehicle.name }}</p>
-</a>
-{% endfor %}
-</div>
-</section>
-{% endif %}
-
-{% if engines %}
-<section class="panel ecosystem-linked-section">
-<h2>Rocket engines and motors</h2>
-<div class="compact-card-grid">
-{% for engine in engines %}
-<a class="compact-system-card" href="/engines-view/{{ engine.id }}">
-<h3>{{ engine.name }}</h3>
-<p>{{ engine.type }}</p>
-<small>{{ engine.propellant }}</small>
-</a>
-{% endfor %}
-</div>
-</section>
-{% endif %}
-
-{% if spacecraft %}
-<section class="panel ecosystem-linked-section">
-<h2>Spacecraft and satellite systems</h2>
-<div class="compact-card-grid">
-{% for craft in spacecraft %}
-<a class="compact-system-card"
-   href="{{ craft.official_url }}"
-   target="_blank"
-   rel="noopener noreferrer">
-<span class="badge">{{ craft.status }}</span>
-<h3>{{ craft.short_name }}</h3>
-<p>{{ craft.type }}</p>
-</a>
-{% endfor %}
-</div>
-</section>
-{% endif %}
-</div>
-
-<aside>
-<section class="panel">
-<h2>Organization facts</h2>
-<div class="fact-list">
-<div><span>Type</span><strong>{{ organization.organization_type|replace('_',' ')|title }}</strong></div>
-<div><span>Region</span><strong>{{ organization.region }}</strong></div>
-<div><span>Ownership</span><strong>{{ organization.ownership|replace('_',' ')|title }}</strong></div>
-<div><span>Status</span><strong>{{ organization.status|title }}</strong></div>
-<div><span>Space connection</span><strong>{{ organization.space_relevance|default('direct')|title }}</strong></div>
-</div>
-</section>
-
-{% if missions %}
-<section class="panel ecosystem-linked-section">
-<h2>Linked missions</h2>
-{% for mission in missions[:10] %}
-<a class="engine-summary-link" href="/missions-view/{{ mission.id }}">
-<strong>{{ mission.name }}</strong>
-<span>{{ mission.status }} · {{ mission.launch_year }}</span>
-</a>
-{% endfor %}
-</section>
-{% endif %}
-
-{% if organization.relationships %}
-<section class="panel ecosystem-linked-section">
-<h2>Known relationships</h2>
-{% for relationship in organization.relationships %}
-<article class="relationship-card">
-<strong>{{ relationship.relationship|replace('_',' ')|title }}</strong>
-<span>{{ relationship.target_type|replace('_',' ')|title }}: {{ relationship.target_id }}</span>
-</article>
-{% endfor %}
-</section>
-{% endif %}
-</aside>
-</div>
-</main>
-</body>
-</html>
+{% endblock %}

@@ -1,74 +1,46 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rocket Engines | Sohogi</title>
-<link rel="stylesheet" href="/static/knowledge.css">
-</head>
-<body>
-<header class="knowledge-header">
-<a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a>
-<nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-<a href="/missions-view">Missions</a>
-<a href="/launch-vehicles-view">Launch Vehicles</a>
-<a class="active" href="/engines-view">Engines</a>
-<a href="/docs">API</a>
-</nav>
-</header>
-<main class="knowledge-main">
-<section class="hero-card">
-<span class="eyebrow">ROCKET PROPULSION KNOWLEDGE</span>
-<h1>Engines and rocket motors</h1>
-<p class="summary">Liquid, cryogenic and solid propulsion systems linked to their launch vehicles and agencies.</p>
-<div class="stat-row">
-<div><strong>{{ statistics.engine_count }}</strong><span>engines and motors</span></div>
-<div><strong>{{ statistics.launch_vehicle_count }}</strong><span>linked launchers</span></div>
-</div>
+{% extends "base.html" %}
+{% from "partials/macros.html" import search, stat, arrow %}
+{% block title %}Rocket Engines{% endblock %}
+{% block description %}Liquid, cryogenic and solid rocket engines, linked to the rockets and agencies that use them.{% endblock %}
+{% block main_class %}page wide{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+<section class="hero reveal">
+  <div>
+    <span class="eyebrow">Rocket propulsion</span>
+    <h1>The <span class="grad-text">fire</span> behind every launch</h1>
+    <p class="lead">Liquid, cryogenic and solid propulsion systems, linked to the launch vehicles and agencies that fly them.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="/launch-vehicles-view">See the rockets</a></div>
+  </div>
+  <div class="stats">
+    {{ stat(statistics.engine_count, "Engines and motors") }}
+    {{ stat(statistics.launch_vehicle_count, "Linked rockets") }}
+  </div>
 </section>
-<section class="filter-bar">
-<input id="engineSearch" placeholder="Search Vikas, CE-20, RS-25, Vinci, LE-9...">
-<select id="engineAgency">
-<option value="">All agencies</option>
-{% for agency in agencies %}
-<option value="{{ agency.id }}">{{ agency.short_name }}</option>
-{% endfor %}
-</select>
-</section>
-<section class="mission-grid" id="engineGrid">
-{% for engine in engines %}
-<a class="mission-card engine-card"
-   href="/engines-view/{{ engine.id }}"
-   data-search="{{ engine.name|lower }} {{ engine.type|lower }} {{ engine.propellant|lower }}"
-   data-agencies="{{ engine.agency_ids|join(',') }}">
-<div class="meta">
-<span class="badge">{{ engine.type }}</span>
-<span class="badge">{{ engine.country }}</span>
+
+<div class="section" data-catalog="engines">
+  <div class="section-head">
+    <div><span class="eyebrow">Catalogue</span><h2>Engines and motors</h2></div>
+    <p class="muted"><strong class="grad-text mono" data-count>{{ engines|length }}</strong> shown</p>
+  </div>
+  <div class="toolbar sticky">
+    {{ search("Search Vikas, CE-20, Raptor, RS-25, Vinci…") }}
+    <select data-filter="agencies" aria-label="Agency"><option value="">All agencies</option>{% for agency in agencies %}<option value="{{ agency.id }}">{{ agency.short_name }}</option>{% endfor %}</select>
+  </div>
+  <div class="grid auto" style="margin-top:22px" data-grid data-stagger>
+    {% for engine in engines %}
+    <a class="card reveal" href="/engines-view/{{ engine.id }}" data-agencies="{{ engine.agency_ids|join(' ') }}"
+       data-search="{{ engine.name|lower }} {{ engine.type|lower }} {{ engine.propellant|lower }}">
+      <div class="chips"><span class="chip violet">{{ engine.type }}</span><span class="chip">{{ engine.country }}</span></div>
+      <h3>{{ engine.name }}</h3>
+      <p>{{ engine.summary }}</p>
+      <div class="card-foot"><span class="chip mono cyan">{{ engine.propellant }}</span>{{ arrow() }}</div>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="empty" data-empty hidden>No engines match these filters.</div>
 </div>
-<h2>{{ engine.name }}</h2>
-<p class="summary">{{ engine.summary }}</p>
-<div class="vehicle-capacity-preview">
-<span>{{ engine.propellant }}</span>
-</div>
-</a>
-{% endfor %}
-</section>
-</main>
-<script>
-const engineCards=[...document.querySelectorAll(".engine-card")];
-function filterEngines(){
- const q=document.getElementById("engineSearch").value.toLowerCase();
- const agency=document.getElementById("engineAgency").value;
- engineCards.forEach(card=>{
-   card.hidden=!((!q||card.dataset.search.includes(q))
-     &&(!agency||card.dataset.agencies.split(",").includes(agency)));
- });
-}
-["engineSearch","engineAgency"].forEach(
- id=>document.getElementById(id).addEventListener("input",filterEngines)
-);
-</script>
-</body>
-</html>
+{% endblock %}
+
+{% block scripts %}<script src="/static/js/catalog.js?v={{ app_version }}" defer></script>{% endblock %}

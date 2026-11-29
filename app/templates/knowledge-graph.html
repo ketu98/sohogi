@@ -1,1 +1,48 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knowledge Graph | Sohogi</title><link rel="stylesheet" href="/static/knowledge.css?v=1.0.0"><link rel="stylesheet" href="/static/knowledge-graph.css?v=1.0.0"></head><body><header class="knowledge-header"><a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a><nav><a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a class="active" href="/knowledge-graph-view">Knowledge Graph</a><a href="/missions-view">Missions</a><a href="/docs">API</a></nav></header><main class="graph-main"><section class="graph-hero"><div><span>SOHOGI V10</span><h1>Space Intelligence Knowledge Graph</h1><p>Visualize relationships between agencies, centres, companies, research bodies and infrastructure.</p></div><div class="graph-stats"><div><strong>{{ statistics.node_count }}</strong><span>nodes</span></div><div><strong>{{ statistics.edge_count }}</strong><span>relationships</span></div><div><strong>{{ statistics.country_count }}</strong><span>countries</span></div></div></section><section class="graph-toolbar"><select id="graphCountry"><option value="">All countries</option>{% for c in countries %}<option value="{{ c.name }}">{{ c.name }}</option>{% endfor %}</select><button id="loadGraph">Load graph</button><button id="resetView">Reset view</button><span id="graphStatus">Ready</span></section><section class="graph-layout"><div id="graphCanvas" class="graph-canvas"></div><aside id="graphInspector" class="graph-inspector"><h2>Select a node</h2><p>Click an organization to inspect its classification and relationships.</p></aside></section></main><script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="/static/knowledge-graph.js?v=1.0.0"></script></body></html>
+{% extends "base.html" %}
+{% from "partials/macros.html" import stat %}
+{% block title %}Knowledge Graph{% endblock %}
+{% block description %}An interactive map of how space agencies, centres, companies and research bodies connect.{% endblock %}
+{% block main_class %}page wide{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+<section class="hero reveal">
+  <div>
+    <span class="eyebrow">Knowledge graph</span>
+    <h1>How the space world <span class="grad-text">connects</span></h1>
+    <p class="lead">Every dot is an organization; every line a known relationship. Drag to move, scroll to zoom, click a dot to see who it works with.</p>
+  </div>
+  <div class="stats">
+    {{ stat(statistics.node_count, "Organizations") }}
+    {{ stat(statistics.edge_count, "Relationships") }}
+    {{ stat(statistics.country_count, "Countries") }}
+  </div>
+</section>
+
+<div class="toolbar section" style="margin-top:28px">
+  <select id="graphCountry" aria-label="Country"><option value="">All countries</option>{% for c in countries %}<option value="{{ c.name }}">{{ c.name }}</option>{% endfor %}</select>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="graphFind" type="search" placeholder="Highlight an organization…" aria-label="Highlight an organization"></label>
+  <button class="btn btn-sm" id="resetView" type="button">Recentre</button>
+  <span class="chip mono" id="graphStatus">Loading…</span>
+</div>
+
+<div class="graph-layout">
+  <div class="stage graph-stage" id="graphCanvas">
+    <div class="graph-legend">
+      <span><i style="background:#22d3ee;box-shadow:0 0 8px #22d3ee"></i>Direct</span>
+      <span><i style="background:#fbbf24;box-shadow:0 0 8px #fbbf24"></i>Supporting</span>
+      <span><i style="background:#a78bfa;box-shadow:0 0 8px #a78bfa"></i>Enabling</span>
+    </div>
+  </div>
+  <aside class="panel graph-inspector" id="graphInspector">
+    <span class="eyebrow">Inspector</span>
+    <h3 style="margin-top:12px">Pick a dot</h3>
+    <p class="muted">Click any organization in the graph to see its type, country and connections.</p>
+  </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/vendor/d3/d3.min.js"></script>
+<script src="/static/js/knowledge-graph.js?v={{ app_version }}" defer></script>
+{% endblock %}

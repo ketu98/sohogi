@@ -133,7 +133,7 @@ async function loadAsteroids() {
 
 const solarContainer = document.getElementById("dashboardSolarScene");
 const solarScene = new THREE.Scene();
-solarScene.background = new THREE.Color(0x01040b);
+solarScene.background = new THREE.Color(0x05030f);
 
 const solarCamera = new THREE.PerspectiveCamera(
     45,
@@ -162,7 +162,7 @@ solarControls.enableDamping = true;
 solarControls.minDistance = 25;
 solarControls.maxDistance = 260;
 
-solarScene.add(new THREE.AmbientLight(0x4e5f82, 0.78));
+solarScene.add(new THREE.AmbientLight(0x8a80c0, 1.35));
 
 const solarLight = new THREE.PointLight(0xffffff, 4.5, 900);
 solarScene.add(solarLight);
@@ -227,10 +227,10 @@ function createLabel(text) {
     canvas.height = 48;
 
     const context = canvas.getContext("2d");
-    context.fillStyle = "rgba(5, 12, 27, .82)";
+    context.fillStyle = "rgba(14, 10, 36, .85)";
     context.fillRect(0, 0, canvas.width, canvas.height);
     context.fillStyle = "#f6f8ff";
-    context.font = "22px system-ui";
+    context.font = "600 22px Inter, system-ui";
     context.textAlign = "center";
     context.fillText(text, canvas.width / 2, 32);
 
@@ -263,7 +263,7 @@ function addOrbit(distanceAu) {
         new THREE.LineLoop(
             new THREE.BufferGeometry().setFromPoints(points),
             new THREE.LineBasicMaterial({
-                color: 0x30456d,
+                color: 0x4b3d8c,
                 transparent: true,
                 opacity: 0.62,
             }),
@@ -479,7 +479,7 @@ document.getElementById("toggleObjects")
 
 const moonContainer = document.getElementById("dashboardMoonScene");
 const moonScene = new THREE.Scene();
-moonScene.background = new THREE.Color(0x01040b);
+moonScene.background = null;
 
 const moonCamera = new THREE.PerspectiveCamera(
     42,
@@ -489,7 +489,7 @@ const moonCamera = new THREE.PerspectiveCamera(
 );
 moonCamera.position.set(0, .6, 8.5);
 
-const moonRenderer = new THREE.WebGLRenderer({ antialias: true });
+const moonRenderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 moonRenderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 moonRenderer.setSize(
     moonContainer.clientWidth,
@@ -507,8 +507,12 @@ moonControls.maxDistance = 18;
 
 moonScene.add(new THREE.AmbientLight(0x202635, .38));
 
+const moonTexture = new THREE.TextureLoader().load("/static/img/textures/moon.jpg");
+moonTexture.colorSpace = THREE.SRGBColorSpace;
 const moonMaterial = new THREE.MeshStandardMaterial({
-    color: 0xb5b5b2,
+    map: moonTexture,
+    bumpMap: moonTexture,
+    bumpScale: .04,
     roughness: .98,
     metalness: 0,
 });
@@ -532,32 +536,15 @@ const moonRimLight = new THREE.DirectionalLight(
 moonRimLight.position.set(-5, 3, -6);
 moonScene.add(moonRimLight);
 
-const craterMaterial = new THREE.MeshStandardMaterial({
-    color: 0x777875,
-    roughness: 1,
-});
 
-[
-    [-.9, .7, 2.55, .34],
-    [.75, .85, 2.55, .27],
-    [.35, -.65, 2.62, .33],
-    [-.55, -.55, 2.62, .22],
-    [1.2, -.15, 2.42, .2],
-    [-1.35, .05, 2.36, .18],
-].forEach(([x, y, z, radius]) => {
-    const crater = new THREE.Mesh(
-        new THREE.SphereGeometry(radius, 24, 24),
-        craterMaterial,
-    );
-    crater.position.set(x, y, z);
-    moonMesh.add(crater);
-});
 
 createStarField(moonScene, 900, 500);
 
 function updateMoonData(data) {
     document.getElementById("moonPhase").textContent =
         data.phase_name;
+    const heroPhase = document.getElementById("heroMoonPhase");
+    if (heroPhase) heroPhase.textContent = data.phase_name;
     document.getElementById("moonIllumination").textContent =
         `${Number(data.illumination_percent).toFixed(1)}%`;
     document.getElementById("moonDistance").textContent =
@@ -630,11 +617,11 @@ function drawLocalSky() {
         cx, cy, 0,
         cx, cy, radius,
     );
-    gradient.addColorStop(0, "#162654");
-    gradient.addColorStop(.6, "#0a1531");
-    gradient.addColorStop(1, "#02050d");
+    gradient.addColorStop(0, "#241a5c");
+    gradient.addColorStop(.6, "#110c33");
+    gradient.addColorStop(1, "#05030f");
 
-    skyContext.fillStyle = "#01040b";
+    skyContext.fillStyle = "#05030f";
     skyContext.fillRect(0, 0, rect.width, rect.height);
 
     skyContext.beginPath();
@@ -646,7 +633,7 @@ function drawLocalSky() {
         const r = ((90 - altitude) / 90) * radius;
         skyContext.beginPath();
         skyContext.arc(cx, cy, r, 0, Math.PI * 2);
-        skyContext.strokeStyle = "rgba(112,146,211,.18)";
+        skyContext.strokeStyle = "rgba(167,139,250,.16)";
         skyContext.stroke();
     }
 
@@ -654,7 +641,7 @@ function drawLocalSky() {
         [0, "N"], [90, "E"], [180, "S"], [270, "W"],
     ];
 
-    skyContext.fillStyle = "#a8c6ff";
+    skyContext.fillStyle = "#c4b5fd";
     skyContext.font = "bold 11px system-ui";
     skyContext.textAlign = "center";
 
@@ -674,7 +661,7 @@ function drawLocalSky() {
 
         skyContext.save();
         skyContext.setLineDash([4, 4]);
-        skyContext.strokeStyle = "rgba(71,111,255,.62)";
+        skyContext.strokeStyle = "rgba(167,139,250,.55)";
 
         for (const [fromName, toName] of constellationSegments) {
             const from = map.get(fromName);

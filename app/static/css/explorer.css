@@ -1,0 +1,38 @@
+/* Full-screen 3D explorers: the scene fills the screen, controls and info float above it as glass. */
+
+.explorer { position: relative; height: calc(100vh - var(--nav-h)); min-height: 620px; padding: 0 !important; overflow: hidden; }
+.explorer-stage { position: absolute; inset: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.explorer-stage canvas { width: 100% !important; height: 100% !important; }
+.explorer-loading { position: absolute; inset: 0; display: grid; place-content: center; gap: 14px; text-align: center; color: var(--text-2); font-size: .92rem; pointer-events: none; }
+.explorer-loading .shimmer { width: 180px; height: 8px; margin: 0 auto; }
+.explorer-stage:has(canvas) .explorer-loading { display: none; }
+
+.explorer-head { position: absolute; left: clamp(16px, 3vw, 40px); top: clamp(18px, 3vw, 36px); max-width: 520px; pointer-events: none; }
+.explorer-head h1 { font-size: clamp(2rem, 4.4vw, 3.6rem); margin: 14px 0 10px; text-shadow: 0 4px 30px rgba(5, 3, 15, .8); }
+.explorer-head p { max-width: 44ch; text-shadow: 0 2px 16px rgba(5, 3, 15, .9); }
+
+.explorer-controls { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); justify-content: center; align-items: end; box-shadow: var(--shadow), var(--glow); }
+.explorer-controls.reveal { transform: translate(-50%, 26px); }
+.explorer-controls.reveal.in { transform: translateX(-50%); }
+.control { display: grid; gap: 5px; }
+.control span { font: 600 .62rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
+.control.slider input { width: 130px; }
+.control input[type="datetime-local"] { padding: 8px 12px; }
+
+.explorer-panel { position: absolute; right: clamp(16px, 3vw, 40px); top: clamp(18px, 3vw, 36px); width: min(320px, calc(100% - 32px)); background: rgba(14, 10, 36, .62); box-shadow: var(--shadow); }
+.explorer-panel h2 { font-size: 1.5rem; margin: 12px 0 16px; }
+.layer-list { display: grid; gap: 12px; margin-bottom: 4px; }
+.layer-list label { display: flex; align-items: center; gap: 10px; color: var(--text-2); font-size: .9rem; cursor: pointer; }
+
+.explorer-switch { position: absolute; left: clamp(16px, 3vw, 40px); bottom: 24px; display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(14, 10, 36, .6); border: 1px solid var(--line); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
+
+@media (max-width: 1100px) {
+  .explorer-switch { display: none; }
+}
+@media (max-width: 860px) {
+  .explorer { height: auto; overflow: visible; display: grid; gap: 14px; padding: 18px 16px 40px !important; }
+  .explorer-stage { position: relative; order: 2; height: 62vh; border-radius: var(--r-lg); border: 1px solid var(--line); }
+  .explorer-head { position: static; order: 1; max-width: none; }
+  .explorer-controls, .explorer-controls.reveal, .explorer-controls.reveal.in { position: static; order: 3; transform: none; width: auto; max-width: none; }
+  .explorer-panel { position: static; order: 4; width: auto; }
+}

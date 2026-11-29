@@ -3,7 +3,7 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
 const container = document.getElementById("earthScene");
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x01030a);
+scene.background = null; // transparent: the page's starfield shows through
 
 const camera = new THREE.PerspectiveCamera(
     45,
@@ -13,7 +13,7 @@ const camera = new THREE.PerspectiveCamera(
 );
 camera.position.set(0, 1, 11);
 
-const renderer = new THREE.WebGLRenderer({ antialias: true });
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 renderer.setSize(container.clientWidth, container.clientHeight);
 container.appendChild(renderer.domElement);
@@ -23,52 +23,57 @@ controls.enableDamping = true;
 controls.minDistance = 5.5;
 controls.maxDistance = 28;
 
-scene.add(new THREE.AmbientLight(0x334466, 0.65));
+const ambient = new THREE.AmbientLight(0x334466, 0.25);
+scene.add(ambient);
 
-const sun = new THREE.DirectionalLight(0xffffff, 3.4);
+const sun = new THREE.DirectionalLight(0xffffff, 4.2);
 sun.position.set(8, 4, 7);
 scene.add(sun);
 
+const START_ROTATION = Math.PI * 1.08;
+const loader = new THREE.TextureLoader();
+const dayMap = loader.load("/static/img/textures/earth-day.jpg");
+dayMap.colorSpace = THREE.SRGBColorSpace;
+dayMap.anisotropy = renderer.capabilities.getMaxAnisotropy();
+const nightMap = loader.load("/static/img/textures/earth-night.jpg");
+nightMap.colorSpace = THREE.SRGBColorSpace;
+
+// Real satellite imagery (NASA Blue Marble); city lights glow through on the night side.
 const earthMaterial = new THREE.MeshStandardMaterial({
-    color: 0x2467bd,
-    roughness: 0.78,
+    map: dayMap,
+    emissiveMap: nightMap,
+    emissive: new THREE.Color(0xffd9a0),
+    emissiveIntensity: 0.85,
+    roughness: 0.82,
     metalness: 0.02,
 });
 
+// Only let city lights glow where it is night: fade them out across the terminator.
+const sunDirectionView = new THREE.Vector3();
+earthMaterial.onBeforeCompile = (shader) => {
+    shader.uniforms.sunDirection = { value: sunDirectionView };
+    shader.fragmentShader = shader.fragmentShader
+        .replace("void main() {", "uniform vec3 sunDirection;\nvoid main() {")
+        .replace(
+            "#include <emissivemap_fragment>",
+            `#include <emissivemap_fragment>
+            totalEmissiveRadiance *= smoothstep(0.12, -0.28, dot(normalize(normal), sunDirection));`,
+        );
+};
+
 const earth = new THREE.Mesh(
-    new THREE.SphereGeometry(3, 96, 96),
+    new THREE.SphereGeometry(3, 128, 128),
     earthMaterial,
 );
 earth.rotation.z = THREE.MathUtils.degToRad(-23.4);
+// Open with India and Asia facing the viewer.
+earth.rotation.y = START_ROTATION;
 scene.add(earth);
 
-const landMaterial = new THREE.MeshStandardMaterial({
-    color: 0x4d8b55,
-    roughness: 0.95,
-    transparent: true,
-    opacity: 0.92,
-});
-
-const landShapes = [
-    [-1.2, 0.8, 0.7, 1.1],
-    [0.6, 1.05, 1.0, 0.75],
-    [1.2, -0.2, 0.55, 1.25],
-    [-0.7, -0.85, 0.7, 1.0],
-];
-
-for (const [longitude, latitude, width, height] of landShapes) {
-    const patch = new THREE.Mesh(
-        new THREE.SphereGeometry(3.015, 30, 20, longitude, width, latitude, height),
-        landMaterial,
-    );
-    patch.rotation.z = earth.rotation.z;
-    scene.add(patch);
-}
-
 const gridMaterial = new THREE.LineBasicMaterial({
-    color: 0x8ab8ff,
+    color: 0xa78bfa,
     transparent: true,
-    opacity: 0.25,
+    opacity: 0.18,
 });
 
 const gridGroup = new THREE.Group();
@@ -107,15 +112,31 @@ for (let longitude = 0; longitude < 180; longitude += 30) {
     ));
 }
 gridGroup.rotation.z = earth.rotation.z;
+gridGroup.rotation.y = START_ROTATION;
 scene.add(gridGroup);
 
+// Atmosphere: a soft blue rim that brightens toward the edge of the globe (Fresnel glow).
 const atmosphere = new THREE.Mesh(
-    new THREE.SphereGeometry(3.16, 64, 64),
-    new THREE.MeshBasicMaterial({
-        color: 0x4aa8ff,
+    new THREE.SphereGeometry(3.32, 96, 96),
+    new THREE.ShaderMaterial({
         transparent: true,
-        opacity: 0.12,
+        depthWrite: false,
         side: THREE.BackSide,
+        blending: THREE.AdditiveBlending,
+        uniforms: { glowColor: { value: new THREE.Color(0x5ab8ff) } },
+        vertexShader: `
+            varying vec3 vNormal;
+            void main() {
+                vNormal = normalize(normalMatrix * normal);
+                gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+            }`,
+        fragmentShader: `
+            uniform vec3 glowColor;
+            varying vec3 vNormal;
+            void main() {
+                float intensity = pow(0.72 - dot(vNormal, vec3(0.0, 0.0, 1.0)), 3.0);
+                gl_FragColor = vec4(glowColor, 1.0) * intensity * 1.6;
+            }`,
     }),
 );
 atmosphere.rotation.z = earth.rotation.z;
@@ -163,10 +184,12 @@ document.getElementById("earthAtmosphere").addEventListener("change", (event) =>
 
 document.getElementById("earthNight").addEventListener("change", (event) => {
     sun.visible = event.target.checked;
-    earthMaterial.emissive = new THREE.Color(
-        event.target.checked ? 0x000000 : 0x123765,
-    );
-    earthMaterial.emissiveIntensity = event.target.checked ? 0 : 0.55;
+    // Lighting off: show the whole globe evenly lit, without city lights.
+    earthMaterial.emissiveMap = event.target.checked ? nightMap : null;
+    earthMaterial.emissive = new THREE.Color(event.target.checked ? 0xffd9a0 : 0xffffff);
+    earthMaterial.emissiveIntensity = event.target.checked ? 0.85 : 0.0;
+    ambient.intensity = event.target.checked ? 0.25 : 2.4;
+    earthMaterial.needsUpdate = true;
 });
 
 function animate(time) {
@@ -181,6 +204,7 @@ function animate(time) {
     }
 
     controls.update();
+    sunDirectionView.copy(sun.position).normalize().transformDirection(camera.matrixWorldInverse);
     renderer.render(scene, camera);
     requestAnimationFrame(animate);
 }

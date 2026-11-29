@@ -8,7 +8,7 @@ const playButton = document.getElementById("moonPlay");
 const speedInput = document.getElementById("moonSpeed");
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x01030a);
+scene.background = null; // transparent: the page's starfield shows through
 
 const camera = new THREE.PerspectiveCamera(
     45,
@@ -18,7 +18,7 @@ const camera = new THREE.PerspectiveCamera(
 );
 camera.position.set(0, 0.6, 10);
 
-const renderer = new THREE.WebGLRenderer({ antialias: true });
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 renderer.setSize(container.clientWidth, container.clientHeight);
 container.appendChild(renderer.domElement);
@@ -30,39 +30,22 @@ controls.maxDistance = 25;
 
 scene.add(new THREE.AmbientLight(0x252b3a, 0.55));
 
+// Real lunar surface map (NASA LRO imagery); the phase light below does the rest.
+const moonMap = new THREE.TextureLoader().load("/static/img/textures/moon.jpg");
+moonMap.colorSpace = THREE.SRGBColorSpace;
 const moonMaterial = new THREE.MeshStandardMaterial({
-    color: 0xa6a7aa,
+    map: moonMap,
+    bumpMap: moonMap,
+    bumpScale: 0.04,
     roughness: 0.96,
     metalness: 0,
 });
 
 const moon = new THREE.Mesh(
-    new THREE.SphereGeometry(3, 96, 96),
+    new THREE.SphereGeometry(3, 128, 128),
     moonMaterial,
 );
 scene.add(moon);
-
-const craterMaterial = new THREE.MeshStandardMaterial({
-    color: 0x77797e,
-    roughness: 1,
-});
-
-const craters = [
-    [0.8, 0.7, 2.75, 0.28],
-    [-1.0, 0.55, 2.65, 0.38],
-    [0.45, -0.8, 2.8, 0.32],
-    [-0.7, -0.55, 2.75, 0.22],
-    [1.35, -0.15, 2.6, 0.18],
-];
-
-for (const [x, y, z, radius] of craters) {
-    const crater = new THREE.Mesh(
-        new THREE.SphereGeometry(radius, 24, 24),
-        craterMaterial,
-    );
-    crater.position.set(x, y, z);
-    moon.add(crater);
-}
 
 const phaseLight = new THREE.DirectionalLight(0xffffff, 3.5);
 phaseLight.position.set(6, 0, 6);

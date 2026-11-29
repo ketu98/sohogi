@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <a class="brand" href="/">
+        {% with logo_id = "foot" %}{% include "partials/logo.html" %}{% endwith %}
+        <span class="brand-name"><strong>SOHOGI</strong><small>Space, explained</small></span>
+      </a>
+      <p>Real planet positions, tonight's sky, every major mission and the science behind them, in one place.</p>
+    </div>
+    {% for item in navigation if item.children %}
+      <div>
+        <h4>{{ item.label }}</h4>
+        <ul>
+          {% for child in item.children[:6] %}<li><a href="{{ child.href }}">{{ child.label }}</a></li>{% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </div>
+  <div class="footer-base">
+    <span>Astronomy calculated with Skyfield and Astropy · mission data from NASA, ESA, ISRO, JAXA and other official sources</span>
+    <span><a href="/space-question-desk">Ask Space</a> · <a href="/docs">Developer API</a></span>
+  </div>
+</footer>

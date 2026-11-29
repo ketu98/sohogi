@@ -1,0 +1,43 @@
+{# Shared layout for the full-screen 3D explorers (Solar System, Earth, Moon). #}
+{% extends "base.html" %}
+{% block main_class %}page full explorer{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/explorer.css?v={{ app_version }}">{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block content %}
+<div class="explorer-stage stage" id="{% block stage_id %}{% endblock %}" aria-label="{% block stage_label %}3D view{% endblock %}">
+  <div class="explorer-loading"><span class="shimmer"></span>Loading 3D view…</div>
+</div>
+
+<header class="explorer-head reveal">
+  <span class="eyebrow">{% block eyebrow %}{% endblock %}</span>
+  <h1>{% block heading %}{% endblock %}</h1>
+  <p class="muted">{% block intro %}{% endblock %}</p>
+</header>
+
+<div class="explorer-controls toolbar reveal">{% block controls %}{% endblock %}</div>
+
+<aside class="explorer-panel panel reveal">{% block panel %}{% endblock %}</aside>
+
+<nav class="explorer-switch" aria-label="Other 3D views">
+  {% for href, label in [("/solar-system-view", "Solar System"), ("/earth-view", "Earth"), ("/moon-view", "Moon")] %}
+  <a class="tab{% if current_path == href %} active{% endif %}" href="{{ href }}">{{ label }}</a>
+  {% endfor %}
+</nav>
+{% endblock %}
+
+{% block scripts %}
+<script type="importmap">
+{ "imports": { "three": "/static/vendor/three/three.module.min.js", "three/addons/": "/static/vendor/three/addons/" } }
+</script>
+<script type="module" src="/static/js/{% block script_name %}{% endblock %}.js?v={{ app_version }}"></script>
+<script>
+  // Show a friendly message if the 3D engine can't start (e.g. WebGL disabled).
+  window.addEventListener("error", function (event) {
+    var stage = document.querySelector(".explorer-stage");
+    if (stage && !stage.querySelector("canvas")) {
+      stage.innerHTML = '<div class="explorer-loading"><strong>The 3D view couldn’t start.</strong><br>Your browser may have WebGL turned off. Try another browser or device.</div>';
+    }
+  });
+</script>
+{% endblock %}

@@ -1,0 +1,47 @@
+/* Splash: a hyperspace warp into Sohogi. Plays once per visit (see base.html and splash.js). */
+.no-splash .splash { display: none !important; }
+html:not(.no-splash) body { overflow: hidden; }
+
+.splash { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: radial-gradient(ellipse at center, #120a33 0%, #05030f 62%, #000 100%); color: #fff; overflow: hidden; }
+.splash-warp { position: absolute; inset: 0; width: 100%; height: 100%; }
+.splash-core::before { content: ""; position: absolute; z-index: -1; inset: -12% -30%; background: radial-gradient(ellipse at center, rgba(5, 3, 15, .92) 0%, rgba(5, 3, 15, .7) 40%, transparent 70%); }
+.splash-core { position: relative; z-index: 2; display: grid; justify-items: center; text-align: center; padding: 24px; }
+
+.splash-logo { width: min(46vw, 210px); height: auto; overflow: visible; }
+.sp-halo { transform-origin: 100px 100px; animation: sp-halo 2.6s ease-in-out infinite; opacity: 0; animation-delay: .2s; }
+.sp-planet { transform-origin: 100px 100px; transform: scale(0); animation: sp-pop .9s cubic-bezier(.2, 1.4, .4, 1) .15s forwards; }
+.sp-orbit { stroke-dasharray: 100; stroke-dashoffset: 100; animation: sp-draw 1.1s cubic-bezier(.6, 0, .2, 1) .45s forwards; }
+.sp-moon { opacity: 0; offset-path: path("M 184 100 A 84 32 0 1 1 16 100 A 84 32 0 1 1 184 100"); offset-rotate: 0deg; animation: sp-moon-in .3s ease 1.3s forwards, sp-moon-orbit 2.4s linear 1.3s infinite; }
+@keyframes sp-pop { to { transform: scale(1); } }
+@keyframes sp-draw { to { stroke-dashoffset: 0; } }
+@keyframes sp-halo { 0% { opacity: .25; transform: scale(.9); } 50% { opacity: .7; transform: scale(1.12); } 100% { opacity: .25; transform: scale(.9); } }
+@keyframes sp-moon-in { to { opacity: 1; } }
+@keyframes sp-moon-orbit { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+
+.splash-word { display: flex; gap: .12em; margin: 26px 0 0; font: 700 clamp(2.6rem, 9vw, 4.8rem)/1 "Space Grotesk", system-ui, sans-serif; letter-spacing: .28em; padding-left: .28em; }
+.splash-word span { display: inline-block; opacity: 0; transform: translateY(24px) scale(.8); filter: blur(10px); background: linear-gradient(115deg, #22d3ee, #a78bfa 55%, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; animation: sp-letter .7s cubic-bezier(.2, .9, .2, 1) forwards; }
+.splash-word span:nth-child(1) { animation-delay: .75s; }
+.splash-word span:nth-child(2) { animation-delay: .83s; }
+.splash-word span:nth-child(3) { animation-delay: .91s; }
+.splash-word span:nth-child(4) { animation-delay: .99s; }
+.splash-word span:nth-child(5) { animation-delay: 1.07s; }
+.splash-word span:nth-child(6) { animation-delay: 1.15s; }
+@keyframes sp-letter { to { opacity: 1; transform: none; filter: blur(0); } }
+
+.splash-tag { margin: 14px 0 0; font: 500 .78rem/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .5em; text-transform: uppercase; color: #b6bad9; opacity: 0; animation: sp-fade .8s ease 1.35s forwards; }
+.splash-status { margin-top: 38px; width: min(300px, 70vw); opacity: 0; animation: sp-fade .6s ease .5s forwards; }
+.splash-bar { height: 3px; border-radius: 3px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.splash-bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #22d3ee, #a78bfa, #f472b6); box-shadow: 0 0 14px #a78bfa; animation: sp-load 2.3s cubic-bezier(.5, 0, .2, 1) .4s forwards; }
+.splash-line { margin: 12px 0 0; min-height: 1.2em; font: 500 .74rem/1.2 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .14em; color: #8186ac; text-transform: uppercase; }
+@keyframes sp-load { to { width: 100%; } }
+@keyframes sp-fade { to { opacity: 1; } }
+
+.splash-skip { position: absolute; right: 22px; bottom: 22px; z-index: 3; padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .05); color: #b6bad9; font: 500 .8rem "Inter", system-ui, sans-serif; cursor: pointer; opacity: 0; animation: sp-fade .5s ease .9s forwards; }
+.splash-skip:hover { color: #fff; border-color: rgba(167, 139, 250, .6); }
+
+/* exit: the logo rushes toward the viewer while the screen opens like an iris */
+.splash.leaving { animation: sp-exit .9s cubic-bezier(.7, 0, .3, 1) forwards; }
+.splash.leaving .splash-core { animation: sp-zoom .9s cubic-bezier(.7, 0, .3, 1) forwards; }
+@keyframes sp-exit { 0% { clip-path: circle(150% at 50% 50%); } 100% { clip-path: circle(0% at 50% 50%); opacity: .4; } }
+@keyframes sp-zoom { to { transform: scale(2.6); opacity: 0; filter: blur(8px); } }
+.splash.gone { display: none; }

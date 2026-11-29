@@ -1,1 +1,51 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Country Ecosystems | Sohogi</title><link rel="stylesheet" href="/static/knowledge.css?v=1.0.0"><link rel="stylesheet" href="/static/organizations.css?v=1.0.0"><link rel="stylesheet" href="/static/knowledge-graph.css?v=1.0.0"></head><body class="organizations-page"><header class="knowledge-header"><a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a><nav><a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a><a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a class="active" href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a><a href="/missions-view">Missions</a><a href="/docs">API</a></nav></header><main class="knowledge-main"><section class="hero-card ecosystem-hero"><span class="eyebrow">SOHOGI V10</span><h1>Country Space Ecosystems</h1><p class="summary">Explore agencies, centres, companies, laboratories, universities, observatories, regulators and infrastructure country by country.</p><div class="stat-row"><div><strong>{{ statistics.country_count }}</strong><span>countries and regions</span></div><div><strong>{{ statistics.country_pack_count }}</strong><span>curated country packs</span></div><div><strong>{{ statistics.node_count }}</strong><span>organization nodes</span></div><div><strong>{{ statistics.edge_count }}</strong><span>known relationships</span></div></div></section><section class="country-grid">{% for country in countries %}<a class="country-card" href="/organizations-view?country={{ country.name }}"><div><span>{{ country.organization_count }} organizations</span><h2>{{ country.name }}</h2></div><p>{{ country.summary or 'Space ecosystem organizations catalogued by Sohogi.' }}</p><div class="country-counts"><span class="direct">{{ country.direct_count }} direct</span><span class="supporting">{{ country.supporting_count }} supporting</span><span class="enabling">{{ country.enabling_count }} enabling</span></div><small>{{ country.types|join(' · ')|replace('_',' ') }}</small></a>{% endfor %}</section></main></body></html>
+{% extends "base.html" %}
+{% from "partials/macros.html" import search, stat, arrow %}
+{% block title %}Country Space Ecosystems{% endblock %}
+{% block description %}Space agencies, companies, labs, universities and infrastructure, country by country.{% endblock %}
+{% block main_class %}page wide{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+<section class="hero reveal">
+  <div>
+    <span class="eyebrow">Country ecosystems</span>
+    <h1>Space power, <span class="grad-text">country by country</span></h1>
+    <p class="lead">Agencies, centres, companies, laboratories, universities, observatories, regulators and infrastructure, grouped by the country they work from.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="/knowledge-graph-view">See how they connect</a></div>
+  </div>
+  <div class="stats">
+    {{ stat(statistics.country_count, "Countries") }}
+    {{ stat(statistics.country_pack_count, "Curated packs") }}
+    {{ stat(statistics.node_count, "Organizations") }}
+    {{ stat(statistics.edge_count, "Relationships") }}
+  </div>
+</section>
+
+<div class="section" data-catalog="countries">
+  <div class="section-head">
+    <div><span class="eyebrow">Explore</span><h2>Choose a country</h2></div>
+    <p class="muted"><strong class="grad-text mono" data-count>{{ countries|length }}</strong> shown</p>
+  </div>
+  <div class="toolbar">{{ search("Search a country") }}</div>
+  {% set top = (countries|map(attribute='organization_count')|max) or 1 %}
+  <div class="grid auto" style="margin-top:22px" data-grid data-stagger>
+    {% for country in countries %}
+    <a class="card reveal country-card" href="/organizations-view?country={{ country.name|urlencode }}" data-search="{{ country.name|lower }}">
+      <span class="eyebrow">{{ country.organization_count }} organizations</span>
+      <h3 style="font-size:1.5rem">{{ country.name }}</h3>
+      <div class="meter" title="Size of the catalogued ecosystem"><i style="width:{{ (country.organization_count / top * 100)|round }}%"></i></div>
+      <p style="margin-top:14px">{{ country.summary or 'Space ecosystem organizations catalogued by Sohogi.' }}</p>
+      <div class="card-foot">
+        <span class="chip cyan">{{ country.direct_count }} direct</span>
+        <span class="chip amber">{{ country.supporting_count }} supporting</span>
+        <span class="chip violet">{{ country.enabling_count }} enabling</span>
+        {{ arrow() }}
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="empty" data-empty hidden>No country matches that search.</div>
+</div>
+{% endblock %}
+
+{% block scripts %}<script src="/static/js/catalog.js?v={{ app_version }}" defer></script>{% endblock %}

@@ -1,110 +1,77 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ vehicle.short_name }} | Sohogi</title>
-<link rel="stylesheet" href="/static/knowledge.css">
-</head>
-<body>
-<header class="knowledge-header">
-<a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a>
-<nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-<a href="/missions-view">Missions</a>
-<a class="active" href="/launch-vehicles-view">Launch Vehicles</a>
-<a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a>
-<a href="/docs">API</a>
-</nav>
-</header>
-<main class="knowledge-main">
-<section class="detail-hero hero-card">
-<span class="eyebrow">{{ vehicle.country }} · {{ vehicle.status }}</span>
-<h1>{{ vehicle.short_name }}</h1>
-<p>{{ vehicle.name }}</p>
-<p class="summary">{{ vehicle.summary }}</p>
-<div class="meta">
-{% for agency in vehicle.agencies %}
-<a class="badge" href="/agencies-view/{{ agency.id }}">{{ agency.short_name }}</a>
-{% endfor %}
-<span class="badge">First flight {{ vehicle.first_flight }}</span>
-</div>
-</section>
-<div class="detail-grid launcher-detail-grid">
-<div>
-<section class="panel">
-<h2>Vehicle specifications</h2>
-<div class="fact-grid">
-<div class="fact"><span>Height</span><strong>{{ vehicle.height_m or "—" }} m</strong></div>
-<div class="fact"><span>Liftoff mass</span><strong>{{ vehicle.liftoff_mass_t or "—" }} t</strong></div>
-<div class="fact"><span>Stages</span><strong>{{ vehicle.stages }}</strong></div>
-<div class="fact"><span>Status</span><strong>{{ vehicle.status }}</strong></div>
-</div>
-<h2 style="margin-top:24px">Configurations</h2>
-<div class="record-trust">
-{% for configuration in vehicle.configurations %}
-<span class="quality-badge">{{ configuration }}</span>
-{% endfor %}
-</div>
+{% extends "base.html" %}
+{% from "partials/macros.html" import breadcrumb, status_chip, arrow %}
+{% block title %}{{ vehicle.short_name }}{% endblock %}
+{% block description %}{{ vehicle.name }}: {{ vehicle.summary }}{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+{{ breadcrumb([("Launch vehicles", "/launch-vehicles-view"), (vehicle.short_name, None)]) }}
+<section class="hero detail-hero reveal">
+  <div>
+    <span class="eyebrow">{{ vehicle.country }}</span>
+    <h1><span class="grad-text">{{ vehicle.short_name }}</span></h1>
+    <p class="lead"><strong style="color:var(--text)">{{ vehicle.name }}</strong><br>{{ vehicle.summary }}</p>
+    <div class="chips" style="margin-bottom:24px">
+      {{ status_chip(vehicle.status) }}
+      <span class="chip mono">First flight {{ vehicle.first_flight }}</span>
+      {% for agency in vehicle.agencies %}<a class="chip cyan" href="/agencies-view/{{ agency.id }}">{{ agency.short_name }}</a>{% endfor %}
+    </div>
+    <div class="hero-actions">
+      {% if vehicle.official_url %}<a class="btn btn-primary" href="{{ vehicle.official_url }}" target="_blank" rel="noopener noreferrer">Official page ↗</a>{% endif %}
+      {% if vehicle.launch_history_url %}<a class="btn" href="{{ vehicle.launch_history_url }}" target="_blank" rel="noopener noreferrer">Launch history ↗</a>{% endif %}
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong>{{ vehicle.height_m or "—" }}<small style="font-size:.45em"> m</small></strong><span>Height</span></div>
+    <div class="stat"><strong>{{ vehicle.liftoff_mass_t or "—" }}<small style="font-size:.45em"> t</small></strong><span>Liftoff mass</span></div>
+    <div class="stat"><strong>{{ vehicle.stages }}</strong><span>Stages</span></div>
+    <div class="stat"><strong>{{ vehicle.engines|length }}</strong><span>Engine types</span></div>
+  </div>
 </section>
 
-<section class="panel" style="margin-top:18px">
-<h2>Stages and propulsion</h2>
-<div class="stage-list">
-{% for stage in vehicle.stages_detail %}
-<article class="stage-card">
-<div>
-<span class="badge">{{ loop.index }}</span>
-<h3>{{ stage.name }}</h3>
-<p>{{ stage.type }}</p>
+<div class="split section" style="margin-top:22px">
+  <div class="detail-body">
+    <section class="panel reveal">
+      <h2>Stages and propulsion</h2>
+      <ol class="timeline">
+        {% for stage in vehicle.stages_detail %}
+        <li>
+          <time>Stage {{ loop.index }}</time>
+          <h4>{{ stage.name }} <span class="dim" style="font-weight:400">· {{ stage.type }}</span></h4>
+          <p>{{ stage.propellant }}</p>
+          {% if stage.engine_ids %}<div class="chips" style="margin-top:8px">{% for engine_id in stage.engine_ids %}<a class="chip violet" href="/engines-view/{{ engine_id }}">{{ engine_id|replace('-', ' ')|upper }}</a>{% endfor %}</div>{% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% if vehicle.configurations %}
+    <section class="panel reveal">
+      <h2>Configurations</h2>
+      <div class="chips">{% for configuration in vehicle.configurations %}<span class="chip">{{ configuration }}</span>{% endfor %}</div>
+    </section>
+    {% endif %}
+  </div>
+  <aside class="detail-side">
+    <section class="panel reveal">
+      <h3>Payload capacity</h3>
+      {% if vehicle.payload_capacity %}
+      <div class="facts" style="grid-template-columns:1fr">
+        {% for capacity in vehicle.payload_capacity %}
+        <div class="fact"><span>{{ capacity.orbit }}</span><strong class="mono">{{ capacity.mass_kg|int }} kg</strong>{% if capacity.qualifier %}<small class="dim">{{ capacity.qualifier }}</small>{% endif %}</div>
+        {% endfor %}
+      </div>
+      {% else %}<p class="muted">Payload capacity isn't registered for this configuration yet.</p>{% endif %}
+    </section>
+    {% if vehicle.engines %}
+    <section class="panel reveal">
+      <h3>Engines and motors</h3>
+      <div class="link-list">
+        {% for engine in vehicle.engines %}
+        <a href="/engines-view/{{ engine.id }}"><span><strong>{{ engine.name }}</strong><br><small>{{ engine.type }} · {{ engine.propellant }}</small></span>{{ arrow() }}</a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </aside>
 </div>
-<p class="summary">{{ stage.propellant }}</p>
-<div class="engine-links">
-{% for engine_id in stage.engine_ids %}
-<a href="/engines-view/{{ engine_id }}">{{ engine_id|replace('-',' ')|upper }}</a>
-{% endfor %}
-</div>
-</article>
-{% endfor %}
-</div>
-</section>
-</div>
-
-<aside>
-<section class="panel">
-<h2>Payload capacity</h2>
-{% if vehicle.payload_capacity %}
-<div class="capacity-list">
-{% for capacity in vehicle.payload_capacity %}
-<article>
-<strong>{{ capacity.mass_kg|int }} kg</strong>
-<span>{{ capacity.orbit }}</span>
-<small>{{ capacity.qualifier }}</small>
-</article>
-{% endfor %}
-</div>
-{% else %}
-<p class="summary">Payload-capacity data is not yet registered for this configuration.</p>
-{% endif %}
-<a class="official-link" href="{{ vehicle.official_url }}" target="_blank" rel="noopener noreferrer">Official vehicle page ↗</a>
-{% if vehicle.launch_history_url %}
-<a class="official-link secondary-official-link" href="{{ vehicle.launch_history_url }}" target="_blank" rel="noopener noreferrer">Official launch history ↗</a>
-{% endif %}
-</section>
-
-<section class="panel" style="margin-top:18px">
-<h2>Engines and motors</h2>
-{% for engine in vehicle.engines %}
-<a class="engine-summary-link" href="/engines-view/{{ engine.id }}">
-<strong>{{ engine.name }}</strong>
-<span>{{ engine.type }}</span>
-<small>{{ engine.propellant }}</small>
-</a>
-{% endfor %}
-</section>
-</aside>
-</div>
-</main>
-</body>
-</html>
+{% endblock %}

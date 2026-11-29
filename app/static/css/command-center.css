@@ -1,0 +1,115 @@
+/* Home page: landing hero with an animated orrery, explore cards, the live dashboard and showcase sections. */
+
+/* ---------------------------------------------------------------- landing */
+.home { padding-top: clamp(20px, 3vw, 40px); }
+.landing { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(24px, 4vw, 64px); align-items: center; min-height: calc(100vh - var(--nav-h) - 60px); }
+.landing h1 { font-size: clamp(2.8rem, 6.6vw, 6rem); line-height: .98; margin: 22px 0 22px; letter-spacing: -.035em; }
+.landing .lead { margin-bottom: 32px; }
+.landing-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 44px; }
+.landing-stats .stat { padding: 16px 16px 14px; }
+.landing-stats .stat strong { font-size: clamp(1.4rem, 2.4vw, 2rem); }
+@media (max-width: 980px) { .landing { grid-template-columns: 1fr; min-height: 0; } .orrery { max-width: 520px; margin: 0 auto; } }
+@media (max-width: 560px) { .landing-stats { grid-template-columns: repeat(2, 1fr); } }
+
+/* the orrery: CSS orbits with planets circling the Sun */
+.orrery { position: relative; width: 100%; aspect-ratio: 1; }
+.orrery::before { content: ""; position: absolute; inset: 6%; border-radius: 50%; background: radial-gradient(circle, rgba(124, 58, 237, .18), transparent 65%); }
+.orrery-sun { position: absolute; left: 50%; top: 50%; width: 11%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle at 38% 35%, #fff7d6, #fbbf24 40%, #f97316 75%, #b4410e); box-shadow: 0 0 40px 12px rgba(251, 191, 36, .45), 0 0 110px 40px rgba(249, 115, 22, .25); animation: sun-pulse 5s ease-in-out infinite; }
+@keyframes sun-pulse { 50% { box-shadow: 0 0 55px 16px rgba(251, 191, 36, .55), 0 0 140px 52px rgba(249, 115, 22, .3); } }
+.orbit-ring { position: absolute; left: 50%; top: 50%; width: calc(var(--size) * 1.18); aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(167, 139, 250, .2); transform: translate(-50%, -50%); animation: orbit var(--period) linear infinite; }
+.orbit-ring:nth-child(odd) { border-color: rgba(34, 211, 238, .16); }
+@keyframes orbit { to { transform: translate(-50%, -50%) rotate(360deg); } }
+.planet { position: absolute; top: 50%; left: -1px; border-radius: 50%; transform: translate(-50%, -50%); }
+.planet.mercury { width: 7px; height: 7px; background: #b8aca2; }
+.planet.venus { width: 11px; height: 11px; background: radial-gradient(circle at 35% 35%, #ffe7b3, #d7a35a); box-shadow: 0 0 10px rgba(215, 163, 90, .6); }
+.planet.earth { width: 13px; height: 13px; background: radial-gradient(circle at 35% 35%, #9be7ff, #2e82e9 55%, #1d4ed8); box-shadow: 0 0 14px rgba(56, 189, 248, .8); }
+.planet.mars { width: 10px; height: 10px; background: radial-gradient(circle at 35% 35%, #ffb199, #c95334); box-shadow: 0 0 10px rgba(201, 83, 52, .6); }
+.planet.jupiter { width: 24px; height: 24px; background: repeating-linear-gradient(170deg, #e8c39a 0 3px, #c98f5d 3px 6px, #f0d6b5 6px 8px); box-shadow: 0 0 18px rgba(215, 162, 109, .5); }
+.planet.saturn { width: 19px; height: 19px; background: radial-gradient(circle at 35% 35%, #fff1c9, #e2c88c); box-shadow: 0 0 14px rgba(226, 200, 140, .5); }
+.planet.saturn::after { content: ""; position: absolute; left: 50%; top: 50%; width: 36px; height: 10px; border-radius: 50%; border: 2px solid rgba(240, 220, 170, .7); transform: translate(-50%, -50%) rotate(-24deg); }
+.orrery-label { position: absolute; padding: 10px 14px; border-radius: var(--r-md); background: rgba(14, 10, 36, .7); border: 1px solid var(--line-strong); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); font-size: .82rem; color: var(--text-2); box-shadow: var(--shadow); }
+.orrery-label.l1 { left: 0; top: 8%; display: flex; align-items: center; gap: 10px; animation: float 7s ease-in-out infinite; }
+.orrery-label.l2 { right: 2%; bottom: 10%; display: grid; animation: float 8s ease-in-out infinite reverse; }
+.orrery-label.l2 strong { font: 600 1.05rem var(--font-display); color: var(--text); }
+.orrery-label.l2 small { color: var(--text-3); }
+
+/* ---------------------------------------------------------------- explore cards */
+.explore-card h3 { margin-top: 18px; }
+.explore-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; background: var(--grad-soft); border: 1px solid rgba(167, 139, 250, .35); position: relative; overflow: hidden; }
+.explore-icon::before { content: ""; width: 24px; height: 24px; background: currentColor; color: #e9e3ff; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.icon-solar { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(-25 12 12)'/%3E%3Ccircle cx='20' cy='8' r='1.5' fill='black'/%3E%3C/svg%3E"); }
+.icon-earth { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z'/%3E%3C/svg%3E"); }
+.icon-moon { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z'/%3E%3C/svg%3E"); }
+.icon-sky { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z'/%3E%3Cpath d='M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8zM5 15l.6 1.4L7 17l-1.4.6L5 19l-.6-1.4L3 17l1.4-.6z'/%3E%3C/svg%3E"); }
+.icon-learn { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z'/%3E%3Cpath d='M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5'/%3E%3C/svg%3E"); }
+.icon-academy { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='M2 9l10-5 10 5-10 5z'/%3E%3Cpath d='M6 11v5c3 2 9 2 12 0v-5M22 9v6'/%3E%3C/svg%3E"); }
+.icon-missions { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='M12 2c3 2 5 5.5 5 10l-2 4H9l-2-4c0-4.5 2-8 5-10z'/%3E%3Ccircle cx='12' cy='10' r='2'/%3E%3Cpath d='M9 16l-2 5 5-2 5 2-2-5'/%3E%3C/svg%3E"); }
+.icon-ask { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'/%3E%3Cpath d='M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16h.01'/%3E%3C/svg%3E"); }
+.explore-card:hover .explore-icon { box-shadow: 0 0 24px rgba(167, 139, 250, .55); }
+
+/* ---------------------------------------------------------------- dashboard controls */
+.control-bar { justify-content: space-between; margin-bottom: 18px; }
+.control { display: grid; gap: 5px; }
+.control span { font: 600 .64rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
+.control-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; align-self: end; }
+
+/* ---------------------------------------------------------------- dashboard panels */
+.dash-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 18px; }
+@media (max-width: 1100px) { .dash-grid { grid-template-columns: 1fr; } }
+.dash-panel { display: flex; flex-direction: column; border-radius: var(--r-lg); background: var(--glass); border: 1px solid var(--line); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); box-shadow: var(--shadow); overflow: hidden; }
+.dash-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 18px 20px 14px; flex-wrap: wrap; }
+.dash-head h3 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1.12rem; }
+.dash-head p { margin: 4px 0 0; color: var(--text-3); font-size: .84rem; }
+.dash-toggles { display: flex; gap: 14px; flex-wrap: wrap; }
+.dash-toggles label { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: .8rem; cursor: pointer; }
+.three-canvas { height: clamp(320px, 42vw, 460px); background: radial-gradient(ellipse at center, rgba(40, 24, 110, .35), transparent 70%); }
+.moon-canvas { height: 300px; background: radial-gradient(circle at center, rgba(167, 139, 250, .12), transparent 60%); }
+.three-canvas canvas, .moon-canvas canvas { display: block; }
+
+.timeline-bar { display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-top: 1px solid var(--line); background: rgba(255, 255, 255, .02); flex-wrap: wrap; }
+.timeline-bar input[type="range"] { flex: 1 1 140px; }
+.icon-btn { display: inline-grid; place-items: center; min-width: 36px; height: 34px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: rgba(255, 255, 255, .05); color: var(--text); font-size: .72rem; letter-spacing: -.08em; cursor: pointer; transition: all .2s; }
+.icon-btn:hover { border-color: rgba(167, 139, 250, .6); background: rgba(167, 139, 250, .15); }
+.speed { display: inline-flex; align-items: center; gap: 8px; color: var(--text-3); font-size: .78rem; }
+.speed select { padding: 6px 30px 6px 10px; font-size: .8rem; }
+.time-label { font: 500 .76rem var(--font-mono); color: var(--cyan); min-width: 110px; text-align: right; }
+
+.data-card-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; padding: 14px 18px 18px; }
+.data-card { padding: 11px 12px; border-radius: var(--r-sm); background: rgba(255, 255, 255, .035); border: 1px solid var(--line); }
+.data-card span { display: block; font: 700 .7rem var(--font-mono); letter-spacing: .12em; color: var(--violet); margin-bottom: 6px; }
+.data-card div { display: flex; justify-content: space-between; gap: 6px; font-size: .74rem; color: var(--text-3); }
+.data-card em { font-style: normal; }
+.data-card strong { color: var(--text); font-weight: 600; }
+
+.moon-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 4px 18px 16px; }
+.moon-facts .fact { padding: 10px 12px; }
+.moon-facts .fact strong { font-size: .9rem; }
+.moon-facts .fact.wide { grid-column: 1 / -1; }
+
+.sky-layout { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px; padding: 0 18px 16px; }
+.sky-counts { display: grid; gap: 8px; align-content: start; }
+.sky-counts .stat { padding: 12px 14px; }
+.sky-counts .stat strong { font-size: 1.4rem; }
+#dashboardSkyCanvas { width: 100%; height: 380px; border-radius: var(--r-md); border: 1px solid var(--line); }
+@media (max-width: 640px) { .sky-layout { grid-template-columns: 1fr; } .sky-counts { grid-template-columns: repeat(4, 1fr); } }
+
+.object-tabs { margin: 0 18px 14px; }
+.objects-content { padding: 0 18px 18px; }
+.object-tab { display: none; }
+.object-tab.active { display: grid; gap: 10px; }
+.tracked-object-card { display: flex; gap: 14px; align-items: center; padding: 14px; border-radius: var(--r-md); background: rgba(255, 255, 255, .035); border: 1px solid var(--line); }
+.tracked-object-card strong { display: block; }
+.tracked-object-card span { display: block; color: var(--text-3); font-size: .82rem; }
+.object-icon { flex: none; width: 38px; height: 38px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff, #a5f3fc 30%, #7c3aed 80%); box-shadow: 0 0 16px rgba(34, 211, 238, .5); }
+.comet-icon { border-radius: 50% 10% 50% 50%; transform: rotate(-45deg); background: radial-gradient(circle at 30% 70%, #fff, #67e8f9 35%, rgba(167, 139, 250, .2) 80%); }
+.tracking-grid { display: grid; gap: 10px; }
+
+/* ---------------------------------------------------------------- showcase sections */
+.launch-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; align-items: start; }
+@media (max-width: 1100px) { .launch-layout { grid-template-columns: 1fr; } }
+.rocket-capacity { margin-top: 12px; font-size: .86rem; }
+.rocket-capacity strong { font: 700 1.2rem var(--font-display); }
+
+.cta-band { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding: clamp(28px, 4vw, 52px); border-radius: var(--r-xl); background: linear-gradient(120deg, rgba(34, 211, 238, .14), rgba(124, 58, 237, .22) 55%, rgba(244, 114, 182, .16)); border: 1px solid rgba(167, 139, 250, .35); box-shadow: var(--glow); }
+.cta-band h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 8px; }
+.cta-band .lead { margin: 0; }

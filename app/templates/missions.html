@@ -1,29 +1,83 @@
-<!doctype html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Global Mission Explorer | Sohogi</title><link rel="stylesheet" href="/static/knowledge.css"></head>
-<body><header class="knowledge-header"><a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a><nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-<a href="/missions-view">Missions</a>
-<a href="/launch-vehicles-view">Launch Vehicles</a>
-<a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a>
-<a href="/docs">API</a>
-</nav></header>
-<main class="knowledge-main wide"><section class="hero"><div class="hero-card"><span class="eyebrow">GLOBAL MISSION INTELLIGENCE</span><h1>From Sputnik to the next frontier</h1><p>Explore landmark historic missions, spacecraft operating today, and officially announced future missions. Every future date is displayed as a planning window where schedules remain uncertain.</p></div><div class="hero-stats"><div><strong>{{ statistics.total }}</strong><span>Mission records</span></div><div><strong>{{ statistics.past }}</strong><span>Historic / concluded</span></div><div><strong>{{ statistics.active }}</strong><span>Active</span></div><div><strong>{{ statistics.future }}</strong><span>Planned / proposed</span></div></div></section>
-<section class="catalog-toolbar"><div class="era-tabs"><button class="era active" data-era="">All eras</button><button class="era" data-era="past">Past</button><button class="era" data-era="active">Active</button><button class="era" data-era="future">Future</button></div><div class="catalog-count"><strong id="visibleMissionCount">{{ missions|length }}</strong> visible missions</div></section>
-<div class="filters advanced"><input id="missionSearch" placeholder="Search mission, target, launcher or agency"><select id="agencyFilter"><option value="">All agencies</option>{% for agency in agencies %}<option value="{{ agency.id }}">{{ agency.short_name }} — {{ agency.country }}</option>{% endfor %}</select><select id="statusFilter"><option value="">All statuses</option>{% for status in facets.statuses %}<option value="{{ status }}">{{ status|title }}</option>{% endfor %}</select><select id="decadeFilter"><option value="">All decades</option>{% for decade in facets.decades %}<option value="{{ decade }}">{{ decade }}s</option>{% endfor %}</select><select id="categoryFilter"><option value="">All mission types</option>{% for category in facets.categories %}<option value="{{ category }}">{{ category|replace('-',' ')|title }}</option>{% endfor %}</select><select id="sortFilter"><option value="oldest">Oldest first</option><option value="newest">Newest first</option></select></div>
-<section class="sync-strip">
-<div><strong>Automated catalogue sync</strong><span>Official snapshots and JSON feeds are normalized, validated, deduplicated and staged before apply.</span></div>
-<a href="/knowledge/sync-status">Sync status API</a>
-<a href="/knowledge/quality">Quality API</a>
-<a href="/knowledge/source-registry">Source registry</a>
+{% extends "base.html" %}
+{% from "partials/macros.html" import search, stat, status_chip, arrow %}
+{% block title %}Mission Explorer{% endblock %}
+{% block description %}{{ statistics.total }} space missions from Sputnik to the next frontier, filterable by agency, decade, target and status.{% endblock %}
+{% block main_class %}page wide{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+<section class="hero reveal">
+  <div>
+    <span class="eyebrow">Global mission database</span>
+    <h1>From Sputnik to <span class="grad-text">the next frontier</span></h1>
+    <p class="lead">Landmark historic missions, spacecraft working right now, and officially announced future missions. Future dates are shown as planning windows, because launch schedules change.</p>
+  </div>
+  <div class="stats">
+    {{ stat(statistics.total, "Missions") }}
+    {{ stat(statistics.past, "Historic") }}
+    {{ stat(statistics.active, "Active now") }}
+    {{ stat(statistics.future, "Planned") }}
+  </div>
 </section>
-<div id="missionTimeline" class="timeline-strip"><span>1957</span><i></i><span>Human spaceflight</span><i></i><span>Planetary exploration</span><i></i><span>Today</span><i></i><span>Future</span></div>
-<section id="missionGrid" class="mission-grid expanded">{% for mission in missions %}<a class="mission-card" href="/missions-view/{{ mission.id }}" data-year="{{ mission.launch_year }}" data-name="{{ mission.name|lower }} {{ mission.target|lower }} {{ mission.summary|lower }} {{ mission.launch_vehicle|lower }}" data-agencies="{% for a in mission.agencies %}{{ a.id }} {% endfor %}" data-status="{{ mission.status }}" data-category="{{ mission.category }}"><div class="meta"><span class="badge">{{ mission.launch_date[:4] }}</span><span class="badge status-{{ mission.status }}">{{ mission.status }}</span><span class="badge">{{ mission.target }}</span></div><h3>{{ mission.name }}</h3>{% if mission.launch_window %}<p class="launch-window">Window: {{ mission.launch_window }}</p>{% endif %}<p class="summary">{{ mission.summary }}</p><p class="importance"><strong>Why it matters:</strong> {{ mission.importance }}</p><div class="record-trust">
-<span class="quality-badge confidence-{{ mission.data_confidence }}">{{ mission.data_confidence }}</span>
-{% if mission.last_verified_at_utc %}<span class="quality-badge">verified</span>{% endif %}
-{% if mission.source_url %}<span class="quality-badge">source linked</span>{% endif %}
-</div><div class="meta bottom">{% for agency in mission.agencies %}<span class="badge">{{ agency.short_name }}</span>{% endfor %}<span class="badge">{{ mission.category|replace('-',' ') }}</span></div></a>{% endfor %}</section><div id="emptyMissionState" class="empty-state" hidden>No missions match the selected filters.</div>
-<p class="source-note">This build contains a broad curated registry of landmark and announced missions, not every payload ever launched. Official schedules change; planned dates are treated as windows and the source registry is designed for future automated synchronisation.</p></main>
-<script>
-const controls={q:document.querySelector('#missionSearch'),agency:document.querySelector('#agencyFilter'),status:document.querySelector('#statusFilter'),decade:document.querySelector('#decadeFilter'),category:document.querySelector('#categoryFilter'),sort:document.querySelector('#sortFilter')};const grid=document.querySelector('#missionGrid'),cards=[...document.querySelectorAll('.mission-card')],count=document.querySelector('#visibleMissionCount'),empty=document.querySelector('#emptyMissionState');let era='';function eraMatches(status){if(!era)return true;if(era==='past')return ['completed','failed','cancelled'].includes(status);if(era==='future')return ['planned','proposed'].includes(status);return status===era}function filter(){const query=controls.q.value.toLowerCase().trim();let visible=[];cards.forEach(c=>{const ok=(!query||c.dataset.name.includes(query))&&(!controls.agency.value||c.dataset.agencies.split(' ').includes(controls.agency.value))&&(!controls.status.value||c.dataset.status===controls.status.value)&&(!controls.decade.value||Math.floor(Number(c.dataset.year)/10)*10===Number(controls.decade.value))&&(!controls.category.value||c.dataset.category===controls.category.value)&&eraMatches(c.dataset.status);c.hidden=!ok;if(ok)visible.push(c)});visible.sort((a,b)=>(Number(a.dataset.year)-Number(b.dataset.year))*(controls.sort.value==='oldest'?1:-1)).forEach(c=>grid.appendChild(c));count.textContent=visible.length;empty.hidden=visible.length>0}Object.values(controls).forEach(x=>x.addEventListener('input',filter));document.querySelectorAll('.era').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.era').forEach(x=>x.classList.remove('active'));b.classList.add('active');era=b.dataset.era;filter()}));
-</script></body></html>
+
+<div class="section" data-catalog="missions">
+  <div class="section-head">
+    <div class="tabs" role="tablist" aria-label="Mission era">
+      <button class="tab active" data-tab="era" data-value="">All eras</button>
+      <button class="tab" data-tab="era" data-value="past">Past</button>
+      <button class="tab" data-tab="era" data-value="active">Active</button>
+      <button class="tab" data-tab="era" data-value="future">Future</button>
+    </div>
+    <p class="muted"><strong class="grad-text mono" data-count>{{ missions|length }}</strong> missions shown</p>
+  </div>
+
+  <div class="toolbar sticky">
+    {{ search("Search a mission, target, rocket or agency") }}
+    <select data-filter="agencies" aria-label="Agency"><option value="">All agencies</option>{% for agency in agencies %}<option value="{{ agency.id }}">{{ agency.short_name }} · {{ agency.country }}</option>{% endfor %}</select>
+    <select data-filter="status" aria-label="Status"><option value="">All statuses</option>{% for status in facets.statuses %}<option value="{{ status }}">{{ status|title }}</option>{% endfor %}</select>
+    <select data-filter="decade" aria-label="Decade"><option value="">All decades</option>{% for decade in facets.decades %}<option value="{{ decade }}">{{ decade }}s</option>{% endfor %}</select>
+    <select data-filter="category" aria-label="Mission type"><option value="">All mission types</option>{% for category in facets.categories %}<option value="{{ category }}">{{ category|replace('-', ' ')|title }}</option>{% endfor %}</select>
+    <select data-sort="year" aria-label="Sort"><option value="asc">Oldest first</option><option value="desc">Newest first</option></select>
+  </div>
+
+  <div class="grid auto" style="margin-top:22px" data-grid data-stagger>
+    {% for mission in missions %}
+    <a class="card reveal mission-card" href="/missions-view/{{ mission.id }}"
+       data-year="{{ mission.launch_year }}" data-status="{{ mission.status }}" data-category="{{ mission.category }}"
+       data-agencies="{% for a in mission.agencies %}{{ a.id }} {% endfor %}"
+       data-search="{{ mission.name|lower }} {{ mission.target|lower }} {{ mission.summary|lower }} {{ (mission.launch_vehicle or '')|lower }} {% for a in mission.agencies %}{{ a.short_name|lower }} {% endfor %}">
+      <div class="chips">
+        <span class="chip mono">{{ mission.launch_date[:4] }}</span>
+        {{ status_chip(mission.status) }}
+        <span class="chip">{{ mission.target }}</span>
+      </div>
+      <h3>{{ mission.name }}</h3>
+      {% if mission.launch_window %}<p class="mission-window mono">Window · {{ mission.launch_window }}</p>{% endif %}
+      <p>{{ mission.summary }}</p>
+      {% if mission.importance %}<p class="mission-why"><strong>Why it matters</strong> {{ mission.importance }}</p>{% endif %}
+      <div class="card-foot">
+        {% for agency in mission.agencies %}<span class="chip cyan">{{ agency.short_name }}</span>{% endfor %}
+        {% if mission.last_verified_at_utc %}<span class="chip green">Verified</span>{% endif %}
+        {{ arrow() }}
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="empty" data-empty hidden>No missions match these filters. Try clearing one.</div>
+</div>
+
+<div class="panel section reveal sync-panel">
+  <div>
+    <h3>Kept up to date automatically</h3>
+    <p class="muted">Official agency snapshots and feeds are normalised, checked for duplicates and validated before they enter the database.</p>
+  </div>
+  <div class="chips">
+    <a class="btn btn-sm" href="/knowledge/sync-status">Sync status</a>
+    <a class="btn btn-sm" href="/knowledge/quality">Data quality</a>
+    <a class="btn btn-sm" href="/knowledge/source-registry">Sources</a>
+  </div>
+</div>
+<p class="note">A curated registry of landmark and announced missions, not every payload ever launched.</p>
+{% endblock %}
+
+{% block scripts %}<script src="/static/js/catalog.js?v={{ app_version }}" defer></script>{% endblock %}

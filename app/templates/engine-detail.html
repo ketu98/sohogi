@@ -1,52 +1,39 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ engine.name }} | Sohogi</title>
-<link rel="stylesheet" href="/static/knowledge.css">
-</head>
-<body>
-<header class="knowledge-header">
-<a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a>
-<nav>
-<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
-<a href="/missions-view">Missions</a>
-<a href="/launch-vehicles-view">Launch Vehicles</a>
-<a class="active" href="/engines-view">Engines</a>
-<a href="/docs">API</a>
-</nav>
-</header>
-<main class="knowledge-main">
-<section class="detail-hero hero-card">
-<span class="eyebrow">{{ engine.country }} · {{ engine.type }}</span>
-<h1>{{ engine.name }}</h1>
-<p class="summary">{{ engine.summary }}</p>
+{% extends "base.html" %}
+{% from "partials/macros.html" import breadcrumb, arrow %}
+{% block title %}{{ engine.name }}{% endblock %}
+{% block description %}{{ engine.name }}: {{ engine.summary }}{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
+
+{% block content %}
+{{ breadcrumb([("Rocket engines", "/engines-view"), (engine.name, None)]) }}
+<section class="hero solo detail-hero reveal">
+  <div>
+    <span class="eyebrow">{{ engine.country }} · {{ engine.type }}</span>
+    <h1><span class="grad-text">{{ engine.name }}</span></h1>
+    <p class="lead">{{ engine.summary }}</p>
+    {% if engine.official_url %}<div class="hero-actions"><a class="btn btn-primary" href="{{ engine.official_url }}" target="_blank" rel="noopener noreferrer">Official source ↗</a></div>{% endif %}
+  </div>
 </section>
-<div class="detail-grid">
-<section class="panel">
-<h2>Propulsion details</h2>
-<div class="fact-grid">
-<div class="fact"><span>Type</span><strong>{{ engine.type }}</strong></div>
-<div class="fact"><span>Cycle</span><strong>{{ engine.cycle }}</strong></div>
-<div class="fact"><span>Propellant</span><strong>{{ engine.propellant }}</strong></div>
-<div class="fact"><span>Country</span><strong>{{ engine.country }}</strong></div>
+
+<div class="split section" style="margin-top:22px">
+  <section class="panel reveal">
+    <h2>Propulsion details</h2>
+    <div class="facts">
+      <div class="fact"><span>Type</span><strong>{{ engine.type }}</strong></div>
+      <div class="fact"><span>Cycle</span><strong>{{ engine.cycle or "—" }}</strong></div>
+      <div class="fact"><span>Propellant</span><strong>{{ engine.propellant }}</strong></div>
+      <div class="fact"><span>Country</span><strong>{{ engine.country }}</strong></div>
+    </div>
+  </section>
+  <aside class="panel reveal">
+    <h3>Flies on</h3>
+    {% if vehicles %}
+    <div class="link-list">
+      {% for vehicle in vehicles %}
+      <a href="/launch-vehicles-view/{{ vehicle.id }}"><span><strong>{{ vehicle.short_name }}</strong><br><small>{{ vehicle.name }}</small></span>{{ arrow() }}</a>
+      {% endfor %}
+    </div>
+    {% else %}<p class="muted">No launch vehicle in the catalogue uses this engine yet.</p>{% endif %}
+  </aside>
 </div>
-<a class="official-link" href="{{ engine.official_url }}" target="_blank" rel="noopener noreferrer">Official propulsion source ↗</a>
-</section>
-<aside>
-<section class="panel">
-<h2>Used by launch vehicles</h2>
-{% for vehicle in vehicles %}
-<a class="engine-summary-link" href="/launch-vehicles-view/{{ vehicle.id }}">
-<strong>{{ vehicle.short_name }}</strong>
-<span>{{ vehicle.name }}</span>
-</a>
-{% endfor %}
-</section>
-</aside>
-</div>
-</main>
-</body>
-</html>
+{% endblock %}

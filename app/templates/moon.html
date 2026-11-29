@@ -1,85 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>V8 3D Moon</title>
-    <link rel="stylesheet" href="/static/v8.css">
-</head>
-<body>
-<main class="v8-shell v8-fullscreen-shell">
-
-<nav class="v8-nav">
-    <a href="/">Dashboard</a>
-    <a href="/solar-system-view">3D Solar System</a>
-    <a href="/earth-view">3D Earth</a>
-    <a href="/moon-view">3D Moon</a>
-    <a href="/local-sky-view">Local Sky</a>
-    <a href="/stars-view">Stars</a>
-    <a href="/docs">API</a>
-</nav>
-
-<header class="v8-page-header">
-    <div>
-        <p class="v8-eyebrow">3D LUNAR INTELLIGENCE</p>
-        <h1>Moon Explorer</h1>
-    </div>
-    <div class="v8-controls">
-        <label>Date and time<input id="moonDate" type="datetime-local"></label>
-        <button id="moonLoad">Load Moon</button>
-        <button id="moonPlay">▶ Animate</button>
-        <label>Speed<input id="moonSpeed" type="range" min="-4" max="4" step="1" value="1"></label>
-    </div>
-</header>
-
-<section class="v8-three-layout">
-    <div id="moonScene" class="v8-three-stage"></div>
-    <aside class="v8-info-panel">
-        <p class="v8-eyebrow">CALCULATED LUNAR STATE</p>
-        <h2 id="moonPhase">Loading...</h2>
-        <dl>
-            <div><dt>Illumination</dt><dd id="moonIllumination">—</dd></div>
-            <div><dt>Distance</dt><dd id="moonDistance">—</dd></div>
-            <div><dt>Right ascension</dt><dd id="moonRa">—</dd></div>
-            <div><dt>Declination</dt><dd id="moonDec">—</dd></div>
-        </dl>
-        <p id="moonStatus" class="v8-muted"></p>
-        <p class="v8-note">
-            The lighting direction and intensity are driven by the calculated
-            lunar phase. The surface texture is procedural in this release.
-        </p>
-    </aside>
-</section>
-</main>
-<script type="importmap">
-{
-  "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
-  }
-}
-</script>
-<script type="module" src="/static/v8-moon.js"></script>
-<script>
-window.addEventListener("error", function (event) {
-    const stage =
-        document.querySelector(".v8-three-stage");
-
-    if (!stage) {
-        return;
-    }
-
-    const message =
-        event.message ||
-        "The 3D renderer could not be loaded.";
-
-    stage.innerHTML =
-        '<div class="v8-render-error">' +
-        '<h2>3D renderer failed to load</h2>' +
-        '<p>' + message + '</p>' +
-        '<p>Confirm that the internet connection can access cdn.jsdelivr.net, then perform a hard refresh.</p>' +
-        '</div>';
-});
-</script>
-</body>
-</html>
+{% extends "partials/explorer.html" %}
+{% block title %}3D Moon{% endblock %}
+{% block description %}See the Moon's real phase, distance and position for any date in 3D.{% endblock %}
+{% block stage_id %}moonScene{% endblock %}
+{% block stage_label %}3D Moon{% endblock %}
+{% block eyebrow %}3D Moon{% endblock %}
+{% block heading %}The Moon, <span class="grad-text">tonight</span>{% endblock %}
+{% block intro %}Lighting follows the calculated phase. Pick any date, or animate through a month.{% endblock %}
+{% block controls %}
+  <label class="control"><span>Date and time</span><input id="moonDate" type="datetime-local"></label>
+  <button class="btn btn-sm btn-primary" id="moonLoad" type="button">Go to date</button>
+  <button class="btn btn-sm" id="moonPlay" type="button">▶ Animate</button>
+  <label class="control slider"><span>Speed</span><input id="moonSpeed" type="range" min="-4" max="4" step="1" value="1"></label>
+{% endblock %}
+{% block panel %}
+  <span class="eyebrow">Lunar state</span>
+  <h2 id="moonPhase">Loading…</h2>
+  <div class="facts" style="grid-template-columns:1fr 1fr">
+    <div class="fact"><span>Illumination</span><strong class="mono" id="moonIllumination">—</strong></div>
+    <div class="fact"><span>Distance</span><strong class="mono" id="moonDistance">—</strong></div>
+    <div class="fact"><span>Right ascension</span><strong class="mono" id="moonRa">—</strong></div>
+    <div class="fact"><span>Declination</span><strong class="mono" id="moonDec">—</strong></div>
+  </div>
+  <p id="moonStatus" class="note"></p>
+{% endblock %}
+{% block script_name %}moon{% endblock %}

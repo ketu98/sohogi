@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Sohogi Space{% endblock %} · Sohogi</title>
+  <meta name="description" content="{% block description %}Explore the Solar System in 3D, see tonight's sky, learn how spaceflight works and browse every major space mission.{% endblock %}">
+  <meta name="theme-color" content="#05030f">
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/vendor/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/vendor/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/sohogi.css?v={{ app_version }}">
+  <link rel="stylesheet" href="/static/css/splash.css?v={{ app_version }}">
+  {% block head %}{% endblock %}
+  <script>
+    // Decide before first paint whether the splash plays (once per visit, never with reduced motion).
+    (function () {
+      var played = false;
+      try { played = sessionStorage.getItem("sohogi-splash") === "1"; } catch (e) {}
+      if (played || window.matchMedia("(prefers-reduced-motion: reduce)").matches || /[?&]nosplash/.test(location.search)) {
+        document.documentElement.classList.add("no-splash");
+      }
+    })();
+  </script>
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  {% include "partials/splash.html" %}
+
+  <div class="cosmos" aria-hidden="true">
+    <div class="nebula n1"></div><div class="nebula n2"></div><div class="nebula n3"></div>
+    <canvas id="starfield"></canvas>
+  </div>
+
+  {% include "partials/nav.html" %}
+
+  <main id="main" class="{% block main_class %}page{% endblock %}">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% block footer %}{% include "partials/footer.html" %}{% endblock %}
+
+  <script src="/static/js/sohogi.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/splash.js?v={{ app_version }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
