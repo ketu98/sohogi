@@ -146,3 +146,20 @@ def test_wikipedia_uses_descriptive_user_agent():
         gemini_service()._wikipedia_search("What is a black hole?")
     assert agents and agents[0].startswith("SohogiSpace/")
     assert "Mozilla" not in agents[0]
+
+
+def test_busy_model_falls_back_to_backup_model():
+    body = {"candidates": [{"content": {"parts": [{"text": json.dumps(ANSWER)}]}}]}
+    called = []
+
+    def fake_urlopen(request, timeout):
+        called.append(request.full_url.split("/models/")[1].split(":")[0])
+        if "gemini-flash-latest" in request.full_url:
+            raise HTTPError(request.full_url, 503, "Unavailable", {}, io.BytesIO(b'{"error": "busy"}'))
+        return FakeResponse(json.dumps(body).encode())
+
+    with patch("app.services.local_research.urlopen", fake_urlopen), patch("time.sleep"):
+        result = gemini_service()._model_answer("Does the Sun emit light?", EVIDENCE, [])
+
+    assert result["confidence"] == "high"
+    assert called == ["gemini-flash-latest", "gemini-flash-latest", "gemini-flash-lite-latest"]

@@ -1467,40 +1467,7 @@ WEB EVIDENCE:
                 "responseMimeType": "application/json",
             },
         }
-        request = Request(
-            "https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{self.settings.gemini_model}:generateContent",
-            data=json.dumps(payload).encode("utf-8"),
-            method="POST",
-            headers={
-                "Content-Type": "application/json",
-                "x-goog-api-key": self.settings.gemini_api_key,
-            },
-        )
-        try:
-            with urlopen(
-                request,
-                timeout=self.settings.timeout_seconds,
-            ) as response:
-                body = json.loads(response.read().decode("utf-8"))
-        except HTTPError as exc:
-            if exc.code == 429:
-                raise LocalResearchError(
-                    "Ask Space has reached its free question limit for now. "
-                    "Please try again a little later."
-                ) from exc
-            detail = exc.read().decode("utf-8", errors="replace")
-            raise LocalResearchError(
-                f"Gemini returned HTTP {exc.code}: {detail[:350]}"
-            ) from exc
-        except URLError as exc:
-            raise LocalResearchError(
-                "The Gemini API is not reachable right now."
-            ) from exc
-        except json.JSONDecodeError as exc:
-            raise LocalResearchError(
-                "Gemini returned invalid JSON."
-            ) from exc
+        body = self._gemini_generate(payload)
 
         try:
             parts = body["candidates"][0]["content"]["parts"]
@@ -1514,6 +1481,67 @@ WEB EVIDENCE:
             if not part.get("thought")
         )
         return self._parse_model_json(content)
+
+    # Tried in order after the configured model when Google says a model is busy (503),
+    # over its free limit (429) or unknown (404). Free-tier limits are counted per model.
+    GEMINI_BACKUP_MODELS = ("gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite")
+
+    def _gemini_generate(self, payload: dict[str, Any]) -> dict[str, Any]:
+        import time
+
+        models = [self.settings.gemini_model] + [
+            model
+            for model in self.GEMINI_BACKUP_MODELS
+            if model != self.settings.gemini_model
+        ]
+        last_code = 0
+        for model in models:
+            for attempt in range(2):
+                request = Request(
+                    "https://generativelanguage.googleapis.com/v1beta/models/"
+                    f"{model}:generateContent",
+                    data=json.dumps(payload).encode("utf-8"),
+                    method="POST",
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-goog-api-key": self.settings.gemini_api_key,
+                    },
+                )
+                try:
+                    with urlopen(
+                        request,
+                        timeout=self.settings.timeout_seconds,
+                    ) as response:
+                        return json.loads(response.read().decode("utf-8"))
+                except HTTPError as exc:
+                    last_code = exc.code
+                    detail = exc.read().decode("utf-8", errors="replace")
+                    LOG.warning("Gemini %s returned HTTP %s: %s", model, exc.code, detail[:200])
+                    if exc.code in (500, 503) and attempt == 0:
+                        time.sleep(2)
+                        continue  # busy: one quick retry on the same model
+                    if exc.code in (404, 429, 500, 503):
+                        break  # try the next model
+                    raise LocalResearchError(
+                        f"Gemini returned HTTP {exc.code}: {detail[:350]}"
+                    ) from exc
+                except URLError as exc:
+                    raise LocalResearchError(
+                        "The Gemini API is not reachable right now."
+                    ) from exc
+                except json.JSONDecodeError as exc:
+                    raise LocalResearchError(
+                        "Gemini returned invalid JSON."
+                    ) from exc
+
+        if last_code == 429:
+            raise LocalResearchError(
+                "Ask Space has reached its free question limit for now. "
+                "Please try again a little later."
+            )
+        raise LocalResearchError(
+            "Google's AI models are very busy right now. Please try again in a minute."
+        )
 
     def _validate_citations(
         self,
@@ -1955,7 +1983,8 @@ WEB EVIDENCE:
             "type": "status",
             "stage": "model",
             "message": (
-                f"Sending the evidence to {self.settings.ollama_model}."
+                f"Sending the evidence to "
+                f"{self.settings.gemini_model if self.settings.uses_gemini else self.settings.ollama_model}."
             ),
         }
 
