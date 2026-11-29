@@ -1,70 +1,77 @@
 {
-  "id": "pslv",
-  "name": "Polar Satellite Launch Vehicle",
-  "short_name": "PSLV",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "status": "active",
-  "first_flight": "1993-09-20",
-  "height_m": 44.5,
-  "liftoff_mass_t": 321,
-  "stages": 4,
-  "summary": "ISRO's versatile four-stage launch vehicle using alternating solid and liquid propulsion stages. It supports Earth-observation, planetary, navigation, technology-demonstration and rideshare missions.",
-  "configurations": [
-    "PSLV-CA",
-    "PSLV-DL",
-    "PSLV-QL",
-    "PSLV-XL"
-  ],
-  "payload_capacity": [
-    {
-      "orbit": "600 km Sun-synchronous orbit",
-      "mass_kg": 1750,
-      "qualifier": "up to"
-    },
-    {
-      "orbit": "Sub-GTO",
-      "mass_kg": 1425,
-      "qualifier": "up to"
-    }
-  ],
-  "stages_detail": [
-    {
-      "name": "PS1",
-      "type": "solid core stage",
-      "engine_ids": [
-        "ps1-solid-motor"
-      ],
-      "propellant": "HTPB solid propellant"
-    },
-    {
-      "name": "PS2",
-      "type": "liquid stage",
-      "engine_ids": [
-        "vikas"
-      ],
-      "propellant": "UH25 / nitrogen tetroxide"
-    },
-    {
-      "name": "PS3",
-      "type": "solid stage",
-      "engine_ids": [
-        "ps3-solid-motor"
-      ],
-      "propellant": "HTPB solid propellant"
-    },
-    {
-      "name": "PS4",
-      "type": "liquid upper stage",
-      "engine_ids": [
-        "ps4-engine"
-      ],
-      "propellant": "MMH / MON-3"
-    }
-  ],
-  "official_url": "https://www.isro.gov.in/PSLV_CON.html",
-  "launch_history_url": "https://www.isro.gov.in/PSLV_Launchers.html",
-  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+ "id": "pslv",
+ "name": "Polar Satellite Launch Vehicle",
+ "short_name": "PSLV",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "status": "active",
+ "first_flight": "1993-09-20",
+ "height_m": 44.5,
+ "liftoff_mass_t": 321,
+ "stages": 4,
+ "summary": "ISRO's versatile four-stage launch vehicle using alternating solid and liquid propulsion stages. It supports Earth-observation, planetary, navigation, technology-demonstration and rideshare missions.",
+ "configurations": [
+  "PSLV-CA",
+  "PSLV-DL",
+  "PSLV-QL",
+  "PSLV-XL"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "600 km Sun-synchronous orbit",
+   "mass_kg": 1750,
+   "qualifier": "up to"
+  },
+  {
+   "orbit": "Sub-GTO",
+   "mass_kg": 1425,
+   "qualifier": "up to"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "PS1",
+   "type": "solid core stage",
+   "engine_ids": [
+    "ps1-solid-motor"
+   ],
+   "propellant": "HTPB solid propellant"
+  },
+  {
+   "name": "PS2",
+   "type": "liquid stage",
+   "engine_ids": [
+    "vikas"
+   ],
+   "propellant": "UH25 / nitrogen tetroxide"
+  },
+  {
+   "name": "PS3",
+   "type": "solid stage",
+   "engine_ids": [
+    "ps3-solid-motor"
+   ],
+   "propellant": "HTPB solid propellant"
+  },
+  {
+   "name": "PS4",
+   "type": "liquid upper stage",
+   "engine_ids": [
+    "ps4-engine"
+   ],
+   "propellant": "MMH / MON-3"
+  }
+ ],
+ "official_url": "https://www.isro.gov.in/PSLV_CON.html",
+ "launch_history_url": "https://www.isro.gov.in/PSLV_Launchers.html",
+ "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00",
+ "builders": [
+  "vssc",
+  "lpsc",
+  "sdsc-shar",
+  "hal",
+  "larsen-toubro-defence"
+ ]
 }

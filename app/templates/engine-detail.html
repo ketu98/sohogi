@@ -1,18 +1,21 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import breadcrumb, arrow %}
+{% from "partials/macros.html" import breadcrumb, arrow, hero_media %}
+{% from "partials/connections.html" import mission_tiles, builder_chips %}
 {% block title %}{{ engine.name }}{% endblock %}
 {% block description %}{{ engine.name }}: {{ engine.summary }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
 
 {% block content %}
 {{ breadcrumb([("Rocket engines", "/engines-view"), (engine.name, None)]) }}
-<section class="hero solo detail-hero reveal">
+<section class="hero detail-hero has-media reveal">
   <div>
     <span class="eyebrow">{{ engine.country }} · {{ engine.type }}</span>
     <h1><span class="grad-text">{{ engine.name }}</span></h1>
     <p class="lead">{{ engine.summary }}</p>
-    {% if engine.official_url %}<div class="hero-actions"><a class="btn btn-primary" href="{{ engine.official_url }}" target="_blank" rel="noopener noreferrer">Official source ↗</a></div>{% endif %}
+    {% if builders %}<p class="dim" style="margin:-6px 0 10px">Built by</p>{{ builder_chips(builders) }}{% endif %}
+    {% if engine.official_url %}<div class="hero-actions" style="margin-top:20px"><a class="btn btn-primary" href="{{ engine.official_url }}" target="_blank" rel="noopener noreferrer">Official source ↗</a></div>{% endif %}
   </div>
+  {{ hero_media('engine', engine.id, engine.name) }}
 </section>
 
 <div class="split section" style="margin-top:22px">
@@ -36,4 +39,9 @@
     {% else %}<p class="muted">No launch vehicle in the catalogue uses this engine yet.</p>{% endif %}
   </aside>
 </div>
+<section class="panel reveal section">
+  <h2>Missions it powered</h2>
+  {% if missions %}{{ mission_tiles(missions) }}
+  {% else %}<p class="muted">No mission in the Sohogi database has flown on a rocket using this engine yet.</p>{% endif %}
+</section>
 {% endblock %}

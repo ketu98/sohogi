@@ -1,0 +1,67 @@
+{
+ "id": "proton",
+ "name": "Proton",
+ "short_name": "Proton",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Russia",
+ "status": "active",
+ "first_flight": "1965-07-16",
+ "height_m": 58.2,
+ "liftoff_mass_t": 705,
+ "stages": 3,
+ "summary": "Russia's heavy launcher for decades; it lofted the Mir and ISS core modules and the ExoMars Trace Gas Orbiter.",
+ "configurations": [
+  "Proton-K",
+  "Proton-M",
+  "Proton-M / Briz-M"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 23000,
+   "qualifier": "Proton-M"
+  },
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 6300,
+   "qualifier": "Proton-M / Briz-M"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "First stage",
+   "type": "six engines",
+   "engine_ids": [
+    "rd-275"
+   ],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "Second stage",
+   "type": "liquid stage",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "Third stage",
+   "type": "liquid stage",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "Briz-M (optional)",
+   "type": "upper stage",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  }
+ ],
+ "official_url": "https://www.khrunichev.ru/",
+ "builders": [
+  "khrunichev",
+  "npo-energomash"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

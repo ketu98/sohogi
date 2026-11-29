@@ -1,0 +1,62 @@
+{
+ "id": "titan-iiie",
+ "name": "Titan IIIE-Centaur",
+ "short_name": "Titan IIIE",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "1974-02-11",
+ "height_m": 48.8,
+ "liftoff_mass_t": 633,
+ "stages": 4,
+ "summary": "The powerful 1970s rocket that launched both Voyagers, both Viking Mars missions and the Helios solar probes.",
+ "configurations": [
+  "Titan IIIE-Centaur"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 15400,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "UA1205 boosters",
+   "type": "two solid strap-on boosters",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Core first stage",
+   "type": "liquid stage",
+   "engine_ids": [
+    "lr87"
+   ],
+   "propellant": "Aerozine 50 / nitrogen tetroxide"
+  },
+  {
+   "name": "Core second stage",
+   "type": "liquid stage (LR91 engine)",
+   "engine_ids": [],
+   "propellant": "Aerozine 50 / nitrogen tetroxide"
+  },
+  {
+   "name": "Centaur",
+   "type": "upper stage",
+   "engine_ids": [
+    "rl10"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.nasa.gov/",
+ "builders": [
+  "lockheed-martin-space",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

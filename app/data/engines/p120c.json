@@ -1,17 +1,21 @@
 {
-  "id": "p120c",
-  "name": "P120C / P160C",
-  "agency_ids": [
-    "esa",
-    "cnes"
-  ],
-  "country": "Europe",
-  "type": "solid rocket booster",
-  "cycle": "solid",
-  "propellant": "Solid propellant",
-  "used_on": [
-    "ariane-6"
-  ],
-  "summary": "Solid boosters used by Ariane 6 configurations.",
-  "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+ "id": "p120c",
+ "name": "P120C / P160C",
+ "agency_ids": [
+  "esa",
+  "cnes"
+ ],
+ "country": "Europe",
+ "type": "solid rocket booster",
+ "cycle": "solid",
+ "propellant": "Solid propellant",
+ "used_on": [
+  "ariane-6",
+  "vega-c"
+ ],
+ "summary": "Solid boosters used by Ariane 6 configurations.",
+ "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview",
+ "builders": [
+  "avio"
+ ]
 }

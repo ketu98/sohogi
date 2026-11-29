@@ -11,4 +11,4 @@ CACHE_DIR.mkdir(exist_ok=True)
 OUTPUT_DIR.mkdir(exist_ok=True)
 
 APP_NAME = "Sohogi Space Intelligence"
-APP_VERSION = "12.0.0"
+APP_VERSION = "12.1.0"

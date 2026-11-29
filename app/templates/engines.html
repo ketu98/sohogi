@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import search, stat, arrow %}
+{% from "partials/macros.html" import search, stat, arrow, card_media %}
 {% block title %}Rocket Engines{% endblock %}
 {% block description %}Liquid, cryogenic and solid rocket engines, linked to the rockets and agencies that use them.{% endblock %}
 {% block main_class %}page wide{% endblock %}
@@ -32,6 +32,7 @@
     {% for engine in engines %}
     <a class="card reveal" href="/engines-view/{{ engine.id }}" data-agencies="{{ engine.agency_ids|join(' ') }}"
        data-search="{{ engine.name|lower }} {{ engine.type|lower }} {{ engine.propellant|lower }}">
+      {{ card_media('engine', engine.id, engine.name) }}
       <div class="chips"><span class="chip violet">{{ engine.type }}</span><span class="chip">{{ engine.country }}</span></div>
       <h3>{{ engine.name }}</h3>
       <p>{{ engine.summary }}</p>

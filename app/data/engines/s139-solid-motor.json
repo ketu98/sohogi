@@ -1,16 +1,19 @@
 {
-  "id": "s139-solid-motor",
-  "name": "S139 Solid Motor",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "type": "solid rocket motor",
-  "cycle": "solid",
-  "propellant": "HTPB",
-  "used_on": [
-    "gslv-mk-ii"
-  ],
-  "summary": "GSLV Mk II first-stage solid core motor.",
-  "official_url": "https://www.isro.gov.in/GSLV_CON.html"
+ "id": "s139-solid-motor",
+ "name": "S139 Solid Motor",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "type": "solid rocket motor",
+ "cycle": "solid",
+ "propellant": "HTPB",
+ "used_on": [
+  "gslv-mk-ii"
+ ],
+ "summary": "GSLV Mk II first-stage solid core motor.",
+ "official_url": "https://www.isro.gov.in/GSLV_CON.html",
+ "builders": [
+  "vssc"
+ ]
 }

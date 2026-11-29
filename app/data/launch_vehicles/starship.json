@@ -1,54 +1,57 @@
 {
-  "id": "starship",
-  "name": "Starship and Super Heavy",
-  "short_name": "Starship",
-  "agency_ids": [
-    "spacex"
-  ],
-  "country": "United States",
-  "status": "development",
-  "first_flight": "2023-04-20",
-  "height_m": 124,
-  "diameter_m": 9,
-  "liftoff_mass_t": null,
-  "stages": 2,
-  "reusable": true,
-  "summary": "A fully reusable super-heavy transportation system comprising the Super Heavy booster and Starship spacecraft.",
-  "configurations": [
-    "Cargo",
-    "Crew",
-    "Tanker",
-    "Lunar lander"
-  ],
-  "payload_capacity": [
-    {
-      "orbit": "Earth orbit",
-      "mass_kg": 100000,
-      "qualifier": "more than, fully reusable target"
-    }
-  ],
-  "stages_detail": [
-    {
-      "name": "Super Heavy",
-      "type": "fully reusable booster",
-      "engine_ids": [
-        "raptor"
-      ],
-      "engine_count": "configuration-dependent",
-      "propellant": "Liquid methane / liquid oxygen"
-    },
-    {
-      "name": "Starship",
-      "type": "reusable spacecraft and upper stage",
-      "engine_ids": [
-        "raptor",
-        "raptor-vacuum"
-      ],
-      "engine_count": "configuration-dependent",
-      "propellant": "Liquid methane / liquid oxygen"
-    }
-  ],
-  "official_url": "https://www.spacex.com/vehicles/starship",
-  "launch_history_url": "https://www.spacex.com/launches/",
-  "source_verified_at_utc": "2026-08-02T08:32:00+00:00"
+ "id": "starship",
+ "name": "Starship and Super Heavy",
+ "short_name": "Starship",
+ "agency_ids": [
+  "spacex"
+ ],
+ "country": "United States",
+ "status": "development",
+ "first_flight": "2023-04-20",
+ "height_m": 124,
+ "diameter_m": 9,
+ "liftoff_mass_t": null,
+ "stages": 2,
+ "reusable": true,
+ "summary": "A fully reusable super-heavy transportation system comprising the Super Heavy booster and Starship spacecraft.",
+ "configurations": [
+  "Cargo",
+  "Crew",
+  "Tanker",
+  "Lunar lander"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Earth orbit",
+   "mass_kg": 100000,
+   "qualifier": "more than, fully reusable target"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Super Heavy",
+   "type": "fully reusable booster",
+   "engine_ids": [
+    "raptor"
+   ],
+   "engine_count": "configuration-dependent",
+   "propellant": "Liquid methane / liquid oxygen"
+  },
+  {
+   "name": "Starship",
+   "type": "reusable spacecraft and upper stage",
+   "engine_ids": [
+    "raptor",
+    "raptor-vacuum"
+   ],
+   "engine_count": "configuration-dependent",
+   "propellant": "Liquid methane / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.spacex.com/vehicles/starship",
+ "launch_history_url": "https://www.spacex.com/launches/",
+ "source_verified_at_utc": "2026-08-02T08:32:00+00:00",
+ "builders": [
+  "spacex"
+ ]
 }

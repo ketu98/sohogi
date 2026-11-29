@@ -1,12 +1,13 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import breadcrumb, status_chip %}
+{% from "partials/macros.html" import breadcrumb, status_chip, hero_media, entity %}
+{% from "partials/connections.html" import contribution_cards, builder_chips %}
 {% block title %}{{ mission.name }}{% endblock %}
 {% block description %}{{ mission.name }}: {{ mission.summary }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
 
 {% block content %}
 {{ breadcrumb([("Missions", "/missions-view"), (mission.name, None)]) }}
-<section class="hero solo detail-hero reveal">
+<section class="hero detail-hero has-media reveal">
   <div>
     <span class="eyebrow">{% for agency in mission.agencies %}{{ agency.short_name }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
     <h1>{{ mission.name }}</h1>
@@ -19,9 +20,10 @@
     </div>
     <div class="hero-actions">
       {% if mission.official_link.url %}<a class="btn btn-primary" href="{{ mission.official_link.url }}" target="_blank" rel="noopener noreferrer">{{ mission.official_link.label }} ↗</a>{% endif %}
-      <a class="btn" href="/space-question-desk">Ask about this mission</a>
+      <a class="btn" href="/space-question-desk?q={{ ('Tell me about ' ~ mission.name)|urlencode }}">Ask about this mission</a>
     </div>
   </div>
+  {{ hero_media('mission', mission.id, mission.name) }}
 </section>
 
 <div class="split section" style="margin-top:22px">
@@ -29,6 +31,32 @@
     <section class="panel reveal">
       <h2>Why this mission matters</h2>
       <p>{{ mission.importance }}</p>
+    </section>
+
+
+    <section class="panel reveal" id="who-built-it">
+      <h2>Who made it happen</h2>
+      <div class="chain">
+        <div class="chain-step"><span>Led by</span>
+          <div class="chips">{% for a in team.agencies %}{{ entity(a) }}{% endfor %}</div></div>
+        <div class="chain-step"><span>Launched on</span>
+          {% if team.vehicle %}<strong><a href="/launch-vehicles-view/{{ team.vehicle.id }}">{{ team.vehicle.short_name }}</a></strong>
+          {% if mission.launch_vehicle and mission.launch_vehicle != team.vehicle.short_name %}<small class="dim"> · {{ mission.launch_vehicle }}</small>{% endif %}
+          {{ builder_chips(team.vehicle_builders) }}
+          {% else %}<strong>{{ mission.launch_vehicle or "Not decided yet" }}</strong>{% endif %}</div>
+        {% if team.engines %}
+        <div class="chain-step"><span>Powered by</span>
+          <div class="chips">{% for e in team.engines %}<a class="chip violet" href="/engines-view/{{ e.id }}">{{ e.name }}</a>{% endfor %}</div>
+          {% set engine_builders = [] %}{% for e in team.engines %}{% for b in e.builders_resolved %}{% if b.name not in engine_builders|map(attribute='name')|list %}{% set _ = engine_builders.append(b) %}{% endif %}{% endfor %}{% endfor %}
+          {% if engine_builders %}<small class="dim" style="display:block;margin-top:8px">Engines built by</small>{{ builder_chips(engine_builders) }}{% endif %}</div>
+        {% endif %}
+      </div>
+      {% if team.contributions %}
+      <h3 style="margin:8px 0 14px">Who supplied what</h3>
+      {{ contribution_cards(team.contributions) }}
+      {% else %}
+      <p class="note">A sourced list of the companies and labs that supplied parts for this mission hasn't been added yet. Supplier details are being added mission by mission, each with its source.</p>
+      {% endif %}
     </section>
 
     {% if mission.milestones %}

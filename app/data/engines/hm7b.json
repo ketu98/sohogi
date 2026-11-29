@@ -1,0 +1,19 @@
+{
+ "id": "hm7b",
+ "name": "HM7B",
+ "agency_ids": [
+  "esa"
+ ],
+ "country": "Europe",
+ "type": "cryogenic upper-stage engine",
+ "cycle": "gas generator",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "ariane-5"
+ ],
+ "builders": [
+  "safran-aircraft-engines-space"
+ ],
+ "summary": "Upper-stage engine of the Ariane 5 ECA, evolved from the HM7 used since Ariane 1.",
+ "official_url": "https://www.esa.int/"
+}

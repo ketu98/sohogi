@@ -1,0 +1,19 @@
+{
+ "id": "yf-100",
+ "name": "YF-100",
+ "agency_ids": [
+  "cnsa"
+ ],
+ "country": "China",
+ "type": "booster liquid engine",
+ "cycle": "oxidiser-rich staged combustion",
+ "propellant": "Kerosene / liquid oxygen",
+ "used_on": [
+  "long-march-5"
+ ],
+ "builders": [
+  "calt"
+ ],
+ "summary": "China's main kerosene engine, used on the boosters of Long March 5 and on newer Long March rockets.",
+ "official_url": "https://www.cnsa.gov.cn/"
+}

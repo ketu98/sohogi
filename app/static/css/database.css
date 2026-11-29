@@ -49,3 +49,37 @@
 .graph-inspector { max-height: min(74vh, 760px); overflow-y: auto; }
 .graph-inspector h3 { margin-top: 0; }
 @media (max-width: 980px) { .graph-layout { grid-template-columns: 1fr; } .graph-stage { height: 60vh; } .detail-side { position: static; } }
+
+/* ---------------------------------------------------------------- pictures */
+.card-media { margin: -24px -24px 16px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--r-lg) var(--r-lg) 0 0; background: linear-gradient(135deg, rgba(124,58,237,.18), rgba(34,211,238,.12)); }
+.card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+a.card:hover .card-media img { transform: scale(1.05); }
+.hero-media { margin: 0; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--line); background: var(--glass); align-self: start; box-shadow: var(--shadow); }
+.hero-media img { width: 100%; max-height: 420px; object-fit: cover; display: block; }
+.hero-media figcaption { padding: 8px 14px; font-size: .74rem; color: var(--text-3, #8b93b8); }
+.hero-media figcaption a { color: inherit; }
+.detail-hero.has-media { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: center; }
+@media (max-width: 860px) { .detail-hero.has-media { grid-template-columns: 1fr; } }
+
+/* ---------------------------------------------------------------- who built what */
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.team-card { padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255,255,255,.025); display: flex; flex-direction: column; gap: 8px; }
+.team-card .role { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--violet); font-weight: 600; }
+.team-card h4 { font-size: 1rem; margin: 0; }
+.team-card h4 a { color: var(--text); }
+.team-card h4 a:hover { color: var(--cyan, #22d3ee); }
+.team-card p { font-size: .88rem; color: var(--text-2); margin: 0; }
+.team-card .source { font-size: .74rem; color: var(--text-3, #8b93b8); margin-top: auto; }
+.team-card .source a { color: inherit; text-decoration: underline; text-decoration-color: rgba(255,255,255,.25); }
+.chain { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin-bottom: 18px; }
+.chain-step { flex: 1 1 180px; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255,255,255,.03); }
+.chain-step > span { display: block; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-3, #8b93b8); margin-bottom: 6px; }
+.chain-step strong a, .chain-step strong { color: var(--text); font-size: 1rem; }
+.chain-step .chips { margin-top: 8px; }
+.mini-missions { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.mini-mission { display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,.025); color: var(--text); transition: border-color .2s, background .2s; }
+.mini-mission:hover { border-color: rgba(167,139,250,.5); background: rgba(167,139,250,.08); color: var(--text); }
+.mini-mission .thumb { width: 54px; height: 54px; flex: none; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, rgba(124,58,237,.3), rgba(34,211,238,.2)); }
+.mini-mission .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mini-mission strong { display: block; font-size: .9rem; line-height: 1.25; }
+.mini-mission small { color: var(--text-3, #8b93b8); font-size: .76rem; }

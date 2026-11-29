@@ -26,3 +26,21 @@
   {% endfor %}
 </nav>
 {%- endmacro %}
+
+{# A picture from Wikimedia Commons for a card. Removes itself when there is no free image. #}
+{% macro card_media(kind, id, alt) -%}
+<div class="card-media"><img src="/media/{{ kind }}/{{ id }}" alt="{{ alt }}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>
+{%- endmacro %}
+
+{# The large picture on a detail page, with a link to the image's author and licence. #}
+{% macro hero_media(kind, id, alt) -%}
+<figure class="hero-media reveal">
+  <img src="/media/{{ kind }}/{{ id }}" alt="{{ alt }}" decoding="async" onerror="this.closest('figure').remove()">
+  <figcaption><a href="/media/{{ kind }}/{{ id }}/credit" target="_blank" rel="noopener noreferrer">Image: Wikimedia Commons · author and licence ↗</a></figcaption>
+</figure>
+{%- endmacro %}
+
+{# A link to an organization or agency page, or plain text if Sohogi has no page for it. #}
+{% macro entity(e, label=None, cls="chip cyan") -%}
+{% if e.url %}<a class="{{ cls }}" href="{{ e.url }}" title="{{ e.full_name }}">{{ label or e.name }}</a>{% else %}<span class="{{ cls|replace('cyan','') }}">{{ label or e.name }}</span>{% endif %}
+{%- endmacro %}

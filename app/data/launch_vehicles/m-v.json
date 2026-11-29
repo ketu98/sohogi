@@ -1,0 +1,51 @@
+{
+ "id": "m-v",
+ "name": "M-V",
+ "short_name": "M-V",
+ "agency_ids": [
+  "jaxa"
+ ],
+ "country": "Japan",
+ "status": "retired",
+ "first_flight": "1997-02-12",
+ "height_m": 30.8,
+ "liftoff_mass_t": 139,
+ "stages": 3,
+ "summary": "Japan's all-solid science rocket, which launched the Hayabusa asteroid sample-return mission and the Hinode solar observatory.",
+ "configurations": [
+  "M-V"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 1800,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "M-14",
+   "type": "solid first stage",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "M-24",
+   "type": "solid second stage",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "M-34",
+   "type": "solid third stage",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  }
+ ],
+ "official_url": "https://www.isas.jaxa.jp/en/",
+ "builders": [
+  "isas"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

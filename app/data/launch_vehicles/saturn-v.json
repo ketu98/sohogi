@@ -1,0 +1,65 @@
+{
+ "id": "saturn-v",
+ "name": "Saturn V",
+ "short_name": "Saturn V",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "1967-11-09",
+ "height_m": 110.6,
+ "liftoff_mass_t": 2970,
+ "stages": 3,
+ "summary": "The super heavy-lift rocket that sent Apollo astronauts to the Moon and launched the Skylab space station.",
+ "configurations": [
+  "Saturn V (Apollo)",
+  "Saturn INT-21 (Skylab)"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 140000,
+   "qualifier": "including the third stage"
+  },
+  {
+   "orbit": "Trans-lunar injection",
+   "mass_kg": 48600,
+   "qualifier": "Apollo 17"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "S-IC",
+   "type": "first stage, built by Boeing",
+   "engine_ids": [
+    "f-1"
+   ],
+   "propellant": "RP-1 kerosene / liquid oxygen"
+  },
+  {
+   "name": "S-II",
+   "type": "second stage, built by North American Aviation",
+   "engine_ids": [
+    "j-2"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "S-IVB",
+   "type": "third stage, built by Douglas Aircraft",
+   "engine_ids": [
+    "j-2"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.nasa.gov/history/apollo/",
+ "builders": [
+  "boeing-space",
+  "nasa-marshall",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

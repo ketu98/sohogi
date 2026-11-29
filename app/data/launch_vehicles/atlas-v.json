@@ -1,0 +1,60 @@
+{
+ "id": "atlas-v",
+ "name": "Atlas V",
+ "short_name": "Atlas V",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "active",
+ "first_flight": "2002-08-21",
+ "height_m": 58.3,
+ "liftoff_mass_t": 590,
+ "stages": 2,
+ "summary": "United Launch Alliance's long-serving workhorse, which launched Perseverance, Juno, New Horizons and many other NASA missions.",
+ "configurations": [
+  "Atlas V 401",
+  "Atlas V 411",
+  "Atlas V 541",
+  "Atlas V 551",
+  "Atlas V N22"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 18850,
+   "qualifier": "Atlas V 551"
+  },
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 8900,
+   "qualifier": "Atlas V 551"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Common Core Booster",
+   "type": "first stage with up to five solid boosters",
+   "engine_ids": [
+    "rd-180"
+   ],
+   "propellant": "RP-1 kerosene / liquid oxygen"
+  },
+  {
+   "name": "Centaur",
+   "type": "upper stage",
+   "engine_ids": [
+    "rl10"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.ulalaunch.com/rockets/atlas-v",
+ "builders": [
+  "ula",
+  "npo-energomash",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

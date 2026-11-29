@@ -1,49 +1,52 @@
 {
-  "id": "h-iia",
-  "name": "H-IIA Launch Vehicle",
-  "short_name": "H-IIA",
-  "agency_ids": [
-    "jaxa"
-  ],
-  "country": "Japan",
-  "status": "retired",
-  "first_flight": "2001-08-29",
-  "height_m": 53,
-  "liftoff_mass_t": 445,
-  "stages": 2,
-  "summary": "Japan's former mainstay liquid-fuel launcher, configurable with additional solid boosters for different payload requirements.",
-  "configurations": [
-    "H2A202",
-    "H2A204"
-  ],
-  "payload_capacity": [],
-  "stages_detail": [
-    {
-      "name": "First stage",
-      "type": "cryogenic core",
-      "engine_ids": [
-        "le-7a"
-      ],
-      "propellant": "Liquid hydrogen / liquid oxygen"
-    },
-    {
-      "name": "SRB-A",
-      "type": "solid boosters",
-      "engine_ids": [
-        "srb-a"
-      ],
-      "propellant": "Solid propellant"
-    },
-    {
-      "name": "Second stage",
-      "type": "cryogenic upper stage",
-      "engine_ids": [
-        "le-5b"
-      ],
-      "propellant": "Liquid hydrogen / liquid oxygen"
-    }
-  ],
-  "official_url": "https://global.jaxa.jp/projects/rockets/h2a/",
-  "launch_history_url": "",
-  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+ "id": "h-iia",
+ "name": "H-IIA Launch Vehicle",
+ "short_name": "H-IIA",
+ "agency_ids": [
+  "jaxa"
+ ],
+ "country": "Japan",
+ "status": "retired",
+ "first_flight": "2001-08-29",
+ "height_m": 53,
+ "liftoff_mass_t": 445,
+ "stages": 2,
+ "summary": "Japan's former mainstay liquid-fuel launcher, configurable with additional solid boosters for different payload requirements.",
+ "configurations": [
+  "H2A202",
+  "H2A204"
+ ],
+ "payload_capacity": [],
+ "stages_detail": [
+  {
+   "name": "First stage",
+   "type": "cryogenic core",
+   "engine_ids": [
+    "le-7a"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "SRB-A",
+   "type": "solid boosters",
+   "engine_ids": [
+    "srb-a"
+   ],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Second stage",
+   "type": "cryogenic upper stage",
+   "engine_ids": [
+    "le-5b"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00",
+ "builders": [
+  "mitsubishi-heavy-industries"
+ ]
 }

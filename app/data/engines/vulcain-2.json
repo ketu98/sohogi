@@ -1,0 +1,19 @@
+{
+ "id": "vulcain-2",
+ "name": "Vulcain 2",
+ "agency_ids": [
+  "esa"
+ ],
+ "country": "Europe",
+ "type": "cryogenic main-stage engine",
+ "cycle": "gas generator",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "ariane-5"
+ ],
+ "builders": [
+  "safran-aircraft-engines-space"
+ ],
+ "summary": "Main engine of Ariane 5's core stage, predecessor of the Vulcain 2.1 on Ariane 6.",
+ "official_url": "https://www.esa.int/"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "ariane-5",
+ "name": "Ariane 5",
+ "short_name": "Ariane 5",
+ "agency_ids": [
+  "esa",
+  "cnes"
+ ],
+ "country": "Europe",
+ "status": "retired",
+ "first_flight": "1996-06-04",
+ "height_m": 52,
+ "liftoff_mass_t": 780,
+ "stages": 2,
+ "summary": "Europe's heavy launcher for 27 years; it carried the James Webb Space Telescope, Rosetta and JUICE before retiring in 2023.",
+ "configurations": [
+  "Ariane 5G",
+  "Ariane 5G+",
+  "Ariane 5ES",
+  "Ariane 5 ECA"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 10500,
+   "qualifier": "Ariane 5 ECA"
+  },
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 20000,
+   "qualifier": "Ariane 5ES"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "EAP boosters",
+   "type": "two solid boosters (P241)",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "EPC core stage",
+   "type": "cryogenic main stage",
+   "engine_ids": [
+    "vulcain-2"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "ESC-A upper stage",
+   "type": "cryogenic upper stage (ECA)",
+   "engine_ids": [
+    "hm7b"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_5",
+ "builders": [
+  "arianespace",
+  "airbus-space",
+  "safran-aircraft-engines-space"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

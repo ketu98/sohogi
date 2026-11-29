@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import search, stat, status_chip, arrow %}
+{% from "partials/macros.html" import search, stat, status_chip, arrow, card_media %}
 {% block title %}Mission Explorer{% endblock %}
 {% block description %}{{ statistics.total }} space missions from Sputnik to the next frontier, filterable by agency, decade, target and status.{% endblock %}
 {% block main_class %}page wide{% endblock %}
@@ -46,6 +46,7 @@
        data-year="{{ mission.launch_year }}" data-status="{{ mission.status }}" data-category="{{ mission.category }}"
        data-agencies="{% for a in mission.agencies %}{{ a.id }} {% endfor %}"
        data-search="{{ mission.name|lower }} {{ mission.target|lower }} {{ mission.summary|lower }} {{ (mission.launch_vehicle or '')|lower }} {% for a in mission.agencies %}{{ a.short_name|lower }} {% endfor %}">
+      {{ card_media('mission', mission.id, mission.name) }}
       <div class="chips">
         <span class="chip mono">{{ mission.launch_date[:4] }}</span>
         {{ status_chip(mission.status) }}

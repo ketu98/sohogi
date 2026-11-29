@@ -1,0 +1,19 @@
+{
+ "id": "rs-68a",
+ "name": "RS-68A",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "type": "cryogenic first-stage engine",
+ "cycle": "gas generator",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "delta-iv-heavy"
+ ],
+ "builders": [
+  "aerojet-rocketdyne"
+ ],
+ "summary": "The largest hydrogen-fuelled rocket engine flown, used on each core of the Delta IV Heavy.",
+ "official_url": "https://www.ulalaunch.com/"
+}

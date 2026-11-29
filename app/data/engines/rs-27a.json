@@ -1,0 +1,19 @@
+{
+ "id": "rs-27a",
+ "name": "RS-27A",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "type": "first-stage liquid engine",
+ "cycle": "gas generator",
+ "propellant": "RP-1 kerosene / liquid oxygen",
+ "used_on": [
+  "delta-ii"
+ ],
+ "builders": [
+  "aerojet-rocketdyne"
+ ],
+ "summary": "Main engine of the Delta II first stage, descended from engines of the early space age.",
+ "official_url": "https://www.ulalaunch.com/"
+}

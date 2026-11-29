@@ -1,67 +1,71 @@
 {
-  "id": "sslv",
-  "name": "Small Satellite Launch Vehicle",
-  "short_name": "SSLV",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "status": "active",
-  "first_flight": "2022-08-07",
-  "height_m": 34,
-  "liftoff_mass_t": 120,
-  "stages": 4,
-  "summary": "A quick-turnaround launch vehicle designed for small satellites, with three solid stages and a liquid velocity-trimming module.",
-  "configurations": [
-    "SSLV"
-  ],
-  "payload_capacity": [
-    {
-      "orbit": "500 km planar orbit",
-      "mass_kg": 500,
-      "qualifier": "up to"
-    },
-    {
-      "orbit": "500 km Sun-synchronous orbit",
-      "mass_kg": 300,
-      "qualifier": "up to"
-    }
-  ],
-  "stages_detail": [
-    {
-      "name": "SS1",
-      "type": "solid stage",
-      "engine_ids": [
-        "sslv-solid-stage"
-      ],
-      "propellant": "Solid propellant"
-    },
-    {
-      "name": "SS2",
-      "type": "solid stage",
-      "engine_ids": [
-        "sslv-solid-stage"
-      ],
-      "propellant": "Solid propellant"
-    },
-    {
-      "name": "SS3",
-      "type": "solid stage",
-      "engine_ids": [
-        "sslv-solid-stage"
-      ],
-      "propellant": "Solid propellant"
-    },
-    {
-      "name": "VTM",
-      "type": "velocity trimming module",
-      "engine_ids": [
-        "vtm-thruster"
-      ],
-      "propellant": "Liquid propulsion"
-    }
-  ],
-  "official_url": "https://www.isro.gov.in/SSLV.html",
-  "launch_history_url": "https://www.isro.gov.in/SSLV_Launchers.html",
-  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+ "id": "sslv",
+ "name": "Small Satellite Launch Vehicle",
+ "short_name": "SSLV",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "status": "active",
+ "first_flight": "2022-08-07",
+ "height_m": 34,
+ "liftoff_mass_t": 120,
+ "stages": 4,
+ "summary": "A quick-turnaround launch vehicle designed for small satellites, with three solid stages and a liquid velocity-trimming module.",
+ "configurations": [
+  "SSLV"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "500 km planar orbit",
+   "mass_kg": 500,
+   "qualifier": "up to"
+  },
+  {
+   "orbit": "500 km Sun-synchronous orbit",
+   "mass_kg": 300,
+   "qualifier": "up to"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "SS1",
+   "type": "solid stage",
+   "engine_ids": [
+    "sslv-solid-stage"
+   ],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "SS2",
+   "type": "solid stage",
+   "engine_ids": [
+    "sslv-solid-stage"
+   ],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "SS3",
+   "type": "solid stage",
+   "engine_ids": [
+    "sslv-solid-stage"
+   ],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "VTM",
+   "type": "velocity trimming module",
+   "engine_ids": [
+    "vtm-thruster"
+   ],
+   "propellant": "Liquid propulsion"
+  }
+ ],
+ "official_url": "https://www.isro.gov.in/SSLV.html",
+ "launch_history_url": "https://www.isro.gov.in/SSLV_Launchers.html",
+ "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00",
+ "builders": [
+  "vssc",
+  "sdsc-shar"
+ ]
 }

@@ -1,16 +1,19 @@
 {
-  "id": "srb-a",
-  "name": "SRB-A",
-  "agency_ids": [
-    "jaxa"
-  ],
-  "country": "Japan",
-  "type": "solid rocket booster",
-  "cycle": "solid",
-  "propellant": "Solid propellant",
-  "used_on": [
-    "h-iia"
-  ],
-  "summary": "H-IIA solid rocket booster.",
-  "official_url": "https://global.jaxa.jp/projects/rockets/h2a/"
+ "id": "srb-a",
+ "name": "SRB-A",
+ "agency_ids": [
+  "jaxa"
+ ],
+ "country": "Japan",
+ "type": "solid rocket booster",
+ "cycle": "solid",
+ "propellant": "Solid propellant",
+ "used_on": [
+  "h-iia"
+ ],
+ "summary": "H-IIA solid rocket booster.",
+ "official_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+ "builders": [
+  "IHI Aerospace"
+ ]
 }

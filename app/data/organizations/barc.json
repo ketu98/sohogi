@@ -1,0 +1,25 @@
+{
+ "id": "barc",
+ "name": "Bhabha Atomic Research Centre",
+ "short_name": "BARC",
+ "country": "India",
+ "region": "Asia",
+ "organization_type": "research_institute",
+ "ownership": "government",
+ "status": "active",
+ "founded": 1954,
+ "headquarters": "Mumbai, India",
+ "roles": [
+  "nuclear_research",
+  "radioisotope_systems"
+ ],
+ "sectors": [
+  "nuclear",
+  "research"
+ ],
+ "summary": "India's premier nuclear research centre, which developed the radioisotope heating units carried on Chandrayaan-3's propulsion module.",
+ "official_url": "https://www.barc.gov.in/",
+ "featured": false,
+ "space_relevance": "enabling",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

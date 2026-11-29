@@ -1,0 +1,36 @@
+{# Shared blocks for "who was involved" sections. #}
+{% from "partials/macros.html" import entity %}
+
+{% macro mission_tiles(items) -%}
+<div class="mini-missions">
+  {% for entry in items %}
+  {% set m = entry.mission if entry.mission is defined else entry %}
+  <a class="mini-mission" href="/missions-view/{{ m.id }}">
+    <span class="thumb"><img src="/media/mission/{{ m.id }}" alt="" loading="lazy" onerror="this.remove()"></span>
+    <span><strong>{{ m.name }}</strong><small>{{ (m.launch_date or '')[:4] }}{% if entry.reasons is defined %} · {{ entry.reasons|join(', ') }}{% else %} · {{ m.target }}{% endif %}</small></span>
+  </a>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro contribution_cards(records, show_mission=False) -%}
+<div class="team-grid">
+  {% for r in records %}
+  <article class="team-card">
+    <span class="role">{{ r.role }}</span>
+    {% if show_mission and r.mission %}
+      <h4><a href="/missions-view/{{ r.mission.id }}">{{ r.mission.name }}</a></h4>
+    {% else %}
+      <h4>{% if r.organization.url %}<a href="{{ r.organization.url }}">{{ r.organization.display }}</a>{% else %}{{ r.organization.display }}{% endif %}</h4>
+    {% endif %}
+    <p>{{ r.contribution }}</p>
+    {% if r.linked_items %}<div class="chips">{% for i in r.linked_items %}<a class="chip violet" href="{{ i.url }}">{{ i.name }}</a>{% endfor %}</div>{% endif %}
+    <span class="source">Source: <a href="{{ r.source_url }}" target="_blank" rel="noopener noreferrer">{{ r.source_label }}</a></span>
+  </article>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro builder_chips(builders) -%}
+{% if builders %}<div class="chips">{% for b in builders %}{{ entity(b) }}{% endfor %}</div>{% endif %}
+{%- endmacro %}

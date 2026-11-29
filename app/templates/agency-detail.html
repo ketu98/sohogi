@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "partials/macros.html" import breadcrumb, status_chip, arrow %}
+{% from "partials/connections.html" import mission_tiles, contribution_cards %}
 {% block title %}{{ agency.short_name }}{% endblock %}
 {% block description %}{{ agency.name }}: {{ agency.summary }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
@@ -54,6 +55,18 @@
       <p>No agency-operated launch vehicle is registered. The agency may still fly on commercial or international rockets.</p>
       {% endif %}
     </section>
+    {% if contributions %}
+    <section class="panel reveal" id="contributions">
+      <h2>What it supplied, mission by mission</h2>
+      {{ contribution_cards(contributions, show_mission=True) }}
+    </section>
+    {% endif %}
+    {% if involvement %}
+    <section class="panel reveal">
+      <h2>Every mission it was involved in <span class="dim" style="font-weight:400">· {{ involvement|length }}</span></h2>
+      {{ mission_tiles(involvement) }}
+    </section>
+    {% endif %}
     <section class="panel reveal">
       <h2>Rocket engines and motors</h2>
       {% if engines %}

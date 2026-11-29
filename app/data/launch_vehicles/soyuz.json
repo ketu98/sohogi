@@ -1,0 +1,66 @@
+{
+ "id": "soyuz",
+ "name": "Soyuz rocket family",
+ "short_name": "Soyuz",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Russia",
+ "status": "active",
+ "first_flight": "1966-11-28",
+ "height_m": 46.3,
+ "liftoff_mass_t": 312,
+ "stages": 3,
+ "summary": "The most-launched rocket family in history, still flying crews and cargo; versions with the Fregat upper stage launched Mars Express, Venus Express and Gaia.",
+ "configurations": [
+  "Soyuz-U",
+  "Soyuz-FG",
+  "Soyuz-FG / Fregat",
+  "Soyuz-2",
+  "Soyuz-ST-B / Fregat"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 8200,
+   "qualifier": "Soyuz-2.1b"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Four strap-on boosters",
+   "type": "first stage",
+   "engine_ids": [
+    "rd-107"
+   ],
+   "propellant": "Kerosene / liquid oxygen"
+  },
+  {
+   "name": "Core stage",
+   "type": "second stage",
+   "engine_ids": [
+    "rd-108"
+   ],
+   "propellant": "Kerosene / liquid oxygen"
+  },
+  {
+   "name": "Third stage",
+   "type": "Block I",
+   "engine_ids": [],
+   "propellant": "Kerosene / liquid oxygen"
+  },
+  {
+   "name": "Fregat (optional)",
+   "type": "restartable upper stage",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  }
+ ],
+ "official_url": "https://www.roscosmos.ru/",
+ "builders": [
+  "progress-rocket-space-centre",
+  "npo-energomash"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

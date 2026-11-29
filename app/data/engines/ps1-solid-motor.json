@@ -1,16 +1,19 @@
 {
-  "id": "ps1-solid-motor",
-  "name": "PS1 Solid Motor",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "type": "solid rocket motor",
-  "cycle": "solid",
-  "propellant": "HTPB",
-  "used_on": [
-    "pslv"
-  ],
-  "summary": "PSLV first-stage solid motor.",
-  "official_url": "https://www.isro.gov.in/PSLV_CON.html"
+ "id": "ps1-solid-motor",
+ "name": "PS1 Solid Motor",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "type": "solid rocket motor",
+ "cycle": "solid",
+ "propellant": "HTPB",
+ "used_on": [
+  "pslv"
+ ],
+ "summary": "PSLV first-stage solid motor.",
+ "official_url": "https://www.isro.gov.in/PSLV_CON.html",
+ "builders": [
+  "vssc"
+ ]
 }

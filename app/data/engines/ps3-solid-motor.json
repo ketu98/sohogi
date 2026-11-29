@@ -1,16 +1,19 @@
 {
-  "id": "ps3-solid-motor",
-  "name": "PS3 Solid Motor",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "type": "solid rocket motor",
-  "cycle": "solid",
-  "propellant": "HTPB",
-  "used_on": [
-    "pslv"
-  ],
-  "summary": "PSLV third-stage solid motor.",
-  "official_url": "https://www.isro.gov.in/PSLV_CON.html"
+ "id": "ps3-solid-motor",
+ "name": "PS3 Solid Motor",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "type": "solid rocket motor",
+ "cycle": "solid",
+ "propellant": "HTPB",
+ "used_on": [
+  "pslv"
+ ],
+ "summary": "PSLV third-stage solid motor.",
+ "official_url": "https://www.isro.gov.in/PSLV_CON.html",
+ "builders": [
+  "vssc"
+ ]
 }

@@ -1,0 +1,20 @@
+{
+ "id": "rd-107",
+ "name": "RD-107",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Russia",
+ "type": "booster liquid engine",
+ "cycle": "gas generator",
+ "propellant": "Kerosene / liquid oxygen",
+ "used_on": [
+  "r-7",
+  "soyuz"
+ ],
+ "builders": [
+  "npo-energomash"
+ ],
+ "summary": "Four-chamber engine fitted to each of the four boosters of the R-7 family, from Sputnik to today's Soyuz.",
+ "official_url": "https://www.roscosmos.ru/"
+}

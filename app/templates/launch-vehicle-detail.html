@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import breadcrumb, status_chip, arrow %}
+{% from "partials/macros.html" import breadcrumb, status_chip, arrow, hero_media %}
+{% from "partials/connections.html" import mission_tiles, builder_chips %}
 {% block title %}{{ vehicle.short_name }}{% endblock %}
 {% block description %}{{ vehicle.name }}: {{ vehicle.summary }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
@@ -25,9 +26,10 @@
     <div class="stat"><strong>{{ vehicle.height_m or "—" }}<small style="font-size:.45em"> m</small></strong><span>Height</span></div>
     <div class="stat"><strong>{{ vehicle.liftoff_mass_t or "—" }}<small style="font-size:.45em"> t</small></strong><span>Liftoff mass</span></div>
     <div class="stat"><strong>{{ vehicle.stages }}</strong><span>Stages</span></div>
-    <div class="stat"><strong>{{ vehicle.engines|length }}</strong><span>Engine types</span></div>
+    <div class="stat"><strong>{{ missions|length }}</strong><span>Missions in Sohogi</span></div>
   </div>
 </section>
+{{ hero_media('rocket', vehicle.id, vehicle.name) }}
 
 <div class="split section" style="margin-top:22px">
   <div class="detail-body">
@@ -44,6 +46,11 @@
         {% endfor %}
       </ol>
     </section>
+    <section class="panel reveal">
+      <h2>Missions it launched</h2>
+      {% if missions %}{{ mission_tiles(missions) }}
+      {% else %}<p class="muted">No mission in the Sohogi database flew on this rocket yet.</p>{% endif %}
+    </section>
     {% if vehicle.configurations %}
     <section class="panel reveal">
       <h2>Configurations</h2>
@@ -52,6 +59,12 @@
     {% endif %}
   </div>
   <aside class="detail-side">
+    {% if builders %}
+    <section class="panel reveal">
+      <h3>Built and developed by</h3>
+      {{ builder_chips(builders) }}
+    </section>
+    {% endif %}
     <section class="panel reveal">
       <h3>Payload capacity</h3>
       {% if vehicle.payload_capacity %}
@@ -62,12 +75,12 @@
       </div>
       {% else %}<p class="muted">Payload capacity isn't registered for this configuration yet.</p>{% endif %}
     </section>
-    {% if vehicle.engines %}
+    {% if engine_records %}
     <section class="panel reveal">
       <h3>Engines and motors</h3>
       <div class="link-list">
-        {% for engine in vehicle.engines %}
-        <a href="/engines-view/{{ engine.id }}"><span><strong>{{ engine.name }}</strong><br><small>{{ engine.type }} · {{ engine.propellant }}</small></span>{{ arrow() }}</a>
+        {% for engine in engine_records %}
+        <a href="/engines-view/{{ engine.id }}"><span><strong>{{ engine.name }}</strong><br><small>{{ engine.type }} · {{ engine.propellant }}{% if engine.builders_resolved %} · by {{ engine.builders_resolved|map(attribute='name')|join(', ') }}{% endif %}</small></span>{{ arrow() }}</a>
         {% endfor %}
       </div>
     </section>

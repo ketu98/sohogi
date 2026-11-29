@@ -1,0 +1,57 @@
+{
+ "id": "titan-ivb",
+ "name": "Titan IVB",
+ "short_name": "Titan IVB",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "1997-02-23",
+ "height_m": 44,
+ "liftoff_mass_t": 943,
+ "stages": 3,
+ "summary": "The heaviest US rocket of its day, used for Cassini–Huygens and large military satellites until 2005.",
+ "configurations": [
+  "Titan IVB-Centaur",
+  "Titan IVB"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 21680,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Upgraded solid rocket motors",
+   "type": "two solid boosters",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Core first and second stages",
+   "type": "liquid stages",
+   "engine_ids": [
+    "lr87"
+   ],
+   "propellant": "Aerozine 50 / nitrogen tetroxide"
+  },
+  {
+   "name": "Centaur",
+   "type": "upper stage",
+   "engine_ids": [
+    "rl10"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.nasa.gov/",
+ "builders": [
+  "lockheed-martin-space",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

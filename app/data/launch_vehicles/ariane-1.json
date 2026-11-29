@@ -1,0 +1,52 @@
+{
+ "id": "ariane-1",
+ "name": "Ariane 1",
+ "short_name": "Ariane 1",
+ "agency_ids": [
+  "esa",
+  "cnes"
+ ],
+ "country": "Europe",
+ "status": "retired",
+ "first_flight": "1979-12-24",
+ "height_m": 47.4,
+ "liftoff_mass_t": 210,
+ "stages": 3,
+ "summary": "Europe's first independent launcher, which sent the Giotto probe to Halley's Comet in 1985.",
+ "configurations": [
+  "Ariane 1"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 1850,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "L140",
+   "type": "first stage (four Viking engines)",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "L33",
+   "type": "second stage (one Viking engine)",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "H8",
+   "type": "cryogenic third stage (HM7 engine)",
+   "engine_ids": [],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.esa.int/",
+ "builders": [
+  "arianespace"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

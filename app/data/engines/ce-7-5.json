@@ -1,16 +1,19 @@
 {
-  "id": "ce-7-5",
-  "name": "CE-7.5",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "type": "cryogenic upper-stage engine",
-  "cycle": "staged combustion / cryogenic upper stage",
-  "propellant": "Liquid hydrogen / liquid oxygen",
-  "used_on": [
-    "gslv-mk-ii"
-  ],
-  "summary": "Indigenous cryogenic engine used in the GSLV Mk II upper stage.",
-  "official_url": "https://www.isro.gov.in/GSLV_CON.html"
+ "id": "ce-7-5",
+ "name": "CE-7.5",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "type": "cryogenic upper-stage engine",
+ "cycle": "staged combustion / cryogenic upper stage",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "gslv-mk-ii"
+ ],
+ "summary": "Indigenous cryogenic engine used in the GSLV Mk II upper stage.",
+ "official_url": "https://www.isro.gov.in/GSLV_CON.html",
+ "builders": [
+  "lpsc"
+ ]
 }

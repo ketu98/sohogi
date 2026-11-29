@@ -1,0 +1,19 @@
+{
+ "id": "rd-275",
+ "name": "RD-275",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Russia",
+ "type": "first-stage liquid engine",
+ "cycle": "oxidiser-rich staged combustion",
+ "propellant": "UDMH / nitrogen tetroxide",
+ "used_on": [
+  "proton"
+ ],
+ "builders": [
+  "npo-energomash"
+ ],
+ "summary": "Upgraded version of the RD-253; six of them power the Proton first stage.",
+ "official_url": "https://www.khrunichev.ru/"
+}

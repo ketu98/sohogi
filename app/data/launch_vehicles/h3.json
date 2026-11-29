@@ -1,58 +1,61 @@
 {
-  "id": "h3",
-  "name": "H3 Launch Vehicle",
-  "short_name": "H3",
-  "agency_ids": [
-    "jaxa"
-  ],
-  "country": "Japan",
-  "status": "active",
-  "first_flight": "2023-03-07",
-  "height_m": 63,
-  "liftoff_mass_t": 574,
-  "stages": 2,
-  "summary": "Japan's flexible new mainstay launcher, offered in multiple configurations using two or three LE-9 core engines and optional boosters.",
-  "configurations": [
-    "H3-22",
-    "H3-24",
-    "H3-30"
-  ],
-  "payload_capacity": [
-    {
-      "orbit": "Geostationary transfer orbit",
-      "mass_kg": 6500,
-      "qualifier": "configuration-dependent, class"
-    }
-  ],
-  "stages_detail": [
-    {
-      "name": "First stage",
-      "type": "cryogenic core",
-      "engine_ids": [
-        "le-9"
-      ],
-      "engine_count": "2 or 3",
-      "propellant": "Liquid hydrogen / liquid oxygen"
-    },
-    {
-      "name": "SRB-3",
-      "type": "optional solid rocket boosters",
-      "engine_ids": [
-        "srb-3"
-      ],
-      "engine_count": "0, 2 or 4",
-      "propellant": "Solid propellant"
-    },
-    {
-      "name": "Second stage",
-      "type": "cryogenic upper stage",
-      "engine_ids": [
-        "le-5b-3"
-      ],
-      "propellant": "Liquid hydrogen / liquid oxygen"
-    }
-  ],
-  "official_url": "https://global.jaxa.jp/projects/rockets/h3/",
-  "launch_history_url": "",
-  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+ "id": "h3",
+ "name": "H3 Launch Vehicle",
+ "short_name": "H3",
+ "agency_ids": [
+  "jaxa"
+ ],
+ "country": "Japan",
+ "status": "active",
+ "first_flight": "2023-03-07",
+ "height_m": 63,
+ "liftoff_mass_t": 574,
+ "stages": 2,
+ "summary": "Japan's flexible new mainstay launcher, offered in multiple configurations using two or three LE-9 core engines and optional boosters.",
+ "configurations": [
+  "H3-22",
+  "H3-24",
+  "H3-30"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 6500,
+   "qualifier": "configuration-dependent, class"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "First stage",
+   "type": "cryogenic core",
+   "engine_ids": [
+    "le-9"
+   ],
+   "engine_count": "2 or 3",
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "SRB-3",
+   "type": "optional solid rocket boosters",
+   "engine_ids": [
+    "srb-3"
+   ],
+   "engine_count": "0, 2 or 4",
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Second stage",
+   "type": "cryogenic upper stage",
+   "engine_ids": [
+    "le-5b-3"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://global.jaxa.jp/projects/rockets/h3/",
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00",
+ "builders": [
+  "mitsubishi-heavy-industries"
+ ]
 }

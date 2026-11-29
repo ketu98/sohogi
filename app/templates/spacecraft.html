@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import search, stat, status_chip %}
+{% from "partials/macros.html" import search, stat, status_chip, card_media %}
 {% block title %}Spacecraft{% endblock %}
 {% block description %}Crew capsules, cargo ships and satellite systems, with their operators and capabilities.{% endblock %}
 {% block main_class %}page wide{% endblock %}
@@ -27,6 +27,7 @@
   <div class="grid auto" style="margin-top:22px" data-grid data-stagger>
     {% for craft in spacecraft %}
     <article class="card reveal" data-search="{{ craft.name|lower }} {{ craft.type|lower }} {{ craft.summary|lower }}">
+      {{ card_media('spacecraft', craft.id, craft.name) }}
       <div class="chips">{{ status_chip(craft.status) }}<span class="chip violet">{{ craft.type }}</span></div>
       <h3>{{ craft.name }}</h3>
       <p>{{ craft.summary }}</p>

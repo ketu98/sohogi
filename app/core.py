@@ -18,7 +18,9 @@ from app.services.knowledge import SpaceKnowledgeService
 from app.services.knowledge_graph import KnowledgeGraphService
 from app.services.launch_systems import LaunchSystemsService
 from app.services.learning import LearningService
+from app.services.connections import ConnectionsService
 from app.services.local_research import LocalResearchService
+from app.services.media import MediaService
 from app.services.organizations import OrganizationService
 from app.services.space_data import SpaceDataService
 from app.services.space_questions import SpaceQuestionService
@@ -45,10 +47,30 @@ space_questions = SpaceQuestionService(
     organization_service=organizations,
 )
 research = LocalResearchService(local_question_service=space_questions)
+connections = ConnectionsService(DATA_DIR, knowledge, launch_systems, organizations)
+media = MediaService(Path(__file__).resolve().parent.parent / "cache" / "media.json")
+
+
+def _register_media() -> None:
+    for item in knowledge.missions():
+        media.register("mission", item["id"], item["name"], item.get("wikipedia"))
+    for item in launch_systems.launch_vehicles():
+        media.register("rocket", item["id"], item["name"], item.get("wikipedia"))
+    for item in launch_systems.engines():
+        media.register("engine", item["id"], item["name"], item.get("wikipedia"))
+    for item in spacecraft.spacecraft():
+        media.register("spacecraft", item["id"], item["name"], item.get("wikipedia"))
+    for item in organizations.organizations():
+        media.register("organization", item["id"], item["name"], item.get("wikipedia"))
+    for item in knowledge.agencies():
+        media.register("agency", item["id"], item["name"], item.get("wikipedia"))
+
+
+_register_media()
 
 # ---------------------------------------------------------------- pages
 templates = Jinja2Templates(directory=TEMPLATE_DIR)
-templates.env.globals.update(app_name=APP_NAME, app_version=APP_VERSION)
+templates.env.globals.update(app_name=APP_NAME, app_version=APP_VERSION, entity_link=connections.entity)
 
 # Main navigation, shown on every page. "match" lists the URL prefixes that light up each item.
 NAVIGATION: list[dict[str, Any]] = [

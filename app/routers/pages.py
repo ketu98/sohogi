@@ -125,6 +125,7 @@ def mission_detail_view(request: Request, mission_id: str):
         mission=mission,
         launch_vehicle=core.launch_systems.resolve_vehicle_from_name(mission.get("launch_vehicle")),
         payload=core.launch_systems.payload_for_mission(mission_id),
+        team=core.connections.mission_team(mission),
     )
 
 
@@ -150,6 +151,9 @@ def agency_detail_view(request: Request, agency_id: str):
         launch_vehicles=core.launch_systems.launch_vehicles(agency_id=agency_id),
         engines=core.launch_systems.engines(agency_id=agency_id),
         missions=core.knowledge.missions(agency_id=agency_id),
+        involvement=core.connections.missions_for_organization(agency_id),
+        contributions=core.connections.contributions_for_organization(agency_id),
+        built=core.connections.built_by(agency_id),
     )
 
 
@@ -176,6 +180,9 @@ def organization_detail_view(request: Request, organization_id: str):
         engines=core.launch_systems.engines(agency_id=organization_id),
         spacecraft=core.spacecraft.spacecraft(operator_id=organization_id),
         missions=core.knowledge.missions(agency_id=organization_id),
+        involvement=core.connections.missions_for_organization(organization_id),
+        contributions=core.connections.contributions_for_organization(organization_id),
+        built=core.connections.built_by(organization_id),
     )
 
 
@@ -195,7 +202,15 @@ def launch_vehicle_detail_view(request: Request, vehicle_id: str):
     vehicle = dict(found(core.launch_systems.launch_vehicle(vehicle_id), "Launch vehicle"))
     agencies = {item["id"]: item for item in core.knowledge.agencies()}
     vehicle["agencies"] = [agencies[a] for a in vehicle.get("agency_ids", []) if a in agencies]
-    return render(request, "launch-vehicle-detail.html", vehicle=vehicle)
+    connections = core.connections
+    return render(
+        request,
+        "launch-vehicle-detail.html",
+        vehicle=vehicle,
+        builders=connections.builders(vehicle),
+        missions=connections.missions_for_vehicle(vehicle_id),
+        engine_records=[dict(e, builders_resolved=connections.builders(e)) for e in connections.engines_for_vehicle(vehicle)],
+    )
 
 
 @router.get("/engines-view")
@@ -213,7 +228,14 @@ def engines_view(request: Request):
 def engine_detail_view(request: Request, engine_id: str):
     engine = found(core.launch_systems.engine(engine_id), "Rocket engine")
     vehicles = [v for v in core.launch_systems.launch_vehicles() if v["id"] in engine.get("used_on", [])]
-    return render(request, "engine-detail.html", engine=engine, vehicles=vehicles)
+    return render(
+        request,
+        "engine-detail.html",
+        engine=engine,
+        vehicles=vehicles,
+        builders=core.connections.builders(engine),
+        missions=core.connections.missions_for_engine(engine_id),
+    )
 
 
 @router.get("/spacecraft-view")

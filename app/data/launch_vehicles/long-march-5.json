@@ -1,0 +1,61 @@
+{
+ "id": "long-march-5",
+ "name": "Long March 5",
+ "short_name": "Long March 5",
+ "agency_ids": [
+  "cnsa"
+ ],
+ "country": "China",
+ "status": "active",
+ "first_flight": "2016-11-03",
+ "height_m": 57,
+ "liftoff_mass_t": 869,
+ "stages": 2,
+ "summary": "China's heavy-lift rocket, which launched the Tianwen-1 Mars mission, the Chang'e 5 and 6 sample returns and Tiangong's modules.",
+ "configurations": [
+  "Long March 5",
+  "Long March 5B"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 25000,
+   "qualifier": "Long March 5B"
+  },
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 14000,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Boosters",
+   "type": "four kerosene boosters",
+   "engine_ids": [
+    "yf-100"
+   ],
+   "propellant": "Kerosene / liquid oxygen"
+  },
+  {
+   "name": "Core stage",
+   "type": "cryogenic first stage",
+   "engine_ids": [
+    "yf-77"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "Second stage",
+   "type": "cryogenic upper stage (YF-75D engines)",
+   "engine_ids": [],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.cnsa.gov.cn/",
+ "builders": [
+  "calt"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

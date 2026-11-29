@@ -1,0 +1,636 @@
+[
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "ursc",
+  "organization_name": "U R Rao Satellite Centre (URSC)",
+  "role": "Spacecraft lead",
+  "contribution": "Led the spacecraft: lander legs, mechanisms such as rover-ramp and antenna deployment, power systems and, with VSSC, thermal protection.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "vssc",
+  "organization_name": "Vikram Sarabhai Space Centre (VSSC)",
+  "role": "Launch vehicle and subsystems",
+  "contribution": "Develops the LVM3 rocket; for the spacecraft it provided pyro systems for deployments, solar-panel substrates and part of the thermal protection.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "lvm3"
+   }
+  ],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "lpsc",
+  "organization_name": "Liquid Propulsion Systems Centre (LPSC)",
+  "role": "Propulsion",
+  "contribution": "Listed by ISRO among the major centres behind the mission; LPSC designs ISRO's liquid and cryogenic propulsion, including the LVM3's L110 and C25 stages.",
+  "items": [
+   {
+    "type": "engine",
+    "id": "vikas"
+   },
+   {
+    "type": "engine",
+    "id": "ce-20"
+   }
+  ],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "leos",
+  "organization_name": "Laboratory for Electro-Optics Systems (LEOS)",
+  "role": "Navigation sensors",
+  "contribution": "Provided the sun sensors, star sensors and laser altimeters and velocimeters used to determine the spacecraft's orientation and guide the landing.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "iprc",
+  "organization_name": "ISRO Propulsion Complex (IPRC)",
+  "role": "Engine testing",
+  "contribution": "Tested the mission's engines and thrusters at its dedicated facilities in Mahendragiri.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "istrac",
+  "organization_name": "ISRO Telemetry, Tracking and Command Network (ISTRAC)",
+  "role": "Mission operations",
+  "contribution": "One of the major ISRO units involved; ISRO's tracking network ran mission operations.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "sac",
+  "organization_name": "Space Applications Centre (SAC)",
+  "role": "Systems and payloads",
+  "contribution": "Listed by ISRO among the major centres that designed, developed and tested Chandrayaan-3 systems.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "iisu",
+  "organization_name": "ISRO Inertial Systems Unit (IISU)",
+  "role": "Inertial systems",
+  "contribution": "Listed by ISRO among the major centres involved in the mission.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "sdsc-shar",
+  "organization_name": "Satish Dhawan Space Centre (SDSC-SHAR)",
+  "role": "Launch site",
+  "contribution": "Launch base at Sriharikota; Chandrayaan-3 lifted off on LVM3-M4 on 14 July 2023.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "lvm3"
+   }
+  ],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "prl",
+  "organization_name": "Physical Research Laboratory (PRL)",
+  "role": "Science",
+  "contribution": "Listed by ISRO among the major centres involved in the mission.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "nrsc",
+  "organization_name": "National Remote Sensing Centre (NRSC)",
+  "role": "Supporting centre",
+  "contribution": "Listed by ISRO among the major centres involved in the mission.",
+  "items": [],
+  "source_label": "ISRO: The making of Chandrayaan-3",
+  "source_url": "https://www.isro.gov.in/ISRO_EN/Making_Chandrayaan3_ISRO_culture.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "hal",
+  "organization_name": "Hindustan Aeronautics Limited (HAL)",
+  "role": "Supplier",
+  "contribution": "Supplied metallic and composite structures, all propellant tanks, and the bus structures for the rover and lander.",
+  "items": [],
+  "source_label": "PTI via OrissaPOST: Private sector contribution to Chandrayaan-3",
+  "source_url": "https://www.orissapost.com/private-sector-contribution-to-chandrayaan-3-mission/"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "bhel",
+  "organization_name": "Bharat Heavy Electricals Limited (BHEL)",
+  "role": "Supplier",
+  "contribution": "Made lithium-ion batteries and a titanium-alloy propellant tank for the lander and propulsion modules; its Welding Research Institute supplied bi-metallic adaptors.",
+  "items": [],
+  "source_label": "ThePrint / PTI: Private sector contribution to Chandrayaan-3",
+  "source_url": "https://theprint.in/india/private-sector-contribution-to-chandrayaan-3-mission/1728854"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "larsen-toubro-defence",
+  "organization_name": "Larsen & Toubro (L&T)",
+  "role": "Supplier",
+  "contribution": "Manufactured LVM3 booster segments (head-end segment, middle segment and nozzle bucket flange) at its Powai facility and carried out proof-pressure testing.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "lvm3"
+   },
+   {
+    "type": "engine",
+    "id": "s200-solid-motor"
+   }
+  ],
+  "source_label": "Deccan Herald: L&T supplies components for Chandrayaan-3",
+  "source_url": "https://www.deccanherald.com/business/lt-supplies-various-components-for-chandrayaan-3-1236593.html"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "mtar-technologies",
+  "organization_name": "MTAR Technologies",
+  "role": "Supplier",
+  "contribution": "Supplied Vikas engines, cryogenic-engine subsystems (turbo pump, booster pump, gas generator, injector head) and electro-pneumatic modules for LVM3.",
+  "items": [
+   {
+    "type": "engine",
+    "id": "vikas"
+   },
+   {
+    "type": "engine",
+    "id": "ce-20"
+   }
+  ],
+  "source_label": "ThePrint / PTI: Private sector contribution to Chandrayaan-3",
+  "source_url": "https://theprint.in/india/private-sector-contribution-to-chandrayaan-3-mission/1728854"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "godrej-aerospace",
+  "organization_name": "Godrej Aerospace",
+  "role": "Supplier",
+  "contribution": "Contributed liquid propulsion engine hardware, satellite thrusters and control-module components for the Chandrayaan and Mangalyaan missions.",
+  "items": [
+   {
+    "type": "engine",
+    "id": "vikas"
+   },
+   {
+    "type": "engine",
+    "id": "ce-20"
+   }
+  ],
+  "source_label": "Business Today: What role has India Inc played in Chandrayaan-3?",
+  "source_url": "https://www.businesstoday.in/technology/news/story/chandrayaan-3-success-to-put-india-inc-in-high-growth-trajectory-in-global-spacetech-395134-2023-08-22"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "keltron",
+  "organization_name": "KELTRON",
+  "role": "Supplier",
+  "contribution": "Supplied 41 electronics modules and various power modules.",
+  "items": [],
+  "source_label": "ThePrint / PTI: Private sector contribution to Chandrayaan-3",
+  "source_url": "https://theprint.in/india/private-sector-contribution-to-chandrayaan-3-mission/1728854"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": null,
+  "organization_name": "Kerala Minerals and Metals (KMML)",
+  "role": "Supplier",
+  "contribution": "Supplied titanium sponge for critical components.",
+  "items": [],
+  "source_label": "ThePrint / PTI: Private sector contribution to Chandrayaan-3",
+  "source_url": "https://theprint.in/india/private-sector-contribution-to-chandrayaan-3-mission/1728854"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "tata-consulting-engineers",
+  "organization_name": "Tata Consulting Engineers (TCE)",
+  "role": "Ground infrastructure",
+  "contribution": "Engineered the solid propellant plant, vehicle assembly building and mobile launch pedestal used for the launch.",
+  "items": [],
+  "source_label": "ThePrint / PTI: Private sector contribution to Chandrayaan-3",
+  "source_url": "https://theprint.in/india/private-sector-contribution-to-chandrayaan-3-mission/1728854"
+ },
+ {
+  "mission_id": "chandrayaan-3",
+  "organization_id": "barc",
+  "organization_name": "Bhabha Atomic Research Centre (BARC)",
+  "role": "Supplier",
+  "contribution": "Developed the two radioisotope heating units carried on the propulsion module, according to ISRO officials.",
+  "items": [],
+  "source_label": "Wikipedia: Chandrayaan-3",
+  "source_url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "iia",
+  "organization_name": "Indian Institute of Astrophysics (IIA)",
+  "role": "Instrument lead",
+  "contribution": "Led the Visible Emission Line Coronagraph (VELC), which studies the solar corona and coronal mass ejections.",
+  "items": [],
+  "source_label": "ISSDC/ISRO: Aditya-L1 payloads",
+  "source_url": "https://www.issdc.gov.in/docs/Aditya/Aditaya_Payload.pdf"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "iucaa",
+  "organization_name": "Inter-University Centre for Astronomy and Astrophysics (IUCAA)",
+  "role": "Instrument lead",
+  "contribution": "Led the Solar Ultraviolet Imaging Telescope (SUIT), imaging the photosphere and chromosphere in near-ultraviolet.",
+  "items": [],
+  "source_label": "ISSDC/ISRO: Aditya-L1 payloads",
+  "source_url": "https://www.issdc.gov.in/docs/Aditya/Aditaya_Payload.pdf"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "prl",
+  "organization_name": "Physical Research Laboratory (PRL)",
+  "role": "Instrument lead",
+  "contribution": "Led the Aditya Solar wind Particle Experiment (ASPEX).",
+  "items": [],
+  "source_label": "ISSDC/ISRO: Aditya-L1 payloads",
+  "source_url": "https://www.issdc.gov.in/docs/Aditya/Aditaya_Payload.pdf"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "vssc",
+  "organization_name": "Space Physics Laboratory, VSSC",
+  "role": "Instrument lead",
+  "contribution": "Developed the Plasma Analyser Package for Aditya (PAPA), which measures solar-wind composition.",
+  "items": [],
+  "source_label": "Space Physics Laboratory, VSSC: Payloads aboard Aditya-L1",
+  "source_url": "https://spl.gov.in/index.php/advanced-technologies/aditya-l1.html"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "ursc",
+  "organization_name": "U R Rao Satellite Centre (URSC)",
+  "role": "Spacecraft and instruments",
+  "contribution": "Built the spacecraft and the soft X-ray spectrometer (SoLEXS); also supported the imaging payloads.",
+  "items": [],
+  "source_label": "ISSDC/ISRO: Aditya-L1 mission brochure",
+  "source_url": "https://www.issdc.gov.in/docs/Aditya/AdityaL1_Mission_Brochure.pdf"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "leos",
+  "organization_name": "Laboratory for Electro-Optics Systems (LEOS)",
+  "role": "Instrument support",
+  "contribution": "Contributed to the coronagraph and ultraviolet imaging payloads.",
+  "items": [],
+  "source_label": "ISSDC/ISRO: Aditya-L1 mission brochure",
+  "source_url": "https://www.issdc.gov.in/docs/Aditya/AdityaL1_Mission_Brochure.pdf"
+ },
+ {
+  "mission_id": "aditya-l1",
+  "organization_id": "sdsc-shar",
+  "organization_name": "Satish Dhawan Space Centre (SDSC-SHAR)",
+  "role": "Launch site",
+  "contribution": "Aditya-L1 launched on PSLV-C57 and reached its halo orbit around L1 on 6 January 2024.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "pslv"
+   }
+  ],
+  "source_label": "Space Physics Laboratory, VSSC: Payloads aboard Aditya-L1",
+  "source_url": "https://spl.gov.in/index.php/advanced-technologies/aditya-l1.html"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": "boeing-space",
+  "organization_name": "North American Aviation (later Rockwell; now part of Boeing)",
+  "role": "Prime contractor",
+  "contribution": "Won the contract for the Command and Service Module in 1961, and also built the Saturn V's second stage (S-II).",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "saturn-v"
+   }
+  ],
+  "source_label": "Houston Chronicle: What about 'Team Apollo'?",
+  "source_url": "https://www.pressreader.com/usa/houston-chronicle/20190717/282948156811377"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": "northrop-grumman",
+  "organization_name": "Grumman (now Northrop Grumman)",
+  "role": "Prime contractor",
+  "contribution": "Won the lunar lander contract in 1962 and built the Lunar Module, 'Eagle' on Apollo 11.",
+  "items": [],
+  "source_label": "Houston Chronicle: What about 'Team Apollo'?",
+  "source_url": "https://www.pressreader.com/usa/houston-chronicle/20190717/282948156811377"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": "boeing-space",
+  "organization_name": "Boeing",
+  "role": "Prime contractor",
+  "contribution": "Developed and produced the S-IC first stage of the Saturn V.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "saturn-v"
+   }
+  ],
+  "source_label": "HistoryLink: Boeing and the Apollo programme",
+  "source_url": "https://historylink.org/file/1502"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": "aerojet-rocketdyne",
+  "organization_name": "Rocketdyne (now Aerojet Rocketdyne)",
+  "role": "Engine supplier",
+  "contribution": "North American's Rocketdyne division was NASA's primary contractor for the Saturn rocket engines: the F-1 and J-2.",
+  "items": [
+   {
+    "type": "engine",
+    "id": "f-1"
+   },
+   {
+    "type": "engine",
+    "id": "j-2"
+   }
+  ],
+  "source_label": "NASA history: North American and Apollo",
+  "source_url": "https://corpora.tika.apache.org/base/docs/govdocs1/188/188889.pdf"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": "boeing-space",
+  "organization_name": "Douglas Aircraft (later McDonnell Douglas; now part of Boeing)",
+  "role": "Prime contractor",
+  "contribution": "Built the S-IVB third stage, which put Apollo into Earth orbit and then fired again to send it to the Moon.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "saturn-v"
+   }
+  ],
+  "source_label": "NASA SP-4206: Stages to Saturn",
+  "source_url": "https://history.nasa.gov/SP-4206/sp4206.htm"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": "mit",
+  "organization_name": "MIT Instrumentation Laboratory",
+  "role": "Guidance computer",
+  "contribution": "Designed the Apollo Guidance Computer and its software, which controlled the spacecraft.",
+  "items": [],
+  "source_label": "MIT News: Behind the scenes of the Apollo mission",
+  "source_url": "https://news.mit.edu/2019/behind-scenes-apollo-mission-0718"
+ },
+ {
+  "mission_id": "apollo-11",
+  "organization_id": null,
+  "organization_name": "IBM",
+  "role": "Supplier",
+  "contribution": "Built the Instrument Unit that guided the Saturn V from lift-off to its lunar trajectory.",
+  "items": [],
+  "source_label": "IBM: Apollo",
+  "source_url": "https://www.ibm.com/history/apollo"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "nasa-goddard",
+  "organization_name": "NASA Goddard Space Flight Center",
+  "role": "Mission management",
+  "contribution": "Managed Webb's development for NASA.",
+  "items": [],
+  "source_label": "NASA: About Webb",
+  "source_url": "https://jwst.nasa.gov/about.html"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "northrop-grumman",
+  "organization_name": "Northrop Grumman",
+  "role": "Prime contractor",
+  "contribution": "Main industrial partner: the spacecraft, sunshield, and integration and testing of the observatory.",
+  "items": [],
+  "source_label": "NASA: About Webb",
+  "source_url": "https://jwst.nasa.gov/about.html"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "ball-aerospace",
+  "organization_name": "Ball Aerospace (now BAE Systems)",
+  "role": "Optics",
+  "contribution": "Developed the observatory with Northrop Grumman and delivered the primary mirror segments and secondary mirror.",
+  "items": [],
+  "source_label": "NASA: Webb mission timeline",
+  "source_url": "https://science.nasa.gov/mission/webb/webb-mission-timeline/"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "stsci",
+  "organization_name": "Space Telescope Science Institute (STScI)",
+  "role": "Operations",
+  "contribution": "Operates Webb after launch.",
+  "items": [],
+  "source_label": "NASA: About Webb",
+  "source_url": "https://jwst.nasa.gov/about.html"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "university-of-arizona",
+  "organization_name": "University of Arizona",
+  "role": "Instrument lead",
+  "contribution": "Prime contractor for NIRCam, Webb's near-infrared camera.",
+  "items": [],
+  "source_label": "eoPortal: JWST",
+  "source_url": "https://www.eoportal.org/satellite-missions/jwst"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "esa",
+  "organization_name": "European Space Agency (ESA)",
+  "role": "Partner agency",
+  "contribution": "Contributed the NIRSpec instrument, the optical system of MIRI and the Ariane 5 launch.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "ariane-5"
+   }
+  ],
+  "source_label": "ESA/Webb: International collaboration",
+  "source_url": "https://esawebb.org/about/webb-and-europe/international-collaboration/"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "airbus-space",
+  "organization_name": "Airbus Defence and Space",
+  "role": "Instrument prime",
+  "contribution": "Prime contractor for NIRSpec, built in Ottobrunn, Germany, to ESA's specifications.",
+  "items": [],
+  "source_label": "ESA/Webb: International collaboration",
+  "source_url": "https://esawebb.org/about/webb-and-europe/international-collaboration/"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "jpl",
+  "organization_name": "NASA Jet Propulsion Laboratory (JPL)",
+  "role": "Instrument partner",
+  "contribution": "Provided MIRI's detectors and its dedicated cooler system.",
+  "items": [],
+  "source_label": "ESA/Webb: International collaboration",
+  "source_url": "https://esawebb.org/about/webb-and-europe/international-collaboration/"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "csa",
+  "organization_name": "Canadian Space Agency (CSA)",
+  "role": "Partner agency",
+  "contribution": "Contributed the Fine Guidance Sensor (FGS) and the NIRISS instrument.",
+  "items": [],
+  "source_label": "STScI: About JWST",
+  "source_url": "https://www.stsci.edu/jwst/about-jwst"
+ },
+ {
+  "mission_id": "jwst",
+  "organization_id": "arianespace",
+  "organization_name": "Arianespace",
+  "role": "Launch provider",
+  "contribution": "Launched Webb on an Ariane 5 ECA (flight VA256) from Kourou on 25 December 2021.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "ariane-5"
+   }
+  ],
+  "source_label": "eoPortal: JWST development",
+  "source_url": "https://directory.eoportal.org/other-space-activities/jwst-development-1"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "boeing-space",
+  "organization_name": "Boeing",
+  "role": "Prime contractor",
+  "contribution": "Built the SLS core stage, which carries four RS-25 engines.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "sls-block-1"
+   }
+  ],
+  "source_label": "Aerospace America: Who makes what for Artemis I",
+  "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "aerojet-rocketdyne",
+  "organization_name": "Aerojet Rocketdyne",
+  "role": "Engine supplier",
+  "contribution": "Supplied the four RS-25 core-stage engines, previously flown on the Space Shuttle, and the RL10 on the upper stage.",
+  "items": [
+   {
+    "type": "engine",
+    "id": "rs-25"
+   },
+   {
+    "type": "engine",
+    "id": "rl10"
+   }
+  ],
+  "source_label": "NASA: Space Launch System",
+  "source_url": "https://www.nasa.gov/exploration/systems/sls/fs/sls.html"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "northrop-grumman",
+  "organization_name": "Northrop Grumman",
+  "role": "Supplier",
+  "contribution": "Built the twin five-segment solid rocket boosters.",
+  "items": [
+   {
+    "type": "engine",
+    "id": "sls-solid-booster"
+   }
+  ],
+  "source_label": "Aerospace America: Who makes what for Artemis I",
+  "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "ula",
+  "organization_name": "United Launch Alliance (with Boeing)",
+  "role": "Supplier",
+  "contribution": "Built the Interim Cryogenic Propulsion Stage, based on the Delta Cryogenic Second Stage.",
+  "items": [],
+  "source_label": "Boeing: Space Launch System",
+  "source_url": "https://boeing.com/space/space-launch-system/launch/rocket.html"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "lockheed-martin-space",
+  "organization_name": "Lockheed Martin",
+  "role": "Prime contractor",
+  "contribution": "Built the Orion crew capsule.",
+  "items": [],
+  "source_label": "Aerospace America: Who makes what for Artemis I",
+  "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "esa",
+  "organization_name": "European Space Agency (ESA)",
+  "role": "Partner agency",
+  "contribution": "Provided Orion's European Service Module, its main propulsion and power system.",
+  "items": [],
+  "source_label": "NASA: Artemis I press kit",
+  "source_url": "https://www.nasa.gov/artemis-i-press-kit/"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "airbus-space",
+  "organization_name": "Airbus",
+  "role": "Supplier",
+  "contribution": "Built the European Service Module for ESA.",
+  "items": [],
+  "source_label": "Aerospace America: Who makes what for Artemis I",
+  "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": "nasa-marshall",
+  "organization_name": "NASA Marshall Space Flight Center",
+  "role": "Supplier",
+  "contribution": "Built the Orion stage adapter.",
+  "items": [],
+  "source_label": "Aerospace America: Who makes what for Artemis I",
+  "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ },
+ {
+  "mission_id": "artemis-1",
+  "organization_id": null,
+  "organization_name": "Teledyne Brown Engineering",
+  "role": "Supplier",
+  "contribution": "Built the launch vehicle stage adapter.",
+  "items": [],
+  "source_label": "Aerospace America: Who makes what for Artemis I",
+  "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ }
+]

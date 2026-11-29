@@ -1,0 +1,24 @@
+{
+ "id": "tata-consulting-engineers",
+ "name": "Tata Consulting Engineers",
+ "short_name": "TCE",
+ "country": "India",
+ "region": "Asia",
+ "organization_type": "engineering_services",
+ "ownership": "private",
+ "status": "active",
+ "founded": 1962,
+ "headquarters": "Mumbai, India",
+ "roles": [
+  "ground_infrastructure_engineering"
+ ],
+ "sectors": [
+  "engineering",
+  "infrastructure"
+ ],
+ "summary": "Engineering firm that designed ISRO launch infrastructure such as the solid propellant plant, vehicle assembly building and mobile launch pedestal.",
+ "official_url": "https://www.tataconsultingengineers.com/",
+ "featured": false,
+ "space_relevance": "supporting",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

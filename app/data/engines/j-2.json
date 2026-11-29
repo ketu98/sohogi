@@ -1,0 +1,19 @@
+{
+ "id": "j-2",
+ "name": "J-2",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "type": "cryogenic upper-stage engine",
+ "cycle": "gas generator",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "saturn-v"
+ ],
+ "builders": [
+  "aerojet-rocketdyne"
+ ],
+ "summary": "Hydrogen-fuelled engine on the Saturn V's second and third stages; it could restart in orbit to send Apollo to the Moon.",
+ "official_url": "https://www.nasa.gov/history/apollo/"
+}

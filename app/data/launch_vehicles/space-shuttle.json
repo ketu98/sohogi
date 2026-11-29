@@ -1,0 +1,61 @@
+{
+ "id": "space-shuttle",
+ "name": "Space Shuttle",
+ "short_name": "Space Shuttle",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "1981-04-12",
+ "height_m": 56.1,
+ "liftoff_mass_t": 2030,
+ "stages": 2,
+ "summary": "NASA's reusable winged spaceplane, which flew 135 missions, launched Hubble, Chandra, Galileo and Magellan, and built the ISS.",
+ "configurations": [
+  "Columbia",
+  "Challenger",
+  "Discovery",
+  "Atlantis",
+  "Endeavour",
+  "with Inertial Upper Stage (IUS)"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 27500,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Solid rocket boosters",
+   "type": "two four-segment boosters",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Orbiter with external tank",
+   "type": "three main engines fed by the external tank",
+   "engine_ids": [
+    "rs-25"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "Inertial Upper Stage (optional)",
+   "type": "solid kick stage for deep-space payloads",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  }
+ ],
+ "official_url": "https://www.nasa.gov/space-shuttle/",
+ "builders": [
+  "boeing-space",
+  "northrop-grumman",
+  "aerojet-rocketdyne",
+  "lockheed-martin-space"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

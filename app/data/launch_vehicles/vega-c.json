@@ -1,0 +1,61 @@
+{
+ "id": "vega-c",
+ "name": "Vega-C",
+ "short_name": "Vega-C",
+ "agency_ids": [
+  "esa",
+  "asi"
+ ],
+ "country": "Europe",
+ "status": "active",
+ "first_flight": "2022-07-13",
+ "height_m": 34.8,
+ "liftoff_mass_t": 210,
+ "stages": 4,
+ "summary": "Europe's small-satellite launcher, an upgraded Vega whose first stage shares its P120C motor with Ariane 6.",
+ "configurations": [
+  "Vega-C"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Sun-synchronous orbit",
+   "mass_kg": 2300,
+   "qualifier": "700 km"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "P120C",
+   "type": "solid first stage",
+   "engine_ids": [
+    "p120c"
+   ],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Zefiro 40",
+   "type": "solid second stage",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "Zefiro 9",
+   "type": "solid third stage",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  },
+  {
+   "name": "AVUM+",
+   "type": "liquid upper stage",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  }
+ ],
+ "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C",
+ "builders": [
+  "avio",
+  "arianespace"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

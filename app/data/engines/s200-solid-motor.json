@@ -1,16 +1,20 @@
 {
-  "id": "s200-solid-motor",
-  "name": "S200 Solid Motor",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "type": "large solid strap-on motor",
-  "cycle": "solid",
-  "propellant": "HTPB",
-  "used_on": [
-    "lvm3"
-  ],
-  "summary": "One of two large solid strap-on boosters used by LVM3.",
-  "official_url": "https://www.isro.gov.in/GSLVmk3_CON.html"
+ "id": "s200-solid-motor",
+ "name": "S200 Solid Motor",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "type": "large solid strap-on motor",
+ "cycle": "solid",
+ "propellant": "HTPB",
+ "used_on": [
+  "lvm3"
+ ],
+ "summary": "One of two large solid strap-on boosters used by LVM3.",
+ "official_url": "https://www.isro.gov.in/GSLVmk3_CON.html",
+ "builders": [
+  "vssc",
+  "larsen-toubro-defence"
+ ]
 }

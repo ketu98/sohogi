@@ -1,16 +1,19 @@
 {
-  "id": "le-7a",
-  "name": "LE-7A",
-  "agency_ids": [
-    "jaxa"
-  ],
-  "country": "Japan",
-  "type": "cryogenic first-stage engine",
-  "cycle": "staged combustion",
-  "propellant": "Liquid hydrogen / liquid oxygen",
-  "used_on": [
-    "h-iia"
-  ],
-  "summary": "H-IIA first-stage engine.",
-  "official_url": "https://global.jaxa.jp/projects/rockets/h2a/"
+ "id": "le-7a",
+ "name": "LE-7A",
+ "agency_ids": [
+  "jaxa"
+ ],
+ "country": "Japan",
+ "type": "cryogenic first-stage engine",
+ "cycle": "staged combustion",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "h-iia"
+ ],
+ "summary": "H-IIA first-stage engine.",
+ "official_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+ "builders": [
+  "mitsubishi-heavy-industries"
+ ]
 }

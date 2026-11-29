@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import search, stat, arrow %}
+{% from "partials/macros.html" import search, stat, arrow, card_media %}
 {% block title %}Space Agencies{% endblock %}
 {% block description %}{{ agencies|length }} space agencies and organisations worldwide, with their missions, rockets and history.{% endblock %}
 {% block main_class %}page wide{% endblock %}
@@ -35,6 +35,7 @@
     <a class="card reveal entity-card" style="--accent:{{ agency.accent or '#a78bfa' }}" href="/agencies-view/{{ agency.id }}"
        data-country="{{ agency.country }}" data-type="{{ agency.type }}"
        data-search="{{ agency.name|lower }} {{ agency.short_name|lower }} {{ agency.country|lower }}">
+      {{ card_media('agency', agency.id, agency.name) }}
       <span class="accent-bar"></span>
       <div class="entity-top">
         <span class="entity-logo">{{ agency.short_name[:4] }}</span>

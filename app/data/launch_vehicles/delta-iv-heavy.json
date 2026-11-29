@@ -1,0 +1,55 @@
+{
+ "id": "delta-iv-heavy",
+ "name": "Delta IV Heavy",
+ "short_name": "Delta IV Heavy",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "2004-12-21",
+ "height_m": 72,
+ "liftoff_mass_t": 733,
+ "stages": 2,
+ "summary": "Three hydrogen-fuelled cores strapped together; it launched Parker Solar Probe and Orion's first test flight, and retired in 2024.",
+ "configurations": [
+  "Delta IV Heavy"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 28790,
+   "qualifier": ""
+  },
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 14210,
+   "qualifier": ""
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Three Common Booster Cores",
+   "type": "first stage",
+   "engine_ids": [
+    "rs-68a"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  },
+  {
+   "name": "Delta Cryogenic Second Stage",
+   "type": "upper stage",
+   "engine_ids": [
+    "rl10"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.ulalaunch.com/",
+ "builders": [
+  "ula",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

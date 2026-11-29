@@ -1,0 +1,59 @@
+{
+ "id": "r-7",
+ "name": "R-7 rocket family (early versions)",
+ "short_name": "R-7 (Sputnik, Luna, Vostok, Molniya)",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Soviet Union",
+ "status": "retired",
+ "first_flight": "1957-08-21",
+ "height_m": 30.0,
+ "liftoff_mass_t": 280,
+ "stages": 2,
+ "summary": "The world's first orbital rocket family: it launched Sputnik 1, the Luna probes, Yuri Gagarin's Vostok 1 and the Venera missions.",
+ "configurations": [
+  "Sputnik 8K71PS",
+  "Luna 8K72",
+  "Vostok-K",
+  "Molniya-M"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 4730,
+   "qualifier": "Vostok-K"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Four strap-on boosters",
+   "type": "first stage",
+   "engine_ids": [
+    "rd-107"
+   ],
+   "propellant": "Kerosene / liquid oxygen"
+  },
+  {
+   "name": "Core stage",
+   "type": "second stage",
+   "engine_ids": [
+    "rd-108"
+   ],
+   "propellant": "Kerosene / liquid oxygen"
+  },
+  {
+   "name": "Upper stages",
+   "type": "added on Luna, Vostok and Molniya versions",
+   "engine_ids": [],
+   "propellant": "Kerosene / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.roscosmos.ru/",
+ "builders": [
+  "rsc-energia",
+  "npo-energomash"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "lr87",
+ "name": "LR87",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "type": "first-stage liquid engine",
+ "cycle": "gas generator",
+ "propellant": "Aerozine 50 / nitrogen tetroxide",
+ "used_on": [
+  "titan-iiie",
+  "titan-ivb"
+ ],
+ "builders": [
+  "aerojet-rocketdyne"
+ ],
+ "summary": "Twin-chamber engine of the Titan family's first stage, built by Aerojet.",
+ "official_url": "https://www.nasa.gov/"
+}

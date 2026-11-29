@@ -143,61 +143,58 @@ class LaunchSystemsService:
     def payload_for_mission(self, mission_id: str) -> dict[str, Any] | None:
         return next(iter(self.payloads(mission_id)), None)
 
+    # Names used in mission records -> launch vehicle ids. Keys are lower-case with
+    # everything except letters and digits removed.
+    VEHICLE_ALIASES = {
+        "pslv": "pslv", "pslvxl": "pslv", "pslvdl": "pslv", "pslvql": "pslv", "polarsatellitelaunchvehicle": "pslv",
+        "gslv": "gslv-mk-ii", "gslvmkii": "gslv-mk-ii", "geosynchronoussatellitelaunchvehicle": "gslv-mk-ii",
+        "lvm3": "lvm3", "gslvmkiii": "lvm3", "gslvmarkiii": "lvm3", "humanratedlvm3": "lvm3", "hrlvm3": "lvm3",
+        "sslv": "sslv", "slv3": "slv-3",
+        "sls": "sls-block-1", "slsblock1": "sls-block-1", "spacelaunchsystem": "sls-block-1",
+        "ariane6": "ariane-6", "ariane62": "ariane-6", "ariane64": "ariane-6",
+        "ariane5": "ariane-5", "ariane5eca": "ariane-5", "ariane5g": "ariane-5", "ariane5gplus": "ariane-5", "ariane5es": "ariane-5",
+        "ariane1": "ariane-1", "vegac": "vega-c",
+        "h3": "h3", "hiia": "h-iia", "h2a": "h-iia", "mv": "m-v",
+        "falcon9": "falcon-9", "falconheavy": "falcon-heavy", "starship": "starship",
+        "saturnv": "saturn-v", "atlasv": "atlas-v", "deltaii": "delta-ii", "deltaivheavy": "delta-iv-heavy",
+        "titaniiiecentaur": "titan-iiie", "titaniiie": "titan-iiie", "titanivbcentaur": "titan-ivb", "titanivb": "titan-ivb",
+        "atlascentaur": "atlas-legacy", "atlasagena": "atlas-legacy", "atlasiias": "atlas-legacy",
+        "longmarch5": "long-march-5", "longmarch5b": "long-march-5", "longmarch3b": "long-march-3b",
+        "soyuzfgfregat": "soyuz", "soyuzstbfregat": "soyuz", "soyuzfg": "soyuz", "soyuz2": "soyuz", "soyuz": "soyuz",
+        "protonmbrizm": "proton", "protonk": "proton", "protonm": "proton", "proton": "proton",
+        "molniyam": "r-7", "vostokk": "r-7", "luna8k72": "r-7", "sputnik8k71ps": "r-7",
+        "spaceshuttle": "space-shuttle", "spaceshuttleatlantisius": "space-shuttle", "spaceshuttlediscoveryius": "space-shuttle",
+        "spaceshuttlecolumbiaius": "space-shuttle", "spaceshuttlediscovery": "space-shuttle",
+    }
+
     def resolve_vehicle_from_name(
         self,
         launch_vehicle_name: str | None,
     ) -> dict[str, Any] | None:
+        """Find the launch vehicle a mission flew on from the free-text name in its record."""
         raw = (launch_vehicle_name or "").strip().lower()
         if not raw:
             return None
-
-        simplified = re.sub(r"[^a-z0-9]+", "", raw)
-
-        aliases = {
-            "pslv": "pslv",
-            "pslvxl": "pslv",
-            "polar satellite launch vehicle": "pslv",
-            "gslv": "gslv-mk-ii",
-            "gslvmkii": "gslv-mk-ii",
-            "geosynchronous satellite launch vehicle": "gslv-mk-ii",
-            "lvm3": "lvm3",
-            "gslvmkiii": "lvm3",
-            "gslvmarkiii": "lvm3",
-            "sslv": "sslv",
-            "slv3": "slv-3",
-            "sls": "sls-block-1",
-            "spacelaunchsystem": "sls-block-1",
-            "ariane6": "ariane-6",
-            "h3": "h3",
-            "hiia": "h-iia",
-            "h2a": "h-iia",
-        }
-
-        target_id = aliases.get(raw) or aliases.get(simplified)
-
+        simplified = re.sub(r"[^a-z0-9]+", "", raw.replace("+", "plus"))
+        target_id = self.VEHICLE_ALIASES.get(simplified)
         if target_id:
             return self.launch_vehicle(target_id)
 
+        # Fall back to whole-word matching, so "Long March 3B" can never match "H3".
+        words = set(re.findall(r"[a-z0-9]+", raw))
         for vehicle in self.launch_vehicles():
-            candidates = [
-                vehicle["id"],
-                vehicle.get("name", ""),
-                vehicle.get("short_name", ""),
-                *vehicle.get("configurations", []),
-            ]
-            for candidate in candidates:
-                normalized = re.sub(
-                    r"[^a-z0-9]+",
-                    "",
-                    candidate.lower(),
-                )
-                if normalized and (
-                    normalized in simplified
-                    or simplified in normalized
-                ):
+            for candidate in [vehicle.get("name", ""), vehicle.get("short_name", ""), *vehicle.get("configurations", [])]:
+                tokens = re.findall(r"[a-z0-9]+", candidate.lower())
+                if tokens and len("".join(tokens)) >= 3 and set(tokens) <= words:
                     return vehicle
-
         return None
+
+    def missions_for_vehicle(self, vehicle_id: str, missions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        """Missions (from the mission catalogue) that flew on this launch vehicle."""
+        return [
+            mission for mission in missions
+            if (resolved := self.resolve_vehicle_from_name(mission.get("launch_vehicle"))) and resolved["id"] == vehicle_id
+        ]
 
     def statistics(self) -> dict[str, int]:
         return {

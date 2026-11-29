@@ -1,0 +1,19 @@
+{
+ "id": "yf-77",
+ "name": "YF-77",
+ "agency_ids": [
+  "cnsa"
+ ],
+ "country": "China",
+ "type": "cryogenic core-stage engine",
+ "cycle": "gas generator",
+ "propellant": "Liquid hydrogen / liquid oxygen",
+ "used_on": [
+  "long-march-5"
+ ],
+ "builders": [
+  "calt"
+ ],
+ "summary": "China's first large hydrogen engine, two of which power the Long March 5 core stage.",
+ "official_url": "https://www.cnsa.gov.cn/"
+}

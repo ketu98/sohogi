@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import search, stat, status_chip, arrow %}
+{% from "partials/macros.html" import search, stat, status_chip, arrow, card_media %}
 {% block title %}Launch Vehicles{% endblock %}
 {% block description %}Rockets of the world: stages, engines and payload capacity for {{ statistics.launch_vehicle_count }} launch vehicles.{% endblock %}
 {% block main_class %}page wide{% endblock %}
@@ -36,6 +36,7 @@
     <a class="card reveal" href="/launch-vehicles-view/{{ vehicle.id }}"
        data-status="{{ vehicle.status }}" data-agencies="{{ vehicle.agency_ids|join(' ') }}"
        data-search="{{ vehicle.name|lower }} {{ vehicle.short_name|lower }} {{ vehicle.country|lower }}">
+      {{ card_media('rocket', vehicle.id, vehicle.name) }}
       <div class="chips">{{ status_chip(vehicle.status) }}<span class="chip">{{ vehicle.country }}</span></div>
       <h3>{{ vehicle.short_name }}</h3>
       <p class="dim" style="margin-top:-4px">{{ vehicle.name }}</p>

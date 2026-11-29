@@ -1,61 +1,70 @@
 {
-  "id": "lvm3",
-  "name": "Launch Vehicle Mark-3",
-  "short_name": "LVM3",
-  "agency_ids": [
-    "isro"
-  ],
-  "country": "India",
-  "status": "active",
-  "first_flight": "2014-12-18",
-  "height_m": 43.5,
-  "liftoff_mass_t": 640,
-  "stages": 3,
-  "summary": "ISRO's heavy-lift three-stage launch vehicle, using two S200 solid strap-ons, an L110 liquid core and a C25 cryogenic upper stage.",
-  "configurations": [
-    "LVM3",
-    "Human-rated LVM3"
-  ],
-  "payload_capacity": [
-    {
-      "orbit": "Geosynchronous transfer orbit",
-      "mass_kg": 4200,
-      "qualifier": "operational capability"
-    },
-    {
-      "orbit": "Low Earth orbit",
-      "mass_kg": 10000,
-      "qualifier": "approximately"
-    }
-  ],
-  "stages_detail": [
-    {
-      "name": "S200",
-      "type": "two solid strap-on boosters",
-      "engine_ids": [
-        "s200-solid-motor"
-      ],
-      "propellant": "HTPB solid propellant"
-    },
-    {
-      "name": "L110",
-      "type": "liquid core stage",
-      "engine_ids": [
-        "vikas"
-      ],
-      "engine_count": 2,
-      "propellant": "UH25 / nitrogen tetroxide"
-    },
-    {
-      "name": "C25",
-      "type": "cryogenic upper stage",
-      "engine_ids": [
-        "ce-20"
-      ],
-      "propellant": "Liquid hydrogen / liquid oxygen"
-    }
-  ],
-  "official_url": "https://www.isro.gov.in/GSLVmk3_CON.html",
-  "launch_history_url": "https://www.isro.gov.in/LVM3_Launchers.html",
-  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+ "id": "lvm3",
+ "name": "Launch Vehicle Mark-3",
+ "short_name": "LVM3",
+ "agency_ids": [
+  "isro"
+ ],
+ "country": "India",
+ "status": "active",
+ "first_flight": "2014-12-18",
+ "height_m": 43.5,
+ "liftoff_mass_t": 640,
+ "stages": 3,
+ "summary": "ISRO's heavy-lift three-stage launch vehicle, using two S200 solid strap-ons, an L110 liquid core and a C25 cryogenic upper stage.",
+ "configurations": [
+  "LVM3",
+  "Human-rated LVM3"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Geosynchronous transfer orbit",
+   "mass_kg": 4200,
+   "qualifier": "operational capability"
+  },
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 10000,
+   "qualifier": "approximately"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "S200",
+   "type": "two solid strap-on boosters",
+   "engine_ids": [
+    "s200-solid-motor"
+   ],
+   "propellant": "HTPB solid propellant"
+  },
+  {
+   "name": "L110",
+   "type": "liquid core stage",
+   "engine_ids": [
+    "vikas"
+   ],
+   "engine_count": 2,
+   "propellant": "UH25 / nitrogen tetroxide"
+  },
+  {
+   "name": "C25",
+   "type": "cryogenic upper stage",
+   "engine_ids": [
+    "ce-20"
+   ],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.isro.gov.in/GSLVmk3_CON.html",
+ "launch_history_url": "https://www.isro.gov.in/LVM3_Launchers.html",
+ "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00",
+ "builders": [
+  "vssc",
+  "lpsc",
+  "sdsc-shar",
+  "larsen-toubro-defence",
+  "mtar-technologies",
+  "godrej-aerospace",
+  "hal"
+ ]
 }

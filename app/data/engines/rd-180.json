@@ -1,0 +1,19 @@
+{
+ "id": "rd-180",
+ "name": "RD-180",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Russia",
+ "type": "first-stage liquid engine",
+ "cycle": "oxidiser-rich staged combustion",
+ "propellant": "RP-1 kerosene / liquid oxygen",
+ "used_on": [
+  "atlas-v"
+ ],
+ "builders": [
+  "npo-energomash"
+ ],
+ "summary": "Russian-built twin-chamber engine that powered every Atlas V first stage.",
+ "official_url": "https://www.ulalaunch.com/rockets/atlas-v"
+}

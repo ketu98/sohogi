@@ -1,0 +1,62 @@
+{
+ "id": "delta-ii",
+ "name": "Delta II",
+ "short_name": "Delta II",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "1989-02-14",
+ "height_m": 38.9,
+ "liftoff_mass_t": 232,
+ "stages": 3,
+ "summary": "A dependable medium rocket that launched Mars rovers Spirit and Opportunity, Kepler and many GPS satellites before retiring in 2018.",
+ "configurations": [
+  "Delta II 7320",
+  "Delta II 7925",
+  "Delta II 7925H"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Low Earth orbit",
+   "mass_kg": 6100,
+   "qualifier": "Delta II 7925H"
+  },
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 2170,
+   "qualifier": "Delta II 7925H"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "First stage",
+   "type": "core with up to nine GEM-40 solid boosters",
+   "engine_ids": [
+    "rs-27a"
+   ],
+   "propellant": "RP-1 kerosene / liquid oxygen"
+  },
+  {
+   "name": "Second stage",
+   "type": "restartable upper stage (AJ10-118K engine)",
+   "engine_ids": [],
+   "propellant": "Aerozine 50 / nitrogen tetroxide"
+  },
+  {
+   "name": "Third stage",
+   "type": "optional solid kick stage (Star 48B)",
+   "engine_ids": [],
+   "propellant": "Solid propellant"
+  }
+ ],
+ "official_url": "https://www.ulalaunch.com/",
+ "builders": [
+  "ula",
+  "boeing-space",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

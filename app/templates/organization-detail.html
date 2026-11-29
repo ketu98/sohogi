@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import breadcrumb, status_chip, arrow %}
+{% from "partials/macros.html" import breadcrumb, status_chip, arrow, hero_media, card_media %}
+{% from "partials/connections.html" import mission_tiles, contribution_cards %}
 {% block title %}{{ organization.short_name }}{% endblock %}
 {% block description %}{{ organization.name }}: {{ organization.summary }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/database.css?v={{ app_version }}">{% endblock %}
@@ -7,7 +8,7 @@
 
 {% block content %}
 {{ breadcrumb([("Organizations", "/organizations-view"), (organization.short_name, None)]) }}
-<section class="hero solo detail-hero reveal">
+<section class="hero detail-hero has-media reveal">
   <div>
     <span class="eyebrow">{{ organization.organization_type|replace('_', ' ') }} · {{ relevance }} connection</span>
     <h1><span class="grad-text">{{ organization.short_name }}</span></h1>
@@ -21,6 +22,7 @@
     </div>
     {% if organization.official_url %}<div class="hero-actions"><a class="btn btn-primary" href="{{ organization.official_url }}" target="_blank" rel="noopener noreferrer">Official website ↗</a></div>{% endif %}
   </div>
+  {{ hero_media('organization', organization.id, organization.name) }}
 </section>
 
 <div class="split section" style="margin-top:22px">
@@ -31,12 +33,25 @@
       <h3 style="margin-top:24px;font-size:1.05rem">Primary sectors</h3>
       <div class="chips">{% for sector in organization.sectors %}<span class="chip">{{ sector|replace('_', ' ')|title }}</span>{% endfor %}</div>
     </section>
+    {% if contributions %}
+    <section class="panel reveal" id="contributions">
+      <h2>What it supplied, mission by mission</h2>
+      {{ contribution_cards(contributions, show_mission=True) }}
+    </section>
+    {% endif %}
+    {% if involvement %}
+    <section class="panel reveal">
+      <h2>Missions it was involved in <span class="dim" style="font-weight:400">· {{ involvement|length }}</span></h2>
+      {{ mission_tiles(involvement) }}
+    </section>
+    {% endif %}
+    {% set launch_vehicles = built.launch_vehicles %}{% set engines = built.engines %}
     {% if launch_vehicles %}
     <section class="panel reveal">
       <h2>Launch vehicles</h2>
       <div class="grid auto-sm">
         {% for vehicle in launch_vehicles %}
-        <a class="card" href="/launch-vehicles-view/{{ vehicle.id }}"><div class="chips">{{ status_chip(vehicle.status) }}</div><h3>{{ vehicle.short_name }}</h3><p>{{ vehicle.name }}</p></a>
+        <a class="card" href="/launch-vehicles-view/{{ vehicle.id }}">{{ card_media('rocket', vehicle.id, vehicle.name) }}<div class="chips">{{ status_chip(vehicle.status) }}</div><h3>{{ vehicle.short_name }}</h3><p>{{ vehicle.name }}</p></a>
         {% endfor %}
       </div>
     </section>
@@ -46,7 +61,7 @@
       <h2>Rocket engines and motors</h2>
       <div class="grid auto-sm">
         {% for engine in engines %}
-        <a class="card" href="/engines-view/{{ engine.id }}"><h3>{{ engine.name }}</h3><p>{{ engine.type }}</p><p class="mono dim" style="font-size:.78rem">{{ engine.propellant }}</p></a>
+        <a class="card" href="/engines-view/{{ engine.id }}">{{ card_media('engine', engine.id, engine.name) }}<h3>{{ engine.name }}</h3><p>{{ engine.type }}</p><p class="mono dim" style="font-size:.78rem">{{ engine.propellant }}</p></a>
         {% endfor %}
       </div>
     </section>
@@ -73,22 +88,13 @@
         <div class="fact"><span>Space connection</span><strong>{{ relevance|title }}</strong></div>
       </div>
     </section>
-    {% if missions %}
-    <section class="panel reveal">
-      <h3>Linked missions</h3>
-      <div class="link-list">
-        {% for mission in missions[:10] %}
-        <a href="/missions-view/{{ mission.id }}"><span><strong>{{ mission.name }}</strong><br><small>{{ mission.status|title }} · {{ mission.launch_year }}</small></span>{{ arrow() }}</a>
-        {% endfor %}
-      </div>
-    </section>
-    {% endif %}
     {% if organization.relationships %}
     <section class="panel reveal">
       <h3>Known relationships</h3>
       <div class="link-list">
         {% for relationship in organization.relationships %}
-        <a href="/organizations-view/{{ relationship.target_id }}"><span><strong>{{ relationship.relationship|replace('_', ' ')|title }}</strong><br><small>{{ relationship.target_type|replace('_', ' ')|title }} · {{ relationship.target_id }}</small></span>{{ arrow() }}</a>
+        {% set target = entity_link(relationship.target_id) if relationship.target_id != organization.id else entity_link(relationship.source_id) %}
+        {% if target.url %}<a href="{{ target.url }}">{% else %}<a>{% endif %}<span><strong>{{ relationship.relationship|replace('_', ' ')|title }}</strong><br><small>{{ target.full_name }}</small></span>{{ arrow() }}</a>
         {% endfor %}
       </div>
     </section>

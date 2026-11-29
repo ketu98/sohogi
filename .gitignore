@@ -5,3 +5,4 @@ output/*.png
 .env
 .test-reports/
 .pytest_cache/
+cache/media.json

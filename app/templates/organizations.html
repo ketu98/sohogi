@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import search, stat, status_chip, arrow %}
+{% from "partials/macros.html" import search, stat, status_chip, arrow, card_media %}
 {% block title %}Organizations{% endblock %}
 {% block description %}{{ statistics.organization_count }} organizations that build, launch, operate and enable space activity worldwide.{% endblock %}
 {% block main_class %}page wide{% endblock %}
@@ -43,6 +43,7 @@
        data-sectors="{{ organization.sectors|join(' ') }}" data-region="{{ organization.region }}"
        data-country="{{ organization.country }}" data-relevance="{{ relevance }}"
        data-search="{{ organization.name|lower }} {{ organization.short_name|lower }} {{ organization.country|lower }} {{ organization.summary|lower }} {{ organization.roles|join(' ')|lower }} {{ organization.sectors|join(' ')|lower }}">
+      {{ card_media('organization', organization.id, organization.name) }}
       <span class="accent-bar"></span>
       <div class="entity-top">
         <span class="entity-logo">{{ organization.short_name[:2]|upper }}</span>

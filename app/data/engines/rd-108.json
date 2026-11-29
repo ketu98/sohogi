@@ -1,0 +1,20 @@
+{
+ "id": "rd-108",
+ "name": "RD-108",
+ "agency_ids": [
+  "roscosmos"
+ ],
+ "country": "Russia",
+ "type": "core-stage liquid engine",
+ "cycle": "gas generator",
+ "propellant": "Kerosene / liquid oxygen",
+ "used_on": [
+  "r-7",
+  "soyuz"
+ ],
+ "builders": [
+  "npo-energomash"
+ ],
+ "summary": "Core-stage engine of the R-7 family, firing alongside the boosters from lift-off.",
+ "official_url": "https://www.roscosmos.ru/"
+}

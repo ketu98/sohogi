@@ -1,0 +1,52 @@
+{
+ "id": "long-march-3b",
+ "name": "Long March 3B",
+ "short_name": "Long March 3B",
+ "agency_ids": [
+  "cnsa"
+ ],
+ "country": "China",
+ "status": "active",
+ "first_flight": "1996-02-14",
+ "height_m": 56.3,
+ "liftoff_mass_t": 459,
+ "stages": 3,
+ "summary": "China's main rocket for geostationary satellites, which also launched the Chang'e 3 and Chang'e 4 Moon landers.",
+ "configurations": [
+  "Long March 3B",
+  "Long March 3B/E"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 5500,
+   "qualifier": "Long March 3B/E"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Core and boosters",
+   "type": "first stage with four liquid boosters",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "Second stage",
+   "type": "liquid stage",
+   "engine_ids": [],
+   "propellant": "UDMH / nitrogen tetroxide"
+  },
+  {
+   "name": "Third stage",
+   "type": "cryogenic upper stage (YF-75)",
+   "engine_ids": [],
+   "propellant": "Liquid hydrogen / liquid oxygen"
+  }
+ ],
+ "official_url": "https://www.cnsa.gov.cn/",
+ "builders": [
+  "calt"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

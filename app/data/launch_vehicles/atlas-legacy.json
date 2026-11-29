@@ -1,0 +1,50 @@
+{
+ "id": "atlas-legacy",
+ "name": "Atlas (Agena, Centaur and Atlas II families)",
+ "short_name": "Atlas (classic)",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "status": "retired",
+ "first_flight": "1960-02-26",
+ "height_m": 47.5,
+ "liftoff_mass_t": 204,
+ "stages": 3,
+ "summary": "The classic Atlas rockets that launched Mariner 2, Pioneer 10 and 11 and, as the Atlas IIAS, the SOHO solar observatory.",
+ "configurations": [
+  "Atlas-Agena",
+  "Atlas-Centaur",
+  "Atlas IIAS"
+ ],
+ "payload_capacity": [
+  {
+   "orbit": "Geostationary transfer orbit",
+   "mass_kg": 3700,
+   "qualifier": "Atlas IIAS"
+  }
+ ],
+ "stages_detail": [
+  {
+   "name": "Atlas booster",
+   "type": "'stage-and-a-half' kerosene stage",
+   "engine_ids": [],
+   "propellant": "RP-1 kerosene / liquid oxygen"
+  },
+  {
+   "name": "Agena or Centaur",
+   "type": "upper stage (Centaur uses RL10 engines)",
+   "engine_ids": [
+    "rl10"
+   ],
+   "propellant": "Varies by version"
+  }
+ ],
+ "official_url": "https://www.nasa.gov/",
+ "builders": [
+  "lockheed-martin-space",
+  "aerojet-rocketdyne"
+ ],
+ "launch_history_url": "",
+ "source_verified_at_utc": "2026-11-29T12:00:00+00:00"
+}

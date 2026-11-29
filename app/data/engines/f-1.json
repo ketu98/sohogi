@@ -1,0 +1,19 @@
+{
+ "id": "f-1",
+ "name": "F-1",
+ "agency_ids": [
+  "nasa"
+ ],
+ "country": "United States",
+ "type": "first-stage liquid engine",
+ "cycle": "gas generator",
+ "propellant": "RP-1 kerosene / liquid oxygen",
+ "used_on": [
+  "saturn-v"
+ ],
+ "builders": [
+  "aerojet-rocketdyne"
+ ],
+ "summary": "The most powerful single-chamber liquid rocket engine ever flown; five of them lifted every Saturn V.",
+ "official_url": "https://www.nasa.gov/history/apollo/"
+}
