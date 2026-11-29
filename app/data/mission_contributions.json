@@ -632,5 +632,335 @@
   "items": [],
   "source_label": "Aerospace America: Who makes what for Artemis I",
   "source_url": "https://aerospaceamerica.aiaa.org/departments/nasas-red-letter-day/"
+ },
+ {
+  "mission_id": "mangalyaan",
+  "organization_id": "sac",
+  "organization_name": "Space Applications Centre (SAC)",
+  "role": "Instrument lead",
+  "contribution": "Developed three of the five science payloads: the Mars Colour Camera, the Methane Sensor for Mars and the Thermal Infrared Imaging Spectrometer.",
+  "items": [],
+  "source_label": "IAC-15 paper: Mars Orbiter Mission payload operations",
+  "source_url": "https://iafastro.directory/iac/archive/browse/IAC-15/B6/3/31428/"
+ },
+ {
+  "mission_id": "mangalyaan",
+  "organization_id": "vssc",
+  "organization_name": "Space Physics Laboratory, VSSC",
+  "role": "Instrument lead",
+  "contribution": "Built MENCA, the mass spectrometer that studied the neutral gases of Mars' upper atmosphere, based on the CHACE instrument from Chandrayaan-1.",
+  "items": [],
+  "source_label": "The Planetary Society: MENCA brings divine wealth from Mars",
+  "source_url": "https://www.planetary.org/articles/0225-menca-brings-divine-wealth"
+ },
+ {
+  "mission_id": "mangalyaan",
+  "organization_id": "leos",
+  "organization_name": "Laboratory for Electro-Optics Systems (LEOS)",
+  "role": "Instrument lead",
+  "contribution": "Home of the Lyman Alpha Photometer (LAP) team and its data centre; LAP measured hydrogen and deuterium in the Martian exosphere.",
+  "items": [],
+  "source_label": "ISRO: Mars Orbiter Mission data – proposal guidelines",
+  "source_url": "https://www.isro.gov.in/mission_guidelines_proposal.html"
+ },
+ {
+  "mission_id": "mangalyaan",
+  "organization_id": "sdsc-shar",
+  "organization_name": "Satish Dhawan Space Centre (SDSC-SHAR)",
+  "role": "Launch site",
+  "contribution": "Launched on PSLV-C25 on 5 November 2013; India became the fourth space agency to reach Mars orbit.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "pslv"
+   }
+  ],
+  "source_label": "ISRO: Mars Orbiter Mission",
+  "source_url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html"
+ },
+ {
+  "mission_id": "chandrayaan-2",
+  "organization_id": "ursc",
+  "organization_name": "U R Rao Satellite Centre (URSC)",
+  "role": "Spacecraft lead",
+  "contribution": "Developed the indigenously built orbiter spacecraft.",
+  "items": [],
+  "source_label": "JASTSP: Chandrayaan-2, India's second lunar exploration mission",
+  "source_url": "https://thescipub.com/pdf/jastsp.2019.221.236.pdf"
+ },
+ {
+  "mission_id": "chandrayaan-2",
+  "organization_id": "sac",
+  "organization_name": "Space Applications Centre (SAC)",
+  "role": "Instrument lead",
+  "contribution": "Provided the dual-frequency (L- and S-band) synthetic aperture radar and the Terrain Mapping Camera-2.",
+  "items": [],
+  "source_label": "SpaceRef: India announces instrument suite for Chandrayaan-2",
+  "source_url": "https://spaceref.com/?p=25362"
+ },
+ {
+  "mission_id": "chandrayaan-2",
+  "organization_id": "prl",
+  "organization_name": "Physical Research Laboratory (PRL)",
+  "role": "Instrument lead",
+  "contribution": "Designed and developed the Solar X-ray Monitor (XSM), with contributions from URSC, LEOS and SAC; also provided the rover's alpha-particle X-ray spectrometer.",
+  "items": [],
+  "source_label": "arXiv: Data processing software for Chandrayaan-2 Solar X-ray Monitor",
+  "source_url": "https://arxiv.org/abs/2007.11371"
+ },
+ {
+  "mission_id": "chandrayaan-2",
+  "organization_id": "leos",
+  "organization_name": "Laboratory for Electro-Optics Systems (LEOS)",
+  "role": "Instrument lead",
+  "contribution": "Provided the Laser Induced Breakdown Spectroscope (LIBS) on the Pragyan rover.",
+  "items": [],
+  "source_label": "Deccan Herald: 7 payloads for Chandrayaan-2 identified",
+  "source_url": "https://www.deccanherald.com/content/92760/7-payloads-chandrayaan-2-identified.html"
+ },
+ {
+  "mission_id": "chandrayaan-2",
+  "organization_id": "sdsc-shar",
+  "organization_name": "Satish Dhawan Space Centre (SDSC-SHAR)",
+  "role": "Launch site",
+  "contribution": "Launched on GSLV MkIII-M1 (now called LVM3) on 22 July 2019.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "lvm3"
+   }
+  ],
+  "source_label": "ISRO: Chandrayaan-2",
+  "source_url": "https://www.isro.gov.in/Chandrayaan2_science.html"
+ },
+ {
+  "mission_id": "gaganyaan-1",
+  "organization_id": "hal",
+  "organization_name": "Hindustan Aeronautics Limited (HAL)",
+  "role": "Prime contractor",
+  "contribution": "Manufactures the crew module and is a major partner in the Gaganyaan programme.",
+  "items": [],
+  "source_label": "Royal Aeronautical Society: India's human spaceflight programme",
+  "source_url": "https://aerospace.aerosociety.com/aerospace/aerospace-january-2021/features/a-tryst-with-destiny"
+ },
+ {
+  "mission_id": "gaganyaan-1",
+  "organization_id": "drdo",
+  "organization_name": "Defence Research and Development Organisation (DRDO)",
+  "role": "Partner",
+  "contribution": "Supports human-centric systems such as space food, crew healthcare, radiation protection and the parachutes that recover the crew module.",
+  "items": [],
+  "source_label": "Wikipedia: Gaganyaan",
+  "source_url": "https://en.wikipedia.org/wiki/Gaganyaan"
+ },
+ {
+  "mission_id": "gaganyaan-1",
+  "organization_id": "larsen-toubro-defence",
+  "organization_name": "L&T Precision Engineering and Systems",
+  "role": "Supplier",
+  "contribution": "Delivers the Crew Escape Ogive Shroud and other hardware including crew module structures, the pitch motor compartment and thrust transfer structures.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "lvm3"
+   }
+  ],
+  "source_label": "IDRW: L&T delivers crew escape ogive shroud set for Gaganyaan G2",
+  "source_url": "https://idrw.org/?p=429380"
+ },
+ {
+  "mission_id": "gaganyaan-1",
+  "organization_id": "vssc",
+  "organization_name": "Vikram Sarabhai Space Centre (VSSC)",
+  "role": "Integration",
+  "contribution": "Integrates the crew module.",
+  "items": [],
+  "source_label": "ISRO: Gaganyaan-G1 launch campaign commences",
+  "source_url": "https://www.isro.gov.in/LVM3_first_uncrewed_flight_Gaganyaan.html"
+ },
+ {
+  "mission_id": "gaganyaan-1",
+  "organization_id": "ursc",
+  "organization_name": "U R Rao Satellite Centre (URSC)",
+  "role": "Integration",
+  "contribution": "Integrates the service module and runs the orbital module's integration and tests.",
+  "items": [],
+  "source_label": "ISRO: Gaganyaan-G1 launch campaign commences",
+  "source_url": "https://www.isro.gov.in/LVM3_first_uncrewed_flight_Gaganyaan.html"
+ },
+ {
+  "mission_id": "gaganyaan-1",
+  "organization_id": null,
+  "organization_name": "Tata Elxsi",
+  "role": "Supplier",
+  "contribution": "Designed and developed the crew module recovery model used to train recovery teams.",
+  "items": [],
+  "source_label": "Editorji: Gaganyaan – the companies involved",
+  "source_url": "https://editorji.com/business-news/pm-modi-reveals-astronauts-names-for-gaganyaan-mission-here-s-the-cost-and-companies-involved-1709028584090"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": "jpl",
+  "organization_name": "NASA Jet Propulsion Laboratory (JPL)",
+  "role": "Instrument lead",
+  "contribution": "Leads the PIXL and SHERLOC instruments on the rover's arm.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": null,
+  "organization_name": "Arizona State University",
+  "role": "Instrument lead",
+  "contribution": "Leads Mastcam-Z, the rover's zoomable stereo camera system.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": null,
+  "organization_name": "Malin Space Science Systems",
+  "role": "Supplier",
+  "contribution": "Assembled the twin Mastcam-Z cameras in San Diego.",
+  "items": [],
+  "source_label": "NASA: Perseverance science instruments",
+  "source_url": "https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": null,
+  "organization_name": "Los Alamos National Laboratory",
+  "role": "Instrument lead",
+  "contribution": "Leads SuperCam, the laser-and-camera instrument that analyses rocks from a distance.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": "cnes",
+  "organization_name": "CNES / IRAP (France)",
+  "role": "Instrument partner",
+  "contribution": "France's IRAP provided key parts of SuperCam, including its microphone.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": "mit",
+  "organization_name": "Massachusetts Institute of Technology (MIT)",
+  "role": "Instrument lead",
+  "contribution": "Leads MOXIE, the experiment that turned Martian carbon dioxide into oxygen.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": null,
+  "organization_name": "Centro de Astrobiología (Spain)",
+  "role": "Instrument lead",
+  "contribution": "Led the international team that built MEDA, the rover's weather sensors.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "perseverance",
+  "organization_id": null,
+  "organization_name": "Norwegian Defence Research Establishment (FFI)",
+  "role": "Instrument partner",
+  "contribution": "Provided RIMFAX, the ground-penetrating radar led by the University of Oslo.",
+  "items": [],
+  "source_label": "NASA/JPL: Mars 2020 launch press kit – science",
+  "source_url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": "nasa-marshall",
+  "organization_name": "NASA Marshall Space Flight Center",
+  "role": "Mission management",
+  "contribution": "Had overall responsibility for the design, development and construction of the observatory.",
+  "items": [],
+  "source_label": "NASA: Hubble Space Telescope assembly",
+  "source_url": "https://science.nasa.gov/?p=123157"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": null,
+  "organization_name": "Perkin-Elmer (later Hughes Danbury Optical Systems)",
+  "role": "Supplier",
+  "contribution": "Developed the Optical Telescope Assembly, including the main mirror, and the Fine Guidance Sensors.",
+  "items": [],
+  "source_label": "NASA: The history of Hubble",
+  "source_url": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": "lockheed-martin-space",
+  "organization_name": "Lockheed Missiles and Space Company (now Lockheed Martin)",
+  "role": "Prime contractor",
+  "contribution": "Built the outer structure and the Support Systems Module, then assembled and tested the finished telescope.",
+  "items": [],
+  "source_label": "NASA: Hubble Space Telescope assembly",
+  "source_url": "https://science.nasa.gov/?p=123157"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": "esa",
+  "organization_name": "European Space Agency (ESA)",
+  "role": "Partner agency",
+  "contribution": "Supplied the solar array blankets and drives, and the Faint Object Camera (built by Dornier).",
+  "items": [],
+  "source_label": "NASA: Hubble industrial partners",
+  "source_url": "https://science.nasa.gov/mission/hubble/team/industrial-partners/"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": "jpl",
+  "organization_name": "NASA Jet Propulsion Laboratory (JPL)",
+  "role": "Instrument lead",
+  "contribution": "Built the original Wide Field/Planetary Camera.",
+  "items": [],
+  "source_label": "NASA: Hubble industrial partners",
+  "source_url": "https://science.nasa.gov/mission/hubble/team/industrial-partners/"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": "lockheed-martin-space",
+  "organization_name": "Martin Marietta (now Lockheed Martin)",
+  "role": "Instrument builder",
+  "contribution": "Built the Faint Object Spectrograph.",
+  "items": [],
+  "source_label": "NASA: Hubble industrial partners",
+  "source_url": "https://science.nasa.gov/mission/hubble/team/industrial-partners/"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": null,
+  "organization_name": "Rockwell Autonetics",
+  "role": "Supplier",
+  "contribution": "Built the onboard computer.",
+  "items": [],
+  "source_label": "NASA: Hubble industrial partners",
+  "source_url": "https://science.nasa.gov/mission/hubble/team/industrial-partners/"
+ },
+ {
+  "mission_id": "hubble",
+  "organization_id": "nasa",
+  "organization_name": "NASA – Space Shuttle Discovery (STS-31)",
+  "role": "Launch",
+  "contribution": "Deployed Hubble into Earth orbit in April 1990.",
+  "items": [
+   {
+    "type": "launch_vehicle",
+    "id": "space-shuttle"
+   }
+  ],
+  "source_label": "NASA: Hubble Space Telescope assembly",
+  "source_url": "https://science.nasa.gov/?p=123157"
  }
 ]
