@@ -1,0 +1,24 @@
+{
+  "id": "ispace",
+  "name": "ispace, inc.",
+  "short_name": "ispace",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 2010,
+  "headquarters": "Tokyo, Japan",
+  "roles": [
+    "lunar_lander_provider",
+    "lunar_payload_delivery"
+  ],
+  "sectors": [
+    "lunar_exploration",
+    "lunar_economy"
+  ],
+  "summary": "Japanese commercial lunar-transportation and exploration company.",
+  "official_url": "https://ispace-inc.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

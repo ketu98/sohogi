@@ -1,0 +1,15 @@
+{
+  "id": "cospar",
+  "name": "Committee on Space Research",
+  "short_name": "COSPAR",
+  "country": "International",
+  "founded": "1958-01-01",
+  "headquarters": "Paris, France",
+  "type": "international scientific organisation",
+  "summary": "COSPAR is a space organisation serving International, supporting national or international space science, applications, technology and policy.",
+  "importance": "COSPAR contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://cosparhq.cnes.fr/",
+  "accent": "#828fbc",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

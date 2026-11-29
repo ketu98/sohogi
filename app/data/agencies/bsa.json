@@ -1,0 +1,15 @@
+{
+  "id": "bsa",
+  "name": "Bangladesh Space Research and Remote Sensing Organization",
+  "short_name": "SPARRSO",
+  "country": "Bangladesh",
+  "founded": "1980-01-01",
+  "headquarters": "Dhaka, Bangladesh",
+  "type": "government",
+  "summary": "SPARRSO is a space organisation serving Bangladesh, supporting national or international space science, applications, technology and policy.",
+  "importance": "SPARRSO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "http://www.sparrso.gov.bd/",
+  "accent": "#5aa57c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

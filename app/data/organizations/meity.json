@@ -1,0 +1,29 @@
+{
+  "id": "meity",
+  "name": "Ministry of Electronics and Information Technology",
+  "short_name": "MeitY",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_ministry",
+  "ownership": "government",
+  "status": "active",
+  "founded": 2016,
+  "headquarters": "New Delhi, India",
+  "roles": [
+    "digital_policy",
+    "electronics_ecosystem_development",
+    "r_and_d_funding",
+    "cybersecurity_coordination"
+  ],
+  "sectors": [
+    "electronics",
+    "information_technology",
+    "semiconductors",
+    "cybersecurity"
+  ],
+  "summary": "Government ministry responsible for electronics and information-technology policy and associated R&D institutions such as C-DAC.",
+  "official_url": "https://www.meity.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "enabling"
+}

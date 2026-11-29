@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "solar-orbiter",
+    "name": "Solar Orbiter",
+    "agency_ids": [
+      "esa",
+      "nasa"
+    ],
+    "launch_date": "2020-02-10",
+    "status": "active",
+    "target": "Sun",
+    "category": "solar-observatory",
+    "launch_vehicle": "Atlas V",
+    "summary": "Close solar imaging and in-situ measurements.",
+    "importance": "Links solar-surface activity to the heliosphere and observes high latitudes.",
+    "objectives": [
+      "Investigate Sun",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2020-02-10",
+        "title": "Launch / planned launch",
+        "description": "Solar Orbiter began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "nasa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "hope",
+    "name": "Emirates Mars Mission \u2013 Hope",
+    "agency_ids": [
+      "uaesa",
+      "mbrsc"
+    ],
+    "launch_date": "2020-07-19",
+    "status": "active",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "H-IIA",
+    "summary": "First Arab interplanetary mission.",
+    "importance": "Provides a global, time-resolved view of Martian atmospheric dynamics.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2020-07-19",
+        "title": "Launch / planned launch",
+        "description": "Emirates Mars Mission \u2013 Hope began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "tianwen-1",
+    "name": "Tianwen-1",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2020-07-23",
+    "status": "active",
+    "target": "Mars",
+    "category": "orbiter-lander-rover",
+    "launch_vehicle": "Long March 5",
+    "summary": "China\u2019s first independent Mars mission.",
+    "importance": "Combined orbital, landing and rover exploration in one mission.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2020-07-23",
+        "title": "Launch / planned launch",
+        "description": "Tianwen-1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "perseverance",
+    "name": "Mars 2020 Perseverance",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2020-07-30",
+    "status": "active",
+    "target": "Mars",
+    "category": "rover",
+    "launch_vehicle": "Atlas V",
+    "summary": "Mars rover caching samples and studying ancient habitability.",
+    "importance": "Advances astrobiology and prepares a potential sample-return campaign.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2020-07-30",
+        "title": "Launch / planned launch",
+        "description": "Mars 2020 Perseverance began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "lucy",
+    "name": "Lucy",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2021-10-16",
+    "status": "active",
+    "target": "Jupiter Trojan asteroids",
+    "category": "asteroid-flyby",
+    "launch_vehicle": "Atlas V",
+    "summary": "Multi-target tour of Trojan asteroids.",
+    "importance": "Studies primitive bodies that record early Solar System history.",
+    "objectives": [
+      "Investigate Jupiter Trojan asteroids",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2021-10-16",
+        "title": "Launch / planned launch",
+        "description": "Lucy began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "dart",
+    "name": "DART",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2021-11-24",
+    "status": "completed",
+    "target": "Asteroid Dimorphos",
+    "category": "planetary-defence",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Kinetic-impact asteroid-deflection test.",
+    "importance": "Demonstrated humanity\u2019s first measurable alteration of a celestial body\u2019s orbit.",
+    "objectives": [
+      "Investigate Asteroid Dimorphos",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2021-11-24",
+        "title": "Launch / planned launch",
+        "description": "DART began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2022-09-26",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "jwst",
+    "name": "James Webb Space Telescope",
+    "agency_ids": [
+      "nasa",
+      "esa",
+      "csa"
+    ],
+    "launch_date": "2021-12-25",
+    "status": "active",
+    "target": "Universe",
+    "category": "space-telescope",
+    "launch_vehicle": "Ariane 5",
+    "summary": "Large infrared observatory at Sun\u2013Earth L2.",
+    "importance": "Transforms studies of early galaxies, star formation and exoplanet atmospheres.",
+    "objectives": [
+      "Investigate Universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2021-12-25",
+        "title": "Launch / planned launch",
+        "description": "James Webb Space Telescope began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "esa",
+      "csa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "artemis-1",
+    "name": "Artemis I",
+    "agency_ids": [
+      "nasa",
+      "esa"
+    ],
+    "launch_date": "2022-11-16",
+    "status": "completed",
+    "target": "Moon",
+    "category": "crewed-systems-test",
+    "launch_vehicle": "SLS Block 1",
+    "summary": "Uncrewed integrated test of SLS and Orion around the Moon.",
+    "importance": "Validated key systems for the Artemis human-lunar programme.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2022-11-16",
+        "title": "Launch / planned launch",
+        "description": "Artemis I began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2022-12-11",
+    "partner_agency_ids": [
+      "esa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "juice",
+    "name": "JUICE",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2023-04-14",
+    "status": "active",
+    "target": "Jupiter icy moons",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Ariane 5 ECA",
+    "summary": "Jupiter Icy Moons Explorer.",
+    "importance": "Will investigate Ganymede, Callisto and Europa as ocean worlds.",
+    "objectives": [
+      "Investigate Jupiter icy moons",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2023-04-14",
+        "title": "Launch / planned launch",
+        "description": "JUICE began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "euclid",
+    "name": "Euclid",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2023-07-01",
+    "status": "active",
+    "target": "Universe",
+    "category": "space-telescope",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Cosmology mission mapping dark matter and dark energy.",
+    "importance": "Builds a wide, deep map of cosmic structure.",
+    "objectives": [
+      "Investigate Universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2023-07-01",
+        "title": "Launch / planned launch",
+        "description": "Euclid began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "chandrayaan-3",
+    "name": "Chandrayaan-3",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2023-07-14",
+    "status": "completed",
+    "target": "Moon",
+    "category": "lunar-lander-rover",
+    "launch_vehicle": "LVM3",
+    "summary": "Achieved India\u2019s first soft landing on the Moon.",
+    "importance": "Demonstrated landing and rover operations near the lunar south polar region.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2023-07-14",
+        "title": "Launch / planned launch",
+        "description": "Chandrayaan-3 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2023-09-03",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "aditya-l1",
+    "name": "Aditya-L1",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2023-09-02",
+    "status": "active",
+    "target": "Sun\u2013Earth L1",
+    "category": "solar-observatory",
+    "launch_vehicle": "PSLV-XL",
+    "summary": "India\u2019s first dedicated space-based solar observatory.",
+    "importance": "Supports continuous solar and space-weather observations.",
+    "objectives": [
+      "Investigate Sun\u2013Earth L1",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2023-09-02",
+        "title": "Launch / planned launch",
+        "description": "Aditya-L1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "slim",
+    "name": "SLIM",
+    "agency_ids": [
+      "jaxa"
+    ],
+    "launch_date": "2023-09-06",
+    "status": "completed",
+    "target": "Moon",
+    "category": "lunar-lander",
+    "launch_vehicle": "H-IIA",
+    "summary": "Precision lunar landing technology demonstrator.",
+    "importance": "Advanced pinpoint landing for future missions targeting scientifically valuable terrain.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2023-09-06",
+        "title": "Launch / planned launch",
+        "description": "SLIM began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2024-08-23",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "psyche",
+    "name": "Psyche",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2023-10-13",
+    "status": "active",
+    "target": "Asteroid 16 Psyche",
+    "category": "asteroid-orbiter",
+    "launch_vehicle": "Falcon Heavy",
+    "summary": "Mission to a metal-rich asteroid.",
+    "importance": "Will test ideas about planetary cores and early differentiation.",
+    "objectives": [
+      "Investigate Asteroid 16 Psyche",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2023-10-13",
+        "title": "Launch / planned launch",
+        "description": "Psyche began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "im-1",
+    "name": "IM-1 Odysseus",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2024-02-15",
+    "status": "completed",
+    "target": "Moon",
+    "category": "commercial-lunar-lander",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Commercial lunar delivery under CLPS.",
+    "importance": "Demonstrated a new model for commercial lunar science delivery.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2024-02-15",
+        "title": "Launch / planned launch",
+        "description": "IM-1 Odysseus began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2024-02-29",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "change-6",
+    "name": "Chang\u2019e 6",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2024-05-03",
+    "status": "completed",
+    "target": "Moon far side",
+    "category": "lunar-sample-return",
+    "launch_vehicle": "Long March 5",
+    "summary": "First sample return from the Moon\u2019s far side.",
+    "importance": "Returned unique material from the South Pole\u2013Aitken basin.",
+    "objectives": [
+      "Investigate Moon far side",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2024-05-03",
+        "title": "Launch / planned launch",
+        "description": "Chang\u2019e 6 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2024-06-25",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "hera",
+    "name": "Hera",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2024-10-07",
+    "status": "active",
+    "target": "Didymos\u2013Dimorphos",
+    "category": "planetary-defence",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Follow-up investigation of the DART impact system.",
+    "importance": "Will measure the outcome of a kinetic-impact deflection in detail.",
+    "objectives": [
+      "Investigate Didymos\u2013Dimorphos",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2024-10-07",
+        "title": "Launch / planned launch",
+        "description": "Hera began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "europa-clipper",
+    "name": "Europa Clipper",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2024-10-14",
+    "status": "active",
+    "target": "Europa",
+    "category": "planetary-flyby-orbiter",
+    "launch_vehicle": "Falcon Heavy",
+    "summary": "Repeated close flybys of Jupiter\u2019s ocean moon Europa.",
+    "importance": "Assesses Europa\u2019s habitability and characterises its ice shell and ocean.",
+    "objectives": [
+      "Investigate Europa",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2024-10-14",
+        "title": "Launch / planned launch",
+        "description": "Europa Clipper began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "proba-3",
+    "name": "Proba-3",
+    "agency_ids": [
+      "esa",
+      "isro"
+    ],
+    "launch_date": "2024-12-05",
+    "status": "active",
+    "target": "Sun / formation flying",
+    "category": "technology-demonstration",
+    "launch_vehicle": "PSLV-XL",
+    "summary": "Two-spacecraft precision formation-flying coronagraph.",
+    "importance": "Demonstrates virtual large instruments using autonomous formation flying.",
+    "objectives": [
+      "Investigate Sun / formation flying",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2024-12-05",
+        "title": "Launch / planned launch",
+        "description": "Proba-3 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "isro"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "spadex",
+    "name": "SpaDeX",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2024-12-30",
+    "status": "active",
+    "target": "Earth orbit",
+    "category": "technology-demonstration",
+    "launch_vehicle": "PSLV-DL",
+    "summary": "Space docking experiment with two spacecraft.",
+    "importance": "Builds technologies for future stations, servicing and sample-return missions.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2024-12-30",
+        "title": "Launch / planned launch",
+        "description": "SpaDeX began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "blue-ghost-1",
+    "name": "Blue Ghost Mission 1",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2025-01-15",
+    "status": "completed",
+    "target": "Moon",
+    "category": "commercial-lunar-lander",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Commercial lunar science delivery mission.",
+    "importance": "Delivered NASA instruments and long-duration surface observations.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2025-01-15",
+        "title": "Launch / planned launch",
+        "description": "Blue Ghost Mission 1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2025-03-16",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "biomass",
+    "name": "Biomass",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2025-04-29",
+    "status": "active",
+    "target": "Earth",
+    "category": "earth-observation",
+    "launch_vehicle": "Vega-C",
+    "summary": "Radar mission measuring global forest biomass.",
+    "importance": "Improves carbon-cycle and climate understanding.",
+    "objectives": [
+      "Investigate Earth",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2025-04-29",
+        "title": "Launch / planned launch",
+        "description": "Biomass began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "tianwen-2",
+    "name": "Tianwen-2",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2025-05-29",
+    "status": "active",
+    "target": "Near-Earth asteroid and main-belt comet",
+    "category": "asteroid-sample-return",
+    "launch_vehicle": "Long March 3B",
+    "summary": "Asteroid sample-return and comet rendezvous mission.",
+    "importance": "Extends China\u2019s small-body exploration capabilities.",
+    "objectives": [
+      "Investigate Near-Earth asteroid and main-belt comet",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2025-05-29",
+        "title": "Launch / planned launch",
+        "description": "Tianwen-2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "nisar",
+    "name": "NISAR",
+    "agency_ids": [
+      "nasa",
+      "isro"
+    ],
+    "launch_date": "2025-07-30",
+    "status": "active",
+    "target": "Earth",
+    "category": "earth-observation",
+    "launch_vehicle": "GSLV",
+    "summary": "Dual-frequency radar Earth-observation mission.",
+    "importance": "Tracks land, ice and ecosystem change with frequent global coverage.",
+    "objectives": [
+      "Investigate Earth",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2025-07-30",
+        "title": "Launch / planned launch",
+        "description": "NISAR began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "isro"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "imap",
+    "name": "IMAP",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2025-09-24",
+    "status": "active",
+    "target": "Sun\u2013Earth L1",
+    "category": "heliophysics",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Interstellar Mapping and Acceleration Probe.",
+    "importance": "Studies the heliosphere boundary and energetic-particle acceleration.",
+    "objectives": [
+      "Investigate Sun\u2013Earth L1",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2025-09-24",
+        "title": "Launch / planned launch",
+        "description": "IMAP began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "crew-12",
+    "name": "Crew-12",
+    "agency_ids": [
+      "spacex",
+      "nasa"
+    ],
+    "partner_agency_ids": [],
+    "status": "active",
+    "launch_date": "2026-02-13",
+    "launch_window": "",
+    "target": "International Space Station",
+    "category": "crewed-spaceflight",
+    "summary": "A crew rotation mission using Falcon 9 and Dragon for transportation to the ISS.",
+    "importance": "Supports continuous human presence and research aboard the orbital laboratory.",
+    "launch_vehicle": "Falcon 9",
+    "official_url": "https://www.spacex.com/launches/crew12",
+    "source": "SpaceX",
+    "source_id": "spacex-official",
+    "source_url": "https://www.spacex.com/launches/crew12",
+    "data_confidence": "official",
+    "trust_level": "official",
+    "last_verified_at_utc": "2026-08-02T08:32:00+00:00"
+  },
+  {
+    "id": "transporter-16",
+    "name": "Transporter-16",
+    "agency_ids": [
+      "spacex"
+    ],
+    "partner_agency_ids": [],
+    "status": "completed",
+    "launch_date": "2026-03-30",
+    "launch_window": "",
+    "target": "Low Earth orbit",
+    "category": "rideshare",
+    "summary": "A dedicated small-satellite rideshare mission carrying 119 payloads.",
+    "importance": "Expanded access to orbit for cubesats, microsatellites and hosted payloads.",
+    "launch_vehicle": "Falcon 9",
+    "official_url": "https://www.spacex.com/launches/transporter16",
+    "source": "SpaceX",
+    "source_id": "spacex-official",
+    "source_url": "https://www.spacex.com/launches/transporter16",
+    "data_confidence": "official",
+    "trust_level": "official",
+    "last_verified_at_utc": "2026-08-02T08:32:00+00:00"
+  },
+  {
+    "id": "roman",
+    "name": "Nancy Grace Roman Space Telescope",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2026-10-01",
+    "status": "planned",
+    "target": "Universe / Exoplanets",
+    "category": "space-telescope",
+    "launch_vehicle": "Falcon Heavy",
+    "summary": "Wide-field infrared observatory for cosmology and exoplanets.",
+    "importance": "Will survey dark energy, dark matter and planetary systems at unprecedented scale.",
+    "objectives": [
+      "Investigate Universe / Exoplanets",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2026-10-01",
+        "title": "Launch / planned launch",
+        "description": "2026-2027"
+      }
+    ],
+    "official_url": "https://roman.gsfc.nasa.gov/",
+    "date_precision": "year",
+    "launch_window": "2026-2027",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "artemis-ii",
+    "name": "Artemis II",
+    "agency_ids": [
+      "nasa",
+      "csa"
+    ],
+    "launch_date": "2026-12-01",
+    "status": "planned",
+    "target": "Moon",
+    "category": "crewed-lunar-flyby",
+    "launch_vehicle": "SLS Block 1",
+    "summary": "First crewed Artemis mission around the Moon.",
+    "importance": "Will validate deep-space crew systems before lunar landing missions.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2026-12-01",
+        "title": "Launch / planned launch",
+        "description": "Official schedule subject to update"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Official schedule subject to update",
+    "partner_agency_ids": [
+      "csa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "change-7",
+    "name": "Chang\u2019e 7",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2026-12-01",
+    "status": "planned",
+    "target": "Moon south pole",
+    "category": "lunar-orbiter-lander-rover",
+    "launch_vehicle": "Long March 5",
+    "summary": "Multi-element lunar south-pole exploration mission.",
+    "importance": "Will investigate resources, terrain and environment near the lunar south pole.",
+    "objectives": [
+      "Investigate Moon south pole",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2026-12-01",
+        "title": "Launch / planned launch",
+        "description": "2026"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2026",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mmx",
+    "name": "Martian Moons eXploration",
+    "agency_ids": [
+      "jaxa"
+    ],
+    "launch_date": "2026-12-01",
+    "status": "planned",
+    "target": "Phobos and Deimos",
+    "category": "sample-return",
+    "launch_vehicle": "H3",
+    "summary": "Mission to study Mars\u2019s moons and return samples from Phobos.",
+    "importance": "Could resolve the origin of the Martian moons and improve Mars-system history.",
+    "objectives": [
+      "Investigate Phobos and Deimos",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2026-12-01",
+        "title": "Launch / planned launch",
+        "description": "2026"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2026",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "plato",
+    "name": "PLATO",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2026-12-01",
+    "status": "planned",
+    "target": "Exoplanets",
+    "category": "space-telescope",
+    "launch_vehicle": "Ariane 6",
+    "summary": "Exoplanet and stellar-characterisation mission.",
+    "importance": "Will find and characterise Earth-sized planets around nearby stars.",
+    "objectives": [
+      "Investigate Exoplanets",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2026-12-01",
+        "title": "Launch / planned launch",
+        "description": "2026-2027"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2026-2027",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "gaganyaan-1",
+    "name": "Gaganyaan Crewed Demonstration",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2027-01-01",
+    "status": "planned",
+    "target": "Earth orbit",
+    "category": "crewed-spaceflight",
+    "launch_vehicle": "Human-rated LVM3",
+    "summary": "India\u2019s first planned independent crewed orbital mission.",
+    "importance": "Will establish national human-spaceflight capability.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2027-01-01",
+        "title": "Launch / planned launch",
+        "description": "Official schedule subject to update"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Official schedule subject to update",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "neo-surveyor",
+    "name": "NEO Surveyor",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2027-09-01",
+    "status": "planned",
+    "target": "Near-Earth objects",
+    "category": "space-telescope",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Infrared survey telescope dedicated to potentially hazardous objects.",
+    "importance": "Will substantially improve discovery and characterisation of near-Earth asteroids.",
+    "objectives": [
+      "Investigate Near-Earth objects",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2027-09-01",
+        "title": "Launch / planned launch",
+        "description": "2027-2028"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2027-2028",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "artemis-iii",
+    "name": "Artemis III",
+    "agency_ids": [
+      "nasa",
+      "esa"
+    ],
+    "launch_date": "2027-12-01",
+    "status": "planned",
+    "target": "Moon",
+    "category": "crewed-lunar-landing",
+    "launch_vehicle": "SLS Block 1",
+    "summary": "Planned crewed lunar surface mission.",
+    "importance": "Intended to return astronauts to the lunar surface and begin sustained exploration.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2027-12-01",
+        "title": "Launch / planned launch",
+        "description": "No earlier than 2027; schedule subject to update"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "No earlier than 2027; schedule subject to update",
+    "partner_agency_ids": [
+      "esa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "dragonfly",
+    "name": "Dragonfly",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2028-07-01",
+    "status": "planned",
+    "target": "Titan",
+    "category": "rotorcraft-lander",
+    "launch_vehicle": "Falcon Heavy",
+    "summary": "Nuclear-powered rotorcraft for Saturn\u2019s moon Titan.",
+    "importance": "Will explore diverse locations and investigate prebiotic chemistry and habitability.",
+    "objectives": [
+      "Investigate Titan",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2028-07-01",
+        "title": "Launch / planned launch",
+        "description": "2028"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2028",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "rosalind-franklin",
+    "name": "Rosalind Franklin Rover",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2028-10-01",
+    "status": "planned",
+    "target": "Mars",
+    "category": "rover",
+    "launch_vehicle": "TBD",
+    "summary": "ExoMars rover designed to drill for subsurface samples.",
+    "importance": "Will search for preserved signs of past life below the radiation-affected surface.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2028-10-01",
+        "title": "Launch / planned launch",
+        "description": "2028"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2028",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "chandrayaan-4",
+    "name": "Chandrayaan-4",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2028-12-01",
+    "status": "planned",
+    "target": "Moon",
+    "category": "lunar-sample-return",
+    "launch_vehicle": "Multiple launches planned",
+    "summary": "Planned Indian lunar sample-return mission.",
+    "importance": "Develops docking, ascent and Earth-return capabilities for advanced exploration.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2028-12-01",
+        "title": "Launch / planned launch",
+        "description": "Late 2020s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Late 2020s",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "change-8",
+    "name": "Chang\u2019e 8",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2028-12-01",
+    "status": "planned",
+    "target": "Moon south pole",
+    "category": "lunar-technology-demonstration",
+    "launch_vehicle": "Long March 5",
+    "summary": "Lunar south-pole resource and technology demonstration mission.",
+    "importance": "Supports plans for a future international lunar research station.",
+    "objectives": [
+      "Investigate Moon south pole",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2028-12-01",
+        "title": "Launch / planned launch",
+        "description": "2028"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2028",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "lupex",
+    "name": "LUPEX / Chandrayaan-5",
+    "agency_ids": [
+      "isro",
+      "jaxa"
+    ],
+    "launch_date": "2028-12-01",
+    "status": "planned",
+    "target": "Moon south pole",
+    "category": "lunar-lander-rover",
+    "launch_vehicle": "H3",
+    "summary": "Joint lunar polar exploration mission.",
+    "importance": "Will investigate water and resources in permanently shadowed polar terrain.",
+    "objectives": [
+      "Investigate Moon south pole",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2028-12-01",
+        "title": "Launch / planned launch",
+        "description": "Late 2020s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Late 2020s",
+    "partner_agency_ids": [
+      "jaxa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "tianwen-3",
+    "name": "Tianwen-3",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2028-12-01",
+    "status": "planned",
+    "target": "Mars",
+    "category": "sample-return",
+    "launch_vehicle": "Long March",
+    "summary": "Planned Mars sample-return campaign.",
+    "importance": "Aims to return Martian material to Earth for laboratory study.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2028-12-01",
+        "title": "Launch / planned launch",
+        "description": "Late 2020s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Late 2020s",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "ariel",
+    "name": "Ariel",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2029-12-01",
+    "status": "planned",
+    "target": "Exoplanets",
+    "category": "space-telescope",
+    "launch_vehicle": "Ariane 6",
+    "summary": "Atmospheric Remote-sensing Infrared Exoplanet Large-survey.",
+    "importance": "Will perform a population-level survey of exoplanet atmospheres.",
+    "objectives": [
+      "Investigate Exoplanets",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2029-12-01",
+        "title": "Launch / planned launch",
+        "description": "2029"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2029",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "comet-interceptor",
+    "name": "Comet Interceptor",
+    "agency_ids": [
+      "esa",
+      "jaxa"
+    ],
+    "launch_date": "2029-12-01",
+    "status": "planned",
+    "target": "Pristine comet or interstellar object",
+    "category": "comet-flyby",
+    "launch_vehicle": "Ariane 6",
+    "summary": "Mission that will wait at L2 for a suitable newly discovered target.",
+    "importance": "Introduces rapid-response exploration of a dynamically new comet.",
+    "objectives": [
+      "Investigate Pristine comet or interstellar object",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2029-12-01",
+        "title": "Launch / planned launch",
+        "description": "2029"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "2029",
+    "partner_agency_ids": [
+      "jaxa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "sputnik-1",
+    "name": "Sputnik 1",
+    "agency_ids": [
+      "roscosmos"
+    ],
+    "launch_date": "1957-10-04",
+    "status": "completed",
+    "target": "Earth orbit",
+    "category": "technology-demonstration",
+    "launch_vehicle": "Sputnik 8K71PS",
+    "summary": "The first artificial satellite.",
+    "importance": "Opened the space age and demonstrated orbital launch capability.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1957-10-04",
+        "title": "Launch / planned launch",
+        "description": "Sputnik 1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1958-01-04",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "luna-2",
+    "name": "Luna 2",
+    "agency_ids": [
+      "roscosmos"
+    ],
+    "launch_date": "1959-09-12",
+    "status": "completed",
+    "target": "Moon",
+    "category": "lunar-impact",
+    "launch_vehicle": "Luna 8K72",
+    "summary": "First human-made object to reach the Moon.",
+    "importance": "Confirmed that spacecraft could navigate to another celestial body.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1959-09-12",
+        "title": "Launch / planned launch",
+        "description": "Luna 2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1959-09-14",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

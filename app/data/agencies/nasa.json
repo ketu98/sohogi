@@ -1,0 +1,15 @@
+{
+  "id": "nasa",
+  "name": "National Aeronautics and Space Administration",
+  "short_name": "NASA",
+  "country": "United States",
+  "founded": "1958-07-29",
+  "headquarters": "Washington, D.C.",
+  "type": "government",
+  "summary": "United States civil space agency for exploration, science, aeronautics and human spaceflight.",
+  "importance": "NASA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.nasa.gov/",
+  "accent": "#5596ff",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "celestial-bodies",
+    "title": "Celestial Bodies and Their Evolution",
+    "track": "Astronomy",
+    "level": "Foundation",
+    "icon": "✦",
+    "summary": "Classify planets, dwarf planets, moons, asteroids, comets, stars, nebulae, neutron stars and black holes.",
+    "objectives": [
+      "Compare rocky and giant planets",
+      "Understand stellar birth and death",
+      "Relate mass, composition and temperature to evolution"
+    ],
+    "concepts": [
+      {
+        "title": "Planetary families",
+        "text": "Rocky worlds are compact and metal-rich; giant planets contain large envelopes of gas or volatile material."
+      },
+      {
+        "title": "Small bodies",
+        "text": "Asteroids and comets preserve material from the early Solar System and can reveal how planets formed."
+      },
+      {
+        "title": "Stellar remnants",
+        "text": "Depending on mass, stars can end as white dwarfs, neutron stars or black holes."
+      }
+    ],
+    "case_study": "JWST, Gaia, Hayabusa2 and OSIRIS-REx observe different parts of this cosmic story.",
+    "links": [
+      [
+        "Stars Explorer",
+        "/stars-view"
+      ],
+      [
+        "Solar System",
+        "/solar-system-view"
+      ]
+    ],
+    "visual_type": "stellar-evolution",
+    "chapters": [
+      {
+        "title": "A useful way to classify celestial bodies",
+        "paragraphs": [
+          "Celestial bodies can be classified by what they are made of, how they formed, how massive they are and whether they generate their own energy. Planets and moons primarily reflect light, while stars produce energy through nuclear fusion.",
+          "The boundary between categories is not always simple. Brown dwarfs, dwarf planets, active asteroids and captured moons show that nature forms a continuum rather than perfectly separated boxes."
+        ],
+        "key_points": [
+          "Composition controls density, atmosphere and internal structure.",
+          "Mass controls gravity, pressure, temperature and long-term evolution.",
+          "Location and formation history influence volatile content and surface conditions."
+        ]
+      },
+      {
+        "title": "Rocky planets, gas giants and ice giants",
+        "paragraphs": [
+          "Rocky planets have metal-rich cores and silicate mantles. Their surfaces can preserve volcanoes, impact craters, tectonic structures and evidence of liquid water.",
+          "Gas giants are dominated by hydrogen and helium, whereas ice giants contain larger fractions of water, ammonia and methane-rich material beneath their atmospheres."
+        ],
+        "comparison": [
+          [
+            "Property",
+            "Rocky planet",
+            "Gas giant",
+            "Ice giant"
+          ],
+          [
+            "Typical size",
+            "Small to medium",
+            "Very large",
+            "Large"
+          ],
+          [
+            "Main material",
+            "Rock and metal",
+            "Hydrogen and helium",
+            "Volatile-rich interior"
+          ],
+          [
+            "Visible surface",
+            "Solid surface",
+            "No simple solid surface",
+            "No simple solid surface"
+          ],
+          [
+            "Examples",
+            "Earth, Mars",
+            "Jupiter, Saturn",
+            "Uranus, Neptune"
+          ]
+        ]
+      },
+      {
+        "title": "Small bodies preserve ancient Solar System material",
+        "paragraphs": [
+          "Asteroids are commonly rocky or metallic, while comets contain larger quantities of volatile ice. Both populations preserve records of the protoplanetary disk from which planets formed.",
+          "A comet develops a coma and tails when sunlight heats its surface. The ion tail points approximately away from the Sun because of the solar wind, while the dust tail follows a curved orbital path."
+        ],
+        "key_points": [
+          "Near-Earth objects are defined by orbit, not by composition.",
+          "Meteor is the atmospheric light phenomenon; meteorite is material that reaches the ground.",
+          "Sample-return missions allow laboratory analysis far beyond spacecraft instrument capability."
+        ]
+      },
+      {
+        "title": "How stars are born and evolve",
+        "paragraphs": [
+          "Stars form when portions of cold molecular clouds collapse under gravity. As material contracts, gravitational energy becomes heat until the core reaches temperatures high enough for hydrogen fusion.",
+          "A star's initial mass is the strongest predictor of its lifetime and final state. Massive stars consume fuel quickly and may end in supernovae, whereas lower-mass stars evolve more slowly."
+        ],
+        "process": [
+          "Molecular cloud",
+          "Collapsing protostar",
+          "Main-sequence fusion",
+          "Giant or supergiant phase",
+          "White dwarf, neutron star or black hole"
+        ]
+      },
+      {
+        "title": "Compact remnants and extreme gravity",
+        "paragraphs": [
+          "A white dwarf is supported mainly by electron degeneracy pressure. A neutron star compresses matter to nuclear-scale densities and may rotate rapidly as a pulsar.",
+          "A black hole forms when no known pressure can stop gravitational collapse. Its event horizon is a boundary in spacetime, not a material surface."
+        ],
+        "misconception": "Black holes do not automatically pull in everything around them. At a safe distance, an object orbits a black hole according to the same gravitational rules as it would orbit any object of equal mass."
+      },
+      {
+        "title": "How scientists learn about distant objects",
+        "paragraphs": [
+          "Astronomers combine visible light, infrared, ultraviolet, radio waves, X-rays, gamma rays, particles and gravitational waves. Each messenger reveals a different physical process.",
+          "Spectroscopy identifies chemical elements, temperature, velocity and magnetic effects by examining how intensity changes with wavelength."
+        ],
+        "case_examples": [
+          "JWST studies early galaxies, star formation and planetary atmospheres in infrared.",
+          "Gaia measures positions and motions of stars to map the Milky Way.",
+          "Hayabusa2 and OSIRIS-REx returned asteroid samples for laboratory analysis."
+        ]
+      }
+    ],
+    "equation_details": null,
+    "summary_box": [
+      "Composition and mass are the two most useful starting points for classification.",
+      "Stars generate energy; planets, moons and small bodies mainly reflect or re-radiate energy.",
+      "Stellar evolution is strongly controlled by initial mass.",
+      "Multiple observing wavelengths are required for a complete physical picture."
+    ],
+    "duration_minutes": 35,
+    "difficulty_note": "Technical introduction with minimal mathematics"
+  },
+  {
+    "id": "orbital-mechanics",
+    "title": "Orbital Mechanics and Celestial Motion",
+    "track": "Mission Design",
+    "level": "Engineering",
+    "icon": "◎",
+    "summary": "Learn velocity, energy, orbital elements, transfers, inclination changes and gravitational spheres of influence.",
+    "objectives": [
+      "Read classical orbital elements",
+      "Understand why plane changes are expensive",
+      "Compare Hohmann and faster transfers"
+    ],
+    "concepts": [
+      {
+        "title": "Orbit as energy",
+        "text": "An orbit is a balance of kinetic and gravitational potential energy. Changing velocity changes the orbit."
+      },
+      {
+        "title": "Orbital elements",
+        "text": "Semi-major axis, eccentricity, inclination and three orientation angles describe an ideal Keplerian orbit."
+      },
+      {
+        "title": "Delta-v",
+        "text": "Mission design is commonly budgeted by velocity changes rather than distance alone."
+      }
+    ],
+    "equation": "v = sqrt(mu(2/r - 1/a))",
+    "case_study": "A geostationary satellite launch may use parking orbit, transfer orbit and circularisation burns.",
+    "links": [
+      [
+        "Tracked Objects",
+        "/#objects-panel"
+      ],
+      [
+        "Missions",
+        "/missions-view"
+      ]
+    ],
+    "visual_type": "orbit-transfer",
+    "chapters": [
+      {
+        "title": "Orbit is controlled motion under gravity",
+        "paragraphs": [
+          "A spacecraft in orbit is continuously falling. Its sideways velocity causes the surface of the central body to curve away at approximately the same rate as the spacecraft falls.",
+          "An orbit is therefore not the absence of gravity. Low-Earth-orbit spacecraft still experience strong terrestrial gravity."
+        ],
+        "key_points": [
+          "More orbital energy generally raises the far side of an orbit.",
+          "A burn changes the orbit most effectively when performed at a strategically chosen point.",
+          "Position and velocity together define the instantaneous orbital state."
+        ]
+      },
+      {
+        "title": "Reading the six classical orbital elements",
+        "paragraphs": [
+          "Semi-major axis sets the orbit's scale. Eccentricity sets its shape. Inclination defines the tilt relative to a reference plane.",
+          "The longitude of ascending node, argument of periapsis and true anomaly describe orientation and the object's current location."
+        ],
+        "comparison": [
+          [
+            "Element",
+            "Meaning",
+            "Typical question answered"
+          ],
+          [
+            "a",
+            "Semi-major axis",
+            "How large is the orbit?"
+          ],
+          [
+            "e",
+            "Eccentricity",
+            "How circular or stretched is it?"
+          ],
+          [
+            "i",
+            "Inclination",
+            "How tilted is the orbital plane?"
+          ],
+          [
+            "Ω",
+            "Ascending-node longitude",
+            "Where does the plane cross the reference plane?"
+          ],
+          [
+            "ω",
+            "Argument of periapsis",
+            "Where is closest approach in the orbital plane?"
+          ],
+          [
+            "ν",
+            "True anomaly",
+            "Where is the spacecraft now?"
+          ]
+        ]
+      },
+      {
+        "title": "The vis-viva relationship",
+        "paragraphs": [
+          "The vis-viva equation relates orbital speed to the current distance from the central body and the orbit's semi-major axis.",
+          "It explains why a spacecraft moves faster near periapsis and slower near apoapsis."
+        ],
+        "equation_breakdown": {
+          "equation": "v = √[ μ (2/r − 1/a) ]",
+          "symbols": [
+            [
+              "v",
+              "Orbital speed",
+              "m/s"
+            ],
+            [
+              "μ",
+              "Standard gravitational parameter GM",
+              "m³/s²"
+            ],
+            [
+              "r",
+              "Current distance from the central body",
+              "m"
+            ],
+            [
+              "a",
+              "Semi-major axis",
+              "m"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Hohmann transfers and impulsive burns",
+        "paragraphs": [
+          "A Hohmann transfer uses two idealized instantaneous burns to move between coplanar circular orbits. It is energy-efficient but not always the fastest option.",
+          "The first burn enters an elliptical transfer orbit. The second burn circularizes at the destination orbit."
+        ],
+        "process": [
+          "Initial circular orbit",
+          "Prograde departure burn",
+          "Elliptical transfer coast",
+          "Arrival at opposite apsis",
+          "Circularization burn"
+        ]
+      },
+      {
+        "title": "Why plane changes are expensive",
+        "paragraphs": [
+          "Changing orbital inclination changes the direction of velocity. The cost grows with both speed and turn angle.",
+          "Plane changes are therefore usually performed where velocity is low or combined with another required burn."
+        ],
+        "misconception": "A spacecraft cannot simply turn in space like an aircraft. Redirecting a high orbital velocity vector requires substantial delta-v."
+      },
+      {
+        "title": "Patched conics and spheres of influence",
+        "paragraphs": [
+          "Interplanetary mission design often approximates the trajectory as a sequence of two-body problems. The spacecraft is first modeled relative to Earth, then the Sun, then the destination.",
+          "High-fidelity design later includes perturbations, finite-duration burns, nonspherical gravity, atmospheric effects and navigation uncertainty."
+        ],
+        "case_examples": [
+          "A geostationary satellite may use parking orbit, transfer orbit and apogee circularization.",
+          "A Mars mission departs Earth's sphere of influence, follows a heliocentric trajectory and approaches Mars for capture or entry.",
+          "Gravity assists exchange energy and angular momentum with a moving planet."
+        ]
+      }
+    ],
+    "summary_box": [
+      "Delta-v, not distance alone, is the central mission-design currency.",
+      "Burn timing and direction matter as much as burn magnitude.",
+      "Plane changes are especially expensive at high speed.",
+      "Simple two-body models are the foundation for more realistic numerical trajectories."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Engineering concepts, equations and trade-offs"
+  },
+  {
+    "id": "rocket-anatomy",
+    "title": "Rocket Anatomy and Structural Design",
+    "track": "Launch Vehicles",
+    "level": "Foundation",
+    "icon": "▲",
+    "summary": "Explore payload fairings, tanks, interstages, avionics, thrust structures, engines, boosters and separation systems.",
+    "objectives": [
+      "Identify major rocket sections",
+      "Understand structural loads and mass fraction",
+      "See how staging and separation work"
+    ],
+    "concepts": [
+      {
+        "title": "Load path",
+        "text": "Thrust travels from engines through the structure while aerodynamic, vibration and inertial loads act on the vehicle."
+      },
+      {
+        "title": "Propellant tanks",
+        "text": "Tanks occupy much of a launch vehicle and must be light, strong and compatible with their propellants."
+      },
+      {
+        "title": "Guidance and avionics",
+        "text": "Computers combine sensor data and commands to steer engines, control attitude and trigger events."
+      }
+    ],
+    "case_study": "Compare PSLV's four stages with Falcon 9's reusable two-stage architecture and LVM3's boosters-core-upper-stage stack.",
+    "links": [
+      [
+        "Launch Vehicles",
+        "/launch-vehicles-view"
+      ],
+      [
+        "PSLV",
+        "/launch-vehicles-view/pslv"
+      ]
+    ],
+    "visual_type": "rocket-cutaway",
+    "chapters": [
+      {
+        "title": "The complete launch stack",
+        "paragraphs": [
+          "A launch vehicle is a system of structures, tanks, engines, avionics, thermal protection, separation hardware and ground interfaces.",
+          "The payload sits at the top because it must be protected from vibration, acoustics, aerodynamic pressure and contamination."
+        ],
+        "process": [
+          "Payload and fairing",
+          "Payload adapter",
+          "Upper stage",
+          "Interstage",
+          "Core stage",
+          "Boosters and engines"
+        ]
+      },
+      {
+        "title": "Propellant tanks dominate rocket volume",
+        "paragraphs": [
+          "Most launch-vehicle volume is occupied by propellant. Tanks must carry internal pressure and flight loads while remaining extremely light.",
+          "Cryogenic tanks also require insulation and must accommodate thermal contraction, boil-off and slosh."
+        ],
+        "key_points": [
+          "Common bulkheads can reduce mass but increase thermal and manufacturing complexity.",
+          "Baffles limit propellant slosh that could disturb guidance.",
+          "Ullage systems settle propellant near outlets before ignition in microgravity."
+        ]
+      },
+      {
+        "title": "Load paths and structural efficiency",
+        "paragraphs": [
+          "Engine thrust enters the thrust structure and travels through the vehicle. At the same time, aerodynamic bending, vibration and inertial loads act in multiple directions.",
+          "Designers aim for a high mass fraction: as much useful propellant and payload as possible, with only enough structure to survive all credible loads."
+        ],
+        "misconception": "A stronger structure is not automatically a better rocket. Excess structure reduces payload and may require even more propellant."
+      },
+      {
+        "title": "Avionics, guidance and flight computers",
+        "paragraphs": [
+          "Flight computers estimate position, velocity and attitude from inertial sensors and other navigation sources. Guidance calculates the desired trajectory, while control commands actuators.",
+          "Redundant computers and fault-management logic are used because a single undetected failure can destroy the mission."
+        ],
+        "key_points": [
+          "IMUs measure angular rate and acceleration.",
+          "Engine gimbaling or aerodynamic surfaces create steering torque.",
+          "Range-safety systems protect people and property."
+        ]
+      },
+      {
+        "title": "Staging and separation",
+        "paragraphs": [
+          "Once a stage has consumed its propellant, carrying its tanks and engines is inefficient. Separation removes this dead mass.",
+          "Pyrotechnic devices, pneumatic pushers, springs or mechanical systems create a clean separation before the next engine ignites."
+        ],
+        "process": [
+          "Engine cutoff",
+          "Structural latches release",
+          "Stages physically separate",
+          "Collision clearance confirmed",
+          "Upper-stage ignition",
+          "Discarded stage follows disposal trajectory"
+        ]
+      },
+      {
+        "title": "Comparing real architectures",
+        "comparison": [
+          [
+            "Vehicle",
+            "Architecture",
+            "Design emphasis"
+          ],
+          [
+            "PSLV",
+            "Four alternating solid/liquid stages",
+            "Versatility and precise deployment"
+          ],
+          [
+            "Falcon 9",
+            "Reusable liquid first stage + liquid upper stage",
+            "Operational reuse and high cadence"
+          ],
+          [
+            "LVM3",
+            "Twin solid boosters + liquid core + cryogenic upper stage",
+            "Heavy payload and human-rating path"
+          ],
+          [
+            "SLS",
+            "Twin solid boosters + cryogenic core + upper stage",
+            "High-energy crewed and deep-space missions"
+          ]
+        ],
+        "case_examples": [
+          "Falcon 9 returns its first stage using entry and landing burns.",
+          "LVM3 uses the CE-20 cryogenic engine on its C25 upper stage.",
+          "PSLV's upper stage can support multiple satellite deployments."
+        ]
+      }
+    ],
+    "summary_box": [
+      "A rocket is an integrated vehicle, not merely an engine with tanks.",
+      "Mass efficiency governs almost every structural decision.",
+      "Separation and avionics are mission-critical systems.",
+      "Different architectures optimize for different payloads, costs and operational goals."
+    ],
+    "duration_minutes": 35,
+    "difficulty_note": "Technical introduction with minimal mathematics"
+  },
+  {
+    "id": "propellants",
+    "title": "Rocket Fuels and Propellant Chemistry",
+    "track": "Propulsion",
+    "level": "Engineering",
+    "icon": "◈",
+    "summary": "Compare solid propellant, kerosene, methane, hydrogen, hypergolic liquids and hybrid systems.",
+    "objectives": [
+      "Separate fuel, oxidizer and propellant concepts",
+      "Compare density and specific impulse",
+      "Understand storage, ignition and toxicity trade-offs"
+    ],
+    "concepts": [
+      {
+        "title": "Cryogenic propellants",
+        "text": "Liquid oxygen, hydrogen and methane require low-temperature storage but can provide high performance."
+      },
+      {
+        "title": "Hypergolic propellants",
+        "text": "Some fuel-oxidizer pairs ignite on contact, making reliable restart possible but introducing toxicity and handling risks."
+      },
+      {
+        "title": "Solid propellant",
+        "text": "Fuel and oxidizer are cast together. Solid motors are compact and powerful but cannot usually be throttled or shut down."
+      }
+    ],
+    "case_study": "Falcon 9 uses RP-1/LOX, Starship uses methane/LOX, and many upper stages use hydrogen/LOX.",
+    "links": [
+      [
+        "Rocket Engines",
+        "/engines-view"
+      ],
+      [
+        "Raptor",
+        "/engines-view/raptor"
+      ]
+    ],
+    "visual_type": "propellant-comparison",
+    "chapters": [
+      {
+        "title": "Fuel, oxidizer and propellant",
+        "paragraphs": [
+          "Fuel is the material that releases chemical energy when oxidized. The oxidizer supplies oxygen or another oxidizing species. Together they are called propellants.",
+          "Rockets carry oxidizer because there is no atmospheric oxygen available in space."
+        ],
+        "key_points": [
+          "Performance depends on combustion temperature and exhaust molecular mass.",
+          "Density affects tank size and vehicle structure.",
+          "Storability and ignition reliability can matter more than peak performance."
+        ]
+      },
+      {
+        "title": "Liquid oxygen and kerosene",
+        "paragraphs": [
+          "LOX/RP-1 provides high thrust and high propellant density. It is widely used in booster stages such as Falcon 9.",
+          "Kerosene can form deposits in fuel-rich cooling passages and generally provides lower specific impulse than hydrogen."
+        ],
+        "case_examples": [
+          "Merlin uses rocket-grade kerosene and liquid oxygen.",
+          "Soyuz and several historical launch systems use kerosene-family fuels.",
+          "Dense propellants help keep booster stages compact."
+        ]
+      },
+      {
+        "title": "Liquid hydrogen and oxygen",
+        "paragraphs": [
+          "Hydrogen produces low-molecular-mass exhaust and excellent specific impulse, especially in vacuum.",
+          "Its very low density requires large tanks, and storage near 20 kelvin creates insulation and boil-off challenges."
+        ],
+        "comparison": [
+          [
+            "Attribute",
+            "LOX/RP-1",
+            "LOX/LH₂",
+            "LOX/CH₄"
+          ],
+          [
+            "Density",
+            "High",
+            "Very low",
+            "Medium"
+          ],
+          [
+            "Specific impulse",
+            "Good",
+            "Very high",
+            "High"
+          ],
+          [
+            "Soot/coking",
+            "Possible",
+            "None",
+            "Low"
+          ],
+          [
+            "Cryogenic difficulty",
+            "Moderate",
+            "Very high",
+            "High"
+          ],
+          [
+            "Typical use",
+            "Boosters",
+            "Upper/core stages",
+            "Reusable future systems"
+          ]
+        ]
+      },
+      {
+        "title": "Methane and reusable systems",
+        "paragraphs": [
+          "Methane is denser and easier to store than hydrogen while burning cleaner than kerosene. This makes it attractive for reusable engines.",
+          "Methane may also be producible from local resources on Mars when combined with an oxidizer-production system."
+        ],
+        "case_examples": [
+          "Raptor uses liquid methane and liquid oxygen.",
+          "BE-4 and several new launch vehicles also use methane.",
+          "In-situ resource utilization is a major reason methane is discussed for Mars architectures."
+        ]
+      },
+      {
+        "title": "Hypergolic liquids",
+        "paragraphs": [
+          "Hypergolic fuel and oxidizer ignite spontaneously on contact. This supports reliable restarts without a separate ignition system.",
+          "The disadvantages are toxicity, environmental hazard and demanding ground operations."
+        ],
+        "misconception": "Hypergolic does not mean low-performance or obsolete. These propellants remain valuable where long storage and reliable ignition dominate."
+      },
+      {
+        "title": "Solid and hybrid propulsion",
+        "paragraphs": [
+          "Solid motors cast fuel and oxidizer into one grain. Grain geometry determines how burning area and thrust change with time.",
+          "Hybrid motors usually combine a solid fuel with a liquid or gaseous oxidizer, seeking some of the simplicity of solids with improved controllability."
+        ],
+        "key_points": [
+          "Solid motors provide high thrust and operational simplicity.",
+          "Most cannot be shut down after ignition.",
+          "Cracks or voids in the grain can create dangerous pressure excursions."
+        ]
+      }
+    ],
+    "summary_box": [
+      "No propellant is best for every mission.",
+      "Density, storage, toxicity, restart and cost must be considered with specific impulse.",
+      "Hydrogen excels in performance; kerosene excels in density; methane is attractive for reuse.",
+      "Hypergolics and solids remain valuable because reliability and storage can outweigh peak efficiency."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Engineering concepts, equations and trade-offs"
+  },
+  {
+    "id": "engine-makeup",
+    "title": "Inside a Liquid Rocket Engine",
+    "track": "Propulsion",
+    "level": "Engineering",
+    "icon": "⚙",
+    "summary": "Follow propellant through valves, pumps, injectors, chamber, throat and nozzle.",
+    "objectives": [
+      "Understand injector atomisation",
+      "Explain turbopump purpose",
+      "Relate chamber pressure and nozzle expansion to thrust"
+    ],
+    "concepts": [
+      {
+        "title": "Injector",
+        "text": "The injector meters and mixes propellants into fine streams or droplets for stable combustion."
+      },
+      {
+        "title": "Combustion chamber",
+        "text": "Chemical energy becomes hot, high-pressure gas. Cooling passages prevent the chamber wall from melting."
+      },
+      {
+        "title": "Nozzle",
+        "text": "A converging-diverging nozzle accelerates gas to supersonic speed and converts thermal energy into directed exhaust velocity."
+      }
+    ],
+    "equation": "F = mdot*ve + (pe-pa)*Ae",
+    "case_study": "Vikas, Merlin, CE-20 and Raptor solve the same basic problem with different propellants and cycles.",
+    "links": [
+      [
+        "Engine Catalogue",
+        "/engines-view"
+      ],
+      [
+        "CE-20",
+        "/engines-view/ce-20"
+      ]
+    ],
+    "visual_type": "engine-cutaway",
+    "chapters": [
+      {
+        "title": "From tanks to thrust",
+        "paragraphs": [
+          "A liquid rocket engine meters fuel and oxidizer, raises their pressure, injects them into a chamber, releases chemical energy and expands the hot gas through a nozzle.",
+          "The complete system also needs valves, sensors, ignition, controls, seals, bearings and cooling."
+        ],
+        "process": [
+          "Propellant tanks",
+          "Feed lines and valves",
+          "Pumps or tank pressure",
+          "Injector",
+          "Combustion chamber",
+          "Nozzle throat",
+          "Expansion nozzle and exhaust"
+        ]
+      },
+      {
+        "title": "Turbopumps",
+        "paragraphs": [
+          "Turbopumps raise propellant pressure above chamber pressure and can deliver enormous flow rates from lightweight tanks.",
+          "A turbine extracts energy from hot gas or heated propellant to drive the pumps through a shaft."
+        ],
+        "key_points": [
+          "Cavitation can damage pumps when inlet pressure is insufficient.",
+          "Bearings and seals operate under extreme speed and temperature.",
+          "Pump design differs for low-density hydrogen and dense oxidizers."
+        ]
+      },
+      {
+        "title": "Injector design and combustion stability",
+        "paragraphs": [
+          "The injector breaks propellants into jets or droplets and distributes mixture across the chamber.",
+          "Poor mixing reduces efficiency, while unstable pressure oscillations can damage an engine within milliseconds."
+        ],
+        "misconception": "Combustion is not simply a flame sitting in an empty chamber. It is a high-frequency, coupled fluid, acoustic and chemical process."
+      },
+      {
+        "title": "The combustion chamber",
+        "paragraphs": [
+          "The chamber must contain hot gas at high pressure while maintaining stable combustion and transferring manageable heat into the walls.",
+          "Higher chamber pressure can improve performance and reduce engine size, but increases pump power, stress and development difficulty."
+        ],
+        "equation_breakdown": {
+          "equation": "F = ṁvₑ + (pₑ − pₐ)Aₑ",
+          "symbols": [
+            [
+              "F",
+              "Thrust",
+              "N"
+            ],
+            [
+              "ṁ",
+              "Propellant mass flow rate",
+              "kg/s"
+            ],
+            [
+              "vₑ",
+              "Exhaust velocity",
+              "m/s"
+            ],
+            [
+              "pₑ",
+              "Nozzle exit pressure",
+              "Pa"
+            ],
+            [
+              "pₐ",
+              "Ambient pressure",
+              "Pa"
+            ],
+            [
+              "Aₑ",
+              "Nozzle exit area",
+              "m²"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Cooling the chamber and nozzle",
+        "paragraphs": [
+          "Combustion temperatures can exceed the melting point of chamber materials. Regenerative cooling sends propellant through channels in the walls before injection.",
+          "Film cooling, ablative liners and radiative cooling may also be used depending on mission duration and engine size."
+        ],
+        "key_points": [
+          "Cooling is part of the engine cycle, not an afterthought.",
+          "Hydrogen is an excellent coolant but difficult to contain.",
+          "Thermal gradients create fatigue during repeated starts."
+        ]
+      },
+      {
+        "title": "Nozzle expansion",
+        "paragraphs": [
+          "The converging section accelerates subsonic flow toward the throat. At the throat the flow becomes sonic, and the diverging section accelerates it to supersonic speed.",
+          "A large expansion ratio is efficient in vacuum but can cause flow separation at sea level."
+        ],
+        "comparison": [
+          [
+            "Engine",
+            "Environment",
+            "Nozzle feature"
+          ],
+          [
+            "Sea-level booster engine",
+            "Atmosphere",
+            "Shorter nozzle, lower expansion"
+          ],
+          [
+            "Vacuum upper-stage engine",
+            "Near vacuum",
+            "Large expansion bell"
+          ],
+          [
+            "Aerospike concept",
+            "Changing altitude",
+            "Altitude-compensating external expansion"
+          ]
+        ]
+      }
+    ],
+    "summary_box": [
+      "A liquid engine is a tightly coupled feed, combustion, cooling and nozzle system.",
+      "Turbopumps enable lightweight tanks but introduce major complexity.",
+      "Injectors and combustion stability are central to reliability.",
+      "Nozzle geometry must match the operating environment."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Engineering concepts, equations and trade-offs"
+  },
+  {
+    "id": "engine-cycles",
+    "title": "Rocket Engine Cycles",
+    "track": "Propulsion",
+    "level": "Advanced",
+    "icon": "↻",
+    "summary": "Compare pressure-fed, gas-generator, staged-combustion, expander and full-flow staged-combustion engines.",
+    "objectives": [
+      "Trace energy through each cycle",
+      "Compare complexity and performance",
+      "Understand open and closed cycles"
+    ],
+    "concepts": [
+      {
+        "title": "Gas generator",
+        "text": "A small preburner powers turbopumps and exhausts separately. It is simpler but discards some propellant energy."
+      },
+      {
+        "title": "Staged combustion",
+        "text": "Preburner exhaust enters the main chamber, producing high efficiency at the cost of extreme pressure and complexity."
+      },
+      {
+        "title": "Expander cycle",
+        "text": "Fuel heated in cooling channels drives the turbine, making a clean and restartable cycle suited to upper stages."
+      }
+    ],
+    "case_study": "Merlin uses a gas-generator cycle; RS-25 uses staged combustion; Raptor uses full-flow staged combustion.",
+    "links": [
+      [
+        "Merlin",
+        "/engines-view/merlin-1d"
+      ],
+      [
+        "RS-25",
+        "/engines-view/rs-25"
+      ]
+    ],
+    "visual_type": "cycle-flow",
+    "chapters": [
+      {
+        "title": "Why an engine needs a power cycle",
+        "paragraphs": [
+          "Propellant must enter the chamber at pressure greater than chamber pressure. Engines either use heavy pressurized tanks or machinery powered by part of the propellant flow.",
+          "The cycle describes how propellant powers the pumps and where turbine-driving fluid goes afterward."
+        ],
+        "key_points": [
+          "Open cycles discard turbine exhaust separately.",
+          "Closed cycles route turbine exhaust into the main chamber.",
+          "Higher pressure and efficiency generally increase design complexity."
+        ]
+      },
+      {
+        "title": "Pressure-fed engines",
+        "paragraphs": [
+          "High-pressure gas pushes propellant from tanks into the chamber. The engine is mechanically simple because it has no turbopumps.",
+          "The tanks must withstand high pressure, which becomes mass-intensive for large engines."
+        ],
+        "case_examples": [
+          "Pressure-fed systems are common in spacecraft maneuvering engines.",
+          "They are attractive where reliability and restartability dominate.",
+          "Large booster applications usually favor turbopumps."
+        ]
+      },
+      {
+        "title": "Gas-generator cycle",
+        "paragraphs": [
+          "A small fraction of propellant burns in a gas generator. The hot gas drives the turbine and is then exhausted separately.",
+          "This open cycle is comparatively robust but loses some propellant energy."
+        ],
+        "case_examples": [
+          "Merlin uses a gas-generator cycle.",
+          "Many operational engines favor the cycle's development simplicity.",
+          "Separate turbine exhaust can often be seen near the main plume."
+        ]
+      },
+      {
+        "title": "Staged combustion",
+        "paragraphs": [
+          "A preburner generates turbine gas, but the gas is then routed into the main chamber. This closed cycle captures more energy.",
+          "Oxidizer-rich and fuel-rich versions create different material and combustion challenges."
+        ],
+        "comparison": [
+          [
+            "Cycle",
+            "Efficiency",
+            "Complexity",
+            "Typical advantage"
+          ],
+          [
+            "Gas generator",
+            "Moderate",
+            "Moderate",
+            "Robust development"
+          ],
+          [
+            "Staged combustion",
+            "High",
+            "High",
+            "High chamber pressure"
+          ],
+          [
+            "Full-flow staged combustion",
+            "Very high potential",
+            "Very high",
+            "Lower turbine temperature and full propellant flow"
+          ],
+          [
+            "Expander",
+            "High",
+            "Moderate",
+            "Clean and restartable"
+          ]
+        ]
+      },
+      {
+        "title": "Full-flow staged combustion",
+        "paragraphs": [
+          "Separate fuel-rich and oxidizer-rich preburners drive separate turbopumps. All propellant passes through a preburner before the main chamber.",
+          "The architecture can reduce turbine temperatures and support high chamber pressure, but requires difficult materials and control."
+        ],
+        "case_examples": [
+          "Raptor uses full-flow staged combustion.",
+          "Development requires managing oxygen-rich hot gas and methane-rich hot gas.",
+          "The cycle is attractive for reusable high-performance engines."
+        ]
+      },
+      {
+        "title": "Expander cycles",
+        "paragraphs": [
+          "Fuel absorbs heat while cooling the chamber, expands and drives the turbine. The available heat limits maximum thrust.",
+          "Expander engines are especially suitable for efficient upper stages."
+        ],
+        "misconception": "A more complex cycle is not automatically better. Cost, reliability, thrust class, reuse and mission needs determine the correct architecture."
+      }
+    ],
+    "summary_box": [
+      "Engine cycles are primarily feed-system power strategies.",
+      "Closed cycles recover more energy but are harder to develop.",
+      "Pressure-fed systems trade tank mass for simplicity.",
+      "The best cycle depends on thrust class, mission, reuse and industrial capability."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Integrated mission and system-level reasoning"
+  },
+  {
+    "id": "advanced-propulsion",
+    "title": "Electric, Nuclear and Solar Propulsion",
+    "track": "Propulsion",
+    "level": "Advanced",
+    "icon": "➤",
+    "summary": "Go beyond chemical rockets with ion, Hall-effect, nuclear-thermal, nuclear-electric and photon propulsion.",
+    "objectives": [
+      "Distinguish thrust from efficiency",
+      "Understand long-duration acceleration",
+      "Match propulsion to mission type"
+    ],
+    "concepts": [
+      {
+        "title": "Electric propulsion",
+        "text": "Electric fields accelerate ions to very high exhaust velocity, giving excellent efficiency but low thrust."
+      },
+      {
+        "title": "Nuclear thermal",
+        "text": "A reactor heats propellant directly, potentially improving deep-space transit performance over chemical systems."
+      },
+      {
+        "title": "Solar sails",
+        "text": "Photons carry momentum. A large reflective sail can accelerate without consuming onboard reaction mass."
+      }
+    ],
+    "case_study": "Dawn used ion propulsion; many satellites use Hall thrusters; solar sails have flown technology demonstrations.",
+    "links": [
+      [
+        "Spacecraft",
+        "/spacecraft-view"
+      ],
+      [
+        "Organizations",
+        "/organizations-view"
+      ]
+    ],
+    "visual_type": "propulsion-spectrum",
+    "chapters": [
+      {
+        "title": "Thrust and specific impulse are different",
+        "paragraphs": [
+          "Thrust determines how quickly momentum changes. Specific impulse measures how effectively propellant produces impulse.",
+          "A launch engine needs enough thrust to overcome weight. A deep-space engine can use tiny thrust for months if its efficiency is high."
+        ],
+        "comparison": [
+          [
+            "System",
+            "Thrust",
+            "Efficiency",
+            "Best use"
+          ],
+          [
+            "Chemical rocket",
+            "Very high",
+            "Moderate",
+            "Launch and rapid maneuvers"
+          ],
+          [
+            "Hall thruster",
+            "Low",
+            "High",
+            "Orbit raising and station keeping"
+          ],
+          [
+            "Ion engine",
+            "Very low",
+            "Very high",
+            "Long robotic missions"
+          ],
+          [
+            "Nuclear thermal",
+            "High",
+            "High potential",
+            "Faster crewed deep-space transfer"
+          ],
+          [
+            "Solar sail",
+            "Extremely low",
+            "No reaction mass",
+            "Very long missions"
+          ]
+        ]
+      },
+      {
+        "title": "Ion propulsion",
+        "paragraphs": [
+          "Ion engines ionize a propellant such as xenon and accelerate ions electrostatically through grids.",
+          "An electron source neutralizes the exhaust so the spacecraft does not accumulate charge."
+        ],
+        "case_examples": [
+          "Dawn used ion propulsion to orbit Vesta and Ceres.",
+          "High exhaust velocity enables large accumulated delta-v.",
+          "Power availability limits thrust."
+        ]
+      },
+      {
+        "title": "Hall-effect thrusters",
+        "paragraphs": [
+          "Hall thrusters use electric and magnetic fields to trap electrons and accelerate ions.",
+          "They provide more thrust density than gridded ion engines while retaining high efficiency."
+        ],
+        "key_points": [
+          "Widely used for satellite orbit raising and station keeping.",
+          "Lifetime can be limited by channel-wall erosion.",
+          "Large systems require substantial electrical power."
+        ]
+      },
+      {
+        "title": "Nuclear thermal propulsion",
+        "paragraphs": [
+          "A reactor heats a lightweight propellant, usually hydrogen, which expands through a nozzle.",
+          "Because no combustion oxidizer is required, the exhaust can achieve higher specific impulse than conventional chemical rockets."
+        ],
+        "misconception": "A nuclear thermal rocket is not a nuclear explosion. It is a reactor-based heat source connected to a rocket nozzle."
+      },
+      {
+        "title": "Nuclear electric propulsion",
+        "paragraphs": [
+          "A reactor generates electricity that powers electric thrusters. The system offers very high total mission capability but low acceleration.",
+          "Mass of the reactor, shielding, power conversion and radiators strongly affects design."
+        ],
+        "key_points": [
+          "Useful for cargo and long-duration deep-space science.",
+          "Requires large heat-rejection systems.",
+          "Mission benefit grows when solar power becomes weak."
+        ]
+      },
+      {
+        "title": "Solar sails and photon pressure",
+        "paragraphs": [
+          "Photons carry momentum. Reflection from a large lightweight sail produces continuous force without consuming propellant.",
+          "Sails can adjust orientation to change the direction of acceleration and may reach unusual heliocentric orbits."
+        ],
+        "case_examples": [
+          "IKAROS demonstrated interplanetary solar sailing.",
+          "LightSail demonstrated controlled sailing in Earth orbit.",
+          "Laser-driven sail concepts extend the same momentum-transfer principle."
+        ]
+      }
+    ],
+    "summary_box": [
+      "High thrust and high efficiency solve different mission problems.",
+      "Electric propulsion exchanges acceleration for propellant efficiency.",
+      "Nuclear systems may improve deep-space travel but add safety and thermal complexity.",
+      "Solar sails use external photon momentum and carry no reaction propellant."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Integrated mission and system-level reasoning"
+  },
+  {
+    "id": "space-travel",
+    "title": "Methods for Space Travel",
+    "track": "Mission Design",
+    "level": "Foundation",
+    "icon": "∞",
+    "summary": "Compare ballistic flight, orbital transfer, gravity assist, low-thrust spirals, aerobraking and rendezvous.",
+    "objectives": [
+      "Choose a transfer method",
+      "Understand launch windows",
+      "See why gravity assists exchange momentum"
+    ],
+    "concepts": [
+      {
+        "title": "Transfer orbits",
+        "text": "Spacecraft usually coast along curved paths rather than continuously pointing directly at a destination."
+      },
+      {
+        "title": "Gravity assist",
+        "text": "A moving planet can change a spacecraft's direction and heliocentric energy through a carefully planned flyby."
+      },
+      {
+        "title": "Aerobraking",
+        "text": "Repeated passes through an atmosphere can reduce orbital energy while saving propellant."
+      }
+    ],
+    "case_study": "Voyager used a rare planetary alignment; Mars missions launch near minimum-energy opportunities; BepiColombo uses many flybys.",
+    "links": [
+      [
+        "Mission Catalogue",
+        "/missions-view"
+      ],
+      [
+        "3D Solar System",
+        "/solar-system-view"
+      ]
+    ],
+    "visual_type": "mission-architecture",
+    "chapters": [
+      {
+        "title": "Space travel is trajectory design, not straight-line flight",
+        "paragraphs": [
+          "Spacecraft usually follow curved paths governed by gravity. The shortest geometric route is rarely the route requiring the least propellant.",
+          "Mission designers trade flight time, payload, launch energy, thermal conditions, communication geometry and navigation risk."
+        ],
+        "key_points": [
+          "A launch window exists when planetary geometry supports the intended transfer.",
+          "Parking orbits separate launch operations from departure maneuvers.",
+          "Arrival may require capture, entry, flyby or rendezvous."
+        ]
+      },
+      {
+        "title": "Direct transfers and Hohmann-like transfers",
+        "paragraphs": [
+          "Minimum-energy transfers save propellant but may require long flight times. Faster transfers require greater departure and arrival energy.",
+          "The ideal transfer depends on crew exposure, spacecraft lifetime and mission priority."
+        ],
+        "comparison": [
+          [
+            "Priority",
+            "Likely architecture emphasis"
+          ],
+          [
+            "Minimum propellant",
+            "Longer low-energy transfer"
+          ],
+          [
+            "Minimum travel time",
+            "Higher-energy departure and arrival"
+          ],
+          [
+            "Maximum payload",
+            "Efficient staging and favorable launch window"
+          ],
+          [
+            "Long science mission",
+            "Efficient propulsion and robust power"
+          ]
+        ]
+      },
+      {
+        "title": "Gravity assists",
+        "paragraphs": [
+          "A flyby bends the spacecraft's trajectory in a planet-centered frame. In the Sun-centered frame, the spacecraft can gain or lose energy relative to the Sun.",
+          "The planet exchanges an imperceptibly tiny amount of orbital momentum with the spacecraft."
+        ],
+        "case_examples": [
+          "Voyager used Jupiter and Saturn gravity assists.",
+          "BepiColombo uses repeated flybys to reduce heliocentric energy before Mercury arrival.",
+          "Solar missions can use Venus flybys to change inclination."
+        ]
+      },
+      {
+        "title": "Low-thrust spirals",
+        "paragraphs": [
+          "Electric propulsion may operate continuously, slowly changing orbital energy over weeks or months.",
+          "The path is not a simple two-burn ellipse and must be numerically optimized."
+        ],
+        "key_points": [
+          "Low thrust reduces instantaneous structural loads.",
+          "Long operation increases exposure to eclipses, radiation and component wear.",
+          "Power-system performance is tightly coupled to trajectory."
+        ]
+      },
+      {
+        "title": "Aerobraking and atmospheric assistance",
+        "paragraphs": [
+          "Aerobraking uses repeated passages through an atmosphere to reduce orbital energy without consuming equivalent propellant.",
+          "The technique saves mass but adds uncertainty from atmospheric density, heating and navigation."
+        ],
+        "case_examples": [
+          "Mars orbiters have used aerobraking to reach science orbits.",
+          "Aerocapture would use a deeper single atmospheric pass but has greater risk.",
+          "Entry vehicles combine drag, lift and propulsion according to destination."
+        ]
+      },
+      {
+        "title": "Rendezvous and docking",
+        "paragraphs": [
+          "To meet another spacecraft, vehicles must match orbit and phase rather than aim directly at the target's current position.",
+          "Final approach uses relative navigation, controlled closing rates and collision-avoidance rules."
+        ],
+        "misconception": "Accelerating toward a spacecraft ahead can initially raise your orbit and make you move around Earth more slowly. Orbital rendezvous can be counterintuitive."
+      }
+    ],
+    "summary_box": [
+      "Mission design is an optimization problem under gravity.",
+      "Launch windows and arrival geometry can determine mission feasibility.",
+      "Gravity assists and atmospheric techniques exchange energy without ordinary propellant use.",
+      "Rendezvous requires matching orbital state, not simply pointing at a target."
+    ],
+    "duration_minutes": 35,
+    "difficulty_note": "Technical introduction with minimal mathematics"
+  },
+  {
+    "id": "navigation",
+    "title": "Guidance, Navigation and Control",
+    "track": "Spacecraft",
+    "level": "Engineering",
+    "icon": "⌖",
+    "summary": "Understand inertial sensors, star trackers, reaction wheels, thrusters, guidance algorithms and autonomous navigation.",
+    "objectives": [
+      "Separate guidance, navigation and control",
+      "Understand attitude determination",
+      "See how spacecraft correct trajectory errors"
+    ],
+    "concepts": [
+      {
+        "title": "Navigation",
+        "text": "Navigation estimates position, velocity and attitude from sensors and ground-based observations."
+      },
+      {
+        "title": "Guidance",
+        "text": "Guidance determines the desired path or attitude required to achieve mission objectives."
+      },
+      {
+        "title": "Control",
+        "text": "Control commands actuators such as engines, reaction wheels or control surfaces to reduce errors."
+      }
+    ],
+    "case_study": "A lunar lander combines inertial navigation, terrain sensing and throttle control during powered descent.",
+    "links": [
+      [
+        "Chandrayaan-3",
+        "/missions-view/chandrayaan-3"
+      ],
+      [
+        "Spacecraft",
+        "/spacecraft-view"
+      ]
+    ],
+    "visual_type": "gnc-loop",
+    "chapters": [
+      {
+        "title": "Guidance, navigation and control are different jobs",
+        "paragraphs": [
+          "Navigation estimates where the vehicle is and how it is moving. Guidance decides where it should go. Control generates commands that make the vehicle follow that guidance.",
+          "These functions form a closed loop that runs repeatedly throughout flight."
+        ],
+        "process": [
+          "Sensors measure motion",
+          "Navigation estimates state",
+          "Guidance computes desired trajectory",
+          "Control calculates actuator commands",
+          "Vehicle responds",
+          "Sensors measure the new state"
+        ]
+      },
+      {
+        "title": "Inertial measurement",
+        "paragraphs": [
+          "Gyroscopes measure angular rate and accelerometers measure specific force. Integration estimates attitude, velocity and position.",
+          "Small errors accumulate with time, so inertial navigation is often corrected using external observations."
+        ],
+        "key_points": [
+          "Bias and noise create drift.",
+          "High-quality inertial sensors improve autonomous performance.",
+          "Launch vibration and temperature must be accounted for."
+        ]
+      },
+      {
+        "title": "Star trackers, Sun sensors and horizon sensors",
+        "paragraphs": [
+          "A star tracker compares observed star patterns with a catalogue to determine precise attitude.",
+          "Sun sensors provide robust coarse orientation, while Earth sensors can detect the planetary limb."
+        ],
+        "case_examples": [
+          "Deep-space probes use star trackers when GPS is unavailable.",
+          "Safe mode often points solar arrays toward the Sun.",
+          "Earth-observation spacecraft need precise pointing for image quality."
+        ]
+      },
+      {
+        "title": "Actuators",
+        "paragraphs": [
+          "Reaction wheels exchange angular momentum with the spacecraft body. Thrusters create torque by expelling propellant. Control-moment gyros generate large torque on stations.",
+          "Momentum-management maneuvers are required when wheels or gyros approach their limits."
+        ],
+        "comparison": [
+          [
+            "Actuator",
+            "Propellant",
+            "Precision",
+            "Typical use"
+          ],
+          [
+            "Reaction wheel",
+            "No",
+            "High",
+            "Fine spacecraft pointing"
+          ],
+          [
+            "Thruster",
+            "Yes",
+            "Medium",
+            "Large maneuvers and unloading"
+          ],
+          [
+            "Control-moment gyro",
+            "No",
+            "High torque",
+            "Large crewed stations"
+          ],
+          [
+            "Engine gimbal",
+            "Main propellant",
+            "High authority",
+            "Launch-vehicle steering"
+          ]
+        ]
+      },
+      {
+        "title": "State estimation and filtering",
+        "paragraphs": [
+          "Sensors are noisy and models are imperfect. Filters combine measurements and predictions to estimate the most likely state.",
+          "Kalman-filter families are widely used for orbit determination, attitude estimation and navigation."
+        ],
+        "misconception": "A navigation solution is not a perfect known position. It is an estimate accompanied by uncertainty."
+      },
+      {
+        "title": "Autonomy and fault protection",
+        "paragraphs": [
+          "Communication delays require spacecraft to detect hazards and respond without waiting for Earth.",
+          "Fault-protection software monitors limits, isolates failures and places the spacecraft in a safe configuration."
+        ],
+        "case_examples": [
+          "Mars landing requires autonomous navigation because real-time control from Earth is impossible.",
+          "Deep-space probes autonomously maintain antenna and power orientation.",
+          "Launch vehicles execute guidance in milliseconds using onboard computers."
+        ]
+      }
+    ],
+    "summary_box": [
+      "Navigation estimates, guidance plans and control acts.",
+      "All measurements include uncertainty and error.",
+      "Different actuators balance precision, torque and propellant consumption.",
+      "Autonomy becomes essential as communication delay increases."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Engineering concepts, equations and trade-offs"
+  },
+  {
+    "id": "entry-landing",
+    "title": "Atmospheric Entry, Descent and Landing",
+    "track": "Spacecraft",
+    "level": "Advanced",
+    "icon": "▽",
+    "summary": "Study heating, shock waves, heat shields, parachutes, retropropulsion, airbags and precision landing.",
+    "objectives": [
+      "Explain entry heating",
+      "Compare ballistic and lifting entry",
+      "Select landing technologies for different worlds"
+    ],
+    "concepts": [
+      {
+        "title": "Entry heating",
+        "text": "A strong shock compresses and heats gas ahead of the vehicle. Thermal protection absorbs, radiates or carries away heat."
+      },
+      {
+        "title": "Deceleration",
+        "text": "Atmosphere, parachutes, lift, engines or combinations of these systems remove enormous kinetic energy."
+      },
+      {
+        "title": "Planet-specific design",
+        "text": "Mars has enough atmosphere to heat a vehicle but too little for parachutes alone to land heavy payloads."
+      }
+    ],
+    "case_study": "Apollo used ablative heat shields and parachutes; Falcon 9 uses retropropulsion; Mars rovers combine several landing methods.",
+    "links": [
+      [
+        "Mars Missions",
+        "/missions-view?target=Mars"
+      ],
+      [
+        "Spacecraft",
+        "/spacecraft-view"
+      ]
+    ],
+    "visual_type": "entry-sequence",
+    "chapters": [
+      {
+        "title": "Entry converts kinetic energy into heat",
+        "paragraphs": [
+          "A spacecraft arriving at a planet possesses enormous kinetic energy. Atmospheric drag reduces velocity, and much of that energy heats the surrounding gas.",
+          "The hottest gas may become chemically reactive or ionized, creating a plasma layer."
+        ],
+        "key_points": [
+          "Heating rate depends strongly on velocity.",
+          "Vehicle shape controls drag, stability and heat distribution.",
+          "Entry angle that is too steep increases heating and loads; too shallow may cause skip-out."
+        ]
+      },
+      {
+        "title": "Heat shields",
+        "paragraphs": [
+          "Ablative shields intentionally char, melt or erode, carrying heat away with expelled material.",
+          "Reusable thermal-protection systems insulate the structure and must survive repeated heating cycles."
+        ],
+        "comparison": [
+          [
+            "System",
+            "Advantage",
+            "Challenge",
+            "Example"
+          ],
+          [
+            "Ablative shield",
+            "High heat tolerance",
+            "Consumed during use",
+            "Apollo, Orion, Mars probes"
+          ],
+          [
+            "Reusable tiles",
+            "Reusable",
+            "Fragile and maintenance-intensive",
+            "Space Shuttle"
+          ],
+          [
+            "Metallic/TPS concepts",
+            "Durable potential",
+            "Mass and thermal expansion",
+            "Advanced vehicles"
+          ]
+        ]
+      },
+      {
+        "title": "Parachutes and aerodynamic deceleration",
+        "paragraphs": [
+          "Parachutes are deployed only after the vehicle slows to a suitable dynamic pressure and Mach number.",
+          "Thin atmospheres may not provide enough drag for heavy payloads, which is a major Mars-landing challenge."
+        ],
+        "misconception": "A parachute alone cannot land every spacecraft. Planetary gravity, atmospheric density, vehicle mass and landing accuracy determine the complete system."
+      },
+      {
+        "title": "Powered descent",
+        "paragraphs": [
+          "Retropropulsion uses engines to oppose velocity. It can provide precision and work without a dense atmosphere.",
+          "Plume interaction with the surface can excavate debris, obscure sensors and damage nearby hardware."
+        ],
+        "case_examples": [
+          "Falcon 9 uses entry and landing burns.",
+          "Lunar landers rely on propulsion because the Moon has no useful atmosphere.",
+          "Large Mars landers may require supersonic retropropulsion."
+        ]
+      },
+      {
+        "title": "Landing architectures",
+        "comparison": [
+          [
+            "Method",
+            "Best suited for",
+            "Example"
+          ],
+          [
+            "Airbags",
+            "Small robust payloads",
+            "Mars Pathfinder"
+          ],
+          [
+            "Sky crane",
+            "Heavy rover with wheel deployment needs",
+            "Curiosity and Perseverance"
+          ],
+          [
+            "Legged powered lander",
+            "Airless bodies and precision landing",
+            "Apollo, Chandrayaan-3"
+          ],
+          [
+            "Runway landing",
+            "Lifting reusable vehicles",
+            "Space Shuttle"
+          ]
+        ]
+      },
+      {
+        "title": "Seven minutes of terror and autonomy",
+        "paragraphs": [
+          "Mars entry, descent and landing occurs faster than radio commands can travel from Earth. The spacecraft must execute its sequence autonomously.",
+          "Sensors may include radar, inertial units, terrain-relative navigation cameras and hazard-detection systems."
+        ],
+        "process": [
+          "Atmospheric entry",
+          "Peak heating",
+          "Aerodynamic deceleration",
+          "Parachute or continued lift control",
+          "Powered descent",
+          "Hazard avoidance",
+          "Touchdown confirmation"
+        ]
+      }
+    ],
+    "summary_box": [
+      "Entry is fundamentally an energy-management problem.",
+      "Thermal protection, aerodynamics and guidance must be designed together.",
+      "Thin atmospheres create especially difficult landing conditions.",
+      "Autonomy is mandatory when communication delay exceeds event duration."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Integrated mission and system-level reasoning"
+  },
+  {
+    "id": "human-systems",
+    "title": "Human Spaceflight and Life Support",
+    "track": "Human Spaceflight",
+    "level": "Engineering",
+    "icon": "◉",
+    "summary": "Explore cabin pressure, oxygen, carbon-dioxide removal, water recovery, radiation, thermal control and crew health.",
+    "objectives": [
+      "Trace a closed-loop life-support system",
+      "Understand microgravity effects",
+      "Compare short missions and settlements"
+    ],
+    "concepts": [
+      {
+        "title": "Atmosphere control",
+        "text": "Life-support systems regulate oxygen, pressure, humidity and carbon dioxide while monitoring contaminants."
+      },
+      {
+        "title": "Water and waste",
+        "text": "Recovery systems reduce resupply needs by processing humidity condensate and wastewater."
+      },
+      {
+        "title": "Radiation protection",
+        "text": "Beyond Earth's magnetic field, crews need mission planning, shielding and storm shelters to limit exposure."
+      }
+    ],
+    "case_study": "ISS systems recycle water and manage cabin air; lunar and Mars missions require greater autonomy and repair capability.",
+    "links": [
+      [
+        "Human Spaceflight Organizations",
+        "/organizations-view?role=human_spaceflight_operator"
+      ],
+      [
+        "Dragon",
+        "/spacecraft-view"
+      ]
+    ],
+    "visual_type": "life-support-loop",
+    "chapters": [
+      {
+        "title": "A spacecraft must reproduce essential parts of Earth's environment",
+        "paragraphs": [
+          "Humans require suitable pressure, oxygen, temperature, humidity, water, food, waste management and protection from hazards.",
+          "Every kilogram launched is expensive, so long missions increasingly reuse water and air."
+        ],
+        "key_points": [
+          "Cabin pressure and oxygen concentration must be controlled together.",
+          "Carbon dioxide becomes harmful long before oxygen is exhausted.",
+          "Humidity and trace contaminants must be removed."
+        ]
+      },
+      {
+        "title": "Atmosphere revitalization",
+        "paragraphs": [
+          "Fans circulate cabin air through carbon-dioxide removal, filters and trace-contaminant systems.",
+          "Oxygen can be stored, generated by electrolysis or recovered through more advanced chemical loops."
+        ],
+        "process": [
+          "Crew exhales carbon dioxide and water vapor",
+          "Air circulation collects cabin atmosphere",
+          "CO₂ and contaminants are removed",
+          "Humidity is condensed",
+          "Oxygen is replenished",
+          "Conditioned air returns to the cabin"
+        ]
+      },
+      {
+        "title": "Water recovery and waste",
+        "paragraphs": [
+          "Water is recovered from humidity condensate and wastewater, then filtered and disinfected.",
+          "Closed-loop systems reduce resupply but add maintenance, energy use and failure modes."
+        ],
+        "misconception": "Recycled water is not simply untreated waste. It passes through multiple purification and monitoring stages."
+      },
+      {
+        "title": "Microgravity effects",
+        "paragraphs": [
+          "Without normal loading, muscles weaken and bones lose mineral density. Body fluids shift toward the head, and balance systems adapt.",
+          "Exercise, nutrition and medical monitoring reduce risk but do not eliminate all effects."
+        ],
+        "case_examples": [
+          "ISS crews use resistance and cardiovascular exercise.",
+          "Long-duration missions study vision changes and immune response.",
+          "Artificial-gravity concepts use rotation but add major vehicle complexity."
+        ]
+      },
+      {
+        "title": "Radiation",
+        "paragraphs": [
+          "Outside Earth's strongest magnetic protection, crews face solar energetic particles and galactic cosmic rays.",
+          "Shielding, mission timing, storm shelters and operational procedures reduce exposure."
+        ],
+        "key_points": [
+          "Hydrogen-rich materials are useful against many particle types.",
+          "Solar storms can create short-duration high exposure.",
+          "Long-term cancer and central-nervous-system risks influence mission limits."
+        ]
+      },
+      {
+        "title": "Reliability, maintenance and psychology",
+        "paragraphs": [
+          "A crewed spacecraft must tolerate failures, allow repairs and provide medical capability.",
+          "Isolation, confinement, workload and communication delay affect team performance and mental health."
+        ],
+        "comparison": [
+          [
+            "Mission",
+            "Resupply",
+            "Communication",
+            "Design implication"
+          ],
+          [
+            "Low Earth orbit",
+            "Regularly possible",
+            "Near real time",
+            "Ground support and evacuation options"
+          ],
+          [
+            "Moon",
+            "Limited",
+            "Short delay",
+            "Greater autonomy and radiation protection"
+          ],
+          [
+            "Mars",
+            "Rare",
+            "Minutes each way",
+            "Extensive autonomy, spares and medical capability"
+          ]
+        ]
+      }
+    ],
+    "summary_box": [
+      "Life support is a network of interacting loops, not a single oxygen tank.",
+      "Long missions require recycling, maintainability and fault tolerance.",
+      "Microgravity and radiation are major biomedical constraints.",
+      "Human factors and psychology are engineering requirements."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Engineering concepts, equations and trade-offs"
+  },
+  {
+    "id": "mission-case-study",
+    "title": "Case Study: Designing a Mars Mission",
+    "track": "Mission Design",
+    "level": "Advanced",
+    "icon": "◌",
+    "summary": "Combine launch, transfer, navigation, communications, entry, surface operations and return into one architecture.",
+    "objectives": [
+      "Build a mission delta-v chain",
+      "Identify critical risks",
+      "Compare robotic and crewed architectures"
+    ],
+    "concepts": [
+      {
+        "title": "Architecture",
+        "text": "The mission may divide functions among launch vehicles, transfer stages, habitats, landers, ascent vehicles and pre-deployed cargo."
+      },
+      {
+        "title": "Operations",
+        "text": "Communication delay requires autonomy. Power, dust, thermal cycles and maintenance dominate surface planning."
+      },
+      {
+        "title": "Return strategy",
+        "text": "A crewed architecture must preserve or produce return propellant and maintain life support through every contingency."
+      }
+    ],
+    "case_study": "Compare robotic orbiters and rovers with proposed crewed conjunction-class and opposition-class mission concepts.",
+    "links": [
+      [
+        "Mars Mission Filter",
+        "/missions-view?target=Mars"
+      ],
+      [
+        "Learning Hub",
+        "/learning-hub"
+      ]
+    ],
+    "visual_type": "mars-architecture",
+    "chapters": [
+      {
+        "title": "Define the mission before selecting technology",
+        "paragraphs": [
+          "A Mars architecture begins with objectives: crew size, surface duration, science, return requirement and acceptable risk.",
+          "Technology choices are consequences of those requirements, not isolated preferences."
+        ],
+        "key_points": [
+          "Conjunction-class missions stay longer but use favorable return geometry.",
+          "Opposition-class missions may reduce surface stay but require higher-energy transfers.",
+          "Cargo can be sent before crew to reduce operational risk."
+        ]
+      },
+      {
+        "title": "Launch and Earth-orbit assembly",
+        "paragraphs": [
+          "A complete mission may exceed the capability of one launch. Vehicles, propellant and habitats can be assembled or refueled in Earth orbit.",
+          "Multiple launches increase operational complexity but allow modular architectures."
+        ],
+        "process": [
+          "Launch cargo and propulsion stages",
+          "Verify systems in Earth orbit",
+          "Launch crew vehicle",
+          "Rendezvous and dock",
+          "Perform checkout",
+          "Execute trans-Mars injection"
+        ]
+      },
+      {
+        "title": "Transit habitat",
+        "paragraphs": [
+          "The habitat must support crew for months, provide exercise and medical capability, manage radiation and retain safe modes after failures.",
+          "Artificial gravity, active radiation protection and advanced recycling are possible enhancements but increase development complexity."
+        ],
+        "comparison": [
+          [
+            "Design choice",
+            "Benefit",
+            "Penalty"
+          ],
+          [
+            "Larger habitat",
+            "Crew comfort and storage",
+            "Launch mass"
+          ],
+          [
+            "More shielding",
+            "Radiation reduction",
+            "Mass"
+          ],
+          [
+            "Higher transit speed",
+            "Reduced exposure time",
+            "Greater energy"
+          ],
+          [
+            "Closed-loop life support",
+            "Reduced supplies",
+            "Complexity and maintenance"
+          ]
+        ]
+      },
+      {
+        "title": "Mars entry and landing",
+        "paragraphs": [
+          "Mars has enough atmosphere to create severe heating but too little to easily land very heavy payloads with parachutes alone.",
+          "Large crewed vehicles may combine lift, deployable decelerators and powered descent."
+        ],
+        "misconception": "Landing a large crewed vehicle on Mars is not a scaled-up rover landing. Mass changes the feasible aerodynamic and propulsion regime."
+      },
+      {
+        "title": "Surface systems",
+        "paragraphs": [
+          "The crew needs power, habitats, thermal management, mobility, communications, science equipment and emergency capability.",
+          "Dust affects mechanisms, radiators, seals, solar arrays and human health."
+        ],
+        "case_examples": [
+          "Nuclear fission power can provide continuous energy independent of dust and sunlight.",
+          "Pressurized rovers extend exploration range.",
+          "Pre-deployed cargo can be verified before crew departure."
+        ]
+      },
+      {
+        "title": "In-situ resource utilization",
+        "paragraphs": [
+          "Local carbon dioxide and water resources could support oxygen, fuel and consumables production.",
+          "Producing return propellant before crew arrival can reduce Earth-launched mass but creates a critical dependency on autonomous equipment."
+        ],
+        "process": [
+          "Locate usable resources",
+          "Extract or collect feedstock",
+          "Purify material",
+          "Produce oxygen and fuel",
+          "Liquefy and store propellant",
+          "Verify quantity before crew commits"
+        ]
+      },
+      {
+        "title": "Return and planetary protection",
+        "paragraphs": [
+          "The ascent vehicle must reach Mars orbit or directly begin return operations. Rendezvous may occur with a waiting transfer vehicle.",
+          "Planetary-protection procedures reduce forward contamination of Mars and protect Earth during sample return."
+        ],
+        "summary_box": [
+          "Mars architecture is a system-of-systems problem.",
+          "Cargo pre-deployment and resource production can reduce crew risk.",
+          "Entry, life support, power and return propulsion are tightly connected.",
+          "Risk must be managed across years of operations without rapid rescue."
+        ]
+      }
+    ],
+    "summary_box": [
+      "Mission objectives must drive architecture.",
+      "Mars missions combine launch, transit, entry, surface and return systems.",
+      "Pre-deployment and ISRU can reduce mass but create new dependencies.",
+      "No single technology solves the mission; interfaces and reliability dominate."
+    ],
+    "duration_minutes": 55,
+    "difficulty_note": "Integrated mission and system-level reasoning"
+  },
+  {
+    "id": "black-holes-deep-dive",
+    "title": "Black Holes: Horizons, Accretion and Detection",
+    "track": "Astronomy",
+    "level": "Advanced",
+    "icon": "◉",
+    "summary": "Study black-hole formation, event horizons, accretion physics, gravitational effects and observational detection.",
+    "objectives": [
+      "Distinguish stellar, intermediate and supermassive black holes",
+      "Explain event horizons and Schwarzschild radius",
+      "Understand how dormant and active black holes are detected"
+    ],
+    "concepts": [
+      {
+        "title": "Event horizon",
+        "text": "The causal boundary beyond which outward signals cannot reach a distant observer."
+      },
+      {
+        "title": "Accretion",
+        "text": "Infalling material can form a hot disk and radiate strongly before crossing the horizon."
+      },
+      {
+        "title": "Detection",
+        "text": "Orbital motion, X-rays, gravitational waves and lensing reveal otherwise dark objects."
+      }
+    ],
+    "case_study": "Gaia BH1 was identified from the orbital motion of a visible companion and is the nearest known confirmed black hole.",
+    "equation": "rₛ = 2GM/c²",
+    "links": [
+      [
+        "NASA Black Hole Basics",
+        "https://science.nasa.gov/universe/black-holes/"
+      ],
+      [
+        "ESA Gaia black holes",
+        "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes"
+      ]
+    ],
+    "visual_type": "black-hole-structure",
+    "duration_minutes": 70,
+    "difficulty_note": "Advanced astronomy with relativity concepts and observational methods",
+    "chapters": [
+      {
+        "title": "What a black hole actually is",
+        "paragraphs": [
+          "A black hole is a region of spacetime defined by a causal boundary called the event horizon. Matter can cross the horizon, but after crossing it cannot send information back to distant observers.",
+          "The horizon is not a material shell. In classical general relativity, a sufficiently large freely falling observer may cross it without encountering a locally special surface."
+        ],
+        "key_points": [
+          "Mass, spin and electric charge are the principal external parameters in idealized models.",
+          "The Schwarzschild solution describes a non-rotating uncharged black hole.",
+          "Real astrophysical black holes are expected to rotate."
+        ]
+      },
+      {
+        "title": "Formation and mass classes",
+        "paragraphs": [
+          "Stellar-mass black holes form when sufficiently massive stellar cores collapse. Supermassive black holes occupy galactic centres and likely grew through accretion and mergers.",
+          "Intermediate-mass black holes remain an active observational research area between stellar and supermassive scales."
+        ],
+        "comparison": [
+          [
+            "Class",
+            "Approximate mass scale",
+            "Typical environment"
+          ],
+          [
+            "Stellar mass",
+            "Several to tens of solar masses",
+            "Binary systems and stellar populations"
+          ],
+          [
+            "Intermediate mass",
+            "Hundreds to hundreds of thousands",
+            "Clusters and dwarf-galaxy candidates"
+          ],
+          [
+            "Supermassive",
+            "Millions to billions",
+            "Galactic centres"
+          ]
+        ]
+      },
+      {
+        "title": "Event horizon and Schwarzschild radius",
+        "paragraphs": [
+          "For a non-rotating black hole, the Schwarzschild radius grows linearly with mass. Compressing any mass inside this radius would produce an event horizon in the idealized solution.",
+          "The equation does not describe the physical radius of ordinary objects unless they are compact enough to form a black hole."
+        ],
+        "equation_breakdown": {
+          "equation": "rₛ = 2GM/c²",
+          "symbols": [
+            [
+              "rₛ",
+              "Schwarzschild radius",
+              "m"
+            ],
+            [
+              "G",
+              "Gravitational constant",
+              "m³ kg⁻¹ s⁻²"
+            ],
+            [
+              "M",
+              "Black-hole mass",
+              "kg"
+            ],
+            [
+              "c",
+              "Speed of light",
+              "m/s"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Accretion disks, jets and active nuclei",
+        "paragraphs": [
+          "Gas with angular momentum forms an accretion disk rather than falling straight inward. Frictional and magnetic processes heat the disk, creating radiation that can outshine a galaxy.",
+          "Relativistic jets can emerge along rotational axes, powered by magnetic fields and the energy of the accretion flow or rotating black hole."
+        ],
+        "key_points": [
+          "The bright light comes from surrounding matter, not from inside the horizon.",
+          "Quasars are luminous active galactic nuclei.",
+          "Jet orientation creates different observed classes of active galaxies."
+        ]
+      },
+      {
+        "title": "How dormant black holes are detected",
+        "paragraphs": [
+          "A dormant black hole may emit little radiation. Astronomers instead measure the movement of a companion star and infer an unseen massive object.",
+          "A convincing identification requires ruling out ordinary stars, compact multi-star systems and measurement errors."
+        ],
+        "case_examples": [
+          "Gaia BH1 is roughly 1,560 light-years away and orbits with a Sun-like companion.",
+          "Gaia BH3 is a very massive stellar black hole and is among the nearest known.",
+          "Gravitational-wave detectors identify merging black holes from spacetime oscillations."
+        ]
+      },
+      {
+        "title": "Tidal forces and misconceptions",
+        "paragraphs": [
+          "Tidal force depends on how rapidly gravity changes across an object. Near small black holes, tidal gradients can be extreme outside the horizon; near supermassive black holes the horizon can be crossed before destructive gradients become large.",
+          "A black hole does not pull more strongly than another object of equal mass at the same distance."
+        ],
+        "misconception": "Black holes are not universal vacuum cleaners and are not confirmed wormholes."
+      }
+    ],
+    "summary_box": [
+      "The event horizon is a causal boundary rather than a solid surface.",
+      "Most black holes are discovered indirectly.",
+      "Accretion can make the environment bright even though the black hole is dark.",
+      "Gaia BH1 is currently the nearest known confirmed black hole."
+    ]
+  },
+  {
+    "id": "stellar-remnants",
+    "title": "White Dwarfs, Neutron Stars and Stellar Remnants",
+    "track": "Astronomy",
+    "level": "Engineering",
+    "icon": "✹",
+    "summary": "Follow the physical endpoints of stars and compare degeneracy pressure, supernova remnants, pulsars and compact binaries.",
+    "objectives": [
+      "Compare compact stellar remnants",
+      "Understand mass-dependent stellar death",
+      "Connect remnants to gravitational-wave astronomy"
+    ],
+    "concepts": [
+      {
+        "title": "White dwarfs",
+        "text": "Earth-sized remnants of low- and medium-mass stars, held up by electron degeneracy pressure rather than fusion."
+      },
+      {
+        "title": "The Chandrasekhar limit",
+        "text": "A white dwarf cannot be supported above roughly 1.4 solar masses; beyond that, electron degeneracy pressure fails."
+      },
+      {
+        "title": "Neutron stars and pulsars",
+        "text": "Core-collapse remnants only about 20 km across, supported mainly by neutron degeneracy and nuclear forces; rotating, beamed ones are seen as pulsars."
+      },
+      {
+        "title": "Stellar black holes",
+        "text": "When the collapsing core is too massive for any known pressure to halt it, a black hole forms."
+      }
+    ],
+    "case_study": "Pulsars provide highly regular signals, while compact binary mergers create gravitational waves and heavy elements.",
+    "equation": "",
+    "links": [
+      [
+        "NASA Universe",
+        "https://science.nasa.gov/universe/"
+      ]
+    ],
+    "visual_type": "stellar-evolution",
+    "duration_minutes": 55,
+    "difficulty_note": "Intermediate astrophysics",
+    "chapters": [
+      {
+        "title": "From main sequence to remnant",
+        "paragraphs": [
+          "A star's initial mass strongly influences its final state. Lower-mass stars generally leave white dwarfs; massive stars can undergo core collapse and leave neutron stars or black holes."
+        ],
+        "process": [
+          "Main sequence",
+          "Giant or supergiant",
+          "Envelope loss or supernova",
+          "Compact remnant"
+        ]
+      },
+      {
+        "title": "White dwarfs",
+        "paragraphs": [
+          "White dwarfs are Earth-sized stellar cores supported mainly by electron degeneracy pressure. They cool gradually because sustained core fusion has ended."
+        ],
+        "key_points": [
+          "High density",
+          "No ordinary fusion core",
+          "Chandrasekhar mass limit is central to their stability"
+        ]
+      },
+      {
+        "title": "Neutron stars and pulsars",
+        "paragraphs": [
+          "Neutron stars compress more than a solar mass into a city-scale object. Rotating magnetized neutron stars can produce lighthouse-like pulsar beams."
+        ],
+        "key_points": [
+          "Strong magnetic fields",
+          "Rapid rotation",
+          "Dense-matter physics"
+        ]
+      },
+      {
+        "title": "Compact binary mergers",
+        "paragraphs": [
+          "Merging neutron stars and black holes emit gravitational waves. Neutron-star mergers can also produce electromagnetic counterparts and heavy elements."
+        ],
+        "case_examples": [
+          "LIGO/Virgo/KAGRA observe compact mergers",
+          "Kilonovae reveal radioactive heavy-element production"
+        ]
+      },
+      {
+        "title": "Observing remnants",
+        "paragraphs": [
+          "Astronomers use radio timing, X-rays, optical companion motion, gravitational waves and supernova remnants to identify compact objects."
+        ]
+      },
+      {
+        "title": "Open research questions",
+        "paragraphs": [
+          "The equation of state of neutron-star matter, the mass gap and the origins of intermediate-mass black holes remain active research problems."
+        ]
+      }
+    ],
+    "summary_box": [
+      "Stellar mass controls the broad evolutionary endpoint.",
+      "Degeneracy pressure supports compact remnants.",
+      "Multi-messenger astronomy connects light, particles and gravitational waves."
+    ]
+  },
+  {
+    "id": "galaxies-cosmic-structure",
+    "title": "Galaxies and the Large-Scale Structure of the Universe",
+    "track": "Astronomy",
+    "level": "Foundation",
+    "icon": "◎",
+    "summary": "Explore galaxy types, dark matter, clusters, mergers and the cosmic web.",
+    "objectives": [
+      "Classify major galaxy forms",
+      "Understand the role of dark matter",
+      "Relate galaxies to clusters and cosmic structure"
+    ],
+    "concepts": [
+      {
+        "title": "Galaxy types",
+        "text": "Spiral, elliptical, lenticular and irregular galaxies differ in shape, gas content and star-formation history."
+      },
+      {
+        "title": "Dark matter halos",
+        "text": "Galaxy rotation and cluster dynamics indicate far more mass than visible matter, attributed to dark matter."
+      },
+      {
+        "title": "The cosmic web",
+        "text": "On the largest scales galaxies lie along filaments and walls surrounding vast, nearly empty voids."
+      },
+      {
+        "title": "Expansion and redshift",
+        "text": "Light from distant galaxies is stretched to longer wavelengths as the universe expands."
+      }
+    ],
+    "case_study": "The Milky Way and Andromeda are the two largest galaxies in the Local Group.",
+    "equation": "",
+    "links": [
+      [
+        "NASA Galaxies",
+        "https://science.nasa.gov/universe/galaxies/"
+      ]
+    ],
+    "visual_type": "stellar-evolution",
+    "duration_minutes": 45,
+    "difficulty_note": "Foundation cosmology",
+    "chapters": [
+      {
+        "title": "Galaxy components",
+        "paragraphs": [
+          "Galaxies contain stars, gas, dust, stellar remnants and dark matter. Supermassive black holes commonly occupy their centres."
+        ]
+      },
+      {
+        "title": "Spiral, elliptical and irregular galaxies",
+        "paragraphs": [
+          "Morphology reflects star formation, angular momentum, environment and merger history."
+        ],
+        "comparison": [
+          [
+            "Type",
+            "Structure",
+            "Star formation"
+          ],
+          [
+            "Spiral",
+            "Disk, bulge and arms",
+            "Often active in disk"
+          ],
+          [
+            "Elliptical",
+            "Smooth spheroid",
+            "Usually low"
+          ],
+          [
+            "Irregular",
+            "No simple symmetry",
+            "Often disturbed or active"
+          ]
+        ]
+      },
+      {
+        "title": "Dark matter halos",
+        "paragraphs": [
+          "Galaxy rotation and gravitational lensing indicate much more gravitating matter than visible material alone."
+        ]
+      },
+      {
+        "title": "Groups and clusters",
+        "paragraphs": [
+          "Galaxies gather into groups and clusters connected by filaments in the cosmic web."
+        ]
+      },
+      {
+        "title": "Mergers and evolution",
+        "paragraphs": [
+          "Galaxy encounters can distort shapes, trigger star formation and feed central black holes."
+        ]
+      },
+      {
+        "title": "Distances and redshift",
+        "paragraphs": [
+          "Astronomers combine standard candles, redshift and calibrated distance ladders to measure cosmic scales."
+        ]
+      }
+    ],
+    "summary_box": [
+      "Galaxies are evolving systems.",
+      "Dark matter dominates their large-scale gravitational structure.",
+      "Environment and mergers shape galaxy history."
+    ]
+  },
+  {
+    "id": "active-galaxies-quasars",
+    "title": "Quasars and Active Galactic Nuclei",
+    "track": "Astronomy",
+    "level": "Advanced",
+    "icon": "✦",
+    "summary": "Understand how accreting supermassive black holes power quasars, jets and active galaxies.",
+    "objectives": [
+      "Explain AGN energy production",
+      "Compare AGN observational classes",
+      "Understand black-hole mass estimates"
+    ],
+    "concepts": [
+      {
+        "title": "Supermassive black holes",
+        "text": "Most large galaxies host a central black hole of millions to billions of solar masses."
+      },
+      {
+        "title": "Accretion discs",
+        "text": "Gas spiralling into the black hole heats up and can outshine the entire host galaxy."
+      },
+      {
+        "title": "Relativistic jets",
+        "text": "Some active nuclei launch narrow jets of particles moving close to the speed of light."
+      },
+      {
+        "title": "Quasars as cosmic beacons",
+        "text": "Quasars are among the most luminous objects known and can be seen across billions of light-years."
+      }
+    ],
+    "case_study": "Quasars allow astronomers to study rapidly growing black holes in the early Universe.",
+    "equation": "Lₑdd = 4πGMmₚc/σₜ",
+    "links": [
+      [
+        "NASA Black Holes",
+        "https://science.nasa.gov/universe/black-holes/"
+      ]
+    ],
+    "visual_type": "black-hole-structure",
+    "duration_minutes": 60,
+    "difficulty_note": "Advanced high-energy astrophysics",
+    "chapters": [
+      {
+        "title": "Central engine",
+        "paragraphs": [
+          "An active galactic nucleus is powered by accretion onto a supermassive black hole. The emitting region is tiny compared with the host galaxy."
+        ]
+      },
+      {
+        "title": "Accretion efficiency",
+        "paragraphs": [
+          "Accretion can convert a significant fraction of rest-mass energy into radiation, exceeding ordinary stellar nuclear efficiency."
+        ]
+      },
+      {
+        "title": "AGN unification",
+        "paragraphs": [
+          "Orientation, obscuring material, jet strength and accretion state help explain different observed AGN classes."
+        ]
+      },
+      {
+        "title": "Relativistic jets",
+        "paragraphs": [
+          "Magnetized plasma can be accelerated to relativistic speeds and remain collimated across enormous distances."
+        ]
+      },
+      {
+        "title": "Estimating black-hole mass",
+        "paragraphs": [
+          "Astronomers infer masses from gas and stellar motion, reverberation mapping and emission-line widths. Every method has uncertainty."
+        ]
+      },
+      {
+        "title": "Quasars as cosmic probes",
+        "paragraphs": [
+          "Distant quasars illuminate intergalactic material and reveal early black-hole growth."
+        ]
+      }
+    ],
+    "summary_box": [
+      "Quasar light is produced outside the horizon.",
+      "Orientation influences observed AGN type.",
+      "Mass estimates are model-dependent and should include uncertainty."
+    ]
+  },
+  {
+    "id": "exoplanet-science",
+    "title": "Exoplanets, Atmospheres and Habitability",
+    "track": "Astronomy",
+    "level": "Engineering",
+    "icon": "◌",
+    "summary": "Study transit, radial-velocity and imaging methods, atmospheric spectra and the limits of habitability claims.",
+    "objectives": [
+      "Compare discovery methods",
+      "Interpret transit and spectral signals",
+      "Separate habitability from inhabited"
+    ],
+    "concepts": [
+      {
+        "title": "Transit method",
+        "text": "A planet crossing its star causes a small, periodic dip in brightness that reveals its size and orbit."
+      },
+      {
+        "title": "Radial velocity",
+        "text": "A planet's gravity makes its star wobble, shifting the star's spectral lines back and forth."
+      },
+      {
+        "title": "Atmospheric spectroscopy",
+        "text": "Starlight filtered through a planet's atmosphere carries absorption features that reveal its gases."
+      },
+      {
+        "title": "The habitable zone",
+        "text": "The range of orbits where liquid water could exist on a planet's surface, depending on the star and the atmosphere."
+      }
+    ],
+    "case_study": "JWST observes selected exoplanet atmospheres, while Kepler established that planets are common.",
+    "equation": "δ ≈ (Rₚ/R★)²",
+    "links": [
+      [
+        "NASA Exoplanets",
+        "https://science.nasa.gov/exoplanets/"
+      ]
+    ],
+    "visual_type": "orbit-transfer",
+    "duration_minutes": 55,
+    "difficulty_note": "Observational planetary science",
+    "chapters": [
+      {
+        "title": "Transit method",
+        "paragraphs": [
+          "A planet crossing its star blocks a small fraction of light. Repeated periodic dips reveal orbital period and approximate radius."
+        ],
+        "equation_breakdown": {
+          "equation": "δ ≈ (Rₚ/R★)²",
+          "symbols": [
+            [
+              "δ",
+              "Transit depth",
+              "dimensionless"
+            ],
+            [
+              "Rₚ",
+              "Planet radius",
+              "m"
+            ],
+            [
+              "R★",
+              "Star radius",
+              "m"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Radial velocity",
+        "paragraphs": [
+          "A star moves around the system barycentre, shifting spectral lines through the Doppler effect."
+        ]
+      },
+      {
+        "title": "Direct imaging and microlensing",
+        "paragraphs": [
+          "Direct imaging separates planet light from stellar glare, while microlensing detects temporary gravitational magnification."
+        ]
+      },
+      {
+        "title": "Atmospheric spectroscopy",
+        "paragraphs": [
+          "Wavelength-dependent transit depth or emitted light can reveal atmospheric molecules, clouds and temperature structure."
+        ]
+      },
+      {
+        "title": "Habitability",
+        "paragraphs": [
+          "The habitable zone concerns possible surface liquid water under assumptions. It does not prove life or even actual habitability."
+        ]
+      },
+      {
+        "title": "Biosignature caution",
+        "paragraphs": [
+          "Potential biosignatures require context, multiple gases, stellar activity analysis and exclusion of non-biological processes."
+        ],
+        "misconception": "A planet in the habitable zone is not automatically Earth-like or inhabited."
+      }
+    ],
+    "summary_box": [
+      "Each detection method has selection biases.",
+      "Atmospheric claims require careful signal validation.",
+      "Habitability and life are not synonyms."
+    ]
+  }
+]

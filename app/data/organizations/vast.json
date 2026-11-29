@@ -1,0 +1,24 @@
+{
+  "id": "vast",
+  "name": "Vast Space, LLC",
+  "short_name": "Vast",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2021,
+  "headquarters": "Long Beach, California",
+  "roles": [
+    "space_station_developer",
+    "human_spaceflight_operator"
+  ],
+  "sectors": [
+    "commercial_space_stations",
+    "human_spaceflight"
+  ],
+  "summary": "Company developing Haven space-station systems and crewed orbital missions.",
+  "official_url": "https://www.vastspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "isas",
+  "name": "Institute of Space and Astronautical Science",
+  "short_name": "ISAS",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "space_science_missions",
+    "spacecraft_development",
+    "scientific_research"
+  ],
+  "sectors": [
+    "planetary_science",
+    "astrophysics"
+  ],
+  "summary": "JAXA institute leading scientific spacecraft and space science research.",
+  "official_url": "https://www.isas.jaxa.jp/en/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "jaxa"
+}

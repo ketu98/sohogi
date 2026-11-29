@@ -1,0 +1,52 @@
+{
+  "source": "ISRO",
+  "snapshot_generated_at_utc": "2026-08-02T07:36:55.819166+00:00",
+  "missions": [
+    {
+      "id": "chandrayaan-3",
+      "name": "Chandrayaan-3",
+      "agency_ids": [
+        "isro"
+      ],
+      "status": "completed",
+      "launch_date": "2023-07-14",
+      "target": "Moon",
+      "category": "lunar-lander-rover",
+      "summary": "India's lunar mission that achieved a soft landing in the Moon's south-polar region and deployed Pragyan.",
+      "importance": "It demonstrated end-to-end lunar landing capability and returned in-situ measurements from a high-latitude region.",
+      "launch_vehicle": "LVM3",
+      "official_url": "https://www.isro.gov.in/Chandrayaan3_Details.html"
+    },
+    {
+      "id": "aditya-l1",
+      "name": "Aditya-L1",
+      "agency_ids": [
+        "isro"
+      ],
+      "status": "active",
+      "launch_date": "2023-09-02",
+      "target": "Sun-Earth L1",
+      "category": "solar-observatory",
+      "summary": "India's first dedicated space-based solar observatory, operating around the Sun-Earth L1 point.",
+      "importance": "It supports continuous solar observations and research into the corona, solar wind, eruptions, and space weather.",
+      "launch_vehicle": "PSLV-XL",
+      "official_url": "https://www.isro.gov.in/Aditya_L1.html"
+    },
+    {
+      "id": "gaganyaan",
+      "name": "Gaganyaan",
+      "agency_ids": [
+        "isro"
+      ],
+      "status": "planned",
+      "launch_date": "2027-01-01",
+      "launch_window": "Programme schedule subject to official updates",
+      "target": "Low Earth orbit",
+      "category": "crewed-spaceflight",
+      "summary": "India's human-spaceflight programme intended to demonstrate an indigenous crewed orbital capability.",
+      "importance": "It develops crew systems, human-rated launch capability, recovery operations, and associated infrastructure.",
+      "launch_vehicle": "Human-rated LVM3",
+      "official_url": "https://www.isro.gov.in/Gaganyaan.html"
+    }
+  ]
+}

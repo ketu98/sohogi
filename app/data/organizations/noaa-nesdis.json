@@ -1,0 +1,25 @@
+{
+  "id": "noaa-nesdis",
+  "name": "NOAA National Environmental Satellite, Data, and Information Service",
+  "short_name": "NOAA NESDIS",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "government_agency",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "weather_satellite_operator",
+    "earth_data_provider"
+  ],
+  "sectors": [
+    "meteorology",
+    "earth_observation"
+  ],
+  "summary": "NOAA service operating environmental satellites and national Earth data systems.",
+  "official_url": "https://www.nesdis.noaa.gov/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

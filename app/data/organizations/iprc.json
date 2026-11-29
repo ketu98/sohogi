@@ -1,0 +1,29 @@
+{
+  "id": "iprc",
+  "name": "ISRO Propulsion Complex",
+  "short_name": "IPRC",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Mahendragiri, India",
+  "roles": [
+    "propulsion_testing",
+    "engine_assembly",
+    "stage_integration",
+    "cryogenic_system_testing"
+  ],
+  "sectors": [
+    "rocket_propulsion",
+    "test_facilities",
+    "launch_vehicle_manufacturing"
+  ],
+  "summary": "ISRO facility for assembly, integration and testing of liquid and cryogenic propulsion systems.",
+  "official_url": "https://www.isro.gov.in/IPRC.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

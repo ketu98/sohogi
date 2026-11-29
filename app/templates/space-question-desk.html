@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Space Research Desk | Sohogi</title>
+<link rel="stylesheet" href="/static/space-question-desk.css?v=1.1.5">
+</head>
+<body>
+<header class="question-header">
+<a class="brand" href="/">
+<strong>SOHOGI</strong>
+<span>LIVE SPACE RESEARCH DESK</span>
+</a>
+<nav>
+<a href="/">Command Center</a>
+<a href="/learning-hub">Learning Hub</a>
+<a href="/advanced-space-academy">Advanced Space</a>
+<a class="active" href="/space-question-desk">Ask Space</a>
+<a href="/knowledge-graph-view">Knowledge Graph</a>
+</nav>
+</header>
+
+<main>
+<section class="question-hero">
+<div>
+<span class="eyebrow">FREE LOCAL WEB RESEARCH</span>
+<h1>Ask space questions.<br>See the evidence.</h1>
+<p>
+Sohogi searches the live web using free metasearch, reads the strongest sources and asks a local Ollama model to answer only from that evidence. No paid LLM or search API key is required.
+</p>
+<div id="providerStatus" class="provider-status">
+<span class="status-dot"></span>
+<span>Checking live-search configuration…</span>
+</div>
+</div>
+<div class="question-orbit" aria-hidden="true">
+<div class="sun"></div>
+<div class="orbit one"><i></i></div>
+<div class="orbit two"><i></i></div>
+<div class="orbit three"><i></i></div>
+<div class="search-rays"></div>
+</div>
+</section>
+
+<section class="question-workspace">
+<div class="ask-panel">
+<label for="spaceQuestion">Your space question</label>
+<textarea id="spaceQuestion"
+ placeholder="Example: What colour is the Sun in space, and why does it look yellow from Earth?"></textarea>
+
+<div class="prompt-suggestions">
+<button type="button">What colour is the Sun in space, and why?</button>
+<button type="button">What would happen if Earth's orbit became perfectly circular?</button>
+<button type="button">What is the nearest confirmed black hole to Earth?</button>
+<button type="button">How does a full-flow staged-combustion engine work?</button>
+</div>
+
+<div class="search-options">
+<label>
+<input id="searchWeb" type="checkbox" checked>
+<span>
+<strong>Search the live web</strong>
+<small>Uses DuckDuckGo, Wikipedia and search snippets with local Ollama.</small>
+</span>
+</label>
+<label>
+<input id="includeVideos" type="checkbox" checked>
+<span>
+<strong>Include videos</strong>
+<small>Adds free YouTube discovery links.</small>
+</span>
+</label>
+</div>
+
+<button id="askButton" type="button">Research this question</button>
+<p class="keyboard-hint">Press Ctrl + Enter to submit.</p>
+<p id="questionError" class="question-error"></p>
+</div>
+
+<div id="answerPanel" class="answer-panel empty-answer">
+<div class="empty-answer-content">
+<span>⌕</span>
+<h2>Live research results will appear here</h2>
+<p>
+Watch the research activity live, see sources as they are collected, then review a concise evidence-based reasoning summary and final answer.
+</p>
+</div>
+</div>
+</section>
+</main>
+
+<script src="/static/space-question-desk.js?v=1.1.5"></script>
+</body>
+</html>

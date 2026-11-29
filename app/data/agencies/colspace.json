@@ -1,0 +1,15 @@
+{
+  "id": "colspace",
+  "name": "Colombian Space Commission",
+  "short_name": "CCE",
+  "country": "Colombia",
+  "founded": "2006-07-18",
+  "headquarters": "Bogotá, Colombia",
+  "type": "government commission",
+  "summary": "CCE is a space organisation serving Colombia, supporting national or international space science, applications, technology and policy.",
+  "importance": "CCE contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.cce.gov.co/",
+  "accent": "#5ca28b",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

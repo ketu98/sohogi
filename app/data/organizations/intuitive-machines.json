@@ -1,0 +1,26 @@
+{
+  "id": "intuitive-machines",
+  "name": "Intuitive Machines, Inc.",
+  "short_name": "Intuitive Machines",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 2013,
+  "headquarters": "Houston, Texas",
+  "roles": [
+    "lunar_lander_provider",
+    "lunar_communications_provider",
+    "spacecraft_operator"
+  ],
+  "sectors": [
+    "lunar_exploration",
+    "lunar_delivery",
+    "space_infrastructure"
+  ],
+  "summary": "Commercial lunar-services company operating Nova-C lunar landers.",
+  "official_url": "https://www.intuitivemachines.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

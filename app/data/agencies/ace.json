@@ -1,0 +1,15 @@
+{
+  "id": "ace",
+  "name": "Chilean Space Corporation / National Space System",
+  "short_name": "SNSat",
+  "country": "Chile",
+  "founded": "2021-01-01",
+  "headquarters": "Santiago, Chile",
+  "type": "government programme",
+  "summary": "SNSat is a space organisation serving Chile, supporting national or international space science, applications, technology and policy.",
+  "importance": "SNSat contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.defensa.cl/",
+  "accent": "#6c96d8",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

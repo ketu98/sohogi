@@ -1,0 +1,15 @@
+{
+  "id": "isro",
+  "name": "Indian Space Research Organisation",
+  "short_name": "ISRO",
+  "country": "India",
+  "founded": "1969-08-15",
+  "headquarters": "Bengaluru, India",
+  "type": "government",
+  "summary": "India’s national space agency for launch vehicles, satellites, applications, science and exploration.",
+  "importance": "ISRO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.isro.gov.in/",
+  "accent": "#ff9f43",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

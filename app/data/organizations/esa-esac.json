@@ -1,0 +1,26 @@
+{
+  "id": "esa-esac",
+  "name": "European Space Astronomy Centre",
+  "short_name": "ESAC",
+  "country": "Spain",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "science_operations",
+    "data_archives",
+    "mission_support"
+  ],
+  "sectors": [
+    "astronomy",
+    "planetary_science"
+  ],
+  "summary": "ESA centre for science operations and archives.",
+  "official_url": "https://www.esa.int/About_Us/ESAC",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "esa"
+}

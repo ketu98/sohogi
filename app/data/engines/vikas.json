@@ -1,0 +1,18 @@
+{
+  "id": "vikas",
+  "name": "Vikas",
+  "agency_ids": [
+    "isro"
+  ],
+  "country": "India",
+  "type": "liquid rocket engine",
+  "cycle": "gas generator",
+  "propellant": "UH25 / nitrogen tetroxide",
+  "used_on": [
+    "pslv",
+    "gslv-mk-ii",
+    "lvm3"
+  ],
+  "summary": "A liquid engine family used on PSLV, GSLV and LVM3 liquid stages and strap-ons, with high-thrust variants introduced over time.",
+  "official_url": "https://www.isro.gov.in/Successful%20Qualification.html"
+}

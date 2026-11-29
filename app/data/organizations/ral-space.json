@@ -1,0 +1,27 @@
+{
+  "id": "ral-space",
+  "name": "RAL Space",
+  "short_name": "RAL Space",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "research_laboratory",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "instrument_development",
+    "spacecraft_testing",
+    "earth_observation_research"
+  ],
+  "sectors": [
+    "space_instruments",
+    "testing",
+    "earth_science"
+  ],
+  "summary": "UK national space research and technology laboratory.",
+  "official_url": "https://www.ralspace.stfc.ac.uk/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": true,
+  "parent_organization_id": null
+}

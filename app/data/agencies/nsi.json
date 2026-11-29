@@ -1,0 +1,15 @@
+{
+  "id": "nsi",
+  "name": "Norwegian Space Agency",
+  "short_name": "NOSA",
+  "country": "Norway",
+  "founded": "1987-01-01",
+  "headquarters": "Oslo, Norway",
+  "type": "government",
+  "summary": "NOSA is a space organisation serving Norway, supporting national or international space science, applications, technology and policy.",
+  "importance": "NOSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.romsenter.no/",
+  "accent": "#6397d0",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

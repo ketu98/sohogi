@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V8 3D Solar System</title>
+    <link rel="stylesheet" href="/static/v8.css">
+</head>
+<body>
+<main class="v8-shell v8-fullscreen-shell">
+
+<nav class="v8-nav">
+    <a href="/">Dashboard</a>
+    <a href="/solar-system-view">3D Solar System</a>
+    <a href="/earth-view">3D Earth</a>
+    <a href="/moon-view">3D Moon</a>
+    <a href="/local-sky-view">Local Sky</a>
+    <a href="/stars-view">Stars</a>
+    <a href="/docs">API</a>
+</nav>
+
+<header class="v8-page-header">
+    <div>
+        <p class="v8-eyebrow">3D PLANETARY INTELLIGENCE</p>
+        <h1>Solar System Explorer</h1>
+    </div>
+    <div class="v8-controls">
+        <label>Date and time<input id="solarDate" type="datetime-local"></label>
+        <button id="solarLoad">Load</button>
+        <button id="solarPlay">▶ Play</button>
+        <label>Speed<input id="solarSpeed" type="range" min="-4" max="4" step="1" value="1"></label>
+        <label>Scale<input id="solarScale" type="range" min="0.65" max="2.4" step="0.05" value="1"></label>
+    </div>
+</header>
+
+<section class="v8-three-layout">
+    <div id="solarScene" class="v8-three-stage"></div>
+    <aside class="v8-info-panel">
+        <p class="v8-eyebrow">SELECTED OBJECT</p>
+        <h2 id="solarObjectName">Select a planet</h2>
+        <dl>
+            <div><dt>Distance</dt><dd id="solarDistance">—</dd></div>
+            <div><dt>X</dt><dd id="solarX">—</dd></div>
+            <div><dt>Y</dt><dd id="solarY">—</dd></div>
+            <div><dt>Z</dt><dd id="solarZ">—</dd></div>
+        </dl>
+        <p id="solarStatus" class="v8-muted">Loading...</p>
+        <p class="v8-note">
+            Positions are calculated with Astropy. Distances and object sizes
+            are visually compressed so the whole Solar System remains visible.
+        </p>
+    </aside>
+</section>
+</main>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="/static/v8-solar.js"></script>
+<script>
+window.addEventListener("error", function (event) {
+    const stage =
+        document.querySelector(".v8-three-stage");
+
+    if (!stage) {
+        return;
+    }
+
+    const message =
+        event.message ||
+        "The 3D renderer could not be loaded.";
+
+    stage.innerHTML =
+        '<div class="v8-render-error">' +
+        '<h2>3D renderer failed to load</h2>' +
+        '<p>' + message + '</p>' +
+        '<p>Confirm that the internet connection can access cdn.jsdelivr.net, then perform a hard refresh.</p>' +
+        '</div>';
+});
+</script>
+</body>
+</html>

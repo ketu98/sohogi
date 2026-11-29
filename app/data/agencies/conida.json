@@ -1,0 +1,15 @@
+{
+  "id": "conida",
+  "name": "National Commission for Aerospace Research and Development",
+  "short_name": "CONIDA",
+  "country": "Peru",
+  "founded": "1974-06-11",
+  "headquarters": "Lima, Peru",
+  "type": "government",
+  "summary": "CONIDA is a space organisation serving Peru, supporting national or international space science, applications, technology and policy.",
+  "importance": "CONIDA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.gob.pe/conida",
+  "accent": "#6a99d0",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

@@ -1,0 +1,24 @@
+{
+  "id": "kari-naro",
+  "name": "Naro Space Center",
+  "short_name": "Naro Space Center",
+  "country": "South Korea",
+  "region": "Asia",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "range_operations"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "South Korea’s principal orbital launch centre.",
+  "official_url": "https://www.kari.re.kr/eng/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "kari"
+}

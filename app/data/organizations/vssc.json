@@ -1,0 +1,31 @@
+{
+  "id": "vssc",
+  "name": "Vikram Sarabhai Space Centre",
+  "short_name": "VSSC",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1963,
+  "headquarters": "Thiruvananthapuram, India",
+  "roles": [
+    "launch_vehicle_design",
+    "aerodynamics",
+    "avionics",
+    "vehicle_integration",
+    "solid_propulsion"
+  ],
+  "sectors": [
+    "launch_vehicles",
+    "aeronautics",
+    "materials",
+    "space_physics"
+  ],
+  "summary": "Lead ISRO centre for launch-vehicle technology, including aerodynamics, avionics, structures, propulsion, integration and reliability.",
+  "official_url": "https://www.isro.gov.in/VSSC.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

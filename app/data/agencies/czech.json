@@ -1,0 +1,15 @@
+{
+  "id": "czech",
+  "name": "Czech Space Office",
+  "short_name": "CSO",
+  "country": "Czech Republic",
+  "founded": "2003-01-01",
+  "headquarters": "Prague, Czech Republic",
+  "type": "national office",
+  "summary": "CSO is a space organisation serving Czech Republic, supporting national or international space science, applications, technology and policy.",
+  "importance": "CSO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.czechspaceportal.cz/",
+  "accent": "#6692cb",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

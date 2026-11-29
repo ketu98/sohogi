@@ -1,0 +1,18 @@
+{
+  "id": "dragon",
+  "name": "Dragon",
+  "short_name": "Dragon",
+  "operator_ids": [
+    "spacex"
+  ],
+  "status": "active",
+  "type": "crew and cargo spacecraft",
+  "crew_capacity": 7,
+  "launch_payload_mass_kg": 6000,
+  "return_payload_mass_kg": 3000,
+  "launcher_ids": [
+    "falcon-9"
+  ],
+  "summary": "Reusable spacecraft family for crew and cargo transportation to low Earth orbit and the International Space Station.",
+  "official_url": "https://www.spacex.com/vehicles/dragon"
+}

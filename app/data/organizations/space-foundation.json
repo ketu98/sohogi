@@ -1,0 +1,26 @@
+{
+  "id": "space-foundation",
+  "name": "Space Foundation",
+  "short_name": "Space Foundation",
+  "country": "United States",
+  "region": "Global",
+  "organization_type": "nonprofit",
+  "ownership": "nonprofit",
+  "status": "active",
+  "founded": 1983,
+  "headquarters": "Colorado Springs, Colorado",
+  "roles": [
+    "industry_research",
+    "education",
+    "ecosystem_development"
+  ],
+  "sectors": [
+    "space_economy",
+    "education",
+    "industry_analysis"
+  ],
+  "summary": "Nonprofit organisation supporting space education, commerce and industry analysis.",
+  "official_url": "https://www.spacefoundation.org/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

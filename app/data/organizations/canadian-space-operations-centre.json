@@ -1,0 +1,25 @@
+{
+  "id": "canadian-space-operations-centre",
+  "name": "Canadian Space Operations Centre",
+  "short_name": "CANSpOC",
+  "country": "Canada",
+  "region": "North America",
+  "organization_type": "government_agency",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "space_domain_awareness",
+    "satellite_operations"
+  ],
+  "sectors": [
+    "space_security",
+    "satellite_operations"
+  ],
+  "summary": "Canadian military space operations and domain-awareness organization.",
+  "official_url": "https://www.canada.ca/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sast",
+  "name": "Shanghai Academy of Spaceflight Technology",
+  "short_name": "SAST",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "government_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_vehicle_development",
+    "spacecraft_development"
+  ],
+  "sectors": [
+    "launch_systems",
+    "spacecraft"
+  ],
+  "summary": "Chinese aerospace academy developing launch vehicles and spacecraft.",
+  "official_url": "https://www.sast.net/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

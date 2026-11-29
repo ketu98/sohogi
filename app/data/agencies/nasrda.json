@@ -1,0 +1,15 @@
+{
+  "id": "nasrda",
+  "name": "National Space Research and Development Agency",
+  "short_name": "NASRDA",
+  "country": "Nigeria",
+  "founded": "1999-05-05",
+  "headquarters": "Abuja, Nigeria",
+  "type": "government",
+  "summary": "NASRDA is a space organisation serving Nigeria, supporting national or international space science, applications, technology and policy.",
+  "importance": "NASRDA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://nasrda.gov.ng/",
+  "accent": "#50a36e",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

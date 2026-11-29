@@ -1,0 +1,25 @@
+{
+  "id": "lavochkin",
+  "name": "NPO Lavochkin",
+  "short_name": "Lavochkin",
+  "country": "Russia",
+  "region": "Europe / Asia",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "planetary_spacecraft_manufacturer",
+    "mission_integrator"
+  ],
+  "sectors": [
+    "planetary_science",
+    "spacecraft"
+  ],
+  "summary": "Russian organization developing robotic planetary and astrophysics spacecraft.",
+  "official_url": "https://www.laspace.ru/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

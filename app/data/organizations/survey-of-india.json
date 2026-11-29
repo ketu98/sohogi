@@ -1,0 +1,28 @@
+{
+  "id": "survey-of-india",
+  "name": "Survey of India",
+  "short_name": "SOI",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_geospatial_organization",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1767,
+  "headquarters": "Dehradun, India",
+  "roles": [
+    "national_mapping",
+    "geodesy",
+    "geospatial_infrastructure",
+    "satellite_positioning_support"
+  ],
+  "sectors": [
+    "geospatial_data",
+    "mapping",
+    "geodesy"
+  ],
+  "summary": "National mapping agency contributing geodetic and geospatial infrastructure used alongside satellite positioning and remote sensing.",
+  "official_url": "https://surveyofindia.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "enabling"
+}

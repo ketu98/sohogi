@@ -1,0 +1,15 @@
+{
+  "id": "asal",
+  "name": "Algerian Space Agency",
+  "short_name": "ASAL",
+  "country": "Algeria",
+  "founded": "2002-01-16",
+  "headquarters": "Algiers, Algeria",
+  "type": "government",
+  "summary": "ASAL is a space organisation serving Algeria, supporting national or international space science, applications, technology and policy.",
+  "importance": "ASAL contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.asal.dz/",
+  "accent": "#5a9d78",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

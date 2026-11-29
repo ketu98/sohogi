@@ -1,0 +1,15 @@
+{
+  "id": "nasa-official-snapshot",
+  "name": "NASA Mission Directory Snapshot",
+  "organization": "NASA",
+  "source_type": "mission_catalogue",
+  "official_url": "https://www.nasa.gov/a-to-z-of-nasa-missions/",
+  "connector": "manifest",
+  "enabled": true,
+  "trust_level": "official",
+  "refresh_interval_hours": 168,
+  "snapshot_path": "app/data/source_snapshots/nasa_missions.json",
+  "record_path": "missions",
+  "notes": "Curated snapshot retaining official mission URLs. Replace with a NASA-specific parser when available.",
+  "field_mapping": {}
+}

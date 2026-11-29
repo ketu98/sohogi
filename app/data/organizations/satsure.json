@@ -1,0 +1,27 @@
+{
+  "id": "satsure",
+  "name": "SatSure Analytics India",
+  "short_name": "SatSure",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2017,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "space_data_provider",
+    "geospatial_analytics_provider",
+    "earth_observation_applications"
+  ],
+  "sectors": [
+    "geospatial_analytics",
+    "earth_observation",
+    "climate_risk"
+  ],
+  "summary": "Space-data and geospatial-intelligence company applying satellite imagery to agriculture, infrastructure and climate risk.",
+  "official_url": "https://satsure.co/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "enabling"
+}

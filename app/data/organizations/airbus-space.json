@@ -1,0 +1,26 @@
+{
+  "id": "airbus-space",
+  "name": "Airbus Defence and Space",
+  "short_name": "Airbus Space",
+  "country": "Europe",
+  "region": "Europe",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public",
+  "status": "active",
+  "founded": 2014,
+  "headquarters": "Toulouse, France",
+  "roles": [
+    "spacecraft_manufacturer",
+    "satellite_manufacturer",
+    "space_components"
+  ],
+  "sectors": [
+    "earth_observation",
+    "telecommunications",
+    "science_spacecraft"
+  ],
+  "summary": "European prime contractor producing satellites, probes and space systems.",
+  "official_url": "https://www.airbus.com/en/products-services/space",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

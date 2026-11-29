@@ -1,0 +1,25 @@
+{
+  "id": "nro",
+  "name": "National Reconnaissance Office",
+  "short_name": "NRO",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "government_agency",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "reconnaissance_satellite_operator",
+    "mission_acquisition"
+  ],
+  "sectors": [
+    "national_security_space",
+    "satellites"
+  ],
+  "summary": "US organization responsible for space-based intelligence systems.",
+  "official_url": "https://www.nro.gov/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

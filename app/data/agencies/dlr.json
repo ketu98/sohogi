@@ -1,0 +1,15 @@
+{
+  "id": "dlr",
+  "name": "German Aerospace Center",
+  "short_name": "DLR",
+  "country": "Germany",
+  "founded": "1969-01-01",
+  "headquarters": "Cologne, Germany",
+  "type": "research agency",
+  "summary": "DLR is a space organisation serving Germany, supporting national or international space science, applications, technology and policy.",
+  "importance": "DLR contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.dlr.de/",
+  "accent": "#5d8fdb",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

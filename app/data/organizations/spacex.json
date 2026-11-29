@@ -1,0 +1,29 @@
+{
+  "id": "spacex",
+  "name": "Space Exploration Technologies Corp.",
+  "short_name": "SpaceX",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2002,
+  "headquarters": "Starbase, Texas",
+  "roles": [
+    "launch_provider",
+    "spacecraft_operator",
+    "satellite_operator",
+    "human_spaceflight",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "launch_services",
+    "human_spaceflight",
+    "satellite_communications",
+    "deep_space_transportation"
+  ],
+  "summary": "Commercial aerospace company developing reusable launch vehicles, Dragon spacecraft, Starlink satellites and the Starship system.",
+  "official_url": "https://www.spacex.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

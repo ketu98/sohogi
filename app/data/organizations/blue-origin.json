@@ -1,0 +1,29 @@
+{
+  "id": "blue-origin",
+  "name": "Blue Origin Enterprises, L.P.",
+  "short_name": "Blue Origin",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2000,
+  "headquarters": "Kent, Washington",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer",
+    "engine_manufacturer",
+    "human_spaceflight",
+    "lunar_system_provider"
+  ],
+  "sectors": [
+    "launch_services",
+    "space_tourism",
+    "rocket_propulsion",
+    "lunar_exploration"
+  ],
+  "summary": "Commercial space company developing New Shepard, New Glenn, BE-series rocket engines and Blue Moon lunar systems.",
+  "official_url": "https://www.blueorigin.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rosa",
+  "name": "Romanian Space Agency",
+  "short_name": "ROSA",
+  "country": "Romania",
+  "founded": "1991-01-01",
+  "headquarters": "Bucharest, Romania",
+  "type": "government",
+  "summary": "ROSA is a space organisation serving Romania, supporting national or international space science, applications, technology and policy.",
+  "importance": "ROSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.rosa.ro/",
+  "accent": "#5f92cb",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

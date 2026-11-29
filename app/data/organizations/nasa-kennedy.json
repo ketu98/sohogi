@@ -1,0 +1,26 @@
+{
+  "id": "nasa-kennedy",
+  "name": "NASA Kennedy Space Center",
+  "short_name": "Kennedy Space Center",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "payload_processing",
+    "ground_operations"
+  ],
+  "sectors": [
+    "launch_operations",
+    "human_spaceflight"
+  ],
+  "summary": "NASA launch and spacecraft-processing centre in Florida.",
+  "official_url": "https://www.nasa.gov/kennedy/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "nasa"
+}

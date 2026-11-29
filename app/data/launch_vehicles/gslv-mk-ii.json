@@ -1,0 +1,60 @@
+{
+  "id": "gslv-mk-ii",
+  "name": "Geosynchronous Satellite Launch Vehicle Mark II",
+  "short_name": "GSLV Mk II",
+  "agency_ids": [
+    "isro"
+  ],
+  "country": "India",
+  "status": "active",
+  "first_flight": "2001-04-18",
+  "height_m": 51.73,
+  "liftoff_mass_t": 420,
+  "stages": 3,
+  "summary": "India's three-stage launcher for communication, navigation and other spacecraft, using four liquid strap-ons and an indigenous cryogenic upper stage.",
+  "configurations": [
+    "GSLV Mk II"
+  ],
+  "payload_capacity": [
+    {
+      "orbit": "Geosynchronous transfer orbit",
+      "mass_kg": 2200,
+      "qualifier": "approximately"
+    },
+    {
+      "orbit": "Low Earth orbit",
+      "mass_kg": 5000,
+      "qualifier": "class"
+    }
+  ],
+  "stages_detail": [
+    {
+      "name": "GS1",
+      "type": "solid core with four liquid strap-ons",
+      "engine_ids": [
+        "s139-solid-motor",
+        "vikas"
+      ],
+      "propellant": "HTPB core; UH25 / nitrogen tetroxide strap-ons"
+    },
+    {
+      "name": "GS2",
+      "type": "liquid stage",
+      "engine_ids": [
+        "vikas"
+      ],
+      "propellant": "UH25 / nitrogen tetroxide"
+    },
+    {
+      "name": "CUS",
+      "type": "cryogenic upper stage",
+      "engine_ids": [
+        "ce-7-5"
+      ],
+      "propellant": "Liquid hydrogen / liquid oxygen"
+    }
+  ],
+  "official_url": "https://www.isro.gov.in/GSLV_CON.html",
+  "launch_history_url": "https://www.isro.gov.in/GSLV_Launchers.html",
+  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+}

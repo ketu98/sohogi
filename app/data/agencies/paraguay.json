@@ -1,0 +1,15 @@
+{
+  "id": "paraguay",
+  "name": "Paraguayan Space Agency",
+  "short_name": "AEP",
+  "country": "Paraguay",
+  "founded": "2014-03-26",
+  "headquarters": "Asunción, Paraguay",
+  "type": "government",
+  "summary": "AEP is a space organisation serving Paraguay, supporting national or international space science, applications, technology and policy.",
+  "importance": "AEP contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://aep.gov.py/",
+  "accent": "#62a57a",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

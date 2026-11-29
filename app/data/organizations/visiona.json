@@ -1,0 +1,25 @@
+{
+  "id": "visiona",
+  "name": "Visiona Space Technology",
+  "short_name": "Visiona",
+  "country": "Brazil",
+  "region": "South America",
+  "organization_type": "joint_venture",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "satellite_integrator",
+    "earth_observation_systems"
+  ],
+  "sectors": [
+    "satellites",
+    "earth_observation"
+  ],
+  "summary": "Brazilian space systems integrator and satellite company.",
+  "official_url": "https://www.visionaespacial.com.br/en/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": null
+}

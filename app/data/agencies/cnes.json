@@ -1,0 +1,15 @@
+{
+  "id": "cnes",
+  "name": "Centre National d’Études Spatiales",
+  "short_name": "CNES",
+  "country": "France",
+  "founded": "1961-12-19",
+  "headquarters": "Paris, France",
+  "type": "government",
+  "summary": "CNES is a space organisation serving France, supporting national or international space science, applications, technology and policy.",
+  "importance": "CNES contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://cnes.fr/",
+  "accent": "#527bd8",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "asi",
+  "name": "Italian Space Agency",
+  "short_name": "ASI",
+  "country": "Italy",
+  "founded": "1988-01-01",
+  "headquarters": "Rome, Italy",
+  "type": "government",
+  "summary": "ASI is a space organisation serving Italy, supporting national or international space science, applications, technology and policy.",
+  "importance": "ASI contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.asi.it/",
+  "accent": "#56a3c7",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

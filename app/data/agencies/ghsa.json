@@ -1,0 +1,15 @@
+{
+  "id": "ghsa",
+  "name": "Ghana Space Science and Technology Institute",
+  "short_name": "GSSTI",
+  "country": "Ghana",
+  "founded": "2012-01-01",
+  "headquarters": "Accra, Ghana",
+  "type": "research institute",
+  "summary": "GSSTI is a space organisation serving Ghana, supporting national or international space science, applications, technology and policy.",
+  "importance": "GSSTI contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://gssti.org/",
+  "accent": "#6e9d62",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

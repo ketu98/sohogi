@@ -1,0 +1,16 @@
+{
+  "id": "rl10",
+  "name": "RL10",
+  "agency_ids": [
+    "nasa"
+  ],
+  "country": "United States",
+  "type": "cryogenic upper-stage engine",
+  "cycle": "expander",
+  "propellant": "Liquid hydrogen / liquid oxygen",
+  "used_on": [
+    "sls-block-1"
+  ],
+  "summary": "Upper-stage engine family used on the Interim Cryogenic Propulsion Stage.",
+  "official_url": "https://www.nasa.gov/humans-in-space/space-launch-system/"
+}

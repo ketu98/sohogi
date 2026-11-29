@@ -1,0 +1,15 @@
+{
+  "id": "kazcosmos",
+  "name": "Aerospace Committee of Kazakhstan",
+  "short_name": "Kazcosmos",
+  "country": "Kazakhstan",
+  "founded": "1993-01-01",
+  "headquarters": "Astana, Kazakhstan",
+  "type": "government",
+  "summary": "Kazcosmos is a space organisation serving Kazakhstan, supporting national or international space science, applications, technology and policy.",
+  "importance": "Kazcosmos contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.gov.kz/",
+  "accent": "#5f92c8",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

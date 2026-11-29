@@ -1,0 +1,44 @@
+[
+  {
+    "id": "unoosa-agencies",
+    "name": "UNOOSA Worldwide Space Agencies",
+    "type": "official_directory",
+    "official_url": "https://www.unoosa.org/oosa/en/ourwork/space-agencies.html",
+    "status": "registry-seed"
+  },
+  {
+    "id": "nasa-missions",
+    "name": "NASA Missions",
+    "type": "official_web",
+    "official_url": "https://www.nasa.gov/nasa-missions/",
+    "status": "curated"
+  },
+  {
+    "id": "nasa-jpl-missions",
+    "name": "NASA JPL Missions",
+    "type": "official_web",
+    "official_url": "https://www.jpl.nasa.gov/missions/",
+    "status": "curated"
+  },
+  {
+    "id": "esa-mission-navigator",
+    "name": "ESA Mission Navigator",
+    "type": "official_web",
+    "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Mission_navigator",
+    "status": "curated"
+  },
+  {
+    "id": "isro-missions",
+    "name": "ISRO Missions and Timeline",
+    "type": "official_web",
+    "official_url": "https://www.isro.gov.in/Mission.html",
+    "status": "curated"
+  },
+  {
+    "id": "jaxa-projects",
+    "name": "JAXA Projects",
+    "type": "official_web",
+    "official_url": "https://global.jaxa.jp/projects/",
+    "status": "curated"
+  }
+]

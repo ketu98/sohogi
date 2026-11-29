@@ -1,0 +1,29 @@
+{
+  "id": "ananth-technologies",
+  "name": "Ananth Technologies Limited",
+  "short_name": "ATL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 1992,
+  "headquarters": "Hyderabad, India",
+  "roles": [
+    "satellite_subsystems",
+    "avionics",
+    "ground_systems",
+    "spacecraft_integration"
+  ],
+  "sectors": [
+    "spacecraft_electronics",
+    "avionics",
+    "ground_segment",
+    "satellite_manufacturing"
+  ],
+  "summary": "Indian space-technology company developing satellite subsystems, avionics, ground systems and spacecraft integration capabilities.",
+  "official_url": "https://www.ananthtech.com/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

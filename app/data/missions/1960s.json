@@ -1,0 +1,126 @@
+[
+  {
+    "id": "vostok-1",
+    "name": "Vostok 1",
+    "agency_ids": [
+      "roscosmos"
+    ],
+    "launch_date": "1961-04-12",
+    "status": "completed",
+    "target": "Earth orbit",
+    "category": "crewed-spaceflight",
+    "launch_vehicle": "Vostok-K",
+    "summary": "Yuri Gagarin completed the first human orbital flight.",
+    "importance": "Established human spaceflight as a practical reality.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1961-04-12",
+        "title": "Launch / planned launch",
+        "description": "Vostok 1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1961-04-12",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mariner-2",
+    "name": "Mariner 2",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1962-08-27",
+    "status": "completed",
+    "target": "Venus",
+    "category": "planetary-flyby",
+    "launch_vehicle": "Atlas-Agena",
+    "summary": "First successful interplanetary mission.",
+    "importance": "Returned the first close-up measurements of another planet.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1962-08-27",
+        "title": "Launch / planned launch",
+        "description": "Mariner 2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1963-01-03",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "luna-9",
+    "name": "Luna 9",
+    "agency_ids": [
+      "roscosmos"
+    ],
+    "launch_date": "1966-01-31",
+    "status": "completed",
+    "target": "Moon",
+    "category": "lunar-lander",
+    "launch_vehicle": "Molniya-M",
+    "summary": "First successful soft landing on the Moon.",
+    "importance": "Proved that the lunar surface could support a landed spacecraft.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1966-01-31",
+        "title": "Launch / planned launch",
+        "description": "Luna 9 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1966-02-06",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "apollo-11",
+    "name": "Apollo 11",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1969-07-16",
+    "status": "completed",
+    "target": "Moon",
+    "category": "crewed-lunar-landing",
+    "launch_vehicle": "Saturn V",
+    "summary": "First mission to land humans on the Moon and return safely.",
+    "importance": "Demonstrated crewed lunar landing, surface operations and sample return.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1969-07-16",
+        "title": "Launch / planned launch",
+        "description": "Apollo 11 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "https://www.nasa.gov/mission/apollo-11/",
+    "date_precision": "day",
+    "end_date": "1969-07-24",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

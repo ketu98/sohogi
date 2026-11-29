@@ -1,0 +1,28 @@
+{
+  "id": "pixxel",
+  "name": "Pixxel Space Technologies",
+  "short_name": "Pixxel",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2019,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "satellite_operator",
+    "earth_observation_provider",
+    "satellite_manufacturer",
+    "space_data_provider"
+  ],
+  "sectors": [
+    "hyperspectral_imaging",
+    "earth_observation",
+    "geospatial_data"
+  ],
+  "summary": "Indian Earth-observation company building a hyperspectral satellite constellation and analytics platform.",
+  "official_url": "https://www.pixxel.space/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

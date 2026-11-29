@@ -1,0 +1,25 @@
+{
+  "id": "axiom-space",
+  "name": "Axiom Space, Inc.",
+  "short_name": "Axiom Space",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2016,
+  "headquarters": "Houston, Texas",
+  "roles": [
+    "human_spaceflight_operator",
+    "space_station_developer",
+    "spacesuit_developer"
+  ],
+  "sectors": [
+    "human_spaceflight",
+    "commercial_space_stations"
+  ],
+  "summary": "Commercial human-spaceflight company operating private astronaut missions and developing Axiom Station modules and lunar spacesuits.",
+  "official_url": "https://www.axiomspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

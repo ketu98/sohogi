@@ -1,0 +1,43 @@
+name: Refresh mission catalogue
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Apply validated updates
+        required: false
+        default: "false"
+  schedule:
+    - cron: "15 3 * * 1"
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate source refresh
+        run: python scripts/sync_knowledge.py
+
+      - name: Apply validated refresh
+        if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
+        run: python scripts/sync_knowledge.py --apply
+
+      - name: Commit applied catalogue updates
+        if: github.event_name == 'workflow_dispatch' && inputs.apply == 'true'
+        run: |
+          git config user.name "sohogi-data-bot"
+          git config user.email "sohogi-data-bot@users.noreply.github.com"
+          git add app/data/missions app/data/reports
+          git diff --cached --quiet || git commit -m "data: refresh mission catalogue"
+          git push

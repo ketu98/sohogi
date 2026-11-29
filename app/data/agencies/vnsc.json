@@ -1,0 +1,15 @@
+{
+  "id": "vnsc",
+  "name": "Vietnam National Space Center",
+  "short_name": "VNSC",
+  "country": "Vietnam",
+  "founded": "2011-09-16",
+  "headquarters": "Hanoi, Vietnam",
+  "type": "research centre",
+  "summary": "VNSC is a space organisation serving Vietnam, supporting national or international space science, applications, technology and policy.",
+  "importance": "VNSC contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://vnsc.org.vn/",
+  "accent": "#5d9d86",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

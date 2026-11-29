@@ -1,0 +1,15 @@
+{
+  "id": "roscosmos",
+  "name": "State Space Corporation Roscosmos",
+  "short_name": "Roscosmos",
+  "country": "Russia",
+  "founded": "2015-12-28",
+  "headquarters": "Moscow, Russia",
+  "type": "government corporation",
+  "summary": "Russia’s state corporation for launch systems, spacecraft, navigation and human spaceflight.",
+  "importance": "Roscosmos contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.roscosmos.ru/",
+  "accent": "#4fa3e3",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

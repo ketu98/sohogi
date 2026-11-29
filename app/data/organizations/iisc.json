@@ -1,0 +1,26 @@
+{
+  "id": "iisc",
+  "name": "Indian Institute of Science",
+  "short_name": "IISc",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "university",
+  "ownership": "public_research",
+  "status": "active",
+  "founded": 1909,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "scientific_research",
+    "aerospace_research",
+    "education"
+  ],
+  "sectors": [
+    "aerospace_engineering",
+    "space_science",
+    "materials"
+  ],
+  "summary": "Indian research university conducting aerospace, materials and space-science research.",
+  "official_url": "https://iisc.ac.in/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

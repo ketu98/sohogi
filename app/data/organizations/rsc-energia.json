@@ -1,0 +1,26 @@
+{
+  "id": "rsc-energia",
+  "name": "S.P. Korolev Rocket and Space Corporation Energia",
+  "short_name": "RSC Energia",
+  "country": "Russia",
+  "region": "Europe / Asia",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_manufacturer",
+    "human_spaceflight_systems",
+    "mission_integrator"
+  ],
+  "sectors": [
+    "human_spaceflight",
+    "spacecraft"
+  ],
+  "summary": "Russian prime organization for crewed spacecraft and orbital systems.",
+  "official_url": "https://www.energia.ru/en/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "incois",
+  "name": "Indian National Centre for Ocean Information Services",
+  "short_name": "INCOIS",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_research_and_services_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1999,
+  "headquarters": "Hyderabad, India",
+  "roles": [
+    "ocean_observation",
+    "satellite_oceanography",
+    "tsunami_warning",
+    "marine_forecasting"
+  ],
+  "sectors": [
+    "earth_observation",
+    "oceanography",
+    "disaster_warning"
+  ],
+  "summary": "Government centre using satellite and in-situ observations for ocean information, forecasting and tsunami warning.",
+  "official_url": "https://incois.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "enabling"
+}

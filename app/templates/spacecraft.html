@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spacecraft | Sohogi</title>
+<link rel="stylesheet" href="/static/knowledge.css">
+</head>
+<body>
+<header class="knowledge-header">
+<a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a>
+<nav>
+<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
+<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
+<a href="/missions-view">Missions</a>
+<a href="/launch-vehicles-view">Launch Vehicles</a>
+<a href="/engines-view">Engines</a>
+<a class="active" href="/spacecraft-view">Spacecraft</a>
+<a href="/docs">API</a>
+</nav>
+</header>
+<main class="knowledge-main">
+<section class="hero-card">
+<span class="eyebrow">CREW, CARGO AND SATELLITE SYSTEMS</span>
+<h1>Spacecraft</h1>
+<p class="summary">Operational spacecraft and satellite systems linked to their commercial or government operators.</p>
+<div class="stat-row">
+<div><strong>{{ statistics.spacecraft_count }}</strong><span>spacecraft systems</span></div>
+<div><strong>{{ statistics.active_count }}</strong><span>active</span></div>
+</div>
+</section>
+<section class="mission-grid">
+{% for craft in spacecraft %}
+<article class="mission-card">
+<div class="meta"><span class="badge">{{ craft.status }}</span><span class="badge">{{ craft.type }}</span></div>
+<h2>{{ craft.name }}</h2>
+<p class="summary">{{ craft.summary }}</p>
+{% if craft.crew_capacity %}<p><strong>Crew capacity:</strong> {{ craft.crew_capacity }}</p>{% endif %}
+{% if craft.launch_payload_mass_kg %}<p><strong>Launch payload:</strong> {{ craft.launch_payload_mass_kg }} kg</p>{% endif %}
+<a class="official-link" href="{{ craft.official_url }}" target="_blank" rel="noopener noreferrer">Official spacecraft page ↗</a>
+</article>
+{% endfor %}
+</section>
+</main>
+</body>
+</html>

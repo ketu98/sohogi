@@ -1,0 +1,26 @@
+{
+  "id": "mitsubishi-heavy-industries",
+  "name": "Mitsubishi Heavy Industries",
+  "short_name": "MHI",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_service_operator",
+    "launch_vehicle_manufacturer",
+    "engine_manufacturer"
+  ],
+  "sectors": [
+    "launch_services",
+    "aerospace_manufacturing"
+  ],
+  "summary": "Japanese prime contractor involved in H-IIA and H3 launch services and aerospace systems.",
+  "official_url": "https://www.mhi.com/products/space",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": true,
+  "parent_organization_id": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "falcon-heavy",
+  "name": "Falcon Heavy",
+  "short_name": "Falcon Heavy",
+  "agency_ids": [
+    "spacex"
+  ],
+  "country": "United States",
+  "status": "active",
+  "first_flight": "2018-02-06",
+  "height_m": 70,
+  "diameter_m": 12.2,
+  "liftoff_mass_t": 1420.788,
+  "stages": 2,
+  "reusable": true,
+  "summary": "A heavy-lift launch vehicle formed from three Falcon 9-derived cores and designed for large payloads to Earth orbit and deep space.",
+  "configurations": [
+    "Recoverable",
+    "Partially expended",
+    "Expended"
+  ],
+  "payload_capacity": [
+    {
+      "orbit": "Low Earth orbit",
+      "mass_kg": 63800,
+      "qualifier": "maximum published"
+    },
+    {
+      "orbit": "Geostationary transfer orbit",
+      "mass_kg": 26700,
+      "qualifier": "maximum published"
+    },
+    {
+      "orbit": "Mars transfer",
+      "mass_kg": 16800,
+      "qualifier": "maximum published"
+    }
+  ],
+  "stages_detail": [
+    {
+      "name": "Three Booster Cores",
+      "type": "liquid first-stage system",
+      "engine_ids": [
+        "merlin-1d"
+      ],
+      "engine_count": 27,
+      "propellant": "RP-1 / liquid oxygen"
+    },
+    {
+      "name": "Second Stage",
+      "type": "liquid upper stage",
+      "engine_ids": [
+        "merlin-vacuum"
+      ],
+      "engine_count": 1,
+      "propellant": "RP-1 / liquid oxygen"
+    }
+  ],
+  "official_url": "https://www.spacex.com/vehicles/falcon-heavy",
+  "launch_history_url": "https://www.spacex.com/launches/",
+  "source_verified_at_utc": "2026-08-02T08:32:00+00:00"
+}

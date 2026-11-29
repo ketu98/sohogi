@@ -1,0 +1,15 @@
+{
+  "id": "cnsa",
+  "name": "China National Space Administration",
+  "short_name": "CNSA",
+  "country": "China",
+  "founded": "1993-04-22",
+  "headquarters": "Beijing, China",
+  "type": "government",
+  "summary": "China’s national civil space administration for lunar, planetary, Earth-observation and space-science programmes.",
+  "importance": "CNSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.cnsa.gov.cn/",
+  "accent": "#ef5350",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "tua",
+  "name": "Turkish Space Agency",
+  "short_name": "TUA",
+  "country": "Türkiye",
+  "founded": "2018-12-13",
+  "headquarters": "Ankara, Türkiye",
+  "type": "government",
+  "summary": "TUA is a space organisation serving Türkiye, supporting national or international space science, applications, technology and policy.",
+  "importance": "TUA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://tua.gov.tr/",
+  "accent": "#d05a5a",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

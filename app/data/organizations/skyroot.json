@@ -1,0 +1,27 @@
+{
+  "id": "skyroot",
+  "name": "Skyroot Aerospace Private Limited",
+  "short_name": "Skyroot",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2018,
+  "headquarters": "Hyderabad, India",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer",
+    "engine_manufacturer"
+  ],
+  "sectors": [
+    "commercial_launch",
+    "rocket_propulsion",
+    "small_launch"
+  ],
+  "summary": "Indian private launch company developing the Vikram family of launch vehicles and associated propulsion systems.",
+  "official_url": "https://www.skyroot.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

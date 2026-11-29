@@ -1,0 +1,24 @@
+{
+  "id": "alcantara-space-center",
+  "name": "Alcântara Space Center",
+  "short_name": "Alcântara",
+  "country": "Brazil",
+  "region": "South America",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "range_operations"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "Brazilian equatorial launch centre in Maranhão.",
+  "official_url": "https://www.gov.br/aeb/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "aeb"
+}

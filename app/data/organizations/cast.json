@@ -1,0 +1,26 @@
+{
+  "id": "cast",
+  "name": "China Academy of Space Technology",
+  "short_name": "CAST",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "government_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_manufacturer",
+    "satellite_development",
+    "mission_engineering"
+  ],
+  "sectors": [
+    "spacecraft",
+    "satellites"
+  ],
+  "summary": "Major Chinese spacecraft and satellite development organization.",
+  "official_url": "https://www.cast.cn/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V8 3D Moon</title>
+    <link rel="stylesheet" href="/static/v8.css">
+</head>
+<body>
+<main class="v8-shell v8-fullscreen-shell">
+
+<nav class="v8-nav">
+    <a href="/">Dashboard</a>
+    <a href="/solar-system-view">3D Solar System</a>
+    <a href="/earth-view">3D Earth</a>
+    <a href="/moon-view">3D Moon</a>
+    <a href="/local-sky-view">Local Sky</a>
+    <a href="/stars-view">Stars</a>
+    <a href="/docs">API</a>
+</nav>
+
+<header class="v8-page-header">
+    <div>
+        <p class="v8-eyebrow">3D LUNAR INTELLIGENCE</p>
+        <h1>Moon Explorer</h1>
+    </div>
+    <div class="v8-controls">
+        <label>Date and time<input id="moonDate" type="datetime-local"></label>
+        <button id="moonLoad">Load Moon</button>
+        <button id="moonPlay">▶ Animate</button>
+        <label>Speed<input id="moonSpeed" type="range" min="-4" max="4" step="1" value="1"></label>
+    </div>
+</header>
+
+<section class="v8-three-layout">
+    <div id="moonScene" class="v8-three-stage"></div>
+    <aside class="v8-info-panel">
+        <p class="v8-eyebrow">CALCULATED LUNAR STATE</p>
+        <h2 id="moonPhase">Loading...</h2>
+        <dl>
+            <div><dt>Illumination</dt><dd id="moonIllumination">—</dd></div>
+            <div><dt>Distance</dt><dd id="moonDistance">—</dd></div>
+            <div><dt>Right ascension</dt><dd id="moonRa">—</dd></div>
+            <div><dt>Declination</dt><dd id="moonDec">—</dd></div>
+        </dl>
+        <p id="moonStatus" class="v8-muted"></p>
+        <p class="v8-note">
+            The lighting direction and intensity are driven by the calculated
+            lunar phase. The surface texture is procedural in this release.
+        </p>
+    </aside>
+</section>
+</main>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="/static/v8-moon.js"></script>
+<script>
+window.addEventListener("error", function (event) {
+    const stage =
+        document.querySelector(".v8-three-stage");
+
+    if (!stage) {
+        return;
+    }
+
+    const message =
+        event.message ||
+        "The 3D renderer could not be loaded.";
+
+    stage.innerHTML =
+        '<div class="v8-render-error">' +
+        '<h2>3D renderer failed to load</h2>' +
+        '<p>' + message + '</p>' +
+        '<p>Confirm that the internet connection can access cdn.jsdelivr.net, then perform a hard refresh.</p>' +
+        '</div>';
+});
+</script>
+</body>
+</html>

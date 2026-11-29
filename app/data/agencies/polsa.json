@@ -1,0 +1,15 @@
+{
+  "id": "polsa",
+  "name": "Polish Space Agency",
+  "short_name": "POLSA",
+  "country": "Poland",
+  "founded": "2014-09-26",
+  "headquarters": "Gdańsk, Poland",
+  "type": "government",
+  "summary": "POLSA is a space organisation serving Poland, supporting national or international space science, applications, technology and policy.",
+  "importance": "POLSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://polsa.gov.pl/",
+  "accent": "#608ed1",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

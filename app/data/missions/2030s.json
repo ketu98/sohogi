@@ -1,0 +1,161 @@
+[
+  {
+    "id": "veritas",
+    "name": "VERITAS",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2031-01-01",
+    "status": "planned",
+    "target": "Venus",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "TBD",
+    "summary": "Radar and geophysics mission to Venus.",
+    "importance": "Will map Venusian geology and investigate whether active processes continue today.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2031-01-01",
+        "title": "Launch / planned launch",
+        "description": "Early 2030s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Early 2030s",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "davinci",
+    "name": "DAVINCI",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2031-01-01",
+    "status": "planned",
+    "target": "Venus",
+    "category": "atmospheric-probe",
+    "launch_vehicle": "TBD",
+    "summary": "Venus atmospheric descent probe and imaging mission.",
+    "importance": "Will measure noble gases and image tessera terrain during descent.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2031-01-01",
+        "title": "Launch / planned launch",
+        "description": "Early 2030s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Early 2030s",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "envision",
+    "name": "EnVision",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2031-12-01",
+    "status": "planned",
+    "target": "Venus",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Ariane 6",
+    "summary": "ESA Venus radar and spectroscopy mission.",
+    "importance": "Will connect Venus’s interior, surface and atmosphere to understand its evolution.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2031-12-01",
+        "title": "Launch / planned launch",
+        "description": "Early 2030s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Early 2030s",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "lisa",
+    "name": "LISA",
+    "agency_ids": [
+      "esa",
+      "nasa"
+    ],
+    "launch_date": "2035-12-01",
+    "status": "planned",
+    "target": "Gravitational-wave universe",
+    "category": "space-observatory",
+    "launch_vehicle": "Ariane 6",
+    "summary": "Three-spacecraft laser interferometer for low-frequency gravitational waves.",
+    "importance": "Will open a new observational window on massive black holes and compact binaries.",
+    "objectives": [
+      "Investigate Gravitational-wave universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2035-12-01",
+        "title": "Launch / planned launch",
+        "description": "Mid-2030s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Mid-2030s",
+    "partner_agency_ids": [
+      "nasa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "athena",
+    "name": "Athena X-ray Observatory",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2037-12-01",
+    "status": "planned",
+    "target": "X-ray universe",
+    "category": "space-telescope",
+    "launch_vehicle": "Ariane 6",
+    "summary": "Next-generation X-ray observatory.",
+    "importance": "Will study hot cosmic gas, black-hole growth and high-energy astrophysics.",
+    "objectives": [
+      "Investigate X-ray universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2037-12-01",
+        "title": "Launch / planned launch",
+        "description": "Late 2030s"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Late 2030s",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

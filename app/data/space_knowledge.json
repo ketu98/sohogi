@@ -1,0 +1,4283 @@
+{
+  "agencies": [
+    {
+      "id": "abe",
+      "name": "Bolivarian Agency for Space Activities",
+      "short_name": "ABAE",
+      "country": "Venezuela",
+      "founded": "2008-01-01",
+      "headquarters": "Caracas, Venezuela",
+      "type": "government",
+      "summary": "ABAE is a space organisation serving Venezuela, supporting national or international space science, applications, technology and policy.",
+      "importance": "ABAE contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "http://www.abae.gob.ve/",
+      "accent": "#54a27c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ace",
+      "name": "Chilean Space Corporation / National Space System",
+      "short_name": "SNSat",
+      "country": "Chile",
+      "founded": "2021-01-01",
+      "headquarters": "Santiago, Chile",
+      "type": "government programme",
+      "summary": "SNSat is a space organisation serving Chile, supporting national or international space science, applications, technology and policy.",
+      "importance": "SNSat contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.defensa.cl/",
+      "accent": "#6c96d8",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "aeb",
+      "name": "Brazilian Space Agency",
+      "short_name": "AEB",
+      "country": "Brazil",
+      "founded": "1994-02-10",
+      "headquarters": "Brasília, Brazil",
+      "type": "government",
+      "summary": "AEB is a space organisation serving Brazil, supporting national or international space science, applications, technology and policy.",
+      "importance": "AEB contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.gov.br/aeb/",
+      "accent": "#45a66e",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "aem",
+      "name": "Mexican Space Agency",
+      "short_name": "AEM",
+      "country": "Mexico",
+      "founded": "2010-07-30",
+      "headquarters": "Mexico City, Mexico",
+      "type": "government",
+      "summary": "AEM is a space organisation serving Mexico, supporting national or international space science, applications, technology and policy.",
+      "importance": "AEM contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.gob.mx/aem",
+      "accent": "#4eaa78",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "asa",
+      "name": "Australian Space Agency",
+      "short_name": "ASA",
+      "country": "Australia",
+      "founded": "2018-07-01",
+      "headquarters": "Adelaide, Australia",
+      "type": "government",
+      "summary": "ASA is a space organisation serving Australia, supporting national or international space science, applications, technology and policy.",
+      "importance": "ASA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.space.gov.au/",
+      "accent": "#5a8fd8",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "asal",
+      "name": "Algerian Space Agency",
+      "short_name": "ASAL",
+      "country": "Algeria",
+      "founded": "2002-01-16",
+      "headquarters": "Algiers, Algeria",
+      "type": "government",
+      "summary": "ASAL is a space organisation serving Algeria, supporting national or international space science, applications, technology and policy.",
+      "importance": "ASAL contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.asal.dz/",
+      "accent": "#5a9d78",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "asi",
+      "name": "Italian Space Agency",
+      "short_name": "ASI",
+      "country": "Italy",
+      "founded": "1988-01-01",
+      "headquarters": "Rome, Italy",
+      "type": "government",
+      "summary": "ASI is a space organisation serving Italy, supporting national or international space science, applications, technology and policy.",
+      "importance": "ASI contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.asi.it/",
+      "accent": "#56a3c7",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "austria",
+      "name": "Austrian Research Promotion Agency Space",
+      "short_name": "ALR",
+      "country": "Austria",
+      "founded": "1972-01-01",
+      "headquarters": "Vienna, Austria",
+      "type": "government programme",
+      "summary": "ALR is a space organisation serving Austria, supporting national or international space science, applications, technology and policy.",
+      "importance": "ALR contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.ffg.at/en/space",
+      "accent": "#6d91ca",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "azercosmos",
+      "name": "Space Agency of the Republic of Azerbaijan",
+      "short_name": "Azercosmos",
+      "country": "Azerbaijan",
+      "founded": "2010-05-03",
+      "headquarters": "Baku, Azerbaijan",
+      "type": "government",
+      "summary": "Azercosmos is a space organisation serving Azerbaijan, supporting national or international space science, applications, technology and policy.",
+      "importance": "Azercosmos contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://azercosmos.az/",
+      "accent": "#568fc5",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "bahrain",
+      "name": "National Space Science Agency",
+      "short_name": "NSSA",
+      "country": "Bahrain",
+      "founded": "2014-07-01",
+      "headquarters": "Manama, Bahrain",
+      "type": "government",
+      "summary": "NSSA is a space organisation serving Bahrain, supporting national or international space science, applications, technology and policy.",
+      "importance": "NSSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.nssa.gov.bh/",
+      "accent": "#b38c55",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "belspo",
+      "name": "Belgian Science Policy Office",
+      "short_name": "BELSPO",
+      "country": "Belgium",
+      "founded": "1959-01-01",
+      "headquarters": "Brussels, Belgium",
+      "type": "government",
+      "summary": "BELSPO is a space organisation serving Belgium, supporting national or international space science, applications, technology and policy.",
+      "importance": "BELSPO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.belspo.be/",
+      "accent": "#688fd0",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "brin",
+      "name": "National Research and Innovation Agency",
+      "short_name": "BRIN",
+      "country": "Indonesia",
+      "founded": "2021-04-28",
+      "headquarters": "Jakarta, Indonesia",
+      "type": "government",
+      "summary": "BRIN is a space organisation serving Indonesia, supporting national or international space science, applications, technology and policy.",
+      "importance": "BRIN contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://brin.go.id/",
+      "accent": "#579e8c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "bsa",
+      "name": "Bangladesh Space Research and Remote Sensing Organization",
+      "short_name": "SPARRSO",
+      "country": "Bangladesh",
+      "founded": "1980-01-01",
+      "headquarters": "Dhaka, Bangladesh",
+      "type": "government",
+      "summary": "SPARRSO is a space organisation serving Bangladesh, supporting national or international space science, applications, technology and policy.",
+      "importance": "SPARRSO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "http://www.sparrso.gov.bd/",
+      "accent": "#5aa57c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "cnes",
+      "name": "Centre National d’Études Spatiales",
+      "short_name": "CNES",
+      "country": "France",
+      "founded": "1961-12-19",
+      "headquarters": "Paris, France",
+      "type": "government",
+      "summary": "CNES is a space organisation serving France, supporting national or international space science, applications, technology and policy.",
+      "importance": "CNES contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://cnes.fr/",
+      "accent": "#527bd8",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "cnsa",
+      "name": "China National Space Administration",
+      "short_name": "CNSA",
+      "country": "China",
+      "founded": "1993-04-22",
+      "headquarters": "Beijing, China",
+      "type": "government",
+      "summary": "China’s national civil space administration for lunar, planetary, Earth-observation and space-science programmes.",
+      "importance": "CNSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.cnsa.gov.cn/",
+      "accent": "#ef5350",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "colspace",
+      "name": "Colombian Space Commission",
+      "short_name": "CCE",
+      "country": "Colombia",
+      "founded": "2006-07-18",
+      "headquarters": "Bogotá, Colombia",
+      "type": "government commission",
+      "summary": "CCE is a space organisation serving Colombia, supporting national or international space science, applications, technology and policy.",
+      "importance": "CCE contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.cce.gov.co/",
+      "accent": "#5ca28b",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "conae",
+      "name": "National Space Activities Commission",
+      "short_name": "CONAE",
+      "country": "Argentina",
+      "founded": "1991-05-28",
+      "headquarters": "Buenos Aires, Argentina",
+      "type": "government",
+      "summary": "CONAE is a space organisation serving Argentina, supporting national or international space science, applications, technology and policy.",
+      "importance": "CONAE contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.argentina.gob.ar/ciencia/conae",
+      "accent": "#68a4d6",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "conida",
+      "name": "National Commission for Aerospace Research and Development",
+      "short_name": "CONIDA",
+      "country": "Peru",
+      "founded": "1974-06-11",
+      "headquarters": "Lima, Peru",
+      "type": "government",
+      "summary": "CONIDA is a space organisation serving Peru, supporting national or international space science, applications, technology and policy.",
+      "importance": "CONIDA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.gob.pe/conida",
+      "accent": "#6a99d0",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "cospar",
+      "name": "Committee on Space Research",
+      "short_name": "COSPAR",
+      "country": "International",
+      "founded": "1958-01-01",
+      "headquarters": "Paris, France",
+      "type": "international scientific organisation",
+      "summary": "COSPAR is a space organisation serving International, supporting national or international space science, applications, technology and policy.",
+      "importance": "COSPAR contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://cosparhq.cnes.fr/",
+      "accent": "#828fbc",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "csa",
+      "name": "Canadian Space Agency",
+      "short_name": "CSA",
+      "country": "Canada",
+      "founded": "1989-03-01",
+      "headquarters": "Longueuil, Canada",
+      "type": "government",
+      "summary": "CSA is a space organisation serving Canada, supporting national or international space science, applications, technology and policy.",
+      "importance": "CSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.asc-csa.gc.ca/",
+      "accent": "#ed4c5c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "czech",
+      "name": "Czech Space Office",
+      "short_name": "CSO",
+      "country": "Czech Republic",
+      "founded": "2003-01-01",
+      "headquarters": "Prague, Czech Republic",
+      "type": "national office",
+      "summary": "CSO is a space organisation serving Czech Republic, supporting national or international space science, applications, technology and policy.",
+      "importance": "CSO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.czechspaceportal.cz/",
+      "accent": "#6692cb",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "dlr",
+      "name": "German Aerospace Center",
+      "short_name": "DLR",
+      "country": "Germany",
+      "founded": "1969-01-01",
+      "headquarters": "Cologne, Germany",
+      "type": "research agency",
+      "summary": "DLR is a space organisation serving Germany, supporting national or international space science, applications, technology and policy.",
+      "importance": "DLR contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.dlr.de/",
+      "accent": "#5d8fdb",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "ecuador",
+      "name": "Ecuadorian Civilian Space Agency",
+      "short_name": "EXA",
+      "country": "Ecuador",
+      "founded": "2007-01-01",
+      "headquarters": "Guayaquil, Ecuador",
+      "type": "nonprofit",
+      "summary": "EXA is a space organisation serving Ecuador, supporting national or international space science, applications, technology and policy.",
+      "importance": "EXA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://exa.ec/",
+      "accent": "#5b9f8c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "egsa",
+      "name": "Egyptian Space Agency",
+      "short_name": "EgSA",
+      "country": "Egypt",
+      "founded": "2019-08-17",
+      "headquarters": "Cairo, Egypt",
+      "type": "government",
+      "summary": "EgSA is a space organisation serving Egypt, supporting national or international space science, applications, technology and policy.",
+      "importance": "EgSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://egsa.gov.eg/",
+      "accent": "#c89a55",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "esa",
+      "name": "European Space Agency",
+      "short_name": "ESA",
+      "country": "Europe / Intergovernmental",
+      "founded": "1975-05-30",
+      "headquarters": "Paris, France",
+      "type": "intergovernmental",
+      "summary": "Intergovernmental European agency coordinating science, Earth observation, launchers and exploration.",
+      "importance": "ESA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.esa.int/",
+      "accent": "#6aa9ff",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "eumetsat",
+      "name": "European Organisation for the Exploitation of Meteorological Satellites",
+      "short_name": "EUMETSAT",
+      "country": "Europe / Intergovernmental",
+      "founded": "1986-01-01",
+      "headquarters": "Darmstadt, Germany",
+      "type": "intergovernmental",
+      "summary": "EUMETSAT is a space organisation serving Europe / Intergovernmental, supporting national or international space science, applications, technology and policy.",
+      "importance": "EUMETSAT contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.eumetsat.int/",
+      "accent": "#629ac9",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ggpen",
+      "name": "National Space Program Management Office",
+      "short_name": "GGPEN",
+      "country": "Angola",
+      "founded": "2013-01-01",
+      "headquarters": "Luanda, Angola",
+      "type": "government",
+      "summary": "GGPEN is a space organisation serving Angola, supporting national or international space science, applications, technology and policy.",
+      "importance": "GGPEN contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://ggpen.gov.ao/",
+      "accent": "#6da15c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ghsa",
+      "name": "Ghana Space Science and Technology Institute",
+      "short_name": "GSSTI",
+      "country": "Ghana",
+      "founded": "2012-01-01",
+      "headquarters": "Accra, Ghana",
+      "type": "research institute",
+      "summary": "GSSTI is a space organisation serving Ghana, supporting national or international space science, applications, technology and policy.",
+      "importance": "GSSTI contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://gssti.org/",
+      "accent": "#6e9d62",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "gistda",
+      "name": "Geo-Informatics and Space Technology Development Agency",
+      "short_name": "GISTDA",
+      "country": "Thailand",
+      "founded": "2000-11-03",
+      "headquarters": "Bangkok, Thailand",
+      "type": "government",
+      "summary": "GISTDA is a space organisation serving Thailand, supporting national or international space science, applications, technology and policy.",
+      "importance": "GISTDA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.gistda.or.th/",
+      "accent": "#5f9cc0",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "hsa",
+      "name": "Hellenic Space Center",
+      "short_name": "HSC",
+      "country": "Greece",
+      "founded": "2019-01-01",
+      "headquarters": "Athens, Greece",
+      "type": "government",
+      "summary": "HSC is a space organisation serving Greece, supporting national or international space science, applications, technology and policy.",
+      "importance": "HSC contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://hsc.gov.gr/",
+      "accent": "#5e92d0",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "iran",
+      "name": "Iranian Space Agency",
+      "short_name": "ISA Iran",
+      "country": "Iran",
+      "founded": "2004-02-01",
+      "headquarters": "Tehran, Iran",
+      "type": "government",
+      "summary": "ISA Iran is a space organisation serving Iran, supporting national or international space science, applications, technology and policy.",
+      "importance": "ISA Iran contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://isa.ir/",
+      "accent": "#5d9c84",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "isa",
+      "name": "Israel Space Agency",
+      "short_name": "ISA",
+      "country": "Israel",
+      "founded": "1983-01-01",
+      "headquarters": "Tel Aviv, Israel",
+      "type": "government",
+      "summary": "ISA is a space organisation serving Israel, supporting national or international space science, applications, technology and policy.",
+      "importance": "ISA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.space.gov.il/",
+      "accent": "#4f8fd8",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "isro",
+      "name": "Indian Space Research Organisation",
+      "short_name": "ISRO",
+      "country": "India",
+      "founded": "1969-08-15",
+      "headquarters": "Bengaluru, India",
+      "type": "government",
+      "summary": "India’s national space agency for launch vehicles, satellites, applications, science and exploration.",
+      "importance": "ISRO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.isro.gov.in/",
+      "accent": "#ff9f43",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "jaxa",
+      "name": "Japan Aerospace Exploration Agency",
+      "short_name": "JAXA",
+      "country": "Japan",
+      "founded": "2003-10-01",
+      "headquarters": "Tokyo, Japan",
+      "type": "government",
+      "summary": "Japan’s national aerospace agency, covering launch systems, satellites, exploration and aviation research.",
+      "importance": "JAXA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://global.jaxa.jp/",
+      "accent": "#e25c5c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "kari",
+      "name": "Korea Aerospace Research Institute",
+      "short_name": "KARI",
+      "country": "South Korea",
+      "founded": "1989-10-10",
+      "headquarters": "Daejeon, South Korea",
+      "type": "research agency",
+      "summary": "KARI is a space organisation serving South Korea, supporting national or international space science, applications, technology and policy.",
+      "importance": "KARI contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.kari.re.kr/eng.do",
+      "accent": "#4b82d1",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "kazcosmos",
+      "name": "Aerospace Committee of Kazakhstan",
+      "short_name": "Kazcosmos",
+      "country": "Kazakhstan",
+      "founded": "1993-01-01",
+      "headquarters": "Astana, Kazakhstan",
+      "type": "government",
+      "summary": "Kazcosmos is a space organisation serving Kazakhstan, supporting national or international space science, applications, technology and policy.",
+      "importance": "Kazcosmos contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.gov.kz/",
+      "accent": "#5f92c8",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya Space Agency",
+      "short_name": "KSA",
+      "country": "Kenya",
+      "founded": "2017-04-19",
+      "headquarters": "Nairobi, Kenya",
+      "type": "government",
+      "summary": "KSA is a space organisation serving Kenya, supporting national or international space science, applications, technology and policy.",
+      "importance": "KSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://ksa.go.ke/",
+      "accent": "#5ea26c",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ksa",
+      "name": "Korea AeroSpace Administration",
+      "short_name": "KASA",
+      "country": "South Korea",
+      "founded": "2024-05-27",
+      "headquarters": "Sacheon, South Korea",
+      "type": "government",
+      "summary": "KASA is a space organisation serving South Korea, supporting national or international space science, applications, technology and policy.",
+      "importance": "KASA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.kasa.go.kr/",
+      "accent": "#4b82d1",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ksa_saudi",
+      "name": "Saudi Space Agency",
+      "short_name": "SSA",
+      "country": "Saudi Arabia",
+      "founded": "2018-12-27",
+      "headquarters": "Riyadh, Saudi Arabia",
+      "type": "government",
+      "summary": "SSA is a space organisation serving Saudi Arabia, supporting national or international space science, applications, technology and policy.",
+      "importance": "SSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://ssa.gov.sa/",
+      "accent": "#b49255",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "luxspace",
+      "name": "Luxembourg Space Agency",
+      "short_name": "LSA",
+      "country": "Luxembourg",
+      "founded": "2018-09-12",
+      "headquarters": "Luxembourg City",
+      "type": "government",
+      "summary": "LSA is a space organisation serving Luxembourg, supporting national or international space science, applications, technology and policy.",
+      "importance": "LSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://space-agency.public.lu/",
+      "accent": "#6690cc",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "mbrsc",
+      "name": "Mohammed Bin Rashid Space Centre",
+      "short_name": "MBRSC",
+      "country": "United Arab Emirates",
+      "founded": "2006-01-01",
+      "headquarters": "Dubai, UAE",
+      "type": "government centre",
+      "summary": "MBRSC is a space organisation serving United Arab Emirates, supporting national or international space science, applications, technology and policy.",
+      "importance": "MBRSC contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.mbrsc.ae/",
+      "accent": "#c08d52",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "myspace",
+      "name": "Malaysian Space Agency",
+      "short_name": "MYSA",
+      "country": "Malaysia",
+      "founded": "2019-12-10",
+      "headquarters": "Kuala Lumpur, Malaysia",
+      "type": "government",
+      "summary": "MYSA is a space organisation serving Malaysia, supporting national or international space science, applications, technology and policy.",
+      "importance": "MYSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.mysa.gov.my/",
+      "accent": "#5c9a94",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "nasa",
+      "name": "National Aeronautics and Space Administration",
+      "short_name": "NASA",
+      "country": "United States",
+      "founded": "1958-07-29",
+      "headquarters": "Washington, D.C.",
+      "type": "government",
+      "summary": "United States civil space agency for exploration, science, aeronautics and human spaceflight.",
+      "importance": "NASA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.nasa.gov/",
+      "accent": "#5596ff",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "nasrda",
+      "name": "National Space Research and Development Agency",
+      "short_name": "NASRDA",
+      "country": "Nigeria",
+      "founded": "1999-05-05",
+      "headquarters": "Abuja, Nigeria",
+      "type": "government",
+      "summary": "NASRDA is a space organisation serving Nigeria, supporting national or international space science, applications, technology and policy.",
+      "importance": "NASRDA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://nasrda.gov.ng/",
+      "accent": "#50a36e",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "noaa",
+      "name": "National Oceanic and Atmospheric Administration",
+      "short_name": "NOAA",
+      "country": "United States",
+      "founded": "1970-10-03",
+      "headquarters": "Washington, D.C.",
+      "type": "government science agency",
+      "summary": "United States agency operating environmental satellites and space-weather services.",
+      "importance": "NOAA provides operational weather, climate and space-weather observations used worldwide.",
+      "official_url": "https://www.noaa.gov/",
+      "accent": "#4b9fc4",
+      "registry_source": "official organisation registry",
+      "is_featured": false
+    },
+    {
+      "id": "nsi",
+      "name": "Norwegian Space Agency",
+      "short_name": "NOSA",
+      "country": "Norway",
+      "founded": "1987-01-01",
+      "headquarters": "Oslo, Norway",
+      "type": "government",
+      "summary": "NOSA is a space organisation serving Norway, supporting national or international space science, applications, technology and policy.",
+      "importance": "NOSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.romsenter.no/",
+      "accent": "#6397d0",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "nzsa",
+      "name": "New Zealand Space Agency",
+      "short_name": "NZSA",
+      "country": "New Zealand",
+      "founded": "2016-04-01",
+      "headquarters": "Wellington, New Zealand",
+      "type": "government",
+      "summary": "NZSA is a space organisation serving New Zealand, supporting national or international space science, applications, technology and policy.",
+      "importance": "NZSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.mbie.govt.nz/science-and-technology/space/",
+      "accent": "#60a1ce",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "oman",
+      "name": "National Space Programme",
+      "short_name": "Oman Space",
+      "country": "Oman",
+      "founded": "2022-01-01",
+      "headquarters": "Muscat, Oman",
+      "type": "government programme",
+      "summary": "Oman Space is a space organisation serving Oman, supporting national or international space science, applications, technology and policy.",
+      "importance": "Oman Space contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.mtcit.gov.om/",
+      "accent": "#b28f5d",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "paraguay",
+      "name": "Paraguayan Space Agency",
+      "short_name": "AEP",
+      "country": "Paraguay",
+      "founded": "2014-03-26",
+      "headquarters": "Asunción, Paraguay",
+      "type": "government",
+      "summary": "AEP is a space organisation serving Paraguay, supporting national or international space science, applications, technology and policy.",
+      "importance": "AEP contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://aep.gov.py/",
+      "accent": "#62a57a",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "philsa",
+      "name": "Philippine Space Agency",
+      "short_name": "PhilSA",
+      "country": "Philippines",
+      "founded": "2019-08-08",
+      "headquarters": "Quezon City, Philippines",
+      "type": "government",
+      "summary": "PhilSA is a space organisation serving Philippines, supporting national or international space science, applications, technology and policy.",
+      "importance": "PhilSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://philsa.gov.ph/",
+      "accent": "#4d91cc",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "polsa",
+      "name": "Polish Space Agency",
+      "short_name": "POLSA",
+      "country": "Poland",
+      "founded": "2014-09-26",
+      "headquarters": "Gdańsk, Poland",
+      "type": "government",
+      "summary": "POLSA is a space organisation serving Poland, supporting national or international space science, applications, technology and policy.",
+      "importance": "POLSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://polsa.gov.pl/",
+      "accent": "#608ed1",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ptspace",
+      "name": "Portugal Space",
+      "short_name": "Portugal Space",
+      "country": "Portugal",
+      "founded": "2019-03-18",
+      "headquarters": "Santa Maria, Portugal",
+      "type": "government",
+      "summary": "Portugal Space is a space organisation serving Portugal, supporting national or international space science, applications, technology and policy.",
+      "importance": "Portugal Space contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://ptspace.pt/",
+      "accent": "#5d97cc",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "rosa",
+      "name": "Romanian Space Agency",
+      "short_name": "ROSA",
+      "country": "Romania",
+      "founded": "1991-01-01",
+      "headquarters": "Bucharest, Romania",
+      "type": "government",
+      "summary": "ROSA is a space organisation serving Romania, supporting national or international space science, applications, technology and policy.",
+      "importance": "ROSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.rosa.ro/",
+      "accent": "#5f92cb",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "roscosmos",
+      "name": "State Space Corporation Roscosmos",
+      "short_name": "Roscosmos",
+      "country": "Russia",
+      "founded": "2015-12-28",
+      "headquarters": "Moscow, Russia",
+      "type": "government corporation",
+      "summary": "Russia’s state corporation for launch systems, spacecraft, navigation and human spaceflight.",
+      "importance": "Roscosmos contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.roscosmos.ru/",
+      "accent": "#4fa3e3",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "rwanda",
+      "name": "Rwanda Space Agency",
+      "short_name": "RSA",
+      "country": "Rwanda",
+      "founded": "2020-05-18",
+      "headquarters": "Kigali, Rwanda",
+      "type": "government",
+      "summary": "RSA is a space organisation serving Rwanda, supporting national or international space science, applications, technology and policy.",
+      "importance": "RSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://space.gov.rw/",
+      "accent": "#62a17d",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "sansa",
+      "name": "South African National Space Agency",
+      "short_name": "SANSA",
+      "country": "South Africa",
+      "founded": "2010-12-09",
+      "headquarters": "Pretoria, South Africa",
+      "type": "government",
+      "summary": "SANSA is a space organisation serving South Africa, supporting national or international space science, applications, technology and policy.",
+      "importance": "SANSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.sansa.org.za/",
+      "accent": "#4e9c7d",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "singapore",
+      "name": "Office for Space Technology & Industry",
+      "short_name": "OSTIn",
+      "country": "Singapore",
+      "founded": "2013-01-01",
+      "headquarters": "Singapore",
+      "type": "government office",
+      "summary": "OSTIn is a space organisation serving Singapore, supporting national or international space science, applications, technology and policy.",
+      "importance": "OSTIn contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.space.gov.sg/",
+      "accent": "#5d94bd",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "snsb",
+      "name": "Swedish National Space Agency",
+      "short_name": "SNSA",
+      "country": "Sweden",
+      "founded": "1972-01-01",
+      "headquarters": "Solna, Sweden",
+      "type": "government",
+      "summary": "SNSA is a space organisation serving Sweden, supporting national or international space science, applications, technology and policy.",
+      "importance": "SNSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.rymdstyrelsen.se/",
+      "accent": "#639bd0",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "sparco",
+      "name": "Space & Upper Atmosphere Research Commission",
+      "short_name": "SUPARCO",
+      "country": "Pakistan",
+      "founded": "1961-09-16",
+      "headquarters": "Islamabad, Pakistan",
+      "type": "government",
+      "summary": "SUPARCO is a space organisation serving Pakistan, supporting national or international space science, applications, technology and policy.",
+      "importance": "SUPARCO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://suparco.gov.pk/",
+      "accent": "#4fa27a",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "ssau",
+      "name": "State Space Agency of Ukraine",
+      "short_name": "SSAU",
+      "country": "Ukraine",
+      "founded": "1992-02-29",
+      "headquarters": "Kyiv, Ukraine",
+      "type": "government",
+      "summary": "SSAU is a space organisation serving Ukraine, supporting national or international space science, applications, technology and policy.",
+      "importance": "SSAU contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.nkau.gov.ua/",
+      "accent": "#5b8fd8",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "sso",
+      "name": "Swiss Space Office",
+      "short_name": "SSO",
+      "country": "Switzerland",
+      "founded": "1998-01-01",
+      "headquarters": "Bern, Switzerland",
+      "type": "government office",
+      "summary": "SSO is a space organisation serving Switzerland, supporting national or international space science, applications, technology and policy.",
+      "importance": "SSO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.sbfi.admin.ch/",
+      "accent": "#718fc5",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "tua",
+      "name": "Turkish Space Agency",
+      "short_name": "TUA",
+      "country": "Türkiye",
+      "founded": "2018-12-13",
+      "headquarters": "Ankara, Türkiye",
+      "type": "government",
+      "summary": "TUA is a space organisation serving Türkiye, supporting national or international space science, applications, technology and policy.",
+      "importance": "TUA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://tua.gov.tr/",
+      "accent": "#d05a5a",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "uaesa",
+      "name": "UAE Space Agency",
+      "short_name": "UAESA",
+      "country": "United Arab Emirates",
+      "founded": "2014-07-16",
+      "headquarters": "Abu Dhabi, UAE",
+      "type": "government",
+      "summary": "UAESA is a space organisation serving United Arab Emirates, supporting national or international space science, applications, technology and policy.",
+      "importance": "UAESA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://space.gov.ae/",
+      "accent": "#c08d52",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    },
+    {
+      "id": "uksa",
+      "name": "UK Space Agency",
+      "short_name": "UKSA",
+      "country": "United Kingdom",
+      "founded": "2010-04-01",
+      "headquarters": "Swindon, United Kingdom",
+      "type": "government",
+      "summary": "UKSA is a space organisation serving United Kingdom, supporting national or international space science, applications, technology and policy.",
+      "importance": "UKSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://www.gov.uk/government/organisations/uk-space-agency",
+      "accent": "#6f8cff",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": true
+    },
+    {
+      "id": "vnsc",
+      "name": "Vietnam National Space Center",
+      "short_name": "VNSC",
+      "country": "Vietnam",
+      "founded": "2011-09-16",
+      "headquarters": "Hanoi, Vietnam",
+      "type": "research centre",
+      "summary": "VNSC is a space organisation serving Vietnam, supporting national or international space science, applications, technology and policy.",
+      "importance": "VNSC contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+      "official_url": "https://vnsc.org.vn/",
+      "accent": "#5d9d86",
+      "registry_source": "UNOOSA-aligned global directory",
+      "is_featured": false
+    }
+  ],
+  "missions": [
+    {
+      "id": "sputnik-1",
+      "name": "Sputnik 1",
+      "agency_ids": [
+        "roscosmos"
+      ],
+      "launch_date": "1957-10-04",
+      "status": "completed",
+      "target": "Earth orbit",
+      "category": "technology-demonstration",
+      "launch_vehicle": "Sputnik 8K71PS",
+      "summary": "The first artificial satellite.",
+      "importance": "Opened the space age and demonstrated orbital launch capability.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1957-10-04",
+          "title": "Launch / planned launch",
+          "description": "Sputnik 1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1958-01-04",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "luna-2",
+      "name": "Luna 2",
+      "agency_ids": [
+        "roscosmos"
+      ],
+      "launch_date": "1959-09-12",
+      "status": "completed",
+      "target": "Moon",
+      "category": "lunar-impact",
+      "launch_vehicle": "Luna 8K72",
+      "summary": "First human-made object to reach the Moon.",
+      "importance": "Confirmed that spacecraft could navigate to another celestial body.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1959-09-12",
+          "title": "Launch / planned launch",
+          "description": "Luna 2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1959-09-14",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "vostok-1",
+      "name": "Vostok 1",
+      "agency_ids": [
+        "roscosmos"
+      ],
+      "launch_date": "1961-04-12",
+      "status": "completed",
+      "target": "Earth orbit",
+      "category": "crewed-spaceflight",
+      "launch_vehicle": "Vostok-K",
+      "summary": "Yuri Gagarin completed the first human orbital flight.",
+      "importance": "Established human spaceflight as a practical reality.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1961-04-12",
+          "title": "Launch / planned launch",
+          "description": "Vostok 1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1961-04-12",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mariner-2",
+      "name": "Mariner 2",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1962-08-27",
+      "status": "completed",
+      "target": "Venus",
+      "category": "planetary-flyby",
+      "launch_vehicle": "Atlas-Agena",
+      "summary": "First successful interplanetary mission.",
+      "importance": "Returned the first close-up measurements of another planet.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1962-08-27",
+          "title": "Launch / planned launch",
+          "description": "Mariner 2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1963-01-03",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "luna-9",
+      "name": "Luna 9",
+      "agency_ids": [
+        "roscosmos"
+      ],
+      "launch_date": "1966-01-31",
+      "status": "completed",
+      "target": "Moon",
+      "category": "lunar-lander",
+      "launch_vehicle": "Molniya-M",
+      "summary": "First successful soft landing on the Moon.",
+      "importance": "Proved that the lunar surface could support a landed spacecraft.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1966-01-31",
+          "title": "Launch / planned launch",
+          "description": "Luna 9 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1966-02-06",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1969-07-16",
+      "status": "completed",
+      "target": "Moon",
+      "category": "crewed-lunar-landing",
+      "launch_vehicle": "Saturn V",
+      "summary": "First mission to land humans on the Moon and return safely.",
+      "importance": "Demonstrated crewed lunar landing, surface operations and sample return.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1969-07-16",
+          "title": "Launch / planned launch",
+          "description": "Apollo 11 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "https://www.nasa.gov/mission/apollo-11/",
+      "date_precision": "day",
+      "end_date": "1969-07-24",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "venera-7",
+      "name": "Venera 7",
+      "agency_ids": [
+        "roscosmos"
+      ],
+      "launch_date": "1970-08-17",
+      "status": "completed",
+      "target": "Venus",
+      "category": "planetary-lander",
+      "launch_vehicle": "Molniya-M",
+      "summary": "First spacecraft to transmit data from another planet’s surface.",
+      "importance": "Provided direct measurements from the extreme Venusian environment.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1970-08-17",
+          "title": "Launch / planned launch",
+          "description": "Venera 7 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1970-12-15",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "pioneer-10",
+      "name": "Pioneer 10",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1972-03-02",
+      "status": "completed",
+      "target": "Jupiter / Outer Solar System",
+      "category": "deep-space-probe",
+      "launch_vehicle": "Atlas-Centaur",
+      "summary": "First spacecraft through the asteroid belt and first close study of Jupiter.",
+      "importance": "Pioneered exploration routes to the outer Solar System.",
+      "objectives": [
+        "Investigate Jupiter / Outer Solar System",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1972-03-02",
+          "title": "Launch / planned launch",
+          "description": "Pioneer 10 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2003-01-23",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "skylab",
+      "name": "Skylab",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1973-05-14",
+      "status": "completed",
+      "target": "Earth orbit",
+      "category": "space-station",
+      "launch_vehicle": "Saturn V",
+      "summary": "The first United States space station.",
+      "importance": "Advanced long-duration human spaceflight and solar observations.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1973-05-14",
+          "title": "Launch / planned launch",
+          "description": "Skylab began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1979-07-11",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "pioneer-11",
+      "name": "Pioneer 11",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1973-04-06",
+      "status": "completed",
+      "target": "Jupiter and Saturn",
+      "category": "deep-space-probe",
+      "launch_vehicle": "Atlas-Centaur",
+      "summary": "First spacecraft to encounter Saturn after a Jupiter flyby.",
+      "importance": "Expanded understanding of the giant planets and their rings.",
+      "objectives": [
+        "Investigate Jupiter and Saturn",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1973-04-06",
+          "title": "Launch / planned launch",
+          "description": "Pioneer 11 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1995-09-30",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "viking-1",
+      "name": "Viking 1",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1975-08-20",
+      "status": "completed",
+      "target": "Mars",
+      "category": "orbiter-lander",
+      "launch_vehicle": "Titan IIIE-Centaur",
+      "summary": "Mars orbiter and lander mission.",
+      "importance": "Returned the first long-lived surface science from Mars.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1975-08-20",
+          "title": "Launch / planned launch",
+          "description": "Viking 1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1982-11-13",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "viking-2",
+      "name": "Viking 2",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1975-09-09",
+      "status": "completed",
+      "target": "Mars",
+      "category": "orbiter-lander",
+      "launch_vehicle": "Titan IIIE-Centaur",
+      "summary": "Second Viking orbiter and lander mission.",
+      "importance": "Extended Mars surface and atmospheric observations.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1975-09-09",
+          "title": "Launch / planned launch",
+          "description": "Viking 2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1980-07-25",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "voyager-1",
+      "name": "Voyager 1",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1977-09-05",
+      "status": "active",
+      "target": "Outer Solar System and interstellar space",
+      "category": "deep-space-probe",
+      "launch_vehicle": "Titan IIIE-Centaur",
+      "summary": "Studied Jupiter and Saturn before entering interstellar space.",
+      "importance": "Transformed knowledge of the outer planets and became the most distant human-made object.",
+      "objectives": [
+        "Investigate Outer Solar System and interstellar space",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1977-09-05",
+          "title": "Launch / planned launch",
+          "description": "Voyager 1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "voyager-2",
+      "name": "Voyager 2",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1977-08-20",
+      "status": "active",
+      "target": "Outer planets and interstellar space",
+      "category": "deep-space-probe",
+      "launch_vehicle": "Titan IIIE-Centaur",
+      "summary": "The only spacecraft to visit Uranus and Neptune.",
+      "importance": "Completed the Solar System’s grand tour of all four giant planets.",
+      "objectives": [
+        "Investigate Outer planets and interstellar space",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1977-08-20",
+          "title": "Launch / planned launch",
+          "description": "Voyager 2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "giotto",
+      "name": "Giotto",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "1985-07-02",
+      "status": "completed",
+      "target": "Comet Halley",
+      "category": "comet-flyby",
+      "launch_vehicle": "Ariane 1",
+      "summary": "Close flyby of Halley’s Comet.",
+      "importance": "Produced the first detailed images of a comet nucleus.",
+      "objectives": [
+        "Investigate Comet Halley",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1985-07-02",
+          "title": "Launch / planned launch",
+          "description": "Giotto began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1992-07-23",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mir",
+      "name": "Mir",
+      "agency_ids": [
+        "roscosmos"
+      ],
+      "launch_date": "1986-02-20",
+      "status": "completed",
+      "target": "Earth orbit",
+      "category": "space-station",
+      "launch_vehicle": "Proton-K",
+      "summary": "Modular long-duration space station.",
+      "importance": "Established techniques for long-duration habitation and international operations.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1986-02-20",
+          "title": "Launch / planned launch",
+          "description": "Mir began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2001-03-23",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "magellan",
+      "name": "Magellan",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1989-05-04",
+      "status": "completed",
+      "target": "Venus",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Space Shuttle Atlantis / IUS",
+      "summary": "Radar-mapped most of Venus.",
+      "importance": "Revealed Venusian geology beneath its opaque atmosphere.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1989-05-04",
+          "title": "Launch / planned launch",
+          "description": "Magellan began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1994-10-13",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "galileo",
+      "name": "Galileo",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1989-10-18",
+      "status": "completed",
+      "target": "Jupiter",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Space Shuttle Atlantis / IUS",
+      "summary": "Orbited Jupiter and deployed an atmospheric probe.",
+      "importance": "Revealed the complexity of Jupiter’s moons and atmosphere.",
+      "objectives": [
+        "Investigate Jupiter",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1989-10-18",
+          "title": "Launch / planned launch",
+          "description": "Galileo began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2003-09-21",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hubble",
+      "name": "Hubble Space Telescope",
+      "agency_ids": [
+        "nasa",
+        "esa"
+      ],
+      "launch_date": "1990-04-24",
+      "status": "active",
+      "target": "Universe",
+      "category": "space-telescope",
+      "launch_vehicle": "Space Shuttle Discovery",
+      "summary": "Flagship ultraviolet, visible and near-infrared observatory.",
+      "importance": "Revolutionised astronomy from planetary science to cosmology.",
+      "objectives": [
+        "Investigate Universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1990-04-24",
+          "title": "Launch / planned launch",
+          "description": "Hubble Space Telescope began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "esa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "ulysses",
+      "name": "Ulysses",
+      "agency_ids": [
+        "esa",
+        "nasa"
+      ],
+      "launch_date": "1990-10-06",
+      "status": "completed",
+      "target": "Sun",
+      "category": "solar-probe",
+      "launch_vehicle": "Space Shuttle Discovery / IUS",
+      "summary": "Studied the Sun from high solar latitudes.",
+      "importance": "Delivered the first measurements of the heliosphere over the Sun’s poles.",
+      "objectives": [
+        "Investigate Sun",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1990-10-06",
+          "title": "Launch / planned launch",
+          "description": "Ulysses began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2009-06-30",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "soho",
+      "name": "SOHO",
+      "agency_ids": [
+        "esa",
+        "nasa"
+      ],
+      "launch_date": "1995-12-02",
+      "status": "active",
+      "target": "Sun–Earth L1",
+      "category": "solar-observatory",
+      "launch_vehicle": "Atlas IIAS",
+      "summary": "Continuous solar and heliospheric observatory.",
+      "importance": "Established a long-term record of the Sun and discovered thousands of comets.",
+      "objectives": [
+        "Investigate Sun–Earth L1",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1995-12-02",
+          "title": "Launch / planned launch",
+          "description": "SOHO began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "nasa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mars-pathfinder",
+      "name": "Mars Pathfinder",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1996-12-04",
+      "status": "completed",
+      "target": "Mars",
+      "category": "lander-rover",
+      "launch_vehicle": "Delta II",
+      "summary": "Delivered the Sojourner rover to Mars.",
+      "importance": "Demonstrated low-cost landing and mobile surface exploration.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1996-12-04",
+          "title": "Launch / planned launch",
+          "description": "Mars Pathfinder began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "1997-09-27",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "cassini-huygens",
+      "name": "Cassini–Huygens",
+      "agency_ids": [
+        "nasa",
+        "esa",
+        "asi"
+      ],
+      "launch_date": "1997-10-15",
+      "status": "completed",
+      "target": "Saturn and Titan",
+      "category": "orbiter-lander",
+      "launch_vehicle": "Titan IVB-Centaur",
+      "summary": "Saturn orbiter with ESA’s Huygens Titan lander.",
+      "importance": "Transformed knowledge of Saturn, its rings and potentially habitable moons.",
+      "objectives": [
+        "Investigate Saturn and Titan",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1997-10-15",
+          "title": "Launch / planned launch",
+          "description": "Cassini–Huygens began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2017-09-15",
+      "partner_agency_ids": [
+        "esa",
+        "asi"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "iss",
+      "name": "International Space Station",
+      "agency_ids": [
+        "nasa",
+        "roscosmos",
+        "esa",
+        "jaxa",
+        "csa"
+      ],
+      "launch_date": "1998-11-20",
+      "status": "active",
+      "target": "Earth orbit",
+      "category": "space-station",
+      "launch_vehicle": "Multiple launch vehicles",
+      "summary": "International orbital research laboratory.",
+      "importance": "Enabled continuous human presence in orbit and large-scale international science.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1998-11-20",
+          "title": "Launch / planned launch",
+          "description": "International Space Station began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "roscosmos",
+        "esa",
+        "jaxa",
+        "csa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "chandra",
+      "name": "Chandra X-ray Observatory",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1999-07-23",
+      "status": "active",
+      "target": "Universe",
+      "category": "space-telescope",
+      "launch_vehicle": "Space Shuttle Columbia / IUS",
+      "summary": "High-resolution X-ray observatory.",
+      "importance": "Opened a detailed view of black holes, supernova remnants and hot cosmic plasma.",
+      "objectives": [
+        "Investigate Universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1999-07-23",
+          "title": "Launch / planned launch",
+          "description": "Chandra X-ray Observatory began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "near-shoemaker",
+      "name": "NEAR Shoemaker",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "1996-02-17",
+      "status": "completed",
+      "target": "Asteroid Eros",
+      "category": "asteroid-orbiter-lander",
+      "launch_vehicle": "Delta II",
+      "summary": "First spacecraft to orbit and land on an asteroid.",
+      "importance": "Established close-proximity asteroid operations and composition studies.",
+      "objectives": [
+        "Investigate Asteroid Eros",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "1996-02-17",
+          "title": "Launch / planned launch",
+          "description": "NEAR Shoemaker began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2001-02-28",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mars-odyssey",
+      "name": "2001 Mars Odyssey",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2001-04-07",
+      "status": "active",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Delta II",
+      "summary": "Long-lived Mars orbiter and communications relay.",
+      "importance": "Mapped minerals and near-surface water ice while supporting later missions.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2001-04-07",
+          "title": "Launch / planned launch",
+          "description": "2001 Mars Odyssey began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mars-express",
+      "name": "Mars Express",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2003-06-02",
+      "status": "active",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Soyuz-FG / Fregat",
+      "summary": "ESA’s first planetary mission.",
+      "importance": "Mapped Mars and investigated its subsurface and atmosphere.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2003-06-02",
+          "title": "Launch / planned launch",
+          "description": "Mars Express began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "spirit",
+      "name": "Spirit Rover",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2003-06-10",
+      "status": "completed",
+      "target": "Mars",
+      "category": "rover",
+      "launch_vehicle": "Delta II",
+      "summary": "Mars Exploration Rover at Gusev crater.",
+      "importance": "Found evidence of past water-altered environments.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2003-06-10",
+          "title": "Launch / planned launch",
+          "description": "Spirit Rover began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2010-03-22",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "opportunity",
+      "name": "Opportunity Rover",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2003-07-07",
+      "status": "completed",
+      "target": "Mars",
+      "category": "rover",
+      "launch_vehicle": "Delta II",
+      "summary": "Mars Exploration Rover at Meridiani Planum.",
+      "importance": "Operated for nearly 15 years and confirmed ancient watery conditions.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2003-07-07",
+          "title": "Launch / planned launch",
+          "description": "Opportunity Rover began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2018-06-10",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hayabusa",
+      "name": "Hayabusa",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "launch_date": "2003-05-09",
+      "status": "completed",
+      "target": "Asteroid Itokawa",
+      "category": "asteroid-sample-return",
+      "launch_vehicle": "M-V",
+      "summary": "First asteroid sample-return mission.",
+      "importance": "Demonstrated ion propulsion, asteroid proximity operations and sample return.",
+      "objectives": [
+        "Investigate Asteroid Itokawa",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2003-05-09",
+          "title": "Launch / planned launch",
+          "description": "Hayabusa began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2010-06-13",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "rosetta",
+      "name": "Rosetta",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2004-03-02",
+      "status": "completed",
+      "target": "Comet 67P/Churyumov–Gerasimenko",
+      "category": "comet-orbiter-lander",
+      "launch_vehicle": "Ariane 5G+",
+      "summary": "Orbited a comet and deployed the Philae lander.",
+      "importance": "Enabled prolonged close-up study of cometary evolution.",
+      "objectives": [
+        "Investigate Comet 67P/Churyumov–Gerasimenko",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2004-03-02",
+          "title": "Launch / planned launch",
+          "description": "Rosetta began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2016-09-30",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "deep-impact",
+      "name": "Deep Impact",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2005-01-12",
+      "status": "completed",
+      "target": "Comet Tempel 1",
+      "category": "comet-impact",
+      "launch_vehicle": "Delta II",
+      "summary": "Released an impactor into a comet nucleus.",
+      "importance": "Exposed subsurface comet material for direct observation.",
+      "objectives": [
+        "Investigate Comet Tempel 1",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2005-01-12",
+          "title": "Launch / planned launch",
+          "description": "Deep Impact began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2013-08-08",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mro",
+      "name": "Mars Reconnaissance Orbiter",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2005-08-12",
+      "status": "active",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Atlas V",
+      "summary": "High-resolution Mars imaging and relay orbiter.",
+      "importance": "Mapped Mars in unprecedented detail and supports surface missions.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2005-08-12",
+          "title": "Launch / planned launch",
+          "description": "Mars Reconnaissance Orbiter began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "venus-express",
+      "name": "Venus Express",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2005-11-09",
+      "status": "completed",
+      "target": "Venus",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Soyuz-FG / Fregat",
+      "summary": "Long-duration study of Venus’s atmosphere.",
+      "importance": "Established modern observations of Venusian atmospheric dynamics.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2005-11-09",
+          "title": "Launch / planned launch",
+          "description": "Venus Express began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2014-12-16",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "new-horizons",
+      "name": "New Horizons",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2006-01-19",
+      "status": "active",
+      "target": "Pluto and Kuiper Belt",
+      "category": "deep-space-probe",
+      "launch_vehicle": "Atlas V",
+      "summary": "First close exploration of Pluto and a Kuiper Belt object.",
+      "importance": "Revealed unexpectedly complex worlds in the outer Solar System.",
+      "objectives": [
+        "Investigate Pluto and Kuiper Belt",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2006-01-19",
+          "title": "Launch / planned launch",
+          "description": "New Horizons began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hinode",
+      "name": "Hinode",
+      "agency_ids": [
+        "jaxa",
+        "nasa"
+      ],
+      "launch_date": "2006-09-22",
+      "status": "active",
+      "target": "Sun",
+      "category": "solar-observatory",
+      "launch_vehicle": "M-V",
+      "summary": "Solar magnetic-field and corona observatory.",
+      "importance": "Improved understanding of solar magnetism and coronal heating.",
+      "objectives": [
+        "Investigate Sun",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2006-09-22",
+          "title": "Launch / planned launch",
+          "description": "Hinode began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "nasa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "chandrayaan-1",
+      "name": "Chandrayaan-1",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2008-10-22",
+      "status": "completed",
+      "target": "Moon",
+      "category": "lunar-orbiter",
+      "launch_vehicle": "PSLV-XL",
+      "summary": "India’s first lunar mission.",
+      "importance": "Helped confirm water/hydroxyl signatures on the Moon.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2008-10-22",
+          "title": "Launch / planned launch",
+          "description": "Chandrayaan-1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2009-08-28",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "kepler",
+      "name": "Kepler Space Telescope",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2009-03-07",
+      "status": "completed",
+      "target": "Exoplanets",
+      "category": "space-telescope",
+      "launch_vehicle": "Delta II",
+      "summary": "Transit survey for exoplanets.",
+      "importance": "Demonstrated that planets are common throughout the galaxy.",
+      "objectives": [
+        "Investigate Exoplanets",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2009-03-07",
+          "title": "Launch / planned launch",
+          "description": "Kepler Space Telescope began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2018-10-30",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "lro",
+      "name": "Lunar Reconnaissance Orbiter",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2009-06-18",
+      "status": "active",
+      "target": "Moon",
+      "category": "lunar-orbiter",
+      "launch_vehicle": "Atlas V",
+      "summary": "High-resolution lunar mapping mission.",
+      "importance": "Provides foundational maps for science and future exploration.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2009-06-18",
+          "title": "Launch / planned launch",
+          "description": "Lunar Reconnaissance Orbiter began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "wise",
+      "name": "WISE / NEOWISE",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2009-12-14",
+      "status": "completed",
+      "target": "Infrared sky / Near-Earth objects",
+      "category": "space-telescope",
+      "launch_vehicle": "Delta II",
+      "summary": "All-sky infrared survey later repurposed for asteroid detection.",
+      "importance": "Catalogued hundreds of millions of sources and many near-Earth objects.",
+      "objectives": [
+        "Investigate Infrared sky / Near-Earth objects",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2009-12-14",
+          "title": "Launch / planned launch",
+          "description": "WISE / NEOWISE began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2024-08-08",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "akatsuki",
+      "name": "Akatsuki",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "launch_date": "2010-05-20",
+      "status": "active",
+      "target": "Venus",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "H-IIA",
+      "summary": "Venus climate orbiter.",
+      "importance": "Studies global atmospheric circulation and weather on Venus.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2010-05-20",
+          "title": "Launch / planned launch",
+          "description": "Akatsuki began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2011-08-05",
+      "status": "active",
+      "target": "Jupiter",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Atlas V",
+      "summary": "Polar orbiter studying Jupiter’s interior and atmosphere.",
+      "importance": "Reveals Jupiter’s deep structure, magnetic field and polar cyclones.",
+      "objectives": [
+        "Investigate Jupiter",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2011-08-05",
+          "title": "Launch / planned launch",
+          "description": "Juno began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity / Mars Science Laboratory",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2011-11-26",
+      "status": "active",
+      "target": "Mars",
+      "category": "rover",
+      "launch_vehicle": "Atlas V",
+      "summary": "Large nuclear-powered rover in Gale crater.",
+      "importance": "Established that ancient Mars had habitable environments.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2011-11-26",
+          "title": "Launch / planned launch",
+          "description": "Curiosity / Mars Science Laboratory began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mangalyaan",
+      "name": "Mars Orbiter Mission",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2013-11-05",
+      "status": "completed",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "PSLV-XL",
+      "summary": "India’s first interplanetary mission.",
+      "importance": "Demonstrated low-cost interplanetary navigation and Mars operations.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2013-11-05",
+          "title": "Launch / planned launch",
+          "description": "Mars Orbiter Mission began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2022-04-01",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "gaia",
+      "name": "Gaia",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2013-12-19",
+      "status": "active",
+      "target": "Milky Way",
+      "category": "space-observatory",
+      "launch_vehicle": "Soyuz-ST-B / Fregat",
+      "summary": "Precision astrometry mission mapping the Galaxy.",
+      "importance": "Created the most detailed multidimensional map of the Milky Way.",
+      "objectives": [
+        "Investigate Milky Way",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2013-12-19",
+          "title": "Launch / planned launch",
+          "description": "Gaia began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "maven",
+      "name": "MAVEN",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2013-11-18",
+      "status": "active",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Atlas V",
+      "summary": "Studies Mars’s upper atmosphere and atmospheric escape.",
+      "importance": "Explains how Mars lost much of its early atmosphere.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2013-11-18",
+          "title": "Launch / planned launch",
+          "description": "MAVEN began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hayabusa2",
+      "name": "Hayabusa2",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "launch_date": "2014-12-03",
+      "status": "active",
+      "target": "Asteroid Ryugu / extended targets",
+      "category": "asteroid-sample-return",
+      "launch_vehicle": "H-IIA",
+      "summary": "Returned samples from carbon-rich asteroid Ryugu.",
+      "importance": "Delivered pristine material from the early Solar System.",
+      "objectives": [
+        "Investigate Asteroid Ryugu / extended targets",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2014-12-03",
+          "title": "Launch / planned launch",
+          "description": "Hayabusa2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "dscovr",
+      "name": "DSCOVR",
+      "agency_ids": [
+        "nasa",
+        "noaa"
+      ],
+      "launch_date": "2015-02-11",
+      "status": "active",
+      "target": "Sun–Earth L1",
+      "category": "space-weather",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Solar-wind monitor and full-disc Earth imager.",
+      "importance": "Supports space-weather warning and Earth observations.",
+      "objectives": [
+        "Investigate Sun–Earth L1",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2015-02-11",
+          "title": "Launch / planned launch",
+          "description": "DSCOVR began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "exomars-tgo",
+      "name": "ExoMars Trace Gas Orbiter",
+      "agency_ids": [
+        "esa",
+        "roscosmos"
+      ],
+      "launch_date": "2016-03-14",
+      "status": "active",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Proton-M / Briz-M",
+      "summary": "Studies trace gases and relays Mars surface communications.",
+      "importance": "Improves understanding of the Martian atmosphere and possible methane sources.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2016-03-14",
+          "title": "Launch / planned launch",
+          "description": "ExoMars Trace Gas Orbiter began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "osiris-rex",
+      "name": "OSIRIS-REx / OSIRIS-APEX",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2016-09-08",
+      "status": "active",
+      "target": "Asteroid Bennu and Apophis",
+      "category": "asteroid-sample-return",
+      "launch_vehicle": "Atlas V",
+      "summary": "Returned a sample from Bennu and continues toward Apophis.",
+      "importance": "Provides primitive asteroid material and extended planetary-defence science.",
+      "objectives": [
+        "Investigate Asteroid Bennu and Apophis",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2016-09-08",
+          "title": "Launch / planned launch",
+          "description": "OSIRIS-REx / OSIRIS-APEX began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "tess",
+      "name": "TESS",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2018-04-18",
+      "status": "active",
+      "target": "Exoplanets",
+      "category": "space-telescope",
+      "launch_vehicle": "Falcon 9",
+      "summary": "All-sky transit survey for nearby exoplanets.",
+      "importance": "Finds nearby worlds suitable for detailed follow-up.",
+      "objectives": [
+        "Investigate Exoplanets",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2018-04-18",
+          "title": "Launch / planned launch",
+          "description": "TESS began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "insight",
+      "name": "InSight",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2018-05-05",
+      "status": "completed",
+      "target": "Mars",
+      "category": "planetary-lander",
+      "launch_vehicle": "Atlas V",
+      "summary": "Geophysical lander measuring Marsquakes.",
+      "importance": "Revealed the interior structure of Mars.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2018-05-05",
+          "title": "Launch / planned launch",
+          "description": "InSight began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2022-12-21",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "parker-solar-probe",
+      "name": "Parker Solar Probe",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2018-08-12",
+      "status": "active",
+      "target": "Sun",
+      "category": "solar-probe",
+      "launch_vehicle": "Delta IV Heavy",
+      "summary": "Closest-ever spacecraft to the Sun.",
+      "importance": "Directly samples the solar corona and inner heliosphere.",
+      "objectives": [
+        "Investigate Sun",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2018-08-12",
+          "title": "Launch / planned launch",
+          "description": "Parker Solar Probe began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "bepicolombo",
+      "name": "BepiColombo",
+      "agency_ids": [
+        "esa",
+        "jaxa"
+      ],
+      "launch_date": "2018-10-20",
+      "status": "active",
+      "target": "Mercury",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Ariane 5 ECA",
+      "summary": "Joint ESA–JAXA mission to Mercury.",
+      "importance": "Will investigate Mercury’s surface, interior, exosphere and magnetosphere.",
+      "objectives": [
+        "Investigate Mercury",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2018-10-20",
+          "title": "Launch / planned launch",
+          "description": "BepiColombo began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "jaxa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "change-4",
+      "name": "Chang’e 4",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2018-12-07",
+      "status": "active",
+      "target": "Moon far side",
+      "category": "lunar-lander-rover",
+      "launch_vehicle": "Long March 3B",
+      "summary": "First soft landing on the Moon’s far side.",
+      "importance": "Opened in-situ exploration of a previously inaccessible region.",
+      "objectives": [
+        "Investigate Moon far side",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2018-12-07",
+          "title": "Launch / planned launch",
+          "description": "Chang’e 4 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "chandrayaan-2",
+      "name": "Chandrayaan-2",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2019-07-22",
+      "status": "active",
+      "target": "Moon",
+      "category": "lunar-orbiter",
+      "launch_vehicle": "GSLV Mk III",
+      "summary": "Lunar orbiter with attempted lander and rover.",
+      "importance": "The orbiter continues high-value lunar remote sensing.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2019-07-22",
+          "title": "Launch / planned launch",
+          "description": "Chandrayaan-2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "solar-orbiter",
+      "name": "Solar Orbiter",
+      "agency_ids": [
+        "esa",
+        "nasa"
+      ],
+      "launch_date": "2020-02-10",
+      "status": "active",
+      "target": "Sun",
+      "category": "solar-observatory",
+      "launch_vehicle": "Atlas V",
+      "summary": "Close solar imaging and in-situ measurements.",
+      "importance": "Links solar-surface activity to the heliosphere and observes high latitudes.",
+      "objectives": [
+        "Investigate Sun",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2020-02-10",
+          "title": "Launch / planned launch",
+          "description": "Solar Orbiter began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "nasa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hope",
+      "name": "Emirates Mars Mission – Hope",
+      "agency_ids": [
+        "uaesa",
+        "mbrsc"
+      ],
+      "launch_date": "2020-07-19",
+      "status": "active",
+      "target": "Mars",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "H-IIA",
+      "summary": "First Arab interplanetary mission.",
+      "importance": "Provides a global, time-resolved view of Martian atmospheric dynamics.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2020-07-19",
+          "title": "Launch / planned launch",
+          "description": "Emirates Mars Mission – Hope began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "tianwen-1",
+      "name": "Tianwen-1",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2020-07-23",
+      "status": "active",
+      "target": "Mars",
+      "category": "orbiter-lander-rover",
+      "launch_vehicle": "Long March 5",
+      "summary": "China’s first independent Mars mission.",
+      "importance": "Combined orbital, landing and rover exploration in one mission.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2020-07-23",
+          "title": "Launch / planned launch",
+          "description": "Tianwen-1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "perseverance",
+      "name": "Mars 2020 Perseverance",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2020-07-30",
+      "status": "active",
+      "target": "Mars",
+      "category": "rover",
+      "launch_vehicle": "Atlas V",
+      "summary": "Mars rover caching samples and studying ancient habitability.",
+      "importance": "Advances astrobiology and prepares a potential sample-return campaign.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2020-07-30",
+          "title": "Launch / planned launch",
+          "description": "Mars 2020 Perseverance began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "jwst",
+      "name": "James Webb Space Telescope",
+      "agency_ids": [
+        "nasa",
+        "esa",
+        "csa"
+      ],
+      "launch_date": "2021-12-25",
+      "status": "active",
+      "target": "Universe",
+      "category": "space-telescope",
+      "launch_vehicle": "Ariane 5",
+      "summary": "Large infrared observatory at Sun–Earth L2.",
+      "importance": "Transforms studies of early galaxies, star formation and exoplanet atmospheres.",
+      "objectives": [
+        "Investigate Universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2021-12-25",
+          "title": "Launch / planned launch",
+          "description": "James Webb Space Telescope began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "esa",
+        "csa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "dart",
+      "name": "DART",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2021-11-24",
+      "status": "completed",
+      "target": "Asteroid Dimorphos",
+      "category": "planetary-defence",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Kinetic-impact asteroid-deflection test.",
+      "importance": "Demonstrated humanity’s first measurable alteration of a celestial body’s orbit.",
+      "objectives": [
+        "Investigate Asteroid Dimorphos",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2021-11-24",
+          "title": "Launch / planned launch",
+          "description": "DART began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2022-09-26",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "lucy",
+      "name": "Lucy",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2021-10-16",
+      "status": "active",
+      "target": "Jupiter Trojan asteroids",
+      "category": "asteroid-flyby",
+      "launch_vehicle": "Atlas V",
+      "summary": "Multi-target tour of Trojan asteroids.",
+      "importance": "Studies primitive bodies that record early Solar System history.",
+      "objectives": [
+        "Investigate Jupiter Trojan asteroids",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2021-10-16",
+          "title": "Launch / planned launch",
+          "description": "Lucy began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "artemis-1",
+      "name": "Artemis I",
+      "agency_ids": [
+        "nasa",
+        "esa"
+      ],
+      "launch_date": "2022-11-16",
+      "status": "completed",
+      "target": "Moon",
+      "category": "crewed-systems-test",
+      "launch_vehicle": "SLS Block 1",
+      "summary": "Uncrewed integrated test of SLS and Orion around the Moon.",
+      "importance": "Validated key systems for the Artemis human-lunar programme.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2022-11-16",
+          "title": "Launch / planned launch",
+          "description": "Artemis I began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2022-12-11",
+      "partner_agency_ids": [
+        "esa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "juice",
+      "name": "JUICE",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2023-04-14",
+      "status": "active",
+      "target": "Jupiter icy moons",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Ariane 5 ECA",
+      "summary": "Jupiter Icy Moons Explorer.",
+      "importance": "Will investigate Ganymede, Callisto and Europa as ocean worlds.",
+      "objectives": [
+        "Investigate Jupiter icy moons",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2023-04-14",
+          "title": "Launch / planned launch",
+          "description": "JUICE began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "chandrayaan-3",
+      "name": "Chandrayaan-3",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2023-07-14",
+      "status": "completed",
+      "target": "Moon",
+      "category": "lunar-lander-rover",
+      "launch_vehicle": "LVM3",
+      "summary": "Achieved India’s first soft landing on the Moon.",
+      "importance": "Demonstrated landing and rover operations near the lunar south polar region.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2023-07-14",
+          "title": "Launch / planned launch",
+          "description": "Chandrayaan-3 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2023-09-03",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "aditya-l1",
+      "name": "Aditya-L1",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2023-09-02",
+      "status": "active",
+      "target": "Sun–Earth L1",
+      "category": "solar-observatory",
+      "launch_vehicle": "PSLV-XL",
+      "summary": "India’s first dedicated space-based solar observatory.",
+      "importance": "Supports continuous solar and space-weather observations.",
+      "objectives": [
+        "Investigate Sun–Earth L1",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2023-09-02",
+          "title": "Launch / planned launch",
+          "description": "Aditya-L1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "slim",
+      "name": "SLIM",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "launch_date": "2023-09-06",
+      "status": "completed",
+      "target": "Moon",
+      "category": "lunar-lander",
+      "launch_vehicle": "H-IIA",
+      "summary": "Precision lunar landing technology demonstrator.",
+      "importance": "Advanced pinpoint landing for future missions targeting scientifically valuable terrain.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2023-09-06",
+          "title": "Launch / planned launch",
+          "description": "SLIM began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2024-08-23",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "psyche",
+      "name": "Psyche",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2023-10-13",
+      "status": "active",
+      "target": "Asteroid 16 Psyche",
+      "category": "asteroid-orbiter",
+      "launch_vehicle": "Falcon Heavy",
+      "summary": "Mission to a metal-rich asteroid.",
+      "importance": "Will test ideas about planetary cores and early differentiation.",
+      "objectives": [
+        "Investigate Asteroid 16 Psyche",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2023-10-13",
+          "title": "Launch / planned launch",
+          "description": "Psyche began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "euclid",
+      "name": "Euclid",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2023-07-01",
+      "status": "active",
+      "target": "Universe",
+      "category": "space-telescope",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Cosmology mission mapping dark matter and dark energy.",
+      "importance": "Builds a wide, deep map of cosmic structure.",
+      "objectives": [
+        "Investigate Universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2023-07-01",
+          "title": "Launch / planned launch",
+          "description": "Euclid began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "im-1",
+      "name": "IM-1 Odysseus",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2024-02-15",
+      "status": "completed",
+      "target": "Moon",
+      "category": "commercial-lunar-lander",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Commercial lunar delivery under CLPS.",
+      "importance": "Demonstrated a new model for commercial lunar science delivery.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2024-02-15",
+          "title": "Launch / planned launch",
+          "description": "IM-1 Odysseus began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2024-02-29",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "change-6",
+      "name": "Chang’e 6",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2024-05-03",
+      "status": "completed",
+      "target": "Moon far side",
+      "category": "lunar-sample-return",
+      "launch_vehicle": "Long March 5",
+      "summary": "First sample return from the Moon’s far side.",
+      "importance": "Returned unique material from the South Pole–Aitken basin.",
+      "objectives": [
+        "Investigate Moon far side",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2024-05-03",
+          "title": "Launch / planned launch",
+          "description": "Chang’e 6 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2024-06-25",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hera",
+      "name": "Hera",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2024-10-07",
+      "status": "active",
+      "target": "Didymos–Dimorphos",
+      "category": "planetary-defence",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Follow-up investigation of the DART impact system.",
+      "importance": "Will measure the outcome of a kinetic-impact deflection in detail.",
+      "objectives": [
+        "Investigate Didymos–Dimorphos",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2024-10-07",
+          "title": "Launch / planned launch",
+          "description": "Hera began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "europa-clipper",
+      "name": "Europa Clipper",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2024-10-14",
+      "status": "active",
+      "target": "Europa",
+      "category": "planetary-flyby-orbiter",
+      "launch_vehicle": "Falcon Heavy",
+      "summary": "Repeated close flybys of Jupiter’s ocean moon Europa.",
+      "importance": "Assesses Europa’s habitability and characterises its ice shell and ocean.",
+      "objectives": [
+        "Investigate Europa",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2024-10-14",
+          "title": "Launch / planned launch",
+          "description": "Europa Clipper began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "proba-3",
+      "name": "Proba-3",
+      "agency_ids": [
+        "esa",
+        "isro"
+      ],
+      "launch_date": "2024-12-05",
+      "status": "active",
+      "target": "Sun / formation flying",
+      "category": "technology-demonstration",
+      "launch_vehicle": "PSLV-XL",
+      "summary": "Two-spacecraft precision formation-flying coronagraph.",
+      "importance": "Demonstrates virtual large instruments using autonomous formation flying.",
+      "objectives": [
+        "Investigate Sun / formation flying",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2024-12-05",
+          "title": "Launch / planned launch",
+          "description": "Proba-3 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "isro"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "spadex",
+      "name": "SpaDeX",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2024-12-30",
+      "status": "active",
+      "target": "Earth orbit",
+      "category": "technology-demonstration",
+      "launch_vehicle": "PSLV-DL",
+      "summary": "Space docking experiment with two spacecraft.",
+      "importance": "Builds technologies for future stations, servicing and sample-return missions.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2024-12-30",
+          "title": "Launch / planned launch",
+          "description": "SpaDeX began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "blue-ghost-1",
+      "name": "Blue Ghost Mission 1",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2025-01-15",
+      "status": "completed",
+      "target": "Moon",
+      "category": "commercial-lunar-lander",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Commercial lunar science delivery mission.",
+      "importance": "Delivered NASA instruments and long-duration surface observations.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2025-01-15",
+          "title": "Launch / planned launch",
+          "description": "Blue Ghost Mission 1 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "end_date": "2025-03-16",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "biomass",
+      "name": "Biomass",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2025-04-29",
+      "status": "active",
+      "target": "Earth",
+      "category": "earth-observation",
+      "launch_vehicle": "Vega-C",
+      "summary": "Radar mission measuring global forest biomass.",
+      "importance": "Improves carbon-cycle and climate understanding.",
+      "objectives": [
+        "Investigate Earth",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2025-04-29",
+          "title": "Launch / planned launch",
+          "description": "Biomass began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "nisar",
+      "name": "NISAR",
+      "agency_ids": [
+        "nasa",
+        "isro"
+      ],
+      "launch_date": "2025-07-30",
+      "status": "active",
+      "target": "Earth",
+      "category": "earth-observation",
+      "launch_vehicle": "GSLV",
+      "summary": "Dual-frequency radar Earth-observation mission.",
+      "importance": "Tracks land, ice and ecosystem change with frequent global coverage.",
+      "objectives": [
+        "Investigate Earth",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2025-07-30",
+          "title": "Launch / planned launch",
+          "description": "NISAR began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "partner_agency_ids": [
+        "isro"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "imap",
+      "name": "IMAP",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2025-09-24",
+      "status": "active",
+      "target": "Sun–Earth L1",
+      "category": "heliophysics",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Interstellar Mapping and Acceleration Probe.",
+      "importance": "Studies the heliosphere boundary and energetic-particle acceleration.",
+      "objectives": [
+        "Investigate Sun–Earth L1",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2025-09-24",
+          "title": "Launch / planned launch",
+          "description": "IMAP began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "tianwen-2",
+      "name": "Tianwen-2",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2025-05-29",
+      "status": "active",
+      "target": "Near-Earth asteroid and main-belt comet",
+      "category": "asteroid-sample-return",
+      "launch_vehicle": "Long March 3B",
+      "summary": "Asteroid sample-return and comet rendezvous mission.",
+      "importance": "Extends China’s small-body exploration capabilities.",
+      "objectives": [
+        "Investigate Near-Earth asteroid and main-belt comet",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2025-05-29",
+          "title": "Launch / planned launch",
+          "description": "Tianwen-2 began or is scheduled to begin its mission."
+        }
+      ],
+      "official_url": "",
+      "date_precision": "day",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "roman",
+      "name": "Nancy Grace Roman Space Telescope",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2026-10-01",
+      "status": "planned",
+      "target": "Universe / Exoplanets",
+      "category": "space-telescope",
+      "launch_vehicle": "Falcon Heavy",
+      "summary": "Wide-field infrared observatory for cosmology and exoplanets.",
+      "importance": "Will survey dark energy, dark matter and planetary systems at unprecedented scale.",
+      "objectives": [
+        "Investigate Universe / Exoplanets",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "title": "Launch / planned launch",
+          "description": "2026-2027"
+        }
+      ],
+      "official_url": "https://roman.gsfc.nasa.gov/",
+      "date_precision": "year",
+      "launch_window": "2026-2027",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "plato",
+      "name": "PLATO",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2026-12-01",
+      "status": "planned",
+      "target": "Exoplanets",
+      "category": "space-telescope",
+      "launch_vehicle": "Ariane 6",
+      "summary": "Exoplanet and stellar-characterisation mission.",
+      "importance": "Will find and characterise Earth-sized planets around nearby stars.",
+      "objectives": [
+        "Investigate Exoplanets",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "title": "Launch / planned launch",
+          "description": "2026-2027"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2026-2027",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "change-7",
+      "name": "Chang’e 7",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2026-12-01",
+      "status": "planned",
+      "target": "Moon south pole",
+      "category": "lunar-orbiter-lander-rover",
+      "launch_vehicle": "Long March 5",
+      "summary": "Multi-element lunar south-pole exploration mission.",
+      "importance": "Will investigate resources, terrain and environment near the lunar south pole.",
+      "objectives": [
+        "Investigate Moon south pole",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "title": "Launch / planned launch",
+          "description": "2026"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2026",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "mmx",
+      "name": "Martian Moons eXploration",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "launch_date": "2026-12-01",
+      "status": "planned",
+      "target": "Phobos and Deimos",
+      "category": "sample-return",
+      "launch_vehicle": "H3",
+      "summary": "Mission to study Mars’s moons and return samples from Phobos.",
+      "importance": "Could resolve the origin of the Martian moons and improve Mars-system history.",
+      "objectives": [
+        "Investigate Phobos and Deimos",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "title": "Launch / planned launch",
+          "description": "2026"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2026",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "artemis-ii",
+      "name": "Artemis II",
+      "agency_ids": [
+        "nasa",
+        "csa"
+      ],
+      "launch_date": "2026-12-01",
+      "status": "planned",
+      "target": "Moon",
+      "category": "crewed-lunar-flyby",
+      "launch_vehicle": "SLS Block 1",
+      "summary": "First crewed Artemis mission around the Moon.",
+      "importance": "Will validate deep-space crew systems before lunar landing missions.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "title": "Launch / planned launch",
+          "description": "Official schedule subject to update"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Official schedule subject to update",
+      "partner_agency_ids": [
+        "csa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "gaganyaan-1",
+      "name": "Gaganyaan Crewed Demonstration",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2027-01-01",
+      "status": "planned",
+      "target": "Earth orbit",
+      "category": "crewed-spaceflight",
+      "launch_vehicle": "Human-rated LVM3",
+      "summary": "India’s first planned independent crewed orbital mission.",
+      "importance": "Will establish national human-spaceflight capability.",
+      "objectives": [
+        "Investigate Earth orbit",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "title": "Launch / planned launch",
+          "description": "Official schedule subject to update"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Official schedule subject to update",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "neo-surveyor",
+      "name": "NEO Surveyor",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2027-09-01",
+      "status": "planned",
+      "target": "Near-Earth objects",
+      "category": "space-telescope",
+      "launch_vehicle": "Falcon 9",
+      "summary": "Infrared survey telescope dedicated to potentially hazardous objects.",
+      "importance": "Will substantially improve discovery and characterisation of near-Earth asteroids.",
+      "objectives": [
+        "Investigate Near-Earth objects",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2027-09-01",
+          "title": "Launch / planned launch",
+          "description": "2027-2028"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2027-2028",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "artemis-iii",
+      "name": "Artemis III",
+      "agency_ids": [
+        "nasa",
+        "esa"
+      ],
+      "launch_date": "2027-12-01",
+      "status": "planned",
+      "target": "Moon",
+      "category": "crewed-lunar-landing",
+      "launch_vehicle": "SLS Block 1",
+      "summary": "Planned crewed lunar surface mission.",
+      "importance": "Intended to return astronauts to the lunar surface and begin sustained exploration.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2027-12-01",
+          "title": "Launch / planned launch",
+          "description": "No earlier than 2027; schedule subject to update"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "No earlier than 2027; schedule subject to update",
+      "partner_agency_ids": [
+        "esa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "dragonfly",
+      "name": "Dragonfly",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2028-07-01",
+      "status": "planned",
+      "target": "Titan",
+      "category": "rotorcraft-lander",
+      "launch_vehicle": "Falcon Heavy",
+      "summary": "Nuclear-powered rotorcraft for Saturn’s moon Titan.",
+      "importance": "Will explore diverse locations and investigate prebiotic chemistry and habitability.",
+      "objectives": [
+        "Investigate Titan",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2028-07-01",
+          "title": "Launch / planned launch",
+          "description": "2028"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2028",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "rosalind-franklin",
+      "name": "Rosalind Franklin Rover",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2028-10-01",
+      "status": "planned",
+      "target": "Mars",
+      "category": "rover",
+      "launch_vehicle": "TBD",
+      "summary": "ExoMars rover designed to drill for subsurface samples.",
+      "importance": "Will search for preserved signs of past life below the radiation-affected surface.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2028-10-01",
+          "title": "Launch / planned launch",
+          "description": "2028"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2028",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "lupex",
+      "name": "LUPEX / Chandrayaan-5",
+      "agency_ids": [
+        "isro",
+        "jaxa"
+      ],
+      "launch_date": "2028-12-01",
+      "status": "planned",
+      "target": "Moon south pole",
+      "category": "lunar-lander-rover",
+      "launch_vehicle": "H3",
+      "summary": "Joint lunar polar exploration mission.",
+      "importance": "Will investigate water and resources in permanently shadowed polar terrain.",
+      "objectives": [
+        "Investigate Moon south pole",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2028-12-01",
+          "title": "Launch / planned launch",
+          "description": "Late 2020s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Late 2020s",
+      "partner_agency_ids": [
+        "jaxa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "chandrayaan-4",
+      "name": "Chandrayaan-4",
+      "agency_ids": [
+        "isro"
+      ],
+      "launch_date": "2028-12-01",
+      "status": "planned",
+      "target": "Moon",
+      "category": "lunar-sample-return",
+      "launch_vehicle": "Multiple launches planned",
+      "summary": "Planned Indian lunar sample-return mission.",
+      "importance": "Develops docking, ascent and Earth-return capabilities for advanced exploration.",
+      "objectives": [
+        "Investigate Moon",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2028-12-01",
+          "title": "Launch / planned launch",
+          "description": "Late 2020s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Late 2020s",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "change-8",
+      "name": "Chang’e 8",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2028-12-01",
+      "status": "planned",
+      "target": "Moon south pole",
+      "category": "lunar-technology-demonstration",
+      "launch_vehicle": "Long March 5",
+      "summary": "Lunar south-pole resource and technology demonstration mission.",
+      "importance": "Supports plans for a future international lunar research station.",
+      "objectives": [
+        "Investigate Moon south pole",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2028-12-01",
+          "title": "Launch / planned launch",
+          "description": "2028"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2028",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "ariel",
+      "name": "Ariel",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2029-12-01",
+      "status": "planned",
+      "target": "Exoplanets",
+      "category": "space-telescope",
+      "launch_vehicle": "Ariane 6",
+      "summary": "Atmospheric Remote-sensing Infrared Exoplanet Large-survey.",
+      "importance": "Will perform a population-level survey of exoplanet atmospheres.",
+      "objectives": [
+        "Investigate Exoplanets",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2029-12-01",
+          "title": "Launch / planned launch",
+          "description": "2029"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2029",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "comet-interceptor",
+      "name": "Comet Interceptor",
+      "agency_ids": [
+        "esa",
+        "jaxa"
+      ],
+      "launch_date": "2029-12-01",
+      "status": "planned",
+      "target": "Pristine comet or interstellar object",
+      "category": "comet-flyby",
+      "launch_vehicle": "Ariane 6",
+      "summary": "Mission that will wait at L2 for a suitable newly discovered target.",
+      "importance": "Introduces rapid-response exploration of a dynamically new comet.",
+      "objectives": [
+        "Investigate Pristine comet or interstellar object",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2029-12-01",
+          "title": "Launch / planned launch",
+          "description": "2029"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "2029",
+      "partner_agency_ids": [
+        "jaxa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "tianwen-3",
+      "name": "Tianwen-3",
+      "agency_ids": [
+        "cnsa"
+      ],
+      "launch_date": "2028-12-01",
+      "status": "planned",
+      "target": "Mars",
+      "category": "sample-return",
+      "launch_vehicle": "Long March",
+      "summary": "Planned Mars sample-return campaign.",
+      "importance": "Aims to return Martian material to Earth for laboratory study.",
+      "objectives": [
+        "Investigate Mars",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2028-12-01",
+          "title": "Launch / planned launch",
+          "description": "Late 2020s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Late 2020s",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "veritas",
+      "name": "VERITAS",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2031-01-01",
+      "status": "planned",
+      "target": "Venus",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "TBD",
+      "summary": "Radar and geophysics mission to Venus.",
+      "importance": "Will map Venusian geology and investigate whether active processes continue today.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2031-01-01",
+          "title": "Launch / planned launch",
+          "description": "Early 2030s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Early 2030s",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "davinci",
+      "name": "DAVINCI",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2031-01-01",
+      "status": "planned",
+      "target": "Venus",
+      "category": "atmospheric-probe",
+      "launch_vehicle": "TBD",
+      "summary": "Venus atmospheric descent probe and imaging mission.",
+      "importance": "Will measure noble gases and image tessera terrain during descent.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2031-01-01",
+          "title": "Launch / planned launch",
+          "description": "Early 2030s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Early 2030s",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "envision",
+      "name": "EnVision",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2031-12-01",
+      "status": "planned",
+      "target": "Venus",
+      "category": "planetary-orbiter",
+      "launch_vehicle": "Ariane 6",
+      "summary": "ESA Venus radar and spectroscopy mission.",
+      "importance": "Will connect Venus’s interior, surface and atmosphere to understand its evolution.",
+      "objectives": [
+        "Investigate Venus",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2031-12-01",
+          "title": "Launch / planned launch",
+          "description": "Early 2030s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Early 2030s",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "lisa",
+      "name": "LISA",
+      "agency_ids": [
+        "esa",
+        "nasa"
+      ],
+      "launch_date": "2035-12-01",
+      "status": "planned",
+      "target": "Gravitational-wave universe",
+      "category": "space-observatory",
+      "launch_vehicle": "Ariane 6",
+      "summary": "Three-spacecraft laser interferometer for low-frequency gravitational waves.",
+      "importance": "Will open a new observational window on massive black holes and compact binaries.",
+      "objectives": [
+        "Investigate Gravitational-wave universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2035-12-01",
+          "title": "Launch / planned launch",
+          "description": "Mid-2030s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Mid-2030s",
+      "partner_agency_ids": [
+        "nasa"
+      ],
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "athena",
+      "name": "Athena X-ray Observatory",
+      "agency_ids": [
+        "esa"
+      ],
+      "launch_date": "2037-12-01",
+      "status": "planned",
+      "target": "X-ray universe",
+      "category": "space-telescope",
+      "launch_vehicle": "Ariane 6",
+      "summary": "Next-generation X-ray observatory.",
+      "importance": "Will study hot cosmic gas, black-hole growth and high-energy astrophysics.",
+      "objectives": [
+        "Investigate X-ray universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2037-12-01",
+          "title": "Launch / planned launch",
+          "description": "Late 2030s"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Late 2030s",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    },
+    {
+      "id": "hwo",
+      "name": "Habitable Worlds Observatory",
+      "agency_ids": [
+        "nasa"
+      ],
+      "launch_date": "2040-01-01",
+      "status": "proposed",
+      "target": "Exoplanets and universe",
+      "category": "space-telescope",
+      "launch_vehicle": "TBD",
+      "summary": "Proposed flagship observatory designed to directly image potentially habitable exoplanets.",
+      "importance": "Would search for atmospheric biosignatures while serving broad astrophysics.",
+      "objectives": [
+        "Investigate Exoplanets and universe",
+        "Return validated scientific and engineering data",
+        "Advance mission technologies and international knowledge"
+      ],
+      "milestones": [
+        {
+          "date": "2040-01-01",
+          "title": "Launch / planned launch",
+          "description": "Concept under development"
+        }
+      ],
+      "official_url": "",
+      "date_precision": "year",
+      "launch_window": "Concept under development",
+      "source_status": "curated-official-reference",
+      "last_reviewed": "2026-08-02"
+    }
+  ],
+  "sources": [
+    {
+      "id": "unoosa-agencies",
+      "name": "UNOOSA Worldwide Space Agencies",
+      "type": "official_directory",
+      "official_url": "https://www.unoosa.org/oosa/en/ourwork/space-agencies.html",
+      "status": "registry-seed"
+    },
+    {
+      "id": "nasa-missions",
+      "name": "NASA Missions",
+      "type": "official_web",
+      "official_url": "https://www.nasa.gov/nasa-missions/",
+      "status": "curated"
+    },
+    {
+      "id": "nasa-jpl-missions",
+      "name": "NASA JPL Missions",
+      "type": "official_web",
+      "official_url": "https://www.jpl.nasa.gov/missions/",
+      "status": "curated"
+    },
+    {
+      "id": "esa-mission-navigator",
+      "name": "ESA Mission Navigator",
+      "type": "official_web",
+      "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Mission_navigator",
+      "status": "curated"
+    },
+    {
+      "id": "isro-missions",
+      "name": "ISRO Missions and Timeline",
+      "type": "official_web",
+      "official_url": "https://www.isro.gov.in/Mission.html",
+      "status": "curated"
+    },
+    {
+      "id": "jaxa-projects",
+      "name": "JAXA Projects",
+      "type": "official_web",
+      "official_url": "https://global.jaxa.jp/projects/",
+      "status": "curated"
+    }
+  ]
+}

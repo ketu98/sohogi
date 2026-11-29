@@ -1,0 +1,26 @@
+{
+  "id": "mit",
+  "name": "Massachusetts Institute of Technology",
+  "short_name": "MIT",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "university",
+  "ownership": "nonprofit",
+  "status": "active",
+  "founded": 1861,
+  "headquarters": "Cambridge, Massachusetts",
+  "roles": [
+    "scientific_research",
+    "instrument_development",
+    "education"
+  ],
+  "sectors": [
+    "aerospace_engineering",
+    "planetary_science",
+    "astronomy"
+  ],
+  "summary": "Research university contributing instruments, spacecraft technology and aerospace research.",
+  "official_url": "https://aeroastro.mit.edu/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

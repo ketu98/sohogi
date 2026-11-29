@@ -1,0 +1,26 @@
+{
+  "id": "hanwha-aerospace",
+  "name": "Hanwha Aerospace",
+  "short_name": "Hanwha Aerospace",
+  "country": "South Korea",
+  "region": "Asia",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "engine_manufacturer",
+    "launch_system_supplier",
+    "satellite_components"
+  ],
+  "sectors": [
+    "propulsion",
+    "aerospace_manufacturing"
+  ],
+  "summary": "South Korean aerospace company supporting launch propulsion and space systems.",
+  "official_url": "https://www.hanwhaaerospace.com/eng/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": null
+}

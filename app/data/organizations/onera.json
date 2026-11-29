@@ -1,0 +1,27 @@
+{
+  "id": "onera",
+  "name": "French Aerospace Lab",
+  "short_name": "ONERA",
+  "country": "France",
+  "region": "Europe",
+  "organization_type": "research_laboratory",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "aerospace_research",
+    "propulsion_research",
+    "materials_testing"
+  ],
+  "sectors": [
+    "aerodynamics",
+    "propulsion",
+    "sensors"
+  ],
+  "summary": "French national aerospace research laboratory.",
+  "official_url": "https://www.onera.fr/en",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

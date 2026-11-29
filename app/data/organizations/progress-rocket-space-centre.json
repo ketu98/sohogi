@@ -1,0 +1,25 @@
+{
+  "id": "progress-rocket-space-centre",
+  "name": "Progress Rocket Space Centre",
+  "short_name": "Progress RCC",
+  "country": "Russia",
+  "region": "Europe / Asia",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_vehicle_manufacturer",
+    "spacecraft_manufacturer"
+  ],
+  "sectors": [
+    "launch_systems",
+    "earth_observation"
+  ],
+  "summary": "Russian manufacturer associated with Soyuz launch vehicles and spacecraft.",
+  "official_url": "https://en.samspace.ru/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

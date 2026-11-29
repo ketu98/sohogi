@@ -1,0 +1,29 @@
+{
+  "id": "slv-3",
+  "name": "Satellite Launch Vehicle-3",
+  "short_name": "SLV-3",
+  "agency_ids": [
+    "isro"
+  ],
+  "country": "India",
+  "status": "retired",
+  "first_flight": "1979-08-10",
+  "height_m": 22,
+  "liftoff_mass_t": 17,
+  "stages": 4,
+  "summary": "India's first experimental satellite launch vehicle, an all-solid four-stage rocket that established indigenous orbital-launch capability.",
+  "configurations": [
+    "SLV-3"
+  ],
+  "payload_capacity": [
+    {
+      "orbit": "Low Earth orbit",
+      "mass_kg": 40,
+      "qualifier": "approximately"
+    }
+  ],
+  "stages_detail": [],
+  "official_url": "https://www.isro.gov.in/SLV.html",
+  "launch_history_url": "",
+  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+}

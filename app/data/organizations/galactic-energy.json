@@ -1,0 +1,24 @@
+{
+  "id": "galactic-energy",
+  "name": "Galactic Energy",
+  "short_name": "Galactic Energy",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2018,
+  "headquarters": "Beijing, China",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "small_launch",
+    "commercial_launch"
+  ],
+  "summary": "Chinese private launch company operating Ceres-1 and developing Pallas-1.",
+  "official_url": "https://www.galactic-energy.cn/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

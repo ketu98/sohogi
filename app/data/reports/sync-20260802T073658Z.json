@@ -1,0 +1,54 @@
+{
+  "started_at_utc": "2026-08-02T07:36:58.837686+00:00",
+  "completed_at_utc": "2026-08-02T07:36:58.844258+00:00",
+  "applied": false,
+  "source_results": [
+    {
+      "source_id": "esa-official-snapshot",
+      "name": "ESA Mission Navigator Snapshot",
+      "connector": "manifest",
+      "status": "success",
+      "record_count": 3,
+      "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Our_missions"
+    },
+    {
+      "source_id": "isro-official-snapshot",
+      "name": "ISRO Mission Snapshot",
+      "connector": "manifest",
+      "status": "success",
+      "record_count": 3,
+      "official_url": "https://www.isro.gov.in/Missions.html"
+    },
+    {
+      "source_id": "jaxa-official-snapshot",
+      "name": "JAXA Mission Snapshot",
+      "connector": "manifest",
+      "status": "success",
+      "record_count": 3,
+      "official_url": "https://global.jaxa.jp/projects/"
+    },
+    {
+      "source_id": "nasa-official-snapshot",
+      "name": "NASA Mission Directory Snapshot",
+      "connector": "manifest",
+      "status": "success",
+      "record_count": 3,
+      "official_url": "https://www.nasa.gov/a-to-z-of-nasa-missions/"
+    }
+  ],
+  "discovered_count": 12,
+  "normalized_count": 12,
+  "accepted_count": 12,
+  "rejected_count": 0,
+  "inserted_count": 2,
+  "updated_count": 10,
+  "unchanged_count": 0,
+  "duplicate_count": 0,
+  "warnings": [],
+  "errors": [],
+  "output_paths": {
+    "staging": "app/data/reports/staging-20260802T073658Z.json",
+    "validation": "app/data/reports/validation-20260802T073658Z.json",
+    "duplicates": "app/data/reports/duplicates-20260802T073658Z.json"
+  }
+}

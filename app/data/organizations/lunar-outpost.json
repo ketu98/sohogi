@@ -1,0 +1,24 @@
+{
+  "id": "lunar-outpost",
+  "name": "Lunar Outpost, Inc.",
+  "short_name": "Lunar Outpost",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2017,
+  "headquarters": "Golden, Colorado",
+  "roles": [
+    "lunar_rover_provider",
+    "planetary_mobility_provider"
+  ],
+  "sectors": [
+    "lunar_exploration",
+    "surface_mobility"
+  ],
+  "summary": "Developer of lunar rovers and planetary-surface mobility systems.",
+  "official_url": "https://www.lunaroutpost.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

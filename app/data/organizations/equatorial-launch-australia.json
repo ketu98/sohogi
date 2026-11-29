@@ -1,0 +1,24 @@
+{
+  "id": "equatorial-launch-australia",
+  "name": "Equatorial Launch Australia",
+  "short_name": "ELA",
+  "country": "Australia",
+  "region": "Oceania",
+  "organization_type": "commercial_company",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spaceport_operator",
+    "launch_services"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "Commercial operator of the Arnhem Space Centre.",
+  "official_url": "https://ela.space/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

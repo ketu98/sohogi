@@ -1,0 +1,27 @@
+{
+  "id": "esa-estec",
+  "name": "European Space Research and Technology Centre",
+  "short_name": "ESTEC",
+  "country": "Netherlands",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_testing",
+    "technology_development",
+    "mission_engineering"
+  ],
+  "sectors": [
+    "spacecraft",
+    "testing",
+    "technology"
+  ],
+  "summary": "ESA’s principal technical centre and spacecraft test establishment.",
+  "official_url": "https://www.esa.int/About_Us/ESTEC",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "esa"
+}

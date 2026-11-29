@@ -1,0 +1,17 @@
+{
+  "id": "mangalyaan-payload",
+  "mission_id": "mars-orbiter-mission",
+  "name": "Mars Orbiter Mission spacecraft",
+  "type": "Mars orbiter",
+  "mass_kg": 1337,
+  "launcher_id": "pslv",
+  "components": [],
+  "instruments": [
+    "Mars Colour Camera",
+    "Methane Sensor for Mars",
+    "Thermal Infrared Imaging Spectrometer",
+    "Mars Exospheric Neutral Composition Analyser",
+    "Lyman Alpha Photometer"
+  ],
+  "official_url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html"
+}

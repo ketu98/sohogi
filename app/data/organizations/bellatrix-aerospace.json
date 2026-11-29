@@ -1,0 +1,27 @@
+{
+  "id": "bellatrix-aerospace",
+  "name": "Bellatrix Aerospace Private Limited",
+  "short_name": "Bellatrix",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2015,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "space_propulsion_provider",
+    "orbital_transfer_vehicle_developer",
+    "thruster_manufacturer"
+  ],
+  "sectors": [
+    "spacecraft_propulsion",
+    "orbital_transfer",
+    "electric_propulsion"
+  ],
+  "summary": "Indian space-mobility company developing electric and chemical propulsion systems and orbital-transfer vehicles.",
+  "official_url": "https://bellatrix.aero/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

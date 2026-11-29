@@ -1,0 +1,24 @@
+{
+  "id": "ses",
+  "name": "SES S.A.",
+  "short_name": "SES",
+  "country": "Luxembourg",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 1985,
+  "headquarters": "Betzdorf, Luxembourg",
+  "roles": [
+    "satellite_operator",
+    "communications_provider"
+  ],
+  "sectors": [
+    "satellite_communications",
+    "connectivity"
+  ],
+  "summary": "Global satellite communications operator with multi-orbit services.",
+  "official_url": "https://www.ses.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

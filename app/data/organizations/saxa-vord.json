@@ -1,0 +1,24 @@
+{
+  "id": "saxa-vord",
+  "name": "SaxaVord Spaceport",
+  "short_name": "SaxaVord",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spaceport_operator",
+    "range_operations"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "Commercial vertical-launch spaceport in the Shetland Islands.",
+  "official_url": "https://saxavord.com/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

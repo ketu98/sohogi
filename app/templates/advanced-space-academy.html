@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advanced Space Academy | Sohogi</title>
+<link rel="stylesheet" href="/static/advanced-academy.css?v=1.0.9">
+</head>
+<body>
+<header class="academy-header">
+<a class="brand" href="/"><strong>SOHOGI</strong><span>ADVANCED SPACE ACADEMY</span></a>
+<nav>
+<a href="/">Command Center</a>
+<a href="/learning-hub">Learning Hub</a>
+<a class="active" href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
+<a href="/launch-vehicles-view">Rockets</a>
+<a href="/engines-view">Engines</a>
+<a href="/missions-view">Missions</a>
+</nav>
+</header>
+
+<main>
+<section class="academy-hero">
+<div>
+<span class="eyebrow">ENGINEERING · ASTRONOMY · MISSION DESIGN</span>
+<h1>Go beyond the basics of space.</h1>
+<p>
+Structured technical lessons for serious enthusiasts, students and future
+engineers. Every module now opens as an illustrated, multi-chapter lesson.
+</p>
+<div class="hero-actions">
+<button data-scroll="#curriculum">Browse curriculum</button>
+<button class="secondary" data-scroll="#engineLab">Open engine lab</button>
+</div>
+<div class="stats">
+<div><strong>{{ statistics.module_count }}</strong><span>modules</span></div>
+<div><strong>{{ statistics.track_count }}</strong><span>tracks</span></div>
+<div><strong>{{ statistics.advanced_count }}</strong><span>advanced modules</span></div>
+<div><strong>{{ statistics.equation_count }}</strong><span>core equations</span></div>
+</div>
+</div>
+<div class="hero-system">
+<div class="orbit o1"></div><div class="orbit o2"></div>
+<div class="planet"></div><div class="probe">➤</div>
+<div class="formula">Δv · Isp · μ · a · e</div>
+</div>
+</section>
+
+<section class="pathways">
+<button class="active" data-level="">All levels</button>
+{% for level in levels %}<button data-level="{{ level }}">{{ level }}</button>{% endfor %}
+</section>
+
+<section id="curriculum" class="curriculum">
+<header class="section-head">
+<div><span class="eyebrow">CURRICULUM</span><h2>Choose a technical track</h2></div>
+<div class="filters">
+<input id="moduleSearch" placeholder="Search propulsion, orbit, fuels, Mars...">
+<select id="trackFilter"><option value="">All tracks</option>{% for track in tracks %}<option>{{ track }}</option>{% endfor %}</select>
+</div>
+</header>
+<div id="moduleGrid" class="module-grid">
+{% for module in modules %}
+<article class="module-card"
+ data-id="{{ module.id }}"
+ data-level="{{ module.level }}"
+ data-track="{{ module.track }}"
+ data-search="{{ module.title|lower }} {{ module.summary|lower }} {{ module.case_study|lower }}">
+<div class="module-icon">{{ module.icon }}</div>
+<div class="module-top"><span>{{ module.track }}</span><span class="level level-{{ module.level|lower }}">{{ module.level }}</span></div>
+<h3>{{ module.title }}</h3>
+<p>{{ module.summary }}</p>
+<ul>{% for objective in module.objectives[:2] %}<li>{{ objective }}</li>{% endfor %}</ul>
+<div class="module-card-footer">
+<span>{{ module.chapters|length }} chapters</span>
+<span>{{ module.duration_minutes }} min</span>
+</div>
+<button class="open-module">Open complete lesson →</button>
+</article>
+{% endfor %}
+</div>
+<p id="noModules" class="empty" hidden>No modules match those filters.</p>
+</section>
+
+
+<section class="academy-question-banner">
+<div>
+<span class="eyebrow">SOHOGI SPACE QUESTION DESK</span>
+<h2>Still have a question?</h2>
+<p>
+Ask about astronomy, rockets, engines, fuels, missions, spacecraft or
+organizations. Sohogi searches the platform and returns related sources.
+</p>
+</div>
+<div class="academy-question-actions">
+<a href="/space-question-desk">Open Question Desk →</a>
+<a class="secondary" href="/space-question-desk?q=How%20does%20a%20rocket%20engine%20produce%20thrust%3F">
+Try an example
+</a>
+</div>
+</section>
+
+<section id="engineLab" class="engine-lab">
+<header class="section-head"><div><span class="eyebrow">INTERACTIVE PROPULSION LAB</span><h2>Compare propulsion systems</h2><p>Move the controls to understand why one engine cannot be best for every mission.</p></div></header>
+<div class="lab-grid">
+<div class="engine-visual"><div id="plume" class="plume chemical"></div><div class="chamber"><i></i></div><div class="nozzle"></div><div class="thrust-lines"></div></div>
+<div class="lab-controls">
+<label>Propulsion system<select id="propulsionType"><option value="chemical">Chemical rocket</option><option value="ion">Ion engine</option><option value="hall">Hall-effect thruster</option><option value="nuclear">Nuclear thermal</option><option value="sail">Solar sail</option></select></label>
+<label>Mission duration<input id="duration" type="range" min="1" max="100" value="30"></label>
+<div class="metrics"><div><span>Thrust</span><strong id="thrustMetric">Very high</strong></div><div><span>Efficiency</span><strong id="efficiencyMetric">Medium</strong></div><div><span>Best suited for</span><strong id="missionMetric">Launch and major burns</strong></div></div>
+<p id="labExplanation"></p>
+</div></div>
+</section>
+
+<section class="cycle-comparator">
+<header class="section-head"><div><span class="eyebrow">ENGINE-CYCLE EXPLORER</span><h2>Where does turbine exhaust go?</h2></div></header>
+<div class="cycle-tabs"><button class="active" data-cycle="gas">Gas generator</button><button data-cycle="staged">Staged combustion</button><button data-cycle="expander">Expander</button><button data-cycle="pressure">Pressure-fed</button></div>
+<div class="cycle-content">
+<div class="cycle-diagram"><div class="tank fuel">Fuel</div><div class="tank oxidizer">Oxidizer</div><div class="pump">Pump</div><div class="preburner">Power source</div><div class="mainchamber">Main chamber</div><div class="flow f1"></div><div class="flow f2"></div></div>
+<div><h3 id="cycleTitle">Gas-generator cycle</h3><p id="cycleText"></p><div id="cycleTags" class="tags"></div></div>
+</div>
+</section>
+
+<section class="mission-planner">
+<header class="section-head"><div><span class="eyebrow">MISSION METHOD SELECTOR</span><h2>Choose a destination and priority</h2></div></header>
+<div class="planner-controls"><label>Destination<select id="destination"><option>Low Earth orbit</option><option>Moon</option><option>Mars</option><option>Outer planets</option><option>Asteroid</option></select></label><label>Priority<select id="priority"><option>Minimum travel time</option><option>Minimum propellant</option><option>High payload mass</option><option>Long-duration science</option></select></label><button id="planMission">Generate approach</button></div>
+<div id="missionRecommendation" class="recommendation"></div>
+</section>
+</main>
+
+<dialog id="moduleDialog" class="lesson-reader">
+<div class="reader-shell">
+<header class="reader-header">
+<div>
+<div class="reader-badges"><span id="dTrack"></span><span id="dLevel"></span><span id="dDuration"></span></div>
+<h2 id="dTitle"></h2>
+<p id="dSummary"></p>
+</div>
+<button class="close" type="button" aria-label="Close lesson">×</button>
+</header>
+
+<div class="reader-layout">
+<aside class="reader-toc">
+<strong>LESSON CONTENTS</strong>
+<nav id="dToc"></nav>
+<div class="reader-progress"><span>Reading progress</span><div><i id="readerProgress"></i></div></div>
+</aside>
+
+<article class="reader-content" id="readerContent">
+<section class="lesson-hero-visual" id="lessonVisual"></section>
+
+<section class="reader-section intro-section" id="section-objectives">
+<div class="section-number">00</div>
+<div>
+<span class="section-kicker">LESSON OVERVIEW</span>
+<h3>What you will learn</h3>
+<p id="dDifficulty" class="difficulty-note"></p>
+<ul id="dObjectives" class="objective-list"></ul>
+</div>
+</section>
+
+<div id="dChapters"></div>
+
+<section id="section-equation" class="reader-section equation-section" hidden>
+<div class="section-number">∑</div>
+<div>
+<span class="section-kicker">MATHEMATICAL RELATIONSHIP</span>
+<h3>Key equation</h3>
+<code id="dEquation"></code>
+<div id="dEquationSymbols" class="symbol-table"></div>
+<p class="equation-note">Use consistent SI units unless a lesson explicitly states otherwise.</p>
+</div>
+</section>
+
+<section class="reader-section case-section" id="section-case">
+<div class="section-number">★</div>
+<div>
+<span class="section-kicker">REAL ENGINEERING</span>
+<h3>Mission or vehicle example</h3>
+<p id="dCase"></p>
+</div>
+</section>
+
+<section class="reader-section revision-section" id="section-revision">
+<div class="section-number">✓</div>
+<div>
+<span class="section-kicker">REVISION</span>
+<h3>What to remember</h3>
+<ul id="dSummaryBox" class="revision-list"></ul>
+</div>
+</section>
+
+<section class="reader-section related-section" id="section-related">
+<div class="section-number">→</div>
+<div>
+<span class="section-kicker">CONTINUE EXPLORING</span>
+<h3>Related Sohogi resources</h3>
+<div id="dLinks" class="dialog-links"></div>
+</div>
+</section>
+</article>
+</div>
+</div>
+</dialog>
+
+<script id="advancedData" type="application/json">{{ modules|tojson }}</script>
+<script src="/static/advanced-academy.js?v=1.0.9"></script>
+</body>
+</html>

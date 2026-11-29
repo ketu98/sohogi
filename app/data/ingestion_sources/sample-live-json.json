@@ -1,0 +1,24 @@
+{
+  "id": "sample-live-json",
+  "name": "Optional Structured Mission Feed",
+  "organization": "Configured provider",
+  "source_type": "supplemental_json",
+  "official_url": "https://example.invalid/mission-feed",
+  "connector": "http_json",
+  "enabled": false,
+  "trust_level": "supplemental",
+  "refresh_interval_hours": 24,
+  "feed_url": "https://example.invalid/mission-feed.json",
+  "record_path": "missions",
+  "notes": "Disabled example showing how any structured JSON feed can be connected without changing the pipeline.",
+  "field_mapping": {
+    "name": "title",
+    "launch_date": "launch.date",
+    "agency_ids": "operators",
+    "status": "state",
+    "target": "destination",
+    "category": "mission_type",
+    "summary": "description",
+    "official_url": "url"
+  }
+}

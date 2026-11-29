@@ -1,0 +1,15 @@
+{
+  "id": "kenya",
+  "name": "Kenya Space Agency",
+  "short_name": "KSA",
+  "country": "Kenya",
+  "founded": "2017-04-19",
+  "headquarters": "Nairobi, Kenya",
+  "type": "government",
+  "summary": "KSA is a space organisation serving Kenya, supporting national or international space science, applications, technology and policy.",
+  "importance": "KSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://ksa.go.ke/",
+  "accent": "#5ea26c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

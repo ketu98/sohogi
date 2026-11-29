@@ -1,0 +1,24 @@
+{
+  "id": "space-forge",
+  "name": "Space Forge Ltd.",
+  "short_name": "Space Forge",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2018,
+  "headquarters": "Cardiff, Wales",
+  "roles": [
+    "in_space_manufacturing_provider",
+    "reentry_capsule_developer"
+  ],
+  "sectors": [
+    "in_space_manufacturing",
+    "materials"
+  ],
+  "summary": "Company developing returnable manufacturing satellites for advanced materials.",
+  "official_url": "https://www.spaceforge.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

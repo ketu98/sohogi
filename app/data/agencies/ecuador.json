@@ -1,0 +1,15 @@
+{
+  "id": "ecuador",
+  "name": "Ecuadorian Civilian Space Agency",
+  "short_name": "EXA",
+  "country": "Ecuador",
+  "founded": "2007-01-01",
+  "headquarters": "Guayaquil, Ecuador",
+  "type": "nonprofit",
+  "summary": "EXA is a space organisation serving Ecuador, supporting national or international space science, applications, technology and policy.",
+  "importance": "EXA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://exa.ec/",
+  "accent": "#5b9f8c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

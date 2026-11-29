@@ -1,0 +1,25 @@
+{
+  "id": "inno-space",
+  "name": "Innospace Corp.",
+  "short_name": "INNOSPACE",
+  "country": "South Korea",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "small_launch",
+    "hybrid_propulsion"
+  ],
+  "summary": "South Korean private launch company developing HANBIT launch vehicles.",
+  "official_url": "https://www.innospc.com/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

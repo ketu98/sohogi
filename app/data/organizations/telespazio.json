@@ -1,0 +1,27 @@
+{
+  "id": "telespazio",
+  "name": "Telespazio S.p.A.",
+  "short_name": "Telespazio",
+  "country": "Italy",
+  "region": "Europe",
+  "organization_type": "joint_venture",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "ground_segment_operator",
+    "satellite_services",
+    "mission_operations"
+  ],
+  "sectors": [
+    "ground_segment",
+    "communications",
+    "earth_observation"
+  ],
+  "summary": "International space-services company operating ground systems and satellite services.",
+  "official_url": "https://www.telespazio.com/en/home",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": true,
+  "parent_organization_id": null
+}

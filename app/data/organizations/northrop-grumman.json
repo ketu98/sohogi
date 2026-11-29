@@ -1,0 +1,27 @@
+{
+  "id": "northrop-grumman",
+  "name": "Northrop Grumman Corporation",
+  "short_name": "Northrop Grumman",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public",
+  "status": "active",
+  "founded": 1994,
+  "headquarters": "Falls Church, Virginia",
+  "roles": [
+    "spacecraft_manufacturer",
+    "launch_vehicle_manufacturer",
+    "satellite_manufacturer",
+    "in_orbit_servicing_provider"
+  ],
+  "sectors": [
+    "spacecraft",
+    "launch_systems",
+    "national_security_space"
+  ],
+  "summary": "Major aerospace contractor producing spacecraft, launch systems and satellite platforms.",
+  "official_url": "https://www.northropgrumman.com/space",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

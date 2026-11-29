@@ -1,0 +1,27 @@
+{
+  "id": "dlr-oberpfaffenhofen",
+  "name": "DLR Oberpfaffenhofen",
+  "short_name": "DLR Oberpfaffenhofen",
+  "country": "Germany",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "mission_control",
+    "earth_observation",
+    "navigation_research"
+  ],
+  "sectors": [
+    "mission_operations",
+    "earth_science",
+    "navigation"
+  ],
+  "summary": "DLR site hosting space operations and Earth-observation research.",
+  "official_url": "https://www.dlr.de/en/oberpfaffenhofen",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "dlr"
+}

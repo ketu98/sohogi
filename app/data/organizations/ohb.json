@@ -1,0 +1,26 @@
+{
+  "id": "ohb",
+  "name": "OHB SE",
+  "short_name": "OHB",
+  "country": "Germany",
+  "region": "Europe",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "satellite_manufacturer",
+    "spacecraft_manufacturer",
+    "mission_integrator"
+  ],
+  "sectors": [
+    "satellites",
+    "spacecraft"
+  ],
+  "summary": "European space and technology company producing satellites and spacecraft systems.",
+  "official_url": "https://www.ohb.de/en/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": true,
+  "parent_organization_id": null
+}

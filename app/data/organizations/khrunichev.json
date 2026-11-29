@@ -1,0 +1,25 @@
+{
+  "id": "khrunichev",
+  "name": "Khrunichev State Research and Production Space Center",
+  "short_name": "Khrunichev",
+  "country": "Russia",
+  "region": "Europe / Asia",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_vehicle_manufacturer",
+    "spacecraft_manufacturer"
+  ],
+  "sectors": [
+    "launch_systems",
+    "spacecraft"
+  ],
+  "summary": "Russian organization developing Proton and Angara systems.",
+  "official_url": "http://www.khrunichev.ru/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": null
+}

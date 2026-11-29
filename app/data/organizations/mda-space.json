@@ -1,0 +1,27 @@
+{
+  "id": "mda-space",
+  "name": "MDA Space Ltd.",
+  "short_name": "MDA Space",
+  "country": "Canada",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_manufacturer",
+    "robotics_provider",
+    "satellite_manufacturer"
+  ],
+  "sectors": [
+    "space_robotics",
+    "satellites",
+    "earth_observation"
+  ],
+  "summary": "Canadian space company known for robotics, satellites and geointelligence systems.",
+  "official_url": "https://mda.space/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": true,
+  "parent_organization_id": null
+}

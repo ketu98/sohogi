@@ -1,0 +1,15 @@
+{
+  "id": "bahrain",
+  "name": "National Space Science Agency",
+  "short_name": "NSSA",
+  "country": "Bahrain",
+  "founded": "2014-07-01",
+  "headquarters": "Manama, Bahrain",
+  "type": "government",
+  "summary": "NSSA is a space organisation serving Bahrain, supporting national or international space science, applications, technology and policy.",
+  "importance": "NSSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.nssa.gov.bh/",
+  "accent": "#b38c55",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

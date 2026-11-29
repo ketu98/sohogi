@@ -1,0 +1,15 @@
+{
+  "id": "ggpen",
+  "name": "National Space Program Management Office",
+  "short_name": "GGPEN",
+  "country": "Angola",
+  "founded": "2013-01-01",
+  "headquarters": "Luanda, Angola",
+  "type": "government",
+  "summary": "GGPEN is a space organisation serving Angola, supporting national or international space science, applications, technology and policy.",
+  "importance": "GGPEN contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://ggpen.gov.ao/",
+  "accent": "#6da15c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

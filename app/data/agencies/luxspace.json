@@ -1,0 +1,15 @@
+{
+  "id": "luxspace",
+  "name": "Luxembourg Space Agency",
+  "short_name": "LSA",
+  "country": "Luxembourg",
+  "founded": "2018-09-12",
+  "headquarters": "Luxembourg City",
+  "type": "government",
+  "summary": "LSA is a space organisation serving Luxembourg, supporting national or international space science, applications, technology and policy.",
+  "importance": "LSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://space-agency.public.lu/",
+  "accent": "#6690cc",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

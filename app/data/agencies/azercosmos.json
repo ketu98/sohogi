@@ -1,0 +1,15 @@
+{
+  "id": "azercosmos",
+  "name": "Space Agency of the Republic of Azerbaijan",
+  "short_name": "Azercosmos",
+  "country": "Azerbaijan",
+  "founded": "2010-05-03",
+  "headquarters": "Baku, Azerbaijan",
+  "type": "government",
+  "summary": "Azercosmos is a space organisation serving Azerbaijan, supporting national or international space science, applications, technology and policy.",
+  "importance": "Azercosmos contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://azercosmos.az/",
+  "accent": "#568fc5",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

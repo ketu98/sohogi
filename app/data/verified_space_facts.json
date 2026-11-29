@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "earth-perfectly-circular-orbit",
+    "subject": "Earth in a perfectly circular orbit",
+    "entity": "orbit",
+    "entities": [
+      "earth",
+      "orbit",
+      "sun"
+    ],
+    "subject_aliases": [
+      "earth",
+      "earth's orbit"
+    ],
+    "target_aliases": [
+      "circular orbit",
+      "round orbit",
+      "perfect circle"
+    ],
+    "aliases": [
+      "earth circular orbit",
+      "earth orbit becomes circular",
+      "round instead of elliptical"
+    ],
+    "intents": [
+      "counterfactual",
+      "future_effect",
+      "orbit_shape",
+      "comparison"
+    ],
+    "question_patterns": [
+      "what will happen if the earth's orbit changes shape to round instead of elliptical",
+      "what would happen if earth had a perfectly circular orbit",
+      "what if earth orbit was circular instead of elliptical",
+      "what happens if earth orbit becomes a circle",
+      "how would a circular earth orbit affect seasons"
+    ],
+    "answer": "Earth's orbit is already very close to circular, with only a small eccentricity. If it became a perfect circle while keeping the same average distance from the Sun, Earth–Sun distance would remain constant throughout the year. The small annual change in received solar energy caused by perihelion and aphelion would disappear.",
+    "details": [
+      "Seasons would still occur because they are caused mainly by Earth's roughly 23.4-degree axial tilt, not by the elliptical shape of its orbit.",
+      "Seasonal differences between the Northern and Southern Hemispheres would become slightly more symmetrical because one hemisphere would no longer have summer closer to perihelion.",
+      "If the circular orbit kept the same semi-major axis, the orbital period would remain essentially one year according to Kepler's third law.",
+      "The current distance varies only modestly, from roughly 147 million to 152 million kilometres, so this change would be noticeable scientifically but not a dramatic transformation of climate by itself.",
+      "A different circular-orbit radius would produce a different answer: closer would mean more average solar energy and warmer conditions; farther would mean less energy and cooler conditions."
+    ],
+    "assumptions": [
+      "The circular orbit has the same semi-major axis and average Earth–Sun distance as the current orbit.",
+      "Earth's axial tilt, rotation rate, atmosphere, oceans and Sun remain unchanged."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Earth Facts",
+        "url": "https://science.nasa.gov/earth/facts/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "NASA Space Place — What Causes the Seasons?",
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "NASA — Basics of Space Flight: Orbits",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-1/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "orbital-mechanics",
+      "space-travel",
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "sun-future-black-hole",
+    "subject": "Future evolution of the Sun",
+    "entity": "star",
+    "entities": [
+      "sun",
+      "black hole"
+    ],
+    "subject_aliases": [
+      "sun",
+      "our sun",
+      "solar"
+    ],
+    "target_aliases": [
+      "black hole",
+      "blackhole"
+    ],
+    "aliases": [
+      "will the sun become a black hole",
+      "sun turn into black hole",
+      "sun going to be a black hole",
+      "future of the sun"
+    ],
+    "intents": [
+      "future",
+      "transformation",
+      "yes_no",
+      "stellar_evolution"
+    ],
+    "question_patterns": [
+      "will the sun become a black hole",
+      "is our sun going to be a black hole",
+      "will our sun turn into a black hole",
+      "can the sun become a black hole",
+      "does the sun become a black hole"
+    ],
+    "answer": "No. The Sun will not become a black hole because it is far too low in mass. In roughly five billion years it will exhaust the hydrogen in its core and expand into a red giant. Later it will shed its outer layers as a planetary nebula, leaving behind a dense white dwarf that will gradually cool.",
+    "details": [
+      "NASA states that the Sun would need to be roughly 20 times more massive to end its life as a black hole.",
+      "The Sun is not massive enough to undergo the type of core collapse that produces a stellar-mass black hole.",
+      "During its red-giant phase, Mercury and Venus will be engulfed, and Earth may also be destroyed or rendered completely uninhabitable.",
+      "The remaining white dwarf will be approximately Earth-sized."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Why the Sun Won't Become a Black Hole",
+        "url": "https://www.nasa.gov/image-article/why-sun-wont-become-black-hole/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "NASA — What Is a Black Hole? Grades 5–8",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-5-8/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "NASA — Our Sun: Facts",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "stellar-remnants",
+      "black-holes-deep-dive",
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "nearest-known-black-hole",
+    "subject": "Gaia BH1",
+    "entity": "black hole",
+    "aliases": [
+      "nearest black hole",
+      "closest black hole",
+      "gaia bh1",
+      "blackhole"
+    ],
+    "intents": [
+      "nearest",
+      "closest",
+      "distance",
+      "detected",
+      "known"
+    ],
+    "question_patterns": [
+      "nearest black hole",
+      "closest black hole",
+      "nearest black hole detected",
+      "closest known black hole to earth"
+    ],
+    "answer": "The nearest known confirmed black hole is Gaia BH1, a dormant stellar-mass black hole about 1,500–1,600 light-years from Earth in the direction of the constellation Ophiuchus. It was identified through the motion of its Sun-like companion star rather than from bright X-ray emission.",
+    "details": [
+      "Gaia BH1 is part of a binary system containing a visible Sun-like star.",
+      "Its distance is commonly reported as about 480 parsecs, or roughly 1,560 light-years.",
+      "Dormant means it is not currently producing a bright accretion-powered X-ray signal.",
+      "The object is called the nearest known black hole because closer undiscovered dormant black holes may still exist."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Black Hole Basics",
+        "url": "https://science.nasa.gov/universe/black-holes/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "ESA — Gaia discovers a new family of black holes",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes",
+        "publisher": "ESA"
+      }
+    ],
+    "related_module_ids": [
+      "black-holes-deep-dive",
+      "stellar-remnants"
+    ],
+    "entities": [
+      "black hole"
+    ]
+  },
+  {
+    "id": "black-hole-definition",
+    "subject": "Black holes",
+    "entity": "black hole",
+    "aliases": [
+      "black hole",
+      "blackhole",
+      "event horizon"
+    ],
+    "intents": [
+      "definition",
+      "what",
+      "explain",
+      "meaning"
+    ],
+    "question_patterns": [
+      "what is a black hole",
+      "explain black holes"
+    ],
+    "answer": "A black hole is a region of spacetime where gravity is strong enough that nothing crossing the event horizon can return to the outside, including light. The event horizon is a boundary, not a solid surface.",
+    "details": [
+      "Stellar-mass black holes can form after the collapse of massive stellar cores.",
+      "Supermassive black holes reside at the centres of most large galaxies.",
+      "Black holes are detected through effects on nearby matter, light and spacetime.",
+      "From far away, their gravity behaves like that of any other object with the same mass."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Black Hole Basics",
+        "url": "https://science.nasa.gov/universe/black-holes/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "black-holes-deep-dive"
+    ],
+    "entities": [
+      "black hole"
+    ]
+  },
+  {
+    "id": "largest-known-black-hole-general",
+    "subject": "Ultramassive black holes",
+    "entity": "black hole",
+    "aliases": [
+      "largest black hole",
+      "most massive black hole"
+    ],
+    "intents": [
+      "largest",
+      "massive",
+      "biggest"
+    ],
+    "question_patterns": [
+      "largest known black hole",
+      "most massive black hole"
+    ],
+    "answer": "The phrase 'largest known black hole' depends on the measurement method and confidence threshold. TON 618 is often cited among the most massive known black holes, with estimates in the tens of billions of solar masses, but mass estimates for extremely distant quasars carry substantial uncertainty.",
+    "details": [
+      "Black-hole size is usually discussed through mass or event-horizon radius.",
+      "Quasar-based masses are inferred rather than measured by direct imaging.",
+      "Catalogues and estimates can change as observations and models improve."
+    ],
+    "confidence": "medium",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Black Holes",
+        "url": "https://science.nasa.gov/universe/black-holes/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "black-holes-deep-dive",
+      "active-galaxies-quasars"
+    ],
+    "entities": [
+      "black hole"
+    ]
+  },
+  {
+    "id": "nearest-star",
+    "subject": "The Sun",
+    "entity": "star",
+    "aliases": [
+      "nearest star",
+      "closest star"
+    ],
+    "intents": [
+      "nearest",
+      "closest",
+      "distance"
+    ],
+    "question_patterns": [
+      "nearest star to earth",
+      "closest star"
+    ],
+    "answer": "The nearest star to Earth is the Sun, about 150 million kilometres away. The nearest star beyond the Sun is Proxima Centauri, roughly 4.24 light-years away.",
+    "details": [],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Our Sun",
+        "url": "https://science.nasa.gov/sun/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "stellar-physics"
+    ],
+    "entities": [
+      "star"
+    ]
+  },
+  {
+    "id": "nearest-galaxy",
+    "subject": "Nearby galaxies",
+    "entity": "galaxy",
+    "aliases": [
+      "nearest galaxy",
+      "closest galaxy"
+    ],
+    "intents": [
+      "nearest",
+      "closest",
+      "distance"
+    ],
+    "question_patterns": [
+      "nearest galaxy to milky way",
+      "closest galaxy"
+    ],
+    "answer": "The answer depends on what counts as a galaxy. Several dwarf satellite galaxies are closer than the Andromeda Galaxy. Andromeda is the nearest large galaxy to the Milky Way, about 2.5 million light-years away.",
+    "details": [
+      "The Milky Way is surrounded by small satellite galaxies.",
+      "Andromeda is commonly intended when people ask for the nearest major galaxy."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Andromeda Galaxy",
+        "url": "https://science.nasa.gov/universe/galaxies/andromeda-galaxy/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "galaxies-cosmic-structure"
+    ],
+    "entities": [
+      "galaxy"
+    ]
+  },
+  {
+    "id": "sun-nearest-star",
+    "subject": "The Sun",
+    "entity": "star",
+    "entities": [
+      "star"
+    ],
+    "aliases": [
+      "nearest star",
+      "closest star",
+      "our nearest star"
+    ],
+    "intents": [
+      "nearest",
+      "closest",
+      "distance"
+    ],
+    "question_patterns": [
+      "what is the nearest star",
+      "which star is closest to earth",
+      "closest star to earth"
+    ],
+    "answer": "The nearest star to Earth is the Sun, at an average distance of about 150 million kilometres. The nearest star beyond the Sun is Proxima Centauri, about 4.24 light-years away.",
+    "details": [
+      "Sunlight takes about 8 minutes and 20 seconds to reach Earth.",
+      "Proxima Centauri is part of the Alpha Centauri star system."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Sun Facts",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies",
+      "stellar-remnants"
+    ]
+  },
+  {
+    "id": "why-space-is-dark",
+    "subject": "Darkness of space",
+    "entity": "space",
+    "entities": [
+      "space"
+    ],
+    "aliases": [
+      "why is space dark",
+      "why space looks black",
+      "black sky in space"
+    ],
+    "intents": [
+      "why",
+      "explanation"
+    ],
+    "question_patterns": [
+      "why is space dark",
+      "why does space look black",
+      "why is the sky black in space"
+    ],
+    "answer": "Space looks dark because there is usually too little matter to scatter sunlight into your eyes. On Earth, molecules in the atmosphere scatter sunlight across the sky, making it appear bright and blue.",
+    "details": [
+      "Objects illuminated by the Sun can still appear bright in space.",
+      "The background between bright objects remains dark because there is no dense atmosphere scattering light."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Space Place — Why Is the Sky Blue?",
+        "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "moon-phases-cause",
+    "subject": "Moon phases",
+    "entity": "moon",
+    "entities": [
+      "moon",
+      "sun",
+      "earth"
+    ],
+    "aliases": [
+      "moon phases",
+      "moon changes shape",
+      "phases of the moon"
+    ],
+    "intents": [
+      "why",
+      "cause",
+      "explanation"
+    ],
+    "question_patterns": [
+      "why does the moon change shape",
+      "what causes moon phases",
+      "why are there phases of the moon"
+    ],
+    "answer": "The Moon does not physically change shape. Moon phases happen because the Moon orbits Earth, and we see different portions of its sunlit half from our changing viewing angle.",
+    "details": [
+      "A lunar eclipse is different; it occurs when the Moon passes through Earth's shadow.",
+      "The complete phase cycle lasts about 29.5 days."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Moon Phases",
+        "url": "https://science.nasa.gov/moon/moon-phases/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "moon-tidal-locking",
+    "subject": "The Moon's synchronous rotation",
+    "entity": "moon",
+    "entities": [
+      "moon",
+      "earth"
+    ],
+    "aliases": [
+      "same side of moon",
+      "far side of moon",
+      "tidally locked moon"
+    ],
+    "intents": [
+      "why",
+      "rotation",
+      "relationship"
+    ],
+    "question_patterns": [
+      "why do we always see the same side of the moon",
+      "why is the moon tidally locked",
+      "does the moon rotate"
+    ],
+    "answer": "Yes, the Moon rotates. It turns once on its axis in approximately the same time that it orbits Earth, so nearly the same hemisphere faces Earth. This condition is called synchronous rotation or tidal locking.",
+    "details": [
+      "The far side is not permanently dark; it receives sunlight just like the near side.",
+      "Small oscillations called libration let us see slightly more than half of the lunar surface over time."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Earth's Moon",
+        "url": "https://science.nasa.gov/moon/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "earth-not-flat-space-evidence",
+    "subject": "Earth's shape",
+    "entity": "planet",
+    "entities": [
+      "planet",
+      "earth"
+    ],
+    "aliases": [
+      "shape of earth",
+      "is earth flat",
+      "earth from space"
+    ],
+    "intents": [
+      "definition",
+      "evidence",
+      "yes_no"
+    ],
+    "question_patterns": [
+      "is earth flat",
+      "what shape is earth",
+      "how do we know earth is round"
+    ],
+    "answer": "Earth is an oblate spheroid: nearly spherical but slightly wider at the equator than from pole to pole. This is confirmed by satellite measurements, spacecraft imagery, navigation, gravity measurements and centuries of astronomy.",
+    "details": [
+      "Earth's rotation contributes to its equatorial bulge.",
+      "Modern geodesy measures Earth's shape and gravity field with high precision."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Earth Facts",
+        "url": "https://science.nasa.gov/earth/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "mars-red-colour",
+    "subject": "Mars colour",
+    "entity": "planet",
+    "entities": [
+      "planet",
+      "mars"
+    ],
+    "aliases": [
+      "why is mars red",
+      "red planet"
+    ],
+    "intents": [
+      "why",
+      "composition"
+    ],
+    "question_patterns": [
+      "why is mars red",
+      "why is mars called the red planet"
+    ],
+    "answer": "Mars appears red because iron-bearing minerals in its rocks and dust oxidized, producing iron oxides similar to rust.",
+    "details": [
+      "Fine reddish dust is spread widely across the surface and atmosphere.",
+      "Not every region of Mars has exactly the same colour."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Mars Facts",
+        "url": "https://science.nasa.gov/mars/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies",
+      "mission-case-study"
+    ]
+  },
+  {
+    "id": "venus-hotter-than-mercury",
+    "subject": "Venus temperature",
+    "entity": "planet",
+    "entities": [
+      "planet",
+      "venus",
+      "mercury"
+    ],
+    "aliases": [
+      "venus hotter than mercury",
+      "hottest planet"
+    ],
+    "intents": [
+      "why",
+      "comparison",
+      "temperature"
+    ],
+    "question_patterns": [
+      "why is venus hotter than mercury",
+      "which is the hottest planet",
+      "why is venus the hottest planet"
+    ],
+    "answer": "Venus is the hottest planet because its dense carbon-dioxide atmosphere creates an extreme greenhouse effect. Mercury is closer to the Sun, but it has almost no atmosphere to retain heat.",
+    "details": [
+      "Venus has surface temperatures high enough to melt lead.",
+      "Its thick atmosphere also produces immense surface pressure."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Venus Facts",
+        "url": "https://science.nasa.gov/venus/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "jupiter-not-star",
+    "subject": "Jupiter and stars",
+    "entity": "planet",
+    "entities": [
+      "planet",
+      "star",
+      "jupiter"
+    ],
+    "aliases": [
+      "is jupiter a failed star",
+      "could jupiter become a star"
+    ],
+    "intents": [
+      "yes_no",
+      "comparison",
+      "transformation"
+    ],
+    "question_patterns": [
+      "could jupiter become a star",
+      "is jupiter a failed star",
+      "will jupiter become a star"
+    ],
+    "answer": "No. Jupiter is far too low in mass to sustain hydrogen fusion like the Sun. It would need to be many tens of times more massive even to become a brown dwarf, and substantially more massive to become a true star.",
+    "details": [
+      "Jupiter is mostly hydrogen and helium, but composition alone does not make an object a star.",
+      "Sustained core fusion requires much greater mass and pressure."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Jupiter Facts",
+        "url": "https://science.nasa.gov/jupiter/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies",
+      "stellar-remnants"
+    ]
+  },
+  {
+    "id": "saturn-rings-composition",
+    "subject": "Saturn's rings",
+    "entity": "planet",
+    "entities": [
+      "planet",
+      "saturn"
+    ],
+    "aliases": [
+      "saturn rings",
+      "what are saturn rings made of"
+    ],
+    "intents": [
+      "composition",
+      "definition"
+    ],
+    "question_patterns": [
+      "what are saturn's rings made of",
+      "what are the rings of saturn",
+      "how are saturn rings formed"
+    ],
+    "answer": "Saturn's rings are made primarily of countless particles of water ice, with smaller amounts of rocky material and dust. The particles range from tiny grains to objects as large as buildings.",
+    "details": [
+      "The rings are broad but extremely thin compared with their diameter.",
+      "Their detailed origin and age remain active research topics."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Saturn Facts",
+        "url": "https://science.nasa.gov/saturn/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "pluto-dwarf-planet",
+    "subject": "Pluto classification",
+    "entity": "planet",
+    "entities": [
+      "planet",
+      "dwarf planet",
+      "pluto"
+    ],
+    "aliases": [
+      "why pluto is not a planet",
+      "pluto dwarf planet"
+    ],
+    "intents": [
+      "why",
+      "classification"
+    ],
+    "question_patterns": [
+      "why is pluto not a planet",
+      "why is pluto a dwarf planet",
+      "is pluto a planet"
+    ],
+    "answer": "Pluto is classified as a dwarf planet because it orbits the Sun and is round under its own gravity, but it has not cleared other objects from the neighbourhood of its orbit.",
+    "details": [
+      "Pluto remains a complex world with mountains, glaciers and an atmosphere.",
+      "The classification is about orbital context, not scientific importance."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Pluto Facts",
+        "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "orbit-definition",
+    "subject": "Orbital motion",
+    "entity": "orbit",
+    "entities": [
+      "orbit",
+      "gravity"
+    ],
+    "aliases": [
+      "what is orbit",
+      "how orbit works",
+      "falling around earth"
+    ],
+    "intents": [
+      "definition",
+      "how"
+    ],
+    "question_patterns": [
+      "what is an orbit",
+      "how does orbit work",
+      "why do satellites not fall"
+    ],
+    "answer": "An orbit is continuous free fall around another body. A spacecraft moves sideways fast enough that, as gravity pulls it downward, the curved surface of the planet falls away beneath it.",
+    "details": [
+      "Objects in low Earth orbit still experience strong gravity.",
+      "Astronauts appear weightless because they and their spacecraft are falling together."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — What Is an Orbit?",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-orbit-grades-5-8/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "orbital-mechanics"
+    ]
+  },
+  {
+    "id": "geostationary-orbit",
+    "subject": "Geostationary orbit",
+    "entity": "orbit",
+    "entities": [
+      "orbit",
+      "earth",
+      "satellite"
+    ],
+    "aliases": [
+      "geostationary satellite",
+      "geosynchronous orbit"
+    ],
+    "intents": [
+      "definition",
+      "how",
+      "relationship"
+    ],
+    "question_patterns": [
+      "what is geostationary orbit",
+      "how does a geostationary satellite stay in one place",
+      "what is a geostationary satellite"
+    ],
+    "answer": "A geostationary satellite orbits above Earth's equator in the same direction and with the same period as Earth's rotation. It therefore appears fixed over one longitude to an observer on the ground.",
+    "details": [
+      "The orbit is approximately 35,786 kilometres above Earth's equator.",
+      "It is widely used for communications and weather observation."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "ESA — Types of Orbits",
+        "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits",
+        "publisher": "ESA"
+      }
+    ],
+    "related_module_ids": [
+      "orbital-mechanics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "escape-velocity-definition",
+    "subject": "Escape velocity",
+    "entity": "orbit",
+    "entities": [
+      "orbit",
+      "gravity"
+    ],
+    "aliases": [
+      "escape velocity",
+      "leave earth gravity"
+    ],
+    "intents": [
+      "definition",
+      "how"
+    ],
+    "question_patterns": [
+      "what is escape velocity",
+      "how fast to escape earth",
+      "how does a spacecraft escape gravity"
+    ],
+    "answer": "Escape velocity is the minimum speed an object needs, without further propulsion, to move away indefinitely from a gravitational body. Near Earth's surface it is about 11.2 kilometres per second, ignoring atmosphere and Earth's rotation.",
+    "details": [
+      "Rockets do not normally accelerate instantly to escape velocity; they thrust over time along a trajectory.",
+      "Escape velocity decreases with altitude."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Glenn — Escape Velocity",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/escape-velocity/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "orbital-mechanics",
+      "space-travel"
+    ]
+  },
+  {
+    "id": "rocket-staging-purpose",
+    "subject": "Rocket staging",
+    "entity": "launch vehicle",
+    "entities": [
+      "launch vehicle"
+    ],
+    "aliases": [
+      "why rockets have stages",
+      "rocket stages",
+      "stage separation"
+    ],
+    "intents": [
+      "why",
+      "design"
+    ],
+    "question_patterns": [
+      "why do rockets have stages",
+      "why do rockets drop stages",
+      "what is rocket staging"
+    ],
+    "answer": "Rockets use stages so they can discard empty tanks, engines and structure after their propellant is consumed. Removing dead mass allows the remaining vehicle to accelerate more efficiently.",
+    "details": [
+      "Upper stages are often optimized for operation in thin atmosphere or vacuum.",
+      "Staging improves the effective mass ratio of the launch vehicle."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Glenn — Rocket Staging",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-staging/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "rocket-anatomy"
+    ]
+  },
+  {
+    "id": "rocket-thrust-action-reaction",
+    "subject": "Rocket thrust",
+    "entity": "rocket engine",
+    "entities": [
+      "rocket engine"
+    ],
+    "aliases": [
+      "how rocket produces thrust",
+      "rocket works in vacuum",
+      "newton third law rocket"
+    ],
+    "intents": [
+      "how",
+      "why",
+      "physics"
+    ],
+    "question_patterns": [
+      "how does a rocket produce thrust",
+      "how do rockets work in space",
+      "what does a rocket push against"
+    ],
+    "answer": "A rocket does not need to push against air. It accelerates exhaust mass backward, and the equal and opposite reaction accelerates the rocket forward. This works in vacuum because momentum is exchanged between the rocket and its exhaust.",
+    "details": [
+      "The nozzle converts hot high-pressure gas into a fast directed exhaust stream.",
+      "Rocket thrust depends on mass flow, exhaust velocity and pressure at the nozzle exit."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Glenn — Rocket Thrust",
+        "url": "https://www.grc.nasa.gov/www/k-12/airplane/rockth.html",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "engine-makeup",
+      "rocket-anatomy"
+    ]
+  },
+  {
+    "id": "cryogenic-propellant-definition",
+    "subject": "Cryogenic rocket propellants",
+    "entity": "rocket fuel",
+    "entities": [
+      "rocket fuel",
+      "rocket engine"
+    ],
+    "aliases": [
+      "cryogenic fuel",
+      "liquid hydrogen liquid oxygen",
+      "lox lh2"
+    ],
+    "intents": [
+      "definition",
+      "composition",
+      "why"
+    ],
+    "question_patterns": [
+      "what is cryogenic rocket fuel",
+      "why are cryogenic fuels used",
+      "what is lox lh2"
+    ],
+    "answer": "Cryogenic propellants are stored at extremely low temperatures so they remain liquid. A common high-performance combination is liquid hydrogen fuel with liquid oxygen oxidizer.",
+    "details": [
+      "Liquid hydrogen provides very high specific impulse but requires large insulated tanks.",
+      "Cryogenic systems must manage boil-off, thermal contraction and complex ground handling."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Cryogenic Fluid Management",
+        "url": "https://www.nasa.gov/space-technology-mission-directorate/tdm/cryogenic-fluid-management/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "propellants",
+      "engine-makeup"
+    ]
+  },
+  {
+    "id": "methane-reusable-engine-benefits",
+    "subject": "Methane rocket propellant",
+    "entity": "rocket fuel",
+    "entities": [
+      "rocket fuel",
+      "rocket engine"
+    ],
+    "aliases": [
+      "methane rocket fuel",
+      "why methane for rockets",
+      "methalox"
+    ],
+    "intents": [
+      "why",
+      "comparison",
+      "reuse"
+    ],
+    "question_patterns": [
+      "why do reusable rockets use methane",
+      "why is methane used as rocket fuel",
+      "what are the benefits of methane rocket engines"
+    ],
+    "answer": "Methane is attractive for reusable rocket engines because it burns cleaner than kerosene, is denser and easier to store than hydrogen, and can support high-performance engine cycles.",
+    "details": [
+      "Cleaner combustion can reduce soot and simplify reuse.",
+      "Methane may also be producible from local resources in some Mars mission concepts."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Methane Engine Testing",
+        "url": "https://www.nasa.gov/general/nasa-tests-methane-powered-engine-components/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "propellants",
+      "engine-cycles"
+    ]
+  },
+  {
+    "id": "solid-vs-liquid-rocket",
+    "subject": "Solid and liquid rocket motors",
+    "entity": "rocket engine",
+    "entities": [
+      "rocket engine",
+      "rocket fuel"
+    ],
+    "aliases": [
+      "solid vs liquid rocket",
+      "solid motor liquid engine"
+    ],
+    "intents": [
+      "comparison"
+    ],
+    "question_patterns": [
+      "what is the difference between solid and liquid rockets",
+      "solid rocket vs liquid rocket engine"
+    ],
+    "answer": "Solid motors store fuel and oxidizer together in a solid grain and are mechanically simple, but usually cannot be throttled or shut down after ignition. Liquid engines feed separate propellants into a chamber and offer more control, restart capability and tuning, at the cost of complexity.",
+    "details": [
+      "Solid boosters are useful for high thrust and long storage.",
+      "Liquid systems require tanks, valves, feed systems and often turbopumps."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Glenn — Rocket Propulsion",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-propulsion/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "propellants",
+      "engine-makeup"
+    ]
+  },
+  {
+    "id": "staged-combustion-definition",
+    "subject": "Staged-combustion engine cycle",
+    "entity": "rocket engine",
+    "entities": [
+      "rocket engine"
+    ],
+    "aliases": [
+      "staged combustion",
+      "closed cycle rocket engine"
+    ],
+    "intents": [
+      "definition",
+      "how"
+    ],
+    "question_patterns": [
+      "how does staged combustion work",
+      "what is a staged combustion rocket engine",
+      "explain staged combustion cycle"
+    ],
+    "answer": "In a staged-combustion engine, a preburner partially burns propellant to drive the turbopumps. The turbine exhaust then enters the main combustion chamber instead of being discarded, improving efficiency.",
+    "details": [
+      "The cycle can be fuel-rich or oxidizer-rich.",
+      "It supports high chamber pressure but is difficult to design and manufacture."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Technical Reports Server",
+        "url": "https://ntrs.nasa.gov/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "engine-cycles",
+      "engine-makeup"
+    ]
+  },
+  {
+    "id": "ion-engine-low-thrust-high-efficiency",
+    "subject": "Ion propulsion",
+    "entity": "propulsion",
+    "entities": [
+      "propulsion",
+      "spacecraft"
+    ],
+    "aliases": [
+      "ion engine",
+      "ion thruster",
+      "electric propulsion"
+    ],
+    "intents": [
+      "definition",
+      "how",
+      "comparison"
+    ],
+    "question_patterns": [
+      "how does an ion engine work",
+      "why are ion engines efficient",
+      "can ion engines launch from earth"
+    ],
+    "answer": "An ion engine electrically charges propellant atoms and accelerates the ions to very high speed. It produces very low thrust but uses propellant extremely efficiently, making it useful for long-duration spacecraft missions rather than launch from Earth's surface.",
+    "details": [
+      "Electric propulsion requires substantial electrical power.",
+      "Small thrust applied for months can create a very large total velocity change."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Glenn — Ion Propulsion",
+        "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-ion-propulsion/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "advanced-propulsion"
+    ]
+  },
+  {
+    "id": "solar-sail-operation",
+    "subject": "Solar sailing",
+    "entity": "propulsion",
+    "entities": [
+      "propulsion",
+      "spacecraft",
+      "sun"
+    ],
+    "aliases": [
+      "solar sail",
+      "light sail",
+      "photon propulsion"
+    ],
+    "intents": [
+      "definition",
+      "how"
+    ],
+    "question_patterns": [
+      "how does a solar sail work",
+      "what pushes a solar sail",
+      "does a solar sail need fuel"
+    ],
+    "answer": "A solar sail uses the momentum of sunlight. Photons reflecting from a large lightweight sail produce a tiny continuous force, allowing a spacecraft to change its trajectory without carrying ordinary reaction propellant.",
+    "details": [
+      "The acceleration is very small but can accumulate over long periods.",
+      "The spacecraft changes direction by adjusting the sail's orientation."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Solar Sails",
+        "url": "https://science.nasa.gov/solar-system/resources/solar-sails/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "advanced-propulsion",
+      "space-travel"
+    ]
+  },
+  {
+    "id": "gravity-assist-operation",
+    "subject": "Gravity assist",
+    "entity": "trajectory",
+    "entities": [
+      "trajectory",
+      "planet",
+      "spacecraft"
+    ],
+    "aliases": [
+      "gravity assist",
+      "slingshot maneuver",
+      "planetary flyby"
+    ],
+    "intents": [
+      "definition",
+      "how"
+    ],
+    "question_patterns": [
+      "how does a gravity assist work",
+      "how does a spacecraft gain speed from a planet",
+      "what is a slingshot maneuver"
+    ],
+    "answer": "A gravity assist uses a close planetary flyby to change a spacecraft's direction and energy relative to the Sun. In the planet-centred frame the spacecraft's speed far before and after the encounter is similar, but the moving planet changes the spacecraft's heliocentric velocity.",
+    "details": [
+      "The planet exchanges an immeasurably tiny amount of orbital momentum with the spacecraft.",
+      "Gravity assists can increase or decrease heliocentric energy and can also change orbital inclination."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Gravity Assist",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "space-travel",
+      "orbital-mechanics"
+    ]
+  },
+  {
+    "id": "mars-travel-time",
+    "subject": "Earth-to-Mars travel time",
+    "entity": "trajectory",
+    "entities": [
+      "trajectory",
+      "earth",
+      "mars",
+      "spacecraft"
+    ],
+    "aliases": [
+      "how long to mars",
+      "travel time to mars"
+    ],
+    "intents": [
+      "duration",
+      "how_long"
+    ],
+    "question_patterns": [
+      "how long does it take to travel to mars",
+      "how many months to mars",
+      "travel time from earth to mars"
+    ],
+    "answer": "A typical robotic or crewed Mars transfer using current chemical propulsion concepts takes roughly six to nine months. The exact duration depends on planetary alignment, trajectory, launch energy, spacecraft mass and mission priorities.",
+    "details": [
+      "Faster trips require more energy and may reduce payload.",
+      "Favourable Earth–Mars launch opportunities occur approximately every 26 months."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Mars Exploration",
+        "url": "https://science.nasa.gov/mars/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "space-travel",
+      "mission-case-study"
+    ]
+  },
+  {
+    "id": "mars-landing-difficulty",
+    "subject": "Mars entry and landing",
+    "entity": "entry landing",
+    "entities": [
+      "mars",
+      "spacecraft",
+      "entry landing"
+    ],
+    "aliases": [
+      "mars landing difficult",
+      "land heavy spacecraft on mars"
+    ],
+    "intents": [
+      "why",
+      "difficulty"
+    ],
+    "question_patterns": [
+      "why is landing on mars difficult",
+      "why is landing a large spacecraft on mars difficult"
+    ],
+    "answer": "Mars landing is difficult because the atmosphere is thick enough to create severe heating but too thin to slow heavy spacecraft easily with parachutes alone. Large vehicles may need a combination of heat shields, aerodynamic lift, parachutes and powered descent.",
+    "details": [
+      "Communication delay prevents direct real-time control from Earth.",
+      "Dust, terrain hazards and uncertain atmospheric density add further risk."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA Mars Entry, Descent and Landing",
+        "url": "https://mars.nasa.gov/mars2020/timeline/landing/entry-descent-landing/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "entry-landing",
+      "mission-case-study"
+    ]
+  },
+  {
+    "id": "astronaut-weightlessness",
+    "subject": "Astronaut weightlessness",
+    "entity": "human spaceflight",
+    "entities": [
+      "human spaceflight",
+      "orbit",
+      "gravity"
+    ],
+    "aliases": [
+      "why astronauts float",
+      "weightless in iss",
+      "zero gravity"
+    ],
+    "intents": [
+      "why",
+      "explanation"
+    ],
+    "question_patterns": [
+      "why do astronauts float",
+      "why are astronauts weightless",
+      "is there no gravity on the iss"
+    ],
+    "answer": "Astronauts float because they and their spacecraft are in continuous free fall around Earth. Gravity is still strong at the altitude of the International Space Station; the apparent weightlessness comes from everything falling together.",
+    "details": [
+      "The more accurate term is microgravity, not zero gravity.",
+      "Small forces from drag, vibrations and gravity gradients remain."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — What Is Microgravity?",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "human-systems",
+      "orbital-mechanics"
+    ]
+  },
+  {
+    "id": "iss-not-stationary",
+    "subject": "International Space Station motion",
+    "entity": "spacecraft",
+    "entities": [
+      "spacecraft",
+      "earth",
+      "orbit"
+    ],
+    "aliases": [
+      "iss speed",
+      "iss orbit",
+      "is iss stationary"
+    ],
+    "intents": [
+      "how",
+      "speed",
+      "yes_no"
+    ],
+    "question_patterns": [
+      "is the iss stationary",
+      "how fast does the iss travel",
+      "how does the iss stay in space"
+    ],
+    "answer": "The International Space Station is not stationary. It travels around Earth at roughly 7.7 kilometres per second and completes an orbit in about 90 minutes.",
+    "details": [
+      "Periodic reboost manoeuvres compensate for gradual orbital decay caused by atmospheric drag.",
+      "Its altitude varies over time."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — International Space Station Facts",
+        "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "orbital-mechanics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "satellite-does-not-fall",
+    "subject": "Satellite orbital motion",
+    "entity": "spacecraft",
+    "entities": [
+      "spacecraft",
+      "orbit",
+      "gravity",
+      "earth"
+    ],
+    "aliases": [
+      "why satellites don't fall",
+      "satellite stays in orbit"
+    ],
+    "intents": [
+      "why",
+      "how"
+    ],
+    "question_patterns": [
+      "why don't satellites fall to earth",
+      "how does a satellite stay in orbit",
+      "what keeps satellites in space"
+    ],
+    "answer": "A satellite is continuously falling toward Earth, but it also has enough sideways speed that Earth's curved surface falls away beneath it. Gravity bends its path into an orbit.",
+    "details": [
+      "Low satellites experience atmospheric drag and eventually lose altitude unless reboosted.",
+      "Higher orbits can remain stable for much longer."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — What Is an Orbit?",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-orbit-grades-5-8/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "orbital-mechanics"
+    ]
+  },
+  {
+    "id": "solar-flare-vs-cme",
+    "subject": "Solar flares and coronal mass ejections",
+    "entity": "space weather",
+    "entities": [
+      "space weather",
+      "sun"
+    ],
+    "aliases": [
+      "solar flare cme difference",
+      "coronal mass ejection"
+    ],
+    "intents": [
+      "comparison",
+      "definition"
+    ],
+    "question_patterns": [
+      "what is the difference between a solar flare and a cme",
+      "solar flare vs coronal mass ejection"
+    ],
+    "answer": "A solar flare is a rapid burst of electromagnetic radiation from the Sun. A coronal mass ejection is a large eruption of magnetized plasma into space. They can occur together, but they are not the same phenomenon.",
+    "details": [
+      "Flare radiation can affect Earth within minutes.",
+      "A CME usually takes much longer to reach Earth, depending on its speed and direction."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Solar Flares and CMEs",
+        "url": "https://science.nasa.gov/sun/solar-storms-and-flares/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "space-weather"
+    ]
+  },
+  {
+    "id": "asteroid-comet-difference",
+    "subject": "Asteroids and comets",
+    "entity": "small body",
+    "entities": [
+      "asteroid",
+      "comet"
+    ],
+    "aliases": [
+      "asteroid vs comet",
+      "difference asteroid comet"
+    ],
+    "intents": [
+      "comparison"
+    ],
+    "question_patterns": [
+      "what is the difference between an asteroid and a comet",
+      "asteroid vs comet"
+    ],
+    "answer": "Asteroids are generally dominated by rock or metal, while comets contain larger amounts of volatile ice. When a comet approaches the Sun, heating releases gas and dust that can form a coma and tails.",
+    "details": [
+      "The boundary is not perfect; some objects show characteristics of both groups.",
+      "Both preserve material from the early Solar System."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Asteroids, Comets and Meteors",
+        "url": "https://science.nasa.gov/solar-system/asteroids-comets-and-meteors/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "meteor-meteorite-difference",
+    "subject": "Meteoroids, meteors and meteorites",
+    "entity": "small body",
+    "entities": [
+      "meteor",
+      "meteorite",
+      "meteoroid"
+    ],
+    "aliases": [
+      "meteor vs meteorite",
+      "shooting star"
+    ],
+    "intents": [
+      "comparison",
+      "definition"
+    ],
+    "question_patterns": [
+      "what is the difference between meteor and meteorite",
+      "what is a shooting star",
+      "meteoroid meteor meteorite difference"
+    ],
+    "answer": "A meteoroid is a small object travelling through space. A meteor is the light phenomenon produced when it enters an atmosphere. A meteorite is material that survives the passage and reaches the ground.",
+    "details": [
+      "A shooting star is not a star.",
+      "Most incoming material burns up before reaching the surface."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Meteors and Meteorites",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "black-hole-does-not-suck-everything",
+    "subject": "Black-hole gravity",
+    "entity": "black hole",
+    "entities": [
+      "black hole",
+      "gravity"
+    ],
+    "aliases": [
+      "black hole sucks everything",
+      "black hole vacuum cleaner"
+    ],
+    "intents": [
+      "why",
+      "misconception",
+      "yes_no"
+    ],
+    "question_patterns": [
+      "do black holes suck everything",
+      "will a black hole swallow the universe",
+      "are black holes cosmic vacuum cleaners"
+    ],
+    "answer": "No. A black hole does not automatically suck in everything around it. At a given distance, its gravity is the same as that of any other object with the same mass. Objects can orbit black holes safely if their trajectories remain outside dangerous regions.",
+    "details": [
+      "Matter falls in only when its orbit or energy brings it sufficiently close.",
+      "Accretion disks form because incoming material usually has angular momentum."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Black Hole Basics",
+        "url": "https://science.nasa.gov/universe/black-holes/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "black-holes-deep-dive"
+    ]
+  },
+  {
+    "id": "sound-in-space",
+    "subject": "Sound propagation in space",
+    "entity": "space",
+    "entities": [
+      "space",
+      "sound"
+    ],
+    "aliases": [
+      "sound in space",
+      "can sound travel in vacuum"
+    ],
+    "intents": [
+      "yes_no",
+      "why"
+    ],
+    "question_patterns": [
+      "can sound travel in space",
+      "is there sound in space",
+      "why can't sound travel in vacuum"
+    ],
+    "answer": "Ordinary sound cannot travel through a perfect vacuum because sound is a mechanical wave that requires particles to transmit pressure disturbances. Space is not completely empty, but most regions are far too thin for sound to propagate as it does in air.",
+    "details": [
+      "Electromagnetic waves such as radio and light can travel through vacuum.",
+      "Scientists sometimes convert measured space data into audio through sonification."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA — Space Sounds and Sonification",
+        "url": "https://science.nasa.gov/universe/exoplanets/universe-of-sound/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "celestial-bodies"
+    ]
+  },
+  {
+    "id": "spacecraft-heat-management",
+    "subject": "Spacecraft thermal control",
+    "entity": "spacecraft",
+    "entities": [
+      "spacecraft",
+      "temperature"
+    ],
+    "aliases": [
+      "spacecraft cooling",
+      "space is cold",
+      "thermal control spacecraft"
+    ],
+    "intents": [
+      "how",
+      "why"
+    ],
+    "question_patterns": [
+      "how do spacecraft control temperature",
+      "why don't spacecraft freeze in space",
+      "how do spacecraft cool down"
+    ],
+    "answer": "Spacecraft control temperature using insulation, reflective surfaces, heaters, heat pipes and radiators. In vacuum there is no air for convection, so heat is transferred mainly by conduction inside the spacecraft and radiation to or from space.",
+    "details": [
+      "Direct sunlight can heat surfaces strongly while shaded regions become extremely cold.",
+      "Thermal design must account for orbit, orientation, electronics and mission duration."
+    ],
+    "confidence": "high",
+    "verified_at": "2026-08-02",
+    "sources": [
+      {
+        "title": "NASA SmallSat Institute — Thermal Control",
+        "url": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+        "publisher": "NASA"
+      }
+    ],
+    "related_module_ids": [
+      "human-systems",
+      "navigation"
+    ]
+  }
+]

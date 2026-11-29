@@ -1,0 +1,15 @@
+{
+  "id": "ssau",
+  "name": "State Space Agency of Ukraine",
+  "short_name": "SSAU",
+  "country": "Ukraine",
+  "founded": "1992-02-29",
+  "headquarters": "Kyiv, Ukraine",
+  "type": "government",
+  "summary": "SSAU is a space organisation serving Ukraine, supporting national or international space science, applications, technology and policy.",
+  "importance": "SSAU contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.nkau.gov.ua/",
+  "accent": "#5b8fd8",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

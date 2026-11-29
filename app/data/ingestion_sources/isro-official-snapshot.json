@@ -1,0 +1,15 @@
+{
+  "id": "isro-official-snapshot",
+  "name": "ISRO Mission Snapshot",
+  "organization": "ISRO",
+  "source_type": "mission_catalogue",
+  "official_url": "https://www.isro.gov.in/Missions.html",
+  "connector": "manifest",
+  "enabled": true,
+  "trust_level": "official",
+  "refresh_interval_hours": 168,
+  "snapshot_path": "app/data/source_snapshots/isro_missions.json",
+  "record_path": "missions",
+  "notes": "Curated ISRO mission snapshot with official source links.",
+  "field_mapping": {}
+}

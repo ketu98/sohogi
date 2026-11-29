@@ -1,0 +1,10 @@
+# Tested together on Python 3.13 (Nov 2026). Upgrade deliberately and rerun `pytest`.
+astropy==8.0.3
+beautifulsoup4==4.15.0
+fastapi==0.165.0
+jinja2==3.1.6
+matplotlib==3.11.2
+numpy==2.5.5
+pydantic==2.14.4
+skyfield==1.55
+uvicorn==0.55.0

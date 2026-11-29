@@ -1,0 +1,26 @@
+{
+  "id": "in-space",
+  "name": "Indian National Space Promotion and Authorization Center",
+  "short_name": "IN-SPACe",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "regulator_and_promoter",
+  "ownership": "government",
+  "status": "active",
+  "founded": 2020,
+  "headquarters": "Ahmedabad, India",
+  "roles": [
+    "space_authorization",
+    "commercial_space_promotion",
+    "industry_coordination"
+  ],
+  "sectors": [
+    "regulation",
+    "commercial_space",
+    "space_policy"
+  ],
+  "summary": "Indian body authorising and promoting private-sector participation in space activities.",
+  "official_url": "https://www.inspace.gov.in/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

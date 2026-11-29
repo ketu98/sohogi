@@ -1,0 +1,15 @@
+{
+  "id": "noaa",
+  "name": "National Oceanic and Atmospheric Administration",
+  "short_name": "NOAA",
+  "country": "United States",
+  "founded": "1970-10-03",
+  "headquarters": "Washington, D.C.",
+  "type": "government science agency",
+  "summary": "United States agency operating environmental satellites and space-weather services.",
+  "importance": "NOAA provides operational weather, climate and space-weather observations used worldwide.",
+  "official_url": "https://www.noaa.gov/",
+  "accent": "#4b9fc4",
+  "registry_source": "official organisation registry",
+  "is_featured": false
+}

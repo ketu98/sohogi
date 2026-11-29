@@ -1,0 +1,26 @@
+{
+  "id": "esa-esoc",
+  "name": "European Space Operations Centre",
+  "short_name": "ESOC",
+  "country": "Germany",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "mission_control",
+    "flight_dynamics",
+    "ground_network_operations"
+  ],
+  "sectors": [
+    "mission_operations",
+    "ground_segment"
+  ],
+  "summary": "ESA mission-control centre in Darmstadt.",
+  "official_url": "https://www.esa.int/About_Us/ESOC",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "esa"
+}

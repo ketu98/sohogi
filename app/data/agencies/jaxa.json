@@ -1,0 +1,15 @@
+{
+  "id": "jaxa",
+  "name": "Japan Aerospace Exploration Agency",
+  "short_name": "JAXA",
+  "country": "Japan",
+  "founded": "2003-10-01",
+  "headquarters": "Tokyo, Japan",
+  "type": "government",
+  "summary": "Japan’s national aerospace agency, covering launch systems, satellites, exploration and aviation research.",
+  "importance": "JAXA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://global.jaxa.jp/",
+  "accent": "#e25c5c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

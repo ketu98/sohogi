@@ -1,0 +1,28 @@
+{
+  "id": "ursc",
+  "name": "U R Rao Satellite Centre",
+  "short_name": "URSC",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1972,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "satellite_design",
+    "spacecraft_integration",
+    "satellite_testing"
+  ],
+  "sectors": [
+    "satellites",
+    "spacecraft_manufacturing",
+    "mission_integration"
+  ],
+  "summary": "ISRO’s principal centre for designing, developing, assembling and testing satellites and spacecraft.",
+  "official_url": "https://www.isro.gov.in/URSC.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

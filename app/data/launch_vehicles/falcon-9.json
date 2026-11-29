@@ -1,0 +1,60 @@
+{
+  "id": "falcon-9",
+  "name": "Falcon 9",
+  "short_name": "Falcon 9",
+  "agency_ids": [
+    "spacex"
+  ],
+  "country": "United States",
+  "status": "active",
+  "first_flight": "2010-06-04",
+  "height_m": 70,
+  "diameter_m": 3.7,
+  "liftoff_mass_t": 549.054,
+  "stages": 2,
+  "reusable": true,
+  "summary": "A two-stage, partially reusable orbital launch vehicle used for satellite deployment, cargo, crew, rideshare and interplanetary missions.",
+  "configurations": [
+    "Falcon 9 Block 5"
+  ],
+  "payload_capacity": [
+    {
+      "orbit": "Low Earth orbit",
+      "mass_kg": 22800,
+      "qualifier": "maximum published"
+    },
+    {
+      "orbit": "Geostationary transfer orbit",
+      "mass_kg": 8300,
+      "qualifier": "maximum published"
+    },
+    {
+      "orbit": "Mars transfer",
+      "mass_kg": 4020,
+      "qualifier": "maximum published"
+    }
+  ],
+  "stages_detail": [
+    {
+      "name": "First Stage",
+      "type": "reusable liquid booster",
+      "engine_ids": [
+        "merlin-1d"
+      ],
+      "engine_count": 9,
+      "propellant": "RP-1 / liquid oxygen"
+    },
+    {
+      "name": "Second Stage",
+      "type": "liquid upper stage",
+      "engine_ids": [
+        "merlin-vacuum"
+      ],
+      "engine_count": 1,
+      "propellant": "RP-1 / liquid oxygen"
+    }
+  ],
+  "official_url": "https://www.spacex.com/vehicles/falcon-9/",
+  "launch_history_url": "https://www.spacex.com/launches/",
+  "source_verified_at_utc": "2026-08-02T08:32:00+00:00"
+}

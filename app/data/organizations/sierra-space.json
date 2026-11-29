@@ -1,0 +1,26 @@
+{
+  "id": "sierra-space",
+  "name": "Sierra Space Corporation",
+  "short_name": "Sierra Space",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2021,
+  "headquarters": "Louisville, Colorado",
+  "roles": [
+    "spacecraft_manufacturer",
+    "space_station_developer",
+    "life_support_provider"
+  ],
+  "sectors": [
+    "cargo_spacecraft",
+    "commercial_space_stations",
+    "space_habitats"
+  ],
+  "summary": "Developer of Dream Chaser spacecraft and commercial orbital infrastructure.",
+  "official_url": "https://www.sierraspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

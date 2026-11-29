@@ -1,0 +1,126 @@
+[
+  {
+    "id": "giotto",
+    "name": "Giotto",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "1985-07-02",
+    "status": "completed",
+    "target": "Comet Halley",
+    "category": "comet-flyby",
+    "launch_vehicle": "Ariane 1",
+    "summary": "Close flyby of Halley’s Comet.",
+    "importance": "Produced the first detailed images of a comet nucleus.",
+    "objectives": [
+      "Investigate Comet Halley",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1985-07-02",
+        "title": "Launch / planned launch",
+        "description": "Giotto began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1992-07-23",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mir",
+    "name": "Mir",
+    "agency_ids": [
+      "roscosmos"
+    ],
+    "launch_date": "1986-02-20",
+    "status": "completed",
+    "target": "Earth orbit",
+    "category": "space-station",
+    "launch_vehicle": "Proton-K",
+    "summary": "Modular long-duration space station.",
+    "importance": "Established techniques for long-duration habitation and international operations.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1986-02-20",
+        "title": "Launch / planned launch",
+        "description": "Mir began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2001-03-23",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "magellan",
+    "name": "Magellan",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1989-05-04",
+    "status": "completed",
+    "target": "Venus",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Space Shuttle Atlantis / IUS",
+    "summary": "Radar-mapped most of Venus.",
+    "importance": "Revealed Venusian geology beneath its opaque atmosphere.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1989-05-04",
+        "title": "Launch / planned launch",
+        "description": "Magellan began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1994-10-13",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "galileo",
+    "name": "Galileo",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1989-10-18",
+    "status": "completed",
+    "target": "Jupiter",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Space Shuttle Atlantis / IUS",
+    "summary": "Orbited Jupiter and deployed an atmospheric probe.",
+    "importance": "Revealed the complexity of Jupiter’s moons and atmosphere.",
+    "objectives": [
+      "Investigate Jupiter",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1989-10-18",
+        "title": "Launch / planned launch",
+        "description": "Galileo began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2003-09-21",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

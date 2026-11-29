@@ -1,0 +1,58 @@
+{
+  "source": "JAXA",
+  "snapshot_generated_at_utc": "2026-08-02T07:36:55.819169+00:00",
+  "missions": [
+    {
+      "id": "slim",
+      "name": "SLIM",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "status": "completed",
+      "launch_date": "2023-09-07",
+      "target": "Moon",
+      "category": "lunar-lander",
+      "summary": "Japan's Smart Lander for Investigating Moon demonstrated high-precision lunar landing technology.",
+      "importance": "SLIM advanced pinpoint-landing techniques for future missions targeting scientifically valuable terrain.",
+      "launch_vehicle": "H-IIA",
+      "official_url": "https://global.jaxa.jp/projects/sas/slim/"
+    },
+    {
+      "id": "mmx",
+      "name": "Martian Moons eXploration",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "partner_agency_ids": [
+        "nasa",
+        "esa",
+        "cnes",
+        "dlr"
+      ],
+      "status": "planned",
+      "launch_date": "2026-01-01",
+      "launch_window": "Official planning window",
+      "target": "Phobos and Deimos",
+      "category": "sample-return",
+      "summary": "A mission designed to study Mars' moons and return samples from Phobos to Earth.",
+      "importance": "The samples could help resolve how Mars' moons formed and how material moved through the early Solar System.",
+      "launch_vehicle": "H3",
+      "official_url": "https://global.jaxa.jp/projects/sas/mmx/"
+    },
+    {
+      "id": "hayabusa2",
+      "name": "Hayabusa2",
+      "agency_ids": [
+        "jaxa"
+      ],
+      "status": "active",
+      "launch_date": "2014-12-03",
+      "target": "Asteroid Ryugu and extended targets",
+      "category": "asteroid-sample-return",
+      "summary": "Hayabusa2 returned samples from asteroid Ryugu and continues on an extended mission.",
+      "importance": "Returned material provides laboratory evidence about primitive carbon-rich bodies and early Solar System chemistry.",
+      "launch_vehicle": "H-IIA",
+      "official_url": "https://global.jaxa.jp/projects/sas/hayabusa2/"
+    }
+  ]
+}

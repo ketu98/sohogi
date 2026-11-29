@@ -1,0 +1,25 @@
+{
+  "id": "max-planck-extraterrestrial-physics",
+  "name": "Max Planck Institute for Extraterrestrial Physics",
+  "short_name": "MPE",
+  "country": "Germany",
+  "region": "Europe",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "astrophysics_research",
+    "instrument_development"
+  ],
+  "sectors": [
+    "astrophysics",
+    "space_instruments"
+  ],
+  "summary": "German research institute developing instruments and conducting astrophysics research.",
+  "official_url": "https://www.mpe.mpg.de/main",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

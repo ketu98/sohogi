@@ -1,0 +1,29 @@
+{
+  "id": "sdsc-shar",
+  "name": "Satish Dhawan Space Centre SHAR",
+  "short_name": "SDSC SHAR",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "spaceport_and_launch_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Sriharikota, India",
+  "roles": [
+    "spaceport_operator",
+    "launch_operations",
+    "vehicle_integration",
+    "range_safety"
+  ],
+  "sectors": [
+    "launch_sites",
+    "launch_operations",
+    "range_infrastructure"
+  ],
+  "summary": "India’s primary orbital launch centre, supporting vehicle integration, launch operations, tracking and range safety.",
+  "official_url": "https://www.isro.gov.in/SDSC.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

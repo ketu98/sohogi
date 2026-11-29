@@ -1,0 +1,31 @@
+{
+  "id": "drdo",
+  "name": "Defence Research and Development Organisation",
+  "short_name": "DRDO",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_r_and_d_organization",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1958,
+  "headquarters": "New Delhi, India",
+  "roles": [
+    "strategic_systems_research",
+    "missile_technology",
+    "radar_and_electronics",
+    "advanced_materials",
+    "test_infrastructure"
+  ],
+  "sectors": [
+    "aerospace",
+    "strategic_systems",
+    "radar",
+    "electronics",
+    "materials"
+  ],
+  "summary": "Ministry of Defence R&D organization with aerospace, strategic systems, radar, electronics, materials and test capabilities that overlap with parts of the wider space technology ecosystem.",
+  "official_url": "https://www.drdo.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "supporting"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "jaxa-uchinoura",
+  "name": "JAXA Uchinoura Space Center",
+  "short_name": "Uchinoura Space Center",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "tracking"
+  ],
+  "sectors": [
+    "launch_operations",
+    "sounding_rockets"
+  ],
+  "summary": "Japanese launch and tracking centre used for scientific spacecraft and sounding rockets.",
+  "official_url": "https://global.jaxa.jp/about/centers/usc/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "jaxa"
+}

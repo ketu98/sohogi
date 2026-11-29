@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ vehicle.short_name }} | Sohogi</title>
+<link rel="stylesheet" href="/static/knowledge.css">
+</head>
+<body>
+<header class="knowledge-header">
+<a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a>
+<nav>
+<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
+<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
+<a href="/missions-view">Missions</a>
+<a class="active" href="/launch-vehicles-view">Launch Vehicles</a>
+<a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a>
+<a href="/docs">API</a>
+</nav>
+</header>
+<main class="knowledge-main">
+<section class="detail-hero hero-card">
+<span class="eyebrow">{{ vehicle.country }} · {{ vehicle.status }}</span>
+<h1>{{ vehicle.short_name }}</h1>
+<p>{{ vehicle.name }}</p>
+<p class="summary">{{ vehicle.summary }}</p>
+<div class="meta">
+{% for agency in vehicle.agencies %}
+<a class="badge" href="/agencies-view/{{ agency.id }}">{{ agency.short_name }}</a>
+{% endfor %}
+<span class="badge">First flight {{ vehicle.first_flight }}</span>
+</div>
+</section>
+<div class="detail-grid launcher-detail-grid">
+<div>
+<section class="panel">
+<h2>Vehicle specifications</h2>
+<div class="fact-grid">
+<div class="fact"><span>Height</span><strong>{{ vehicle.height_m or "—" }} m</strong></div>
+<div class="fact"><span>Liftoff mass</span><strong>{{ vehicle.liftoff_mass_t or "—" }} t</strong></div>
+<div class="fact"><span>Stages</span><strong>{{ vehicle.stages }}</strong></div>
+<div class="fact"><span>Status</span><strong>{{ vehicle.status }}</strong></div>
+</div>
+<h2 style="margin-top:24px">Configurations</h2>
+<div class="record-trust">
+{% for configuration in vehicle.configurations %}
+<span class="quality-badge">{{ configuration }}</span>
+{% endfor %}
+</div>
+</section>
+
+<section class="panel" style="margin-top:18px">
+<h2>Stages and propulsion</h2>
+<div class="stage-list">
+{% for stage in vehicle.stages_detail %}
+<article class="stage-card">
+<div>
+<span class="badge">{{ loop.index }}</span>
+<h3>{{ stage.name }}</h3>
+<p>{{ stage.type }}</p>
+</div>
+<p class="summary">{{ stage.propellant }}</p>
+<div class="engine-links">
+{% for engine_id in stage.engine_ids %}
+<a href="/engines-view/{{ engine_id }}">{{ engine_id|replace('-',' ')|upper }}</a>
+{% endfor %}
+</div>
+</article>
+{% endfor %}
+</div>
+</section>
+</div>
+
+<aside>
+<section class="panel">
+<h2>Payload capacity</h2>
+{% if vehicle.payload_capacity %}
+<div class="capacity-list">
+{% for capacity in vehicle.payload_capacity %}
+<article>
+<strong>{{ capacity.mass_kg|int }} kg</strong>
+<span>{{ capacity.orbit }}</span>
+<small>{{ capacity.qualifier }}</small>
+</article>
+{% endfor %}
+</div>
+{% else %}
+<p class="summary">Payload-capacity data is not yet registered for this configuration.</p>
+{% endif %}
+<a class="official-link" href="{{ vehicle.official_url }}" target="_blank" rel="noopener noreferrer">Official vehicle page ↗</a>
+{% if vehicle.launch_history_url %}
+<a class="official-link secondary-official-link" href="{{ vehicle.launch_history_url }}" target="_blank" rel="noopener noreferrer">Official launch history ↗</a>
+{% endif %}
+</section>
+
+<section class="panel" style="margin-top:18px">
+<h2>Engines and motors</h2>
+{% for engine in vehicle.engines %}
+<a class="engine-summary-link" href="/engines-view/{{ engine.id }}">
+<strong>{{ engine.name }}</strong>
+<span>{{ engine.type }}</span>
+<small>{{ engine.propellant }}</small>
+</a>
+{% endfor %}
+</section>
+</aside>
+</div>
+</main>
+</body>
+</html>

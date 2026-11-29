@@ -1,0 +1,24 @@
+{
+  "id": "skyrora",
+  "name": "Skyrora Limited",
+  "short_name": "Skyrora",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2017,
+  "headquarters": "Edinburgh, Scotland",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "small_launch",
+    "sounding_rockets"
+  ],
+  "summary": "UK launch company developing Skyrora XL and suborbital vehicles.",
+  "official_url": "https://www.skyrora.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

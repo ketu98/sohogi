@@ -1,0 +1,15 @@
+{
+  "id": "eumetsat",
+  "name": "European Organisation for the Exploitation of Meteorological Satellites",
+  "short_name": "EUMETSAT",
+  "country": "Europe / Intergovernmental",
+  "founded": "1986-01-01",
+  "headquarters": "Darmstadt, Germany",
+  "type": "intergovernmental",
+  "summary": "EUMETSAT is a space organisation serving Europe / Intergovernmental, supporting national or international space science, applications, technology and policy.",
+  "importance": "EUMETSAT contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.eumetsat.int/",
+  "accent": "#629ac9",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

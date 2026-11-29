@@ -1,0 +1,27 @@
+{
+  "id": "digantara",
+  "name": "Digantara Research and Technologies",
+  "short_name": "Digantara",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2018,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "space_domain_awareness_provider",
+    "satellite_operator",
+    "space_traffic_data_provider"
+  ],
+  "sectors": [
+    "space_domain_awareness",
+    "space_sustainability",
+    "orbital_tracking"
+  ],
+  "summary": "Indian space-domain-awareness company developing orbital sensors and space-traffic intelligence services.",
+  "official_url": "https://www.digantara.co.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

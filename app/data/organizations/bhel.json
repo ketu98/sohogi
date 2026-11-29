@@ -1,0 +1,27 @@
+{
+  "id": "bhel",
+  "name": "Bharat Heavy Electricals Limited",
+  "short_name": "BHEL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_owned_company",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1964,
+  "headquarters": "New Delhi, India",
+  "roles": [
+    "precision_manufacturing",
+    "space_grade_components",
+    "energy_systems"
+  ],
+  "sectors": [
+    "manufacturing",
+    "space_components",
+    "energy"
+  ],
+  "summary": "Engineering and manufacturing enterprise participating in specialised components and systems for strategic and space programmes.",
+  "official_url": "https://www.bhel.com/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "supporting"
+}

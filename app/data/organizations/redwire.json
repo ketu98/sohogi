@@ -1,0 +1,26 @@
+{
+  "id": "redwire",
+  "name": "Redwire Corporation",
+  "short_name": "Redwire",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 2020,
+  "headquarters": "Jacksonville, Florida",
+  "roles": [
+    "space_infrastructure_provider",
+    "in_space_manufacturing_provider",
+    "spacecraft_components"
+  ],
+  "sectors": [
+    "space_manufacturing",
+    "space_infrastructure",
+    "biotechnology"
+  ],
+  "summary": "Provider of space infrastructure, components and in-space manufacturing systems.",
+  "official_url": "https://redwirespace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

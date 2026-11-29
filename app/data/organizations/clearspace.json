@@ -1,0 +1,24 @@
+{
+  "id": "clearspace",
+  "name": "ClearSpace SA",
+  "short_name": "ClearSpace",
+  "country": "Switzerland",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2018,
+  "headquarters": "Renens, Switzerland",
+  "roles": [
+    "debris_removal_provider",
+    "in_orbit_servicing_provider"
+  ],
+  "sectors": [
+    "space_sustainability",
+    "debris_removal"
+  ],
+  "summary": "Company developing active-debris-removal and in-orbit servicing missions.",
+  "official_url": "https://clearspace.today/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

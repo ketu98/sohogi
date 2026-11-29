@@ -1,0 +1,15 @@
+{
+  "id": "myspace",
+  "name": "Malaysian Space Agency",
+  "short_name": "MYSA",
+  "country": "Malaysia",
+  "founded": "2019-12-10",
+  "headquarters": "Kuala Lumpur, Malaysia",
+  "type": "government",
+  "summary": "MYSA is a space organisation serving Malaysia, supporting national or international space science, applications, technology and policy.",
+  "importance": "MYSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.mysa.gov.my/",
+  "accent": "#5c9a94",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

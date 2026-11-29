@@ -1,0 +1,28 @@
+{
+  "id": "iirs",
+  "name": "Indian Institute of Remote Sensing",
+  "short_name": "IIRS",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "education_and_research_institute",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1966,
+  "headquarters": "Dehradun, India",
+  "roles": [
+    "remote_sensing_education",
+    "geoinformatics_research",
+    "capacity_building"
+  ],
+  "sectors": [
+    "remote_sensing",
+    "geoinformatics",
+    "earth_observation"
+  ],
+  "summary": "ISRO institute for education, training and research in remote sensing, geoinformatics and GPS technologies.",
+  "official_url": "https://www.iirs.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "supporting",
+  "parent_organization_id": "isro"
+}

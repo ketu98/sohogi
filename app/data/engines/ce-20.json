@@ -1,0 +1,16 @@
+{
+  "id": "ce-20",
+  "name": "CE-20",
+  "agency_ids": [
+    "isro"
+  ],
+  "country": "India",
+  "type": "cryogenic upper-stage engine",
+  "cycle": "gas generator",
+  "propellant": "Liquid hydrogen / liquid oxygen",
+  "used_on": [
+    "lvm3"
+  ],
+  "summary": "Cryogenic engine powering the LVM3 C25 upper stage.",
+  "official_url": "https://www.isro.gov.in/GSLVmk3_CON.html"
+}

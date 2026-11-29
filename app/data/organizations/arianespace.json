@@ -1,0 +1,24 @@
+{
+  "id": "arianespace",
+  "name": "Arianespace SA",
+  "short_name": "Arianespace",
+  "country": "France",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 1980,
+  "headquarters": "Évry-Courcouronnes, France",
+  "roles": [
+    "launch_service_operator",
+    "mission_integrator"
+  ],
+  "sectors": [
+    "launch_services",
+    "payload_integration"
+  ],
+  "summary": "European launch-services provider commercialising Ariane and Vega missions.",
+  "official_url": "https://www.arianespace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

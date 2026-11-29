@@ -1,0 +1,26 @@
+{
+  "id": "nssc-cas",
+  "name": "National Space Science Center, CAS",
+  "short_name": "NSSC",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "space_science_missions",
+    "mission_operations",
+    "instrument_development"
+  ],
+  "sectors": [
+    "space_physics",
+    "space_science"
+  ],
+  "summary": "CAS centre for space-science missions, instruments and operations.",
+  "official_url": "http://english.nssc.cas.cn/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "cas"
+}

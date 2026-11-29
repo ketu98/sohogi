@@ -1,0 +1,26 @@
+{
+  "id": "thales-alenia-space",
+  "name": "Thales Alenia Space",
+  "short_name": "Thales Alenia Space",
+  "country": "France / Italy",
+  "region": "Europe",
+  "organization_type": "joint_venture",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2007,
+  "headquarters": "Cannes, France",
+  "roles": [
+    "satellite_manufacturer",
+    "spacecraft_manufacturer",
+    "orbital_habitat_provider"
+  ],
+  "sectors": [
+    "telecommunications",
+    "earth_observation",
+    "space_infrastructure"
+  ],
+  "summary": "European space manufacturer producing satellites, probes and orbital infrastructure.",
+  "official_url": "https://www.thalesaleniaspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

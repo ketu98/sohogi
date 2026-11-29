@@ -1,0 +1,15 @@
+{
+  "id": "belspo",
+  "name": "Belgian Science Policy Office",
+  "short_name": "BELSPO",
+  "country": "Belgium",
+  "founded": "1959-01-01",
+  "headquarters": "Brussels, Belgium",
+  "type": "government",
+  "summary": "BELSPO is a space organisation serving Belgium, supporting national or international space science, applications, technology and policy.",
+  "importance": "BELSPO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.belspo.be/",
+  "accent": "#688fd0",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

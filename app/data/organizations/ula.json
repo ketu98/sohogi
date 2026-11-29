@@ -1,0 +1,24 @@
+{
+  "id": "ula",
+  "name": "United Launch Alliance, LLC",
+  "short_name": "ULA",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "joint_venture",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2006,
+  "headquarters": "Centennial, Colorado",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "launch_services",
+    "national_security_launch"
+  ],
+  "summary": "Joint venture providing Atlas V and Vulcan launch services for government, national-security and commercial missions.",
+  "official_url": "https://www.ulalaunch.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

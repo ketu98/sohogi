@@ -1,0 +1,25 @@
+{
+  "id": "jiuquan-satellite-launch-center",
+  "name": "Jiuquan Satellite Launch Center",
+  "short_name": "Jiuquan",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "human_spaceflight_support"
+  ],
+  "sectors": [
+    "launch_operations",
+    "human_spaceflight"
+  ],
+  "summary": "Chinese launch centre supporting crewed and uncrewed missions.",
+  "official_url": "http://www.cnsa.gov.cn/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "cnsa"
+}

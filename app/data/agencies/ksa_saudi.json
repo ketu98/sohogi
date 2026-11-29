@@ -1,0 +1,15 @@
+{
+  "id": "ksa_saudi",
+  "name": "Saudi Space Agency",
+  "short_name": "SSA",
+  "country": "Saudi Arabia",
+  "founded": "2018-12-27",
+  "headquarters": "Riyadh, Saudi Arabia",
+  "type": "government",
+  "summary": "SSA is a space organisation serving Saudi Arabia, supporting national or international space science, applications, technology and policy.",
+  "importance": "SSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://ssa.gov.sa/",
+  "accent": "#b49255",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

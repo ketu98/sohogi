@@ -1,0 +1,244 @@
+[
+  {
+    "id": "united-states",
+    "name": "United States",
+    "region": "North America",
+    "organization_ids": [
+      "nasa-johnson",
+      "nasa-kennedy",
+      "nasa-goddard",
+      "nasa-marshall",
+      "nasa-ames",
+      "nasa-langley",
+      "nasa-glenn",
+      "nasa-stennis",
+      "nasa-armstrong",
+      "noaa-nesdis",
+      "us-space-force",
+      "nro",
+      "sandia",
+      "llnl"
+    ],
+    "direct_count": 10,
+    "supporting_count": 1,
+    "enabling_count": 3,
+    "summary": "Curated Sohogi ecosystem pack for United States, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "region": "Asia",
+    "organization_ids": [
+      "jaxa-tsukuba",
+      "jaxa-tanegashima",
+      "jaxa-uchinoura",
+      "isas",
+      "riken",
+      "mitsubishi-heavy-industries"
+    ],
+    "direct_count": 4,
+    "supporting_count": 1,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for Japan, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "region": "Asia",
+    "organization_ids": [
+      "cast",
+      "calt",
+      "sast",
+      "cas",
+      "nssc-cas",
+      "wenchang-spacecraft-launch-site",
+      "jiuquan-satellite-launch-center"
+    ],
+    "direct_count": 6,
+    "supporting_count": 0,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for China, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "russia",
+    "name": "Russia",
+    "region": "Europe / Asia",
+    "organization_ids": [
+      "rsc-energia",
+      "progress-rocket-space-centre",
+      "khrunichev",
+      "lavochkin",
+      "tsniimash",
+      "baikonur-cosmodrome",
+      "vostochny-cosmodrome"
+    ],
+    "direct_count": 6,
+    "supporting_count": 1,
+    "enabling_count": 0,
+    "summary": "Curated Sohogi ecosystem pack for Russia, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "canada",
+    "name": "Canada",
+    "region": "North America",
+    "organization_ids": [
+      "mda-space",
+      "nrc-herzberg",
+      "canadian-space-operations-centre"
+    ],
+    "direct_count": 0,
+    "supporting_count": 2,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for Canada, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "south-korea",
+    "name": "South Korea",
+    "region": "Asia",
+    "organization_ids": [
+      "kari-naro",
+      "kasi",
+      "hanwha-aerospace",
+      "inno-space"
+    ],
+    "direct_count": 2,
+    "supporting_count": 1,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for South Korea, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "united-kingdom",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "organization_ids": [
+      "ral-space",
+      "goonhilly",
+      "saxa-vord",
+      "spaceport-cornwall",
+      "surrey-satellite-technology"
+    ],
+    "direct_count": 3,
+    "supporting_count": 1,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for United Kingdom, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "region": "Europe",
+    "organization_ids": [
+      "cnes-toulouse",
+      "guiana-space-centre",
+      "onera",
+      "safran-aircraft-engines-space"
+    ],
+    "direct_count": 2,
+    "supporting_count": 1,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for France, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "region": "Europe",
+    "organization_ids": [
+      "dlr-cologne",
+      "dlr-oberpfaffenhofen",
+      "esa-esoc",
+      "ohb",
+      "max-planck-extraterrestrial-physics"
+    ],
+    "direct_count": 3,
+    "supporting_count": 1,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for Germany, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "italy",
+    "name": "Italy",
+    "region": "Europe",
+    "organization_ids": [
+      "asi-matera",
+      "telespazio",
+      "avio"
+    ],
+    "direct_count": 2,
+    "supporting_count": 1,
+    "enabling_count": 0,
+    "summary": "Curated Sohogi ecosystem pack for Italy, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "united-arab-emirates",
+    "name": "United Arab Emirates",
+    "region": "Middle East",
+    "organization_ids": [
+      "mbrsc",
+      "yahsat",
+      "nyuad-space-science"
+    ],
+    "direct_count": 2,
+    "supporting_count": 0,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for United Arab Emirates, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "region": "Oceania",
+    "organization_ids": [
+      "csiro-space-astronomy",
+      "space-surveillance-telescope-australia",
+      "equatorial-launch-australia",
+      "southern-launch"
+    ],
+    "direct_count": 2,
+    "supporting_count": 1,
+    "enabling_count": 1,
+    "summary": "Curated Sohogi ecosystem pack for Australia, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "region": "South America",
+    "organization_ids": [
+      "inpe",
+      "dcta",
+      "alcantara-space-center",
+      "visiona"
+    ],
+    "direct_count": 2,
+    "supporting_count": 2,
+    "enabling_count": 0,
+    "summary": "Curated Sohogi ecosystem pack for Brazil, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  },
+  {
+    "id": "europe",
+    "name": "Europe",
+    "region": "Europe",
+    "organization_ids": [
+      "esa-estec",
+      "esa-esrin",
+      "esa-ecsat",
+      "esa-esac",
+      "eumetsat"
+    ],
+    "direct_count": 5,
+    "supporting_count": 0,
+    "enabling_count": 0,
+    "summary": "Curated Sohogi ecosystem pack for Europe, covering agencies, centres, operators, laboratories, suppliers and infrastructure.",
+    "data_status": "curated_starter_pack"
+  }
+]

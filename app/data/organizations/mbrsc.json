@@ -1,0 +1,26 @@
+{
+  "id": "mbrsc",
+  "name": "Mohammed Bin Rashid Space Centre",
+  "short_name": "MBRSC",
+  "country": "United Arab Emirates",
+  "region": "Middle East",
+  "organization_type": "government_agency",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_development",
+    "mission_operations",
+    "earth_observation"
+  ],
+  "sectors": [
+    "planetary_science",
+    "earth_observation"
+  ],
+  "summary": "UAE centre developing satellites and interplanetary missions.",
+  "official_url": "https://www.mbrsc.ae/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

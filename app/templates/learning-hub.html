@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space Learning Hub | Sohogi</title>
+<link rel="stylesheet" href="/static/learning-hub.css?v=1.0.1">
+</head>
+<body>
+<header class="learning-header">
+<a class="learning-brand" href="/">
+<strong>SOHOGI</strong>
+<span>SPACE LEARNING HUB</span>
+</a>
+<nav>
+<a href="/">Command Center</a>
+<a class="active" href="/learning-hub">Learn Space</a>
+<a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a><a href="/missions-view">Missions</a>
+<a href="/launch-vehicles-view">Rockets</a>
+<a href="/spacecraft-view">Spacecraft</a>
+<a href="/knowledge-graph-view">Knowledge Graph</a>
+</nav>
+</header>
+
+<main>
+<section class="learning-hero">
+<div class="hero-copy">
+<span class="eyebrow">SPACE EXPLAINED FOR EVERYONE</span>
+<h1>From “What is a rocket?” to “How does an orbit work?”</h1>
+<p>
+Learn through illustrations, everyday analogies, real missions and experiments
+you can control. Start simple, then open the deeper explanation whenever you
+are ready.
+</p>
+<div class="hero-actions">
+<button type="button" data-scroll="#topicLibrary">Start exploring</button>
+<button type="button" class="secondary" data-scroll="#rocketLab">Build a rocket</button>
+</div>
+<div class="hero-stats">
+<div><strong>{{ statistics.topic_count }}</strong><span>illustrated topics</span></div>
+<div><strong>{{ statistics.category_count }}</strong><span>learning categories</span></div>
+<div><strong>{{ statistics.beginner_count }}</strong><span>beginner lessons</span></div>
+<div><strong>{{ statistics.explorer_count }}</strong><span>deeper lessons</span></div>
+</div>
+</div>
+
+<div class="hero-illustration" aria-label="Illustration of Earth, Moon, rocket and orbit">
+<svg viewBox="0 0 680 500" role="img">
+<defs>
+<radialGradient id="earthGlow">
+<stop offset="0" stop-color="#49b4ff"/>
+<stop offset=".7" stop-color="#1762c4"/>
+<stop offset="1" stop-color="#09224f"/>
+</radialGradient>
+<linearGradient id="rocketBody" x1="0" x2="1">
+<stop stop-color="#dce8f6"/>
+<stop offset=".5" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#8ea3bc"/>
+</linearGradient>
+</defs>
+<circle cx="320" cy="300" r="126" fill="url(#earthGlow)" class="hero-earth"/>
+<path d="M225 245c35-28 52-8 82-15 39-9 44-39 87-28 22 6 34 21 48 43-32 7-50 21-77 20-41-2-72-10-140-20z" fill="#52c98b" opacity=".82"/>
+<path d="M235 331c46-5 73 12 105 21 38 11 65-7 97 8-25 35-68 58-117 63-39-12-66-42-85-92z" fill="#44b979" opacity=".78"/>
+<ellipse cx="320" cy="300" rx="245" ry="126" fill="none" stroke="#5fa3ff" stroke-width="3" stroke-dasharray="8 12" opacity=".55"/>
+<circle cx="557" cy="263" r="31" fill="#cdd3dc"/>
+<circle cx="547" cy="253" r="7" fill="#9fa7b2"/>
+<circle cx="568" cy="274" r="5" fill="#a5adb8"/>
+<g class="hero-rocket" transform="translate(135 120) rotate(24)">
+<path d="M0 60 Q20 0 40 60 L40 116 Q20 135 0 116z" fill="url(#rocketBody)"/>
+<path d="M8 55 Q20 22 32 55" fill="#4f8cff"/>
+<circle cx="20" cy="72" r="8" fill="#10264a" stroke="#74c5ff" stroke-width="3"/>
+<path d="M0 92 L-18 119 L3 111zM40 92 L58 119 L37 111z" fill="#e45454"/>
+<path d="M10 121 Q20 166 30 121" fill="#ffb24b"/>
+<path d="M14 121 Q20 151 26 121" fill="#fff08b"/>
+</g>
+<g fill="#fff" opacity=".8">
+<circle cx="80" cy="80" r="2"/><circle cx="190" cy="45" r="2"/><circle cx="474" cy="55" r="3"/>
+<circle cx="600" cy="105" r="2"/><circle cx="580" cy="405" r="2"/><circle cx="100" cy="410" r="3"/>
+</g>
+</svg>
+</div>
+</section>
+
+<section class="mode-switcher">
+<div>
+<span>CHOOSE YOUR LEARNING STYLE</span>
+<h2>One subject, multiple levels</h2>
+</div>
+<div class="mode-buttons">
+<button class="active" data-mode="story">Story mode</button>
+<button data-mode="explorer">Explorer mode</button>
+<button data-mode="all">Show everything</button>
+</div>
+</section>
+
+<section id="topicLibrary" class="topic-library">
+<header class="section-heading">
+<div>
+<span class="eyebrow">ILLUSTRATED LESSONS</span>
+<h2>Explore a topic</h2>
+</div>
+<div class="topic-filters">
+<input id="topicSearch" type="search" placeholder="Search rockets, Moon, orbit, Mars...">
+<select id="categoryFilter">
+<option value="">All categories</option>
+{% for category in categories %}
+<option value="{{ category }}">{{ category }}</option>
+{% endfor %}
+</select>
+</div>
+</header>
+
+<div id="topicGrid" class="topic-grid">
+{% for topic in topics %}
+<article class="topic-card"
+         data-topic="{{ topic.id }}"
+         data-category="{{ topic.category }}"
+         data-audience="{{ topic.audience }}"
+         data-search="{{ topic.title|lower }} {{ topic.summary|lower }} {{ topic.analogy|lower }}">
+<div class="topic-visual visual-{{ topic.visual }}">
+{% if topic.visual == "rocket" %}
+<div class="mini-rocket"><i></i><b></b></div>
+{% elif topic.visual == "stages" %}
+<div class="stage-stack"><i></i><i></i><i></i><i></i></div>
+{% elif topic.visual == "orbit" %}
+<div class="orbit-visual"><i></i><b></b></div>
+{% elif topic.visual == "satellite" %}
+<div class="satellite-visual"><i></i><b></b><b></b></div>
+{% elif topic.visual == "moon" %}
+<div class="moon-visual"></div>
+{% elif topic.visual == "eclipse" %}
+<div class="eclipse-visual"><i></i><b></b><em></em></div>
+{% elif topic.visual == "spacecraft" %}
+<div class="spacecraft-visual"><i></i><b></b></div>
+{% elif topic.visual == "astronaut" %}
+<div class="astronaut-visual">👨‍🚀</div>
+{% elif topic.visual == "mars" %}
+<div class="mars-visual"></div>
+{% elif topic.visual == "star" %}
+<div class="star-visual">✦</div>
+{% elif topic.visual == "blackhole" %}
+<div class="blackhole-visual"></div>
+{% else %}
+<div class="sun-visual"></div>
+{% endif %}
+</div>
+<div class="topic-card-body">
+<div class="topic-meta">
+<span>{{ topic.category }}</span>
+<span>{{ topic.audience }}</span>
+</div>
+<h3>{{ topic.title }}</h3>
+<p>{{ topic.summary }}</p>
+<div class="analogy-preview">
+<strong>Think of it like:</strong>
+<span>{{ topic.analogy }}</span>
+</div>
+<button class="open-topic" type="button">Open lesson <span>→</span></button>
+</div>
+</article>
+{% endfor %}
+</div>
+<p id="noTopics" class="empty-state" hidden>No lessons match those filters.</p>
+</section>
+
+<section id="rocketLab" class="interactive-lab">
+<header class="section-heading">
+<div>
+<span class="eyebrow">INTERACTIVE ROCKET LAB</span>
+<h2>Build a simple launch stack</h2>
+<p>Turn stages on and off to see why dropping empty hardware helps.</p>
+</div>
+</header>
+
+<div class="lab-layout">
+<div class="rocket-builder">
+<div class="builder-sky">
+<div id="builderRocket" class="builder-rocket">
+<div class="payload-section" data-builder-part="payload"><span>Payload</span></div>
+<div class="upper-section" data-builder-part="upper"><span>Upper stage</span></div>
+<div class="core-section" data-builder-part="core"><span>Core stage</span></div>
+<div class="booster-section" data-builder-part="boosters"><i></i><b></b><span>Boosters</span></div>
+<div class="builder-flame"></div>
+</div>
+</div>
+</div>
+
+<div class="builder-controls">
+<label>
+<input type="checkbox" data-part="boosters" checked>
+<span><strong>Boosters</strong><small>Extra thrust during liftoff</small></span>
+</label>
+<label>
+<input type="checkbox" data-part="core" checked>
+<span><strong>Core stage</strong><small>Most of the early acceleration</small></span>
+</label>
+<label>
+<input type="checkbox" data-part="upper" checked>
+<span><strong>Upper stage</strong><small>Accelerates the payload in thin air or vacuum</small></span>
+</label>
+<label>
+<input type="checkbox" data-part="payload" checked>
+<span><strong>Payload</strong><small>Satellite, capsule, probe or lander</small></span>
+</label>
+
+<div class="builder-result">
+<div><span>Vehicle mass</span><strong id="builderMass">100%</strong></div>
+<div><span>Mission readiness</span><strong id="builderStatus">Ready for launch</strong></div>
+</div>
+
+<button id="launchDemo" type="button">Launch simulation</button>
+<p id="launchMessage">All four sections are attached.</p>
+</div>
+</div>
+</section>
+
+<section class="orbit-lab">
+<header class="section-heading">
+<div>
+<span class="eyebrow">ORBIT EXPERIMENT</span>
+<h2>Change sideways speed</h2>
+<p>See whether the object falls back, enters orbit or escapes.</p>
+</div>
+</header>
+<div class="orbit-lab-layout">
+<div class="orbit-demo">
+<div class="orbit-earth"></div>
+<div id="orbitPath" class="orbit-path orbit-medium"></div>
+<div id="orbitObject" class="orbit-object"></div>
+</div>
+<div class="orbit-controls">
+<label for="orbitSpeed">Sideways speed</label>
+<input id="orbitSpeed" type="range" min="1" max="100" value="52">
+<div class="speed-scale"><span>Too slow</span><span>Orbital</span><span>Escape</span></div>
+<div class="orbit-result">
+<span id="orbitResultLabel">Stable orbit</span>
+<p id="orbitResultText">Gravity bends the path at about the same rate that Earth curves away.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="quiz-section">
+<div class="quiz-copy">
+<span class="eyebrow">QUICK KNOWLEDGE CHECK</span>
+<h2>Can you solve the launch-room challenge?</h2>
+<p id="quizQuestion">Why do astronauts appear weightless aboard the ISS?</p>
+<div id="quizAnswers" class="quiz-answers">
+<button data-correct="false">There is no gravity in space</button>
+<button data-correct="true">The station and astronauts are falling together</button>
+<button data-correct="false">Air inside the station pushes them upward</button>
+</div>
+<p id="quizFeedback" class="quiz-feedback"></p>
+</div>
+<div class="quiz-badge">
+<span>MISSION</span>
+<strong>01</strong>
+<small>Gravity and orbit</small>
+</div>
+</section>
+</main>
+
+<dialog id="topicDialog" class="topic-dialog">
+<button class="dialog-close" type="button" aria-label="Close lesson">×</button>
+<div class="dialog-visual" id="dialogVisual"></div>
+<div class="dialog-content">
+<div class="topic-meta">
+<span id="dialogCategory"></span>
+<span id="dialogAudience"></span>
+</div>
+<h2 id="dialogTitle"></h2>
+
+<section class="lesson-layer simple-layer">
+<span>THE SIMPLE IDEA</span>
+<p id="dialogSummary"></p>
+</section>
+
+<section class="lesson-layer analogy-layer">
+<span>EVERYDAY ANALOGY</span>
+<p id="dialogAnalogy"></p>
+</section>
+
+<section class="lesson-layer example-layer">
+<span>REAL SPACE EXAMPLE</span>
+<p id="dialogExample"></p>
+</section>
+
+<section class="lesson-layer deep-layer">
+<button id="toggleDeepDive" type="button">
+<span>Go deeper</span><b>+</b>
+</button>
+<div id="deepDiveContent" hidden>
+<p id="dialogDeepDive"></p>
+</div>
+</section>
+
+<div id="dialogLinks" class="dialog-links"></div>
+</div>
+</dialog>
+
+<script id="learningData" type="application/json">{{ topics|tojson }}</script>
+<script src="/static/learning-hub.js?v=1.0.1"></script>
+</body>
+</html>

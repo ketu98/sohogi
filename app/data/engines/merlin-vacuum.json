@@ -1,0 +1,17 @@
+{
+  "id": "merlin-vacuum",
+  "name": "Merlin Vacuum",
+  "agency_ids": [
+    "spacex"
+  ],
+  "country": "United States",
+  "type": "vacuum-optimized upper-stage engine",
+  "cycle": "gas generator",
+  "propellant": "RP-1 / liquid oxygen",
+  "used_on": [
+    "falcon-9",
+    "falcon-heavy"
+  ],
+  "summary": "Vacuum-optimized Merlin engine used on Falcon upper stages.",
+  "official_url": "https://www.spacex.com/vehicles/falcon-9/"
+}

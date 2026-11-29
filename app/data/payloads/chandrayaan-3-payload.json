@@ -1,0 +1,32 @@
+{
+  "id": "chandrayaan-3-payload",
+  "mission_id": "chandrayaan-3",
+  "name": "Chandrayaan-3 integrated spacecraft",
+  "type": "lunar propulsion, lander and rover stack",
+  "mass_kg": 3900,
+  "launcher_id": "lvm3",
+  "components": [
+    {
+      "name": "Propulsion Module",
+      "role": "Transported the lander module to lunar orbit and carried SHAPE."
+    },
+    {
+      "name": "Vikram Lander",
+      "role": "Soft-landing platform carrying lunar-surface instruments."
+    },
+    {
+      "name": "Pragyan Rover",
+      "role": "Mobile lunar-surface science platform."
+    }
+  ],
+  "instruments": [
+    "ChaSTE",
+    "ILSA",
+    "RAMBHA-LP",
+    "Laser Retroreflector Array",
+    "APXS",
+    "LIBS",
+    "SHAPE"
+  ],
+  "official_url": "https://www.isro.gov.in/Chandrayaan3_Details.html"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "goonhilly",
+  "name": "Goonhilly Earth Station",
+  "short_name": "Goonhilly",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "ground_station_operator",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "deep_space_communications",
+    "ground_station_operations"
+  ],
+  "sectors": [
+    "ground_segment",
+    "communications"
+  ],
+  "summary": "Commercial UK ground-station network supporting satellite and deep-space communications.",
+  "official_url": "https://goonhilly.org/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": true,
+  "parent_organization_id": null
+}

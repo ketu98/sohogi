@@ -1,0 +1,28 @@
+{
+  "id": "larsen-toubro-defence",
+  "name": "Larsen & Toubro Precision Engineering & Systems",
+  "short_name": "L&T PES",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": null,
+  "headquarters": "India",
+  "roles": [
+    "launch_vehicle_hardware",
+    "spacecraft_hardware",
+    "precision_manufacturing",
+    "systems_integration"
+  ],
+  "sectors": [
+    "space_manufacturing",
+    "structures",
+    "precision_engineering"
+  ],
+  "summary": "Industrial manufacturer supplying precision hardware, structures and systems to strategic and space programmes.",
+  "official_url": "https://www.larsentoubro.com/corporate/products-and-services/defence/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "supporting"
+}

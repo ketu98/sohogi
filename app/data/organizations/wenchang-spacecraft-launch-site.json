@@ -1,0 +1,24 @@
+{
+  "id": "wenchang-spacecraft-launch-site",
+  "name": "Wenchang Spacecraft Launch Site",
+  "short_name": "Wenchang",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "range_operations"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "Coastal Chinese launch site supporting large modern launch vehicles.",
+  "official_url": "http://www.cnsa.gov.cn/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "cnsa"
+}

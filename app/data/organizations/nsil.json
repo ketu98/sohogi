@@ -1,0 +1,26 @@
+{
+  "id": "nsil",
+  "name": "NewSpace India Limited",
+  "short_name": "NSIL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_owned_company",
+  "ownership": "government",
+  "status": "active",
+  "founded": 2019,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "commercialization",
+    "launch_service_provider",
+    "satellite_services"
+  ],
+  "sectors": [
+    "commercial_space",
+    "launch_services",
+    "technology_transfer"
+  ],
+  "summary": "Commercial arm of India's space programme for launch and satellite services.",
+  "official_url": "https://www.nsilindia.co.in/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

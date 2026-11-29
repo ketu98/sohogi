@@ -1,0 +1,26 @@
+{
+  "id": "tsniimash",
+  "name": "Central Research Institute of Machine Building",
+  "short_name": "TsNIIMash",
+  "country": "Russia",
+  "region": "Europe / Asia",
+  "organization_type": "government_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "space_systems_research",
+    "mission_control",
+    "testing"
+  ],
+  "sectors": [
+    "systems_engineering",
+    "mission_operations"
+  ],
+  "summary": "Roscosmos research centre for space systems, testing and mission control.",
+  "official_url": "https://www.tsniimash.ru/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": "roscosmos"
+}

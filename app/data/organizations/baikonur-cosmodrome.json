@@ -1,0 +1,24 @@
+{
+  "id": "baikonur-cosmodrome",
+  "name": "Baikonur Cosmodrome",
+  "short_name": "Baikonur",
+  "country": "Kazakhstan / Russia",
+  "region": "Europe / Asia",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "range_operations"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "Historic launch complex used by Russian and international missions.",
+  "official_url": "https://www.roscosmos.ru/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "roscosmos"
+}

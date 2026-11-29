@@ -1,0 +1,25 @@
+{
+  "id": "avio",
+  "name": "Avio S.p.A.",
+  "short_name": "Avio",
+  "country": "Italy",
+  "region": "Europe",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_vehicle_manufacturer",
+    "engine_manufacturer"
+  ],
+  "sectors": [
+    "launch_systems",
+    "propulsion"
+  ],
+  "summary": "Italian company responsible for Vega launch systems and propulsion.",
+  "official_url": "https://www.avio.com/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

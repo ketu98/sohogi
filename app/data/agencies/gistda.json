@@ -1,0 +1,15 @@
+{
+  "id": "gistda",
+  "name": "Geo-Informatics and Space Technology Development Agency",
+  "short_name": "GISTDA",
+  "country": "Thailand",
+  "founded": "2000-11-03",
+  "headquarters": "Bangkok, Thailand",
+  "type": "government",
+  "summary": "GISTDA is a space organisation serving Thailand, supporting national or international space science, applications, technology and policy.",
+  "importance": "GISTDA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.gistda.or.th/",
+  "accent": "#5f9cc0",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

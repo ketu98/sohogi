@@ -1,0 +1,26 @@
+{
+  "id": "iia",
+  "name": "Indian Institute of Astrophysics",
+  "short_name": "IIA",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1971,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "scientific_research",
+    "observatory_operator",
+    "instrument_development"
+  ],
+  "sectors": [
+    "astronomy",
+    "astrophysics",
+    "solar_physics"
+  ],
+  "summary": "Indian research institute specialising in astronomy, astrophysics and instrumentation.",
+  "official_url": "https://www.iiap.res.in/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

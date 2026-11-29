@@ -1,0 +1,26 @@
+{
+  "id": "nasa-johnson",
+  "name": "NASA Johnson Space Center",
+  "short_name": "Johnson Space Center",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "human_spaceflight_operations",
+    "astronaut_training",
+    "mission_control"
+  ],
+  "sectors": [
+    "human_spaceflight",
+    "mission_operations"
+  ],
+  "summary": "NASA centre for human spaceflight operations, astronaut training and Mission Control.",
+  "official_url": "https://www.nasa.gov/johnson/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "nasa"
+}

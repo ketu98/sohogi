@@ -1,0 +1,453 @@
+[
+  {
+    "source_type": "organization",
+    "source_id": "spacex",
+    "relationship": "operates",
+    "target_type": "spacecraft",
+    "target_id": "dragon"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "spacex",
+    "relationship": "operates",
+    "target_type": "spacecraft",
+    "target_id": "starlink"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "spacex",
+    "relationship": "manufactures",
+    "target_type": "launch_vehicle",
+    "target_id": "falcon-9"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "spacex",
+    "relationship": "manufactures",
+    "target_type": "launch_vehicle",
+    "target_id": "falcon-heavy"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "spacex",
+    "relationship": "develops",
+    "target_type": "launch_vehicle",
+    "target_id": "starship"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "jpl",
+    "relationship": "managed_by",
+    "target_type": "organization",
+    "target_id": "caltech"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "jpl",
+    "relationship": "federally_funded_by",
+    "target_type": "agency",
+    "target_id": "nasa"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "arianespace",
+    "relationship": "operates_launch_services_for",
+    "target_type": "agency",
+    "target_id": "esa"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nsil",
+    "relationship": "commercializes_capabilities_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "in-space",
+    "relationship": "authorizes_private_activity_with",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "vssc",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "lpsc",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "ursc",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "sac",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nrsc",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "istrac",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "sdsc-shar",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "iprc",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "iisu",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "leos",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "mcf",
+    "relationship": "part_of",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "iist",
+    "relationship": "under",
+    "target_type": "organization",
+    "target_id": "dos-india"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "prl",
+    "relationship": "under",
+    "target_type": "organization",
+    "target_id": "dos-india"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nesac",
+    "relationship": "under",
+    "target_type": "organization",
+    "target_id": "dos-india"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "narl",
+    "relationship": "under",
+    "target_type": "organization",
+    "target_id": "dos-india"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "cdac",
+    "relationship": "under",
+    "target_type": "organization",
+    "target_id": "meity"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "cdac",
+    "relationship": "enables",
+    "target_type": "sector",
+    "target_id": "space_research_and_data_processing"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "in-space",
+    "relationship": "authorizes",
+    "target_type": "organization_group",
+    "target_id": "indian_private_space_sector"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nsil",
+    "relationship": "commercializes",
+    "target_type": "agency",
+    "target_id": "isro"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-johnson",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-kennedy",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-goddard",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-marshall",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-ames",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-langley",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-glenn",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-stennis",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nasa-armstrong",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "nasa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "jaxa-tsukuba",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "jaxa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "jaxa-tanegashima",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "jaxa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "jaxa-uchinoura",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "jaxa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "isas",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "jaxa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "nssc-cas",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "cas",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "wenchang-spacecraft-launch-site",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "cnsa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "jiuquan-satellite-launch-center",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "cnsa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "tsniimash",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "roscosmos",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "baikonur-cosmodrome",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "roscosmos",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "vostochny-cosmodrome",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "roscosmos",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "kari-naro",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "kari",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "cnes-toulouse",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "cnes",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "guiana-space-centre",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "cnes",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "dlr-cologne",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "dlr",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "dlr-oberpfaffenhofen",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "dlr",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "esa-esoc",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "esa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "asi-matera",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "asi",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "alcantara-space-center",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "aeb",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "esa-estec",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "esa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "esa-esrin",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "esa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "esa-ecsat",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "esa",
+    "confidence": "curated"
+  },
+  {
+    "source_type": "organization",
+    "source_id": "esa-esac",
+    "relationship": "part_of",
+    "target_type": "organization_or_agency",
+    "target_id": "esa",
+    "confidence": "curated"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "id": "nasa-langley",
+  "name": "NASA Langley Research Center",
+  "short_name": "Langley",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "aeronautics_research",
+    "atmospheric_research",
+    "systems_analysis"
+  ],
+  "sectors": [
+    "aeronautics",
+    "earth_science"
+  ],
+  "summary": "NASA research centre for aeronautics, atmospheric science and systems analysis.",
+  "official_url": "https://www.nasa.gov/langley/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "nasa"
+}

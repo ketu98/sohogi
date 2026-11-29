@@ -1,0 +1,56 @@
+{
+  "source": "NASA",
+  "snapshot_generated_at_utc": "2026-08-02T07:36:55.819147+00:00",
+  "missions": [
+    {
+      "id": "europa-clipper",
+      "name": "Europa Clipper",
+      "agency_ids": [
+        "nasa"
+      ],
+      "status": "active",
+      "launch_date": "2024-10-14",
+      "target": "Europa",
+      "category": "planetary-orbiter",
+      "summary": "NASA mission designed to investigate whether Jupiter's moon Europa could have conditions suitable for life.",
+      "importance": "It will perform repeated close flybys to study Europa's ice shell, ocean, composition, and geology.",
+      "launch_vehicle": "Falcon Heavy",
+      "official_url": "https://science.nasa.gov/mission/europa-clipper/"
+    },
+    {
+      "id": "dragonfly",
+      "name": "Dragonfly",
+      "agency_ids": [
+        "nasa"
+      ],
+      "status": "planned",
+      "launch_date": "2028-07-01",
+      "launch_window": "No earlier than July 2028",
+      "target": "Titan",
+      "category": "rotorcraft-lander",
+      "summary": "A relocatable rotorcraft lander planned to explore multiple locations on Saturn's moon Titan.",
+      "importance": "Dragonfly will investigate chemistry and habitability across Titan's varied surface environments.",
+      "launch_vehicle": "",
+      "official_url": "https://science.nasa.gov/mission/dragonfly/"
+    },
+    {
+      "id": "artemis-ii",
+      "name": "Artemis II",
+      "agency_ids": [
+        "nasa"
+      ],
+      "partner_agency_ids": [
+        "csa"
+      ],
+      "status": "planned",
+      "launch_date": "2026-04-01",
+      "launch_window": "Planning date subject to official updates",
+      "target": "Moon",
+      "category": "crewed-lunar-flyby",
+      "summary": "The first crewed Artemis flight, planned to carry four astronauts around the Moon and back to Earth.",
+      "importance": "It validates crewed deep-space systems required for sustained lunar exploration.",
+      "launch_vehicle": "Space Launch System",
+      "official_url": "https://www.nasa.gov/mission/artemis-ii/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "aem",
+  "name": "Mexican Space Agency",
+  "short_name": "AEM",
+  "country": "Mexico",
+  "founded": "2010-07-30",
+  "headquarters": "Mexico City, Mexico",
+  "type": "government",
+  "summary": "AEM is a space organisation serving Mexico, supporting national or international space science, applications, technology and policy.",
+  "importance": "AEM contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.gob.mx/aem",
+  "accent": "#4eaa78",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sslv-solid-stage",
+  "name": "SSLV Solid Stage",
+  "agency_ids": [
+    "isro"
+  ],
+  "country": "India",
+  "type": "solid rocket motor family",
+  "cycle": "solid",
+  "propellant": "Solid propellant",
+  "used_on": [
+    "sslv"
+  ],
+  "summary": "Solid stages used by SSLV.",
+  "official_url": "https://www.isro.gov.in/SSLV.html"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "egsa",
+  "name": "Egyptian Space Agency",
+  "short_name": "EgSA",
+  "country": "Egypt",
+  "founded": "2019-08-17",
+  "headquarters": "Cairo, Egypt",
+  "type": "government",
+  "summary": "EgSA is a space organisation serving Egypt, supporting national or international space science, applications, technology and policy.",
+  "importance": "EgSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://egsa.gov.eg/",
+  "accent": "#c89a55",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

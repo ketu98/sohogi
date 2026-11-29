@@ -1,0 +1,25 @@
+{
+  "id": "landspace",
+  "name": "LandSpace Technology Corporation Ltd.",
+  "short_name": "LandSpace",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2015,
+  "headquarters": "Beijing, China",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer",
+    "engine_manufacturer"
+  ],
+  "sectors": [
+    "commercial_launch",
+    "methane_propulsion"
+  ],
+  "summary": "Chinese commercial launch company developing Zhuque launch vehicles.",
+  "official_url": "https://www.landspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

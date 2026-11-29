@@ -1,0 +1,271 @@
+[
+  {
+    "id": "hubble",
+    "name": "Hubble Space Telescope",
+    "agency_ids": [
+      "nasa",
+      "esa"
+    ],
+    "launch_date": "1990-04-24",
+    "status": "active",
+    "target": "Universe",
+    "category": "space-telescope",
+    "launch_vehicle": "Space Shuttle Discovery",
+    "summary": "Flagship ultraviolet, visible and near-infrared observatory.",
+    "importance": "Revolutionised astronomy from planetary science to cosmology.",
+    "objectives": [
+      "Investigate Universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1990-04-24",
+        "title": "Launch / planned launch",
+        "description": "Hubble Space Telescope began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "esa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "ulysses",
+    "name": "Ulysses",
+    "agency_ids": [
+      "esa",
+      "nasa"
+    ],
+    "launch_date": "1990-10-06",
+    "status": "completed",
+    "target": "Sun",
+    "category": "solar-probe",
+    "launch_vehicle": "Space Shuttle Discovery / IUS",
+    "summary": "Studied the Sun from high solar latitudes.",
+    "importance": "Delivered the first measurements of the heliosphere over the Sun’s poles.",
+    "objectives": [
+      "Investigate Sun",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1990-10-06",
+        "title": "Launch / planned launch",
+        "description": "Ulysses began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2009-06-30",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "soho",
+    "name": "SOHO",
+    "agency_ids": [
+      "esa",
+      "nasa"
+    ],
+    "launch_date": "1995-12-02",
+    "status": "active",
+    "target": "Sun–Earth L1",
+    "category": "solar-observatory",
+    "launch_vehicle": "Atlas IIAS",
+    "summary": "Continuous solar and heliospheric observatory.",
+    "importance": "Established a long-term record of the Sun and discovered thousands of comets.",
+    "objectives": [
+      "Investigate Sun–Earth L1",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1995-12-02",
+        "title": "Launch / planned launch",
+        "description": "SOHO began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "nasa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mars-pathfinder",
+    "name": "Mars Pathfinder",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1996-12-04",
+    "status": "completed",
+    "target": "Mars",
+    "category": "lander-rover",
+    "launch_vehicle": "Delta II",
+    "summary": "Delivered the Sojourner rover to Mars.",
+    "importance": "Demonstrated low-cost landing and mobile surface exploration.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1996-12-04",
+        "title": "Launch / planned launch",
+        "description": "Mars Pathfinder began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1997-09-27",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "cassini-huygens",
+    "name": "Cassini–Huygens",
+    "agency_ids": [
+      "nasa",
+      "esa",
+      "asi"
+    ],
+    "launch_date": "1997-10-15",
+    "status": "completed",
+    "target": "Saturn and Titan",
+    "category": "orbiter-lander",
+    "launch_vehicle": "Titan IVB-Centaur",
+    "summary": "Saturn orbiter with ESA’s Huygens Titan lander.",
+    "importance": "Transformed knowledge of Saturn, its rings and potentially habitable moons.",
+    "objectives": [
+      "Investigate Saturn and Titan",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1997-10-15",
+        "title": "Launch / planned launch",
+        "description": "Cassini–Huygens began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2017-09-15",
+    "partner_agency_ids": [
+      "esa",
+      "asi"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "iss",
+    "name": "International Space Station",
+    "agency_ids": [
+      "nasa",
+      "roscosmos",
+      "esa",
+      "jaxa",
+      "csa"
+    ],
+    "launch_date": "1998-11-20",
+    "status": "active",
+    "target": "Earth orbit",
+    "category": "space-station",
+    "launch_vehicle": "Multiple launch vehicles",
+    "summary": "International orbital research laboratory.",
+    "importance": "Enabled continuous human presence in orbit and large-scale international science.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1998-11-20",
+        "title": "Launch / planned launch",
+        "description": "International Space Station began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "roscosmos",
+      "esa",
+      "jaxa",
+      "csa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "chandra",
+    "name": "Chandra X-ray Observatory",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1999-07-23",
+    "status": "active",
+    "target": "Universe",
+    "category": "space-telescope",
+    "launch_vehicle": "Space Shuttle Columbia / IUS",
+    "summary": "High-resolution X-ray observatory.",
+    "importance": "Opened a detailed view of black holes, supernova remnants and hot cosmic plasma.",
+    "objectives": [
+      "Investigate Universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1999-07-23",
+        "title": "Launch / planned launch",
+        "description": "Chandra X-ray Observatory began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "near-shoemaker",
+    "name": "NEAR Shoemaker",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1996-02-17",
+    "status": "completed",
+    "target": "Asteroid Eros",
+    "category": "asteroid-orbiter-lander",
+    "launch_vehicle": "Delta II",
+    "summary": "First spacecraft to orbit and land on an asteroid.",
+    "importance": "Established close-proximity asteroid operations and composition studies.",
+    "objectives": [
+      "Investigate Asteroid Eros",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1996-02-17",
+        "title": "Launch / planned launch",
+        "description": "NEAR Shoemaker began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2001-02-28",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

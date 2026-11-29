@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ agency.short_name }} | Sohogi</title><link rel="stylesheet" href="/static/knowledge.css"></head><body><header class="knowledge-header"><a class="brand" href="/"><strong>SOHOGI</strong><span>SPACE INTELLIGENCE PLATFORM</span></a><nav>
+<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
+<a href="/agencies-view">Agencies</a><a href="/organizations-view">Organizations</a><a href="/country-ecosystems-view">Country Ecosystems</a><a href="/knowledge-graph-view">Knowledge Graph</a>
+<a href="/missions-view">Missions</a>
+<a href="/launch-vehicles-view">Launch Vehicles</a>
+<a href="/engines-view">Engines</a><a href="/spacecraft-view">Spacecraft</a>
+<a href="/docs">API</a>
+</nav></header><main class="knowledge-main"><section class="detail-hero hero-card"><span class="eyebrow">{{ agency.country }} · {{ agency.type }}</span><h1>{{ agency.short_name }}</h1><p>{{ agency.name }}</p><p class="summary">{{ agency.summary }}</p></section><div class="detail-grid"><section class="panel"><h2>Background and importance</h2><p class="summary">{{ agency.importance }}</p><div class="fact-grid"><div class="fact"><span>Founded</span><strong>{{ agency.founded }}</strong></div><div class="fact"><span>Headquarters</span><strong>{{ agency.headquarters }}</strong></div><div class="fact"><span>Organisation type</span><strong>{{ agency.type }}</strong></div><div class="fact"><span>Curated missions</span><strong>{{ agency.mission_count }}</strong></div></div>{% if agency.official_url %}
+<p>
+<a class="official-link"
+   href="{{ agency.official_url }}"
+   target="_blank"
+   rel="noopener noreferrer">
+    Open official website ↗
+</a>
+</p>
+{% else %}
+<p><span class="official-link unavailable-link">Official website unavailable</span></p>
+{% endif %}</section><section class="panel"><h2>Mission history</h2>{% for mission in agency.missions %}<a class="mission-card" href="/missions-view/{{ mission.id }}"><div class="meta"><span class="badge">{{ mission.launch_date[:4] }}</span><span class="badge">{{ mission.status }}</span></div><h3>{{ mission.name }}</h3><p class="summary">{{ mission.summary }}</p></a>{% endfor %}</section></div><section class="panel agency-launch-systems">
+<h2>Launch vehicles</h2>
+{% if launch_vehicles %}
+<div class="compact-card-grid">
+{% for vehicle in launch_vehicles %}
+<a class="compact-system-card" href="/launch-vehicles-view/{{ vehicle.id }}">
+<span class="badge">{{ vehicle.status }}</span>
+<h3>{{ vehicle.short_name }}</h3>
+<p>{{ vehicle.name }}</p>
+{% if vehicle.payload_capacity %}
+<small>{{ vehicle.payload_capacity[0].mass_kg }} kg · {{ vehicle.payload_capacity[0].orbit }}</small>
+{% endif %}
+</a>
+{% endfor %}
+</div>
+{% else %}
+<p class="summary">
+No indigenous or agency-operated launch vehicle is currently registered for
+this organisation. This does not mean the agency has no launch access; it may
+use commercial or international launch providers.
+</p>
+{% endif %}
+</section>
+
+<section class="panel agency-launch-systems">
+<h2>Rocket engines and motors</h2>
+{% if engines %}
+<div class="compact-card-grid">
+{% for engine in engines %}
+<a class="compact-system-card" href="/engines-view/{{ engine.id }}">
+<h3>{{ engine.name }}</h3>
+<p>{{ engine.type }}</p>
+<small>{{ engine.propellant }}</small>
+</a>
+{% endfor %}
+</div>
+{% else %}
+<p class="summary">No agency-owned propulsion-system record is currently registered.</p>
+{% endif %}
+</section></main></body></html>

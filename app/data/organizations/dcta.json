@@ -1,0 +1,26 @@
+{
+  "id": "dcta",
+  "name": "Department of Aerospace Science and Technology",
+  "short_name": "DCTA",
+  "country": "Brazil",
+  "region": "South America",
+  "organization_type": "government_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "aerospace_research",
+    "launch_vehicle_development",
+    "testing"
+  ],
+  "sectors": [
+    "aerospace",
+    "launch_systems"
+  ],
+  "summary": "Brazilian aerospace research and technology organization.",
+  "official_url": "https://www.gov.br/defesa/pt-br/assuntos/ciencia-e-tecnologia/dcta",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": null
+}

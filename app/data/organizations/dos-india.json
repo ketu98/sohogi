@@ -1,0 +1,26 @@
+{
+  "id": "dos-india",
+  "name": "Department of Space, Government of India",
+  "short_name": "Department of Space",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_department",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1972,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "space_policy",
+    "space_programme_governance",
+    "mission_oversight"
+  ],
+  "sectors": [
+    "space_policy",
+    "civil_space_programme"
+  ],
+  "summary": "Government department responsible for India’s national space programme and its associated centres and autonomous bodies.",
+  "official_url": "https://www.isro.gov.in/DOS%26ISROHQ.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

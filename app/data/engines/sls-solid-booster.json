@@ -1,0 +1,16 @@
+{
+  "id": "sls-solid-booster",
+  "name": "SLS Five-Segment Solid Rocket Booster",
+  "agency_ids": [
+    "nasa"
+  ],
+  "country": "United States",
+  "type": "solid rocket booster",
+  "cycle": "solid",
+  "propellant": "Solid propellant",
+  "used_on": [
+    "sls-block-1"
+  ],
+  "summary": "Twin five-segment boosters provide most SLS liftoff thrust.",
+  "official_url": "https://www.nasa.gov/humans-in-space/space-launch-system/"
+}

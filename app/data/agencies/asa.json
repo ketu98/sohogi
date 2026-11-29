@@ -1,0 +1,15 @@
+{
+  "id": "asa",
+  "name": "Australian Space Agency",
+  "short_name": "ASA",
+  "country": "Australia",
+  "founded": "2018-07-01",
+  "headquarters": "Adelaide, Australia",
+  "type": "government",
+  "summary": "ASA is a space organisation serving Australia, supporting national or international space science, applications, technology and policy.",
+  "importance": "ASA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.space.gov.au/",
+  "accent": "#5a8fd8",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

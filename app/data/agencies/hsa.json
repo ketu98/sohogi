@@ -1,0 +1,15 @@
+{
+  "id": "hsa",
+  "name": "Hellenic Space Center",
+  "short_name": "HSC",
+  "country": "Greece",
+  "founded": "2019-01-01",
+  "headquarters": "Athens, Greece",
+  "type": "government",
+  "summary": "HSC is a space organisation serving Greece, supporting national or international space science, applications, technology and policy.",
+  "importance": "HSC contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://hsc.gov.gr/",
+  "accent": "#5e92d0",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

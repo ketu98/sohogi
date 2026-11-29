@@ -1,0 +1,27 @@
+{
+  "id": "galaxeye",
+  "name": "GalaxEye Space Solutions",
+  "short_name": "GalaxEye",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2021,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "satellite_operator",
+    "earth_observation_provider",
+    "sensor_developer"
+  ],
+  "sectors": [
+    "earth_observation",
+    "radar_imaging",
+    "multisensor_imaging"
+  ],
+  "summary": "Indian Earth-observation startup developing multi-sensor satellite imaging systems.",
+  "official_url": "https://galaxeye.space/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "direct"
+}

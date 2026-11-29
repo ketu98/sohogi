@@ -1,0 +1,26 @@
+{
+  "id": "naoj",
+  "name": "National Astronomical Observatory of Japan",
+  "short_name": "NAOJ",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1988,
+  "headquarters": "Mitaka, Tokyo",
+  "roles": [
+    "observatory_operator",
+    "scientific_research",
+    "instrument_development"
+  ],
+  "sectors": [
+    "astronomy",
+    "radio_astronomy",
+    "optical_astronomy"
+  ],
+  "summary": "Japanese national center for astronomical research and observatory operations.",
+  "official_url": "https://www.nao.ac.jp/en/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

@@ -1,0 +1,56 @@
+{
+  "source": "ESA",
+  "snapshot_generated_at_utc": "2026-08-02T07:36:55.819162+00:00",
+  "missions": [
+    {
+      "id": "juice",
+      "name": "JUICE",
+      "agency_ids": [
+        "esa"
+      ],
+      "partner_agency_ids": [
+        "nasa",
+        "jaxa"
+      ],
+      "status": "active",
+      "launch_date": "2023-04-14",
+      "target": "Jupiter icy moons",
+      "category": "planetary-orbiter",
+      "summary": "ESA's Jupiter Icy Moons Explorer is travelling to study Jupiter and the moons Ganymede, Callisto, and Europa.",
+      "importance": "It will investigate potentially habitable ocean worlds and eventually orbit Ganymede.",
+      "launch_vehicle": "Ariane 5",
+      "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Juice"
+    },
+    {
+      "id": "plato",
+      "name": "PLATO",
+      "agency_ids": [
+        "esa"
+      ],
+      "status": "planned",
+      "launch_date": "2026-12-01",
+      "launch_window": "Planned 2026",
+      "target": "Exoplanets",
+      "category": "space-telescope",
+      "summary": "A space observatory designed to discover and characterize Earth-sized exoplanets around Sun-like stars.",
+      "importance": "PLATO will measure planetary radii and stellar ages to improve understanding of planetary-system evolution.",
+      "launch_vehicle": "Ariane 6",
+      "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Plato"
+    },
+    {
+      "id": "rosetta",
+      "name": "Rosetta",
+      "agency_ids": [
+        "esa"
+      ],
+      "status": "completed",
+      "launch_date": "2004-03-02",
+      "target": "Comet 67P/Churyumov-Gerasimenko",
+      "category": "comet-orbiter-lander",
+      "summary": "Rosetta orbited comet 67P and deployed the Philae lander.",
+      "importance": "It enabled prolonged close study of a comet's nucleus, activity, and primitive Solar System material.",
+      "launch_vehicle": "Ariane 5G+",
+      "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta"
+    }
+  ]
+}

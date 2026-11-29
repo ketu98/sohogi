@@ -1,0 +1,25 @@
+{
+  "id": "planet-labs",
+  "name": "Planet Labs PBC",
+  "short_name": "Planet",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 2010,
+  "headquarters": "San Francisco, California",
+  "roles": [
+    "satellite_operator",
+    "earth_observation_provider",
+    "space_data_provider"
+  ],
+  "sectors": [
+    "earth_observation",
+    "geospatial_data"
+  ],
+  "summary": "Operator of large Earth-imaging satellite constellations and geospatial-data services.",
+  "official_url": "https://www.planet.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

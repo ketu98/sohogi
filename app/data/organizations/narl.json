@@ -1,0 +1,29 @@
+{
+  "id": "narl",
+  "name": "National Atmospheric Research Laboratory",
+  "short_name": "NARL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "research_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1992,
+  "headquarters": "Gadanki, India",
+  "roles": [
+    "atmospheric_research",
+    "ionospheric_research",
+    "radar_observations",
+    "space_weather_research"
+  ],
+  "sectors": [
+    "atmosphere",
+    "ionosphere",
+    "space_weather"
+  ],
+  "summary": "Department of Space laboratory for atmospheric, ionospheric and space-weather research.",
+  "official_url": "https://www.narl.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "direct",
+  "parent_organization_id": "dos-india"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "azista-bst",
+  "name": "Azista BST Aerospace",
+  "short_name": "Azista BST",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Ahmedabad, India",
+  "roles": [
+    "satellite_manufacturer",
+    "spacecraft_platform_provider",
+    "payload_integration"
+  ],
+  "sectors": [
+    "small_satellites",
+    "spacecraft_manufacturing",
+    "payloads"
+  ],
+  "summary": "Indian-German aerospace company designing and manufacturing small satellites and spacecraft systems.",
+  "official_url": "https://www.azistabst.com/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "direct"
+}

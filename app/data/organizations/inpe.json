@@ -1,0 +1,26 @@
+{
+  "id": "inpe",
+  "name": "National Institute for Space Research",
+  "short_name": "INPE",
+  "country": "Brazil",
+  "region": "South America",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_development",
+    "earth_observation",
+    "space_science"
+  ],
+  "sectors": [
+    "earth_observation",
+    "space_science"
+  ],
+  "summary": "Brazilian institute conducting space research, satellite development and Earth observation.",
+  "official_url": "https://www.gov.br/inpe/en",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

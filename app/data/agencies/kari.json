@@ -1,0 +1,15 @@
+{
+  "id": "kari",
+  "name": "Korea Aerospace Research Institute",
+  "short_name": "KARI",
+  "country": "South Korea",
+  "founded": "1989-10-10",
+  "headquarters": "Daejeon, South Korea",
+  "type": "research agency",
+  "summary": "KARI is a space organisation serving South Korea, supporting national or international space science, applications, technology and policy.",
+  "importance": "KARI contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.kari.re.kr/eng.do",
+  "accent": "#4b82d1",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

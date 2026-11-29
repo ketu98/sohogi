@@ -1,0 +1,254 @@
+[
+  {
+    "id": "rocket-liftoff",
+    "title": "How does a rocket leave Earth?",
+    "category": "Rockets",
+    "audience": "Beginner",
+    "summary": "A rocket pushes hot gas downward, and the gas pushes the rocket upward.",
+    "analogy": "It is like releasing an inflated balloon—the air rushes one way and the balloon moves the other way.",
+    "real_example": "Falcon 9, PSLV and Saturn V all use the same basic action–reaction principle.",
+    "deep_dive": "Rocket engines burn propellant and accelerate exhaust through a nozzle. The equal and opposite reaction produces thrust. To climb, thrust must exceed the rocket's weight; to reach orbit, the rocket must also build enormous sideways speed.",
+    "links": [
+      {
+        "label": "Explore launch vehicles",
+        "url": "/launch-vehicles-view"
+      },
+      {
+        "label": "Explore rocket engines",
+        "url": "/engines-view"
+      }
+    ],
+    "visual": "rocket"
+  },
+  {
+    "id": "rocket-stages",
+    "title": "Why do rockets have stages?",
+    "category": "Rockets",
+    "audience": "Beginner",
+    "summary": "Empty tanks and engines become dead weight, so rockets drop them when they are no longer needed.",
+    "analogy": "Imagine climbing a mountain while throwing away empty water bottles instead of carrying them forever.",
+    "real_example": "PSLV uses four stages; Falcon 9 uses two; LVM3 uses large boosters, a liquid core and a cryogenic upper stage.",
+    "deep_dive": "Staging improves the mass ratio. Each stage accelerates the remaining vehicle, then separates after consuming its propellant. Upper stages operate where the atmosphere is thin and can use engines optimized for vacuum.",
+    "links": [
+      {
+        "label": "See PSLV",
+        "url": "/launch-vehicles-view/pslv"
+      },
+      {
+        "label": "See Falcon 9",
+        "url": "/launch-vehicles-view/falcon-9"
+      }
+    ],
+    "visual": "stages"
+  },
+  {
+    "id": "orbit",
+    "title": "What is an orbit?",
+    "category": "Space Basics",
+    "audience": "Beginner",
+    "summary": "An orbit is continuous falling while moving sideways fast enough to keep missing the ground.",
+    "analogy": "Throw a ball: it curves down. Throw it much faster and Earth curves away beneath it.",
+    "real_example": "The ISS circles Earth roughly every 90 minutes because it is falling around Earth, not floating without gravity.",
+    "deep_dive": "Gravity constantly bends the spacecraft's path. Orbital speed and altitude determine the shape and period of the orbit. A spacecraft in orbit still experiences gravity strongly; astronauts feel weightless because everything around them is falling together.",
+    "links": [
+      {
+        "label": "Open Local Sky",
+        "url": "/local-sky-view"
+      },
+      {
+        "label": "Tracked objects",
+        "url": "/#objects-panel"
+      }
+    ],
+    "visual": "orbit"
+  },
+  {
+    "id": "satellites",
+    "title": "What do satellites do?",
+    "category": "Spacecraft",
+    "audience": "Beginner",
+    "summary": "Satellites observe, communicate, navigate, measure weather and perform science.",
+    "analogy": "They are like towers, cameras, weather stations and laboratories placed high above Earth.",
+    "real_example": "GPS helps phones navigate; weather satellites track cyclones; Earth-observation satellites map farms and floods.",
+    "deep_dive": "Different missions use different orbits. Low Earth orbit suits detailed imaging and human spaceflight; geostationary orbit lets a satellite remain over the same region; navigation constellations use multiple orbital planes for global coverage.",
+    "links": [
+      {
+        "label": "Explore spacecraft",
+        "url": "/spacecraft-view"
+      },
+      {
+        "label": "Explore organizations",
+        "url": "/organizations-view"
+      }
+    ],
+    "visual": "satellite"
+  },
+  {
+    "id": "moon-phases",
+    "title": "Why does the Moon change shape?",
+    "category": "Moon",
+    "audience": "Beginner",
+    "summary": "The Moon is always round. We see different portions of its sunlit half as it moves around Earth.",
+    "analogy": "Hold a ball near a lamp and walk around it—the bright part you see changes with your viewing angle.",
+    "real_example": "A full Moon occurs when Earth is roughly between the Sun and Moon; a new Moon occurs when the Moon is near the Sun's direction.",
+    "deep_dive": "Moon phases are caused by geometry, not Earth's shadow. Earth's shadow causes a lunar eclipse, which is a separate event. The phase cycle lasts about 29.5 days.",
+    "links": [
+      {
+        "label": "Open 3D Moon",
+        "url": "/moon-view"
+      },
+      {
+        "label": "Moon data",
+        "url": "/moon"
+      }
+    ],
+    "visual": "moon"
+  },
+  {
+    "id": "eclipses",
+    "title": "How do eclipses happen?",
+    "category": "Sky Events",
+    "audience": "Beginner",
+    "summary": "An eclipse happens when the Sun, Earth and Moon line up closely.",
+    "analogy": "A small coin held near your eye can cover a distant lamp because apparent size matters.",
+    "real_example": "A solar eclipse occurs when the Moon's shadow crosses Earth; a lunar eclipse occurs when the Moon passes through Earth's shadow.",
+    "deep_dive": "The Moon's orbit is tilted, so perfect alignment does not happen every month. Solar eclipses have narrow paths of totality, while lunar eclipses can be visible from much of Earth's night side.",
+    "links": [
+      {
+        "label": "Explore the Moon",
+        "url": "/moon-view"
+      },
+      {
+        "label": "Explore the Solar System",
+        "url": "/solar-system-view"
+      }
+    ],
+    "visual": "eclipse"
+  },
+  {
+    "id": "spacecraft",
+    "title": "What is inside a spacecraft?",
+    "category": "Spacecraft",
+    "audience": "Explorer",
+    "summary": "A spacecraft combines power, communication, computers, structure, temperature control and mission instruments.",
+    "analogy": "It is like a robot, a laboratory, a phone tower and a survival system packed into one machine.",
+    "real_example": "Chandrayaan-3 included a propulsion module, Vikram lander and Pragyan rover, each with different jobs.",
+    "deep_dive": "Core subsystems include avionics, guidance, navigation and control, power generation and storage, telecommunications, thermal control, propulsion and the payload. Reliability matters because repairs are usually impossible.",
+    "links": [
+      {
+        "label": "Spacecraft catalogue",
+        "url": "/spacecraft-view"
+      },
+      {
+        "label": "Mission catalogue",
+        "url": "/missions-view"
+      }
+    ],
+    "visual": "spacecraft"
+  },
+  {
+    "id": "astronaut-weightless",
+    "title": "Why do astronauts float?",
+    "category": "Human Spaceflight",
+    "audience": "Beginner",
+    "summary": "Astronauts float because their spacecraft and everything inside it are falling together.",
+    "analogy": "For a moment on a descending amusement-park ride, you feel lighter because you and the ride move together.",
+    "real_example": "Astronauts aboard the ISS are still affected by most of Earth's surface gravity, but they continuously free-fall around Earth.",
+    "deep_dive": "The condition is called microgravity rather than zero gravity. Small forces remain from air drag, vibrations and gravity gradients. Long exposure affects muscles, bones, fluids and balance.",
+    "links": [
+      {
+        "label": "Human-spaceflight organizations",
+        "url": "/organizations-view?role=human_spaceflight_operator"
+      },
+      {
+        "label": "Spacecraft",
+        "url": "/spacecraft-view"
+      }
+    ],
+    "visual": "astronaut"
+  },
+  {
+    "id": "mars",
+    "title": "Why is travelling to Mars difficult?",
+    "category": "Planetary Travel",
+    "audience": "Explorer",
+    "summary": "Mars is far away, launch windows are limited and humans need protection, food, air, water and a safe return plan.",
+    "analogy": "It is like crossing an ocean with no rescue nearby—but the ocean is radiation-filled space and the trip lasts months.",
+    "real_example": "Robotic Mars missions use carefully timed transfer orbits; crews would also face radiation, isolation and landing heavy equipment.",
+    "deep_dive": "Key challenges include propulsion, radiation exposure, life support, communication delay, entry and landing, surface power, dust, medical care and Earth-return capability. Mars launch opportunities occur roughly every 26 months.",
+    "links": [
+      {
+        "label": "Mars missions",
+        "url": "/missions-view?target=Mars"
+      },
+      {
+        "label": "3D Solar System",
+        "url": "/solar-system-view"
+      }
+    ],
+    "visual": "mars"
+  },
+  {
+    "id": "stars",
+    "title": "What is a star?",
+    "category": "Universe",
+    "audience": "Beginner",
+    "summary": "A star is a huge glowing sphere of hot gas and plasma powered by nuclear fusion.",
+    "analogy": "The Sun is a nearby star; other stars look tiny only because they are enormously farther away.",
+    "real_example": "Sunlight reaches Earth in about eight minutes, while light from the nearest stars takes years.",
+    "deep_dive": "In a star's core, extreme pressure and temperature allow light nuclei to fuse, releasing energy. A star's mass largely determines its temperature, lifetime and final state.",
+    "links": [
+      {
+        "label": "Stars Explorer",
+        "url": "/stars-view"
+      },
+      {
+        "label": "Local Sky",
+        "url": "/local-sky-view"
+      }
+    ],
+    "visual": "star"
+  },
+  {
+    "id": "black-holes",
+    "title": "What is a black hole?",
+    "category": "Universe",
+    "audience": "Explorer",
+    "summary": "A black hole is a region where gravity is so strong that beyond its event horizon, even light cannot escape.",
+    "analogy": "Think of a river flowing toward a waterfall: beyond a certain point, no swimmer can move upstream fast enough.",
+    "real_example": "Scientists detect black holes through orbiting stars, hot accretion disks, gravitational waves and images of their shadows.",
+    "deep_dive": "A black hole is not a cosmic vacuum cleaner. From far away, its gravity acts like that of any object with the same mass. The event horizon marks a boundary in spacetime, while the surrounding matter can become extremely bright.",
+    "links": [
+      {
+        "label": "Space knowledge graph",
+        "url": "/knowledge-graph-view"
+      },
+      {
+        "label": "Stars Explorer",
+        "url": "/stars-view"
+      }
+    ],
+    "visual": "blackhole"
+  },
+  {
+    "id": "space-weather",
+    "title": "What is space weather?",
+    "category": "Sun",
+    "audience": "Explorer",
+    "summary": "Space weather describes changing conditions caused mainly by the Sun's radiation, solar wind and eruptions.",
+    "analogy": "It is weather for the space around Earth—except the storms are made of particles and magnetic fields.",
+    "real_example": "Strong solar activity can create auroras and can disturb radio, navigation, satellites and power systems.",
+    "deep_dive": "Solar flares release electromagnetic radiation, while coronal mass ejections launch magnetized plasma. Their effects depend on speed, direction and how their magnetic field interacts with Earth's magnetosphere.",
+    "links": [
+      {
+        "label": "Aditya-L1 mission",
+        "url": "/missions-view/aditya-l1"
+      },
+      {
+        "label": "Solar System",
+        "url": "/solar-system-view"
+      }
+    ],
+    "visual": "sun"
+  }
+]

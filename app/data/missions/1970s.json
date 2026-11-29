@@ -1,0 +1,248 @@
+[
+  {
+    "id": "venera-7",
+    "name": "Venera 7",
+    "agency_ids": [
+      "roscosmos"
+    ],
+    "launch_date": "1970-08-17",
+    "status": "completed",
+    "target": "Venus",
+    "category": "planetary-lander",
+    "launch_vehicle": "Molniya-M",
+    "summary": "First spacecraft to transmit data from another planet’s surface.",
+    "importance": "Provided direct measurements from the extreme Venusian environment.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1970-08-17",
+        "title": "Launch / planned launch",
+        "description": "Venera 7 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1970-12-15",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "pioneer-10",
+    "name": "Pioneer 10",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1972-03-02",
+    "status": "completed",
+    "target": "Jupiter / Outer Solar System",
+    "category": "deep-space-probe",
+    "launch_vehicle": "Atlas-Centaur",
+    "summary": "First spacecraft through the asteroid belt and first close study of Jupiter.",
+    "importance": "Pioneered exploration routes to the outer Solar System.",
+    "objectives": [
+      "Investigate Jupiter / Outer Solar System",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1972-03-02",
+        "title": "Launch / planned launch",
+        "description": "Pioneer 10 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2003-01-23",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "skylab",
+    "name": "Skylab",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1973-05-14",
+    "status": "completed",
+    "target": "Earth orbit",
+    "category": "space-station",
+    "launch_vehicle": "Saturn V",
+    "summary": "The first United States space station.",
+    "importance": "Advanced long-duration human spaceflight and solar observations.",
+    "objectives": [
+      "Investigate Earth orbit",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1973-05-14",
+        "title": "Launch / planned launch",
+        "description": "Skylab began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1979-07-11",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "pioneer-11",
+    "name": "Pioneer 11",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1973-04-06",
+    "status": "completed",
+    "target": "Jupiter and Saturn",
+    "category": "deep-space-probe",
+    "launch_vehicle": "Atlas-Centaur",
+    "summary": "First spacecraft to encounter Saturn after a Jupiter flyby.",
+    "importance": "Expanded understanding of the giant planets and their rings.",
+    "objectives": [
+      "Investigate Jupiter and Saturn",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1973-04-06",
+        "title": "Launch / planned launch",
+        "description": "Pioneer 11 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1995-09-30",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "viking-1",
+    "name": "Viking 1",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1975-08-20",
+    "status": "completed",
+    "target": "Mars",
+    "category": "orbiter-lander",
+    "launch_vehicle": "Titan IIIE-Centaur",
+    "summary": "Mars orbiter and lander mission.",
+    "importance": "Returned the first long-lived surface science from Mars.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1975-08-20",
+        "title": "Launch / planned launch",
+        "description": "Viking 1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1982-11-13",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "viking-2",
+    "name": "Viking 2",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1975-09-09",
+    "status": "completed",
+    "target": "Mars",
+    "category": "orbiter-lander",
+    "launch_vehicle": "Titan IIIE-Centaur",
+    "summary": "Second Viking orbiter and lander mission.",
+    "importance": "Extended Mars surface and atmospheric observations.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1975-09-09",
+        "title": "Launch / planned launch",
+        "description": "Viking 2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "1980-07-25",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "voyager-1",
+    "name": "Voyager 1",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1977-09-05",
+    "status": "active",
+    "target": "Outer Solar System and interstellar space",
+    "category": "deep-space-probe",
+    "launch_vehicle": "Titan IIIE-Centaur",
+    "summary": "Studied Jupiter and Saturn before entering interstellar space.",
+    "importance": "Transformed knowledge of the outer planets and became the most distant human-made object.",
+    "objectives": [
+      "Investigate Outer Solar System and interstellar space",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1977-09-05",
+        "title": "Launch / planned launch",
+        "description": "Voyager 1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "voyager-2",
+    "name": "Voyager 2",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "1977-08-20",
+    "status": "active",
+    "target": "Outer planets and interstellar space",
+    "category": "deep-space-probe",
+    "launch_vehicle": "Titan IIIE-Centaur",
+    "summary": "The only spacecraft to visit Uranus and Neptune.",
+    "importance": "Completed the Solar System’s grand tour of all four giant planets.",
+    "objectives": [
+      "Investigate Outer planets and interstellar space",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "1977-08-20",
+        "title": "Launch / planned launch",
+        "description": "Voyager 2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

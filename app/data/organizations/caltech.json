@@ -1,0 +1,26 @@
+{
+  "id": "caltech",
+  "name": "California Institute of Technology",
+  "short_name": "Caltech",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "university",
+  "ownership": "nonprofit",
+  "status": "active",
+  "founded": 1891,
+  "headquarters": "Pasadena, California",
+  "roles": [
+    "scientific_research",
+    "mission_management",
+    "education"
+  ],
+  "sectors": [
+    "planetary_science",
+    "astronomy",
+    "space_engineering"
+  ],
+  "summary": "Research university managing JPL for NASA and contributing to space science and engineering.",
+  "official_url": "https://www.caltech.edu/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

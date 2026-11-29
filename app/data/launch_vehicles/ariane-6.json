@@ -1,0 +1,71 @@
+{
+  "id": "ariane-6",
+  "name": "Ariane 6",
+  "short_name": "Ariane 6",
+  "agency_ids": [
+    "esa",
+    "cnes"
+  ],
+  "country": "Europe",
+  "status": "active",
+  "first_flight": "2024-07-09",
+  "height_m": 62,
+  "liftoff_mass_t": 900,
+  "stages": 2,
+  "summary": "Europe's modular heavy-lift launcher, available with two or four solid boosters and a reignitable cryogenic upper stage.",
+  "configurations": [
+    "Ariane 62",
+    "Ariane 64"
+  ],
+  "payload_capacity": [
+    {
+      "orbit": "Low Earth orbit",
+      "mass_kg": 10300,
+      "qualifier": "Ariane 62"
+    },
+    {
+      "orbit": "Geostationary transfer orbit",
+      "mass_kg": 4500,
+      "qualifier": "Ariane 62"
+    },
+    {
+      "orbit": "Low Earth orbit",
+      "mass_kg": 21600,
+      "qualifier": "Ariane 64"
+    },
+    {
+      "orbit": "Geostationary transfer orbit",
+      "mass_kg": 11500,
+      "qualifier": "Ariane 64"
+    }
+  ],
+  "stages_detail": [
+    {
+      "name": "P120C/P160C boosters",
+      "type": "two or four solid boosters",
+      "engine_ids": [
+        "p120c"
+      ],
+      "propellant": "Solid propellant"
+    },
+    {
+      "name": "Core stage",
+      "type": "cryogenic core",
+      "engine_ids": [
+        "vulcain-2-1"
+      ],
+      "propellant": "Liquid hydrogen / liquid oxygen"
+    },
+    {
+      "name": "Upper stage",
+      "type": "reignitable cryogenic stage",
+      "engine_ids": [
+        "vinci"
+      ],
+      "propellant": "Liquid hydrogen / liquid oxygen"
+    }
+  ],
+  "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview",
+  "launch_history_url": "",
+  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nzsa",
+  "name": "New Zealand Space Agency",
+  "short_name": "NZSA",
+  "country": "New Zealand",
+  "founded": "2016-04-01",
+  "headquarters": "Wellington, New Zealand",
+  "type": "government",
+  "summary": "NZSA is a space organisation serving New Zealand, supporting national or international space science, applications, technology and policy.",
+  "importance": "NZSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.mbie.govt.nz/science-and-technology/space/",
+  "accent": "#60a1ce",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "merlin-1d",
+  "name": "Merlin 1D",
+  "agency_ids": [
+    "spacex"
+  ],
+  "country": "United States",
+  "type": "liquid booster engine",
+  "cycle": "gas generator",
+  "propellant": "RP-1 / liquid oxygen",
+  "used_on": [
+    "falcon-9",
+    "falcon-heavy"
+  ],
+  "summary": "Sea-level Merlin engine used in clusters on Falcon first stages.",
+  "official_url": "https://www.spacex.com/vehicles/falcon-9/"
+}

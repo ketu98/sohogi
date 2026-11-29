@@ -1,0 +1,25 @@
+{
+  "id": "faa-ast",
+  "name": "FAA Office of Commercial Space Transportation",
+  "short_name": "FAA AST",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "regulator",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1984,
+  "headquarters": "Washington, D.C.",
+  "roles": [
+    "launch_regulator",
+    "reentry_regulator",
+    "spaceport_regulator"
+  ],
+  "sectors": [
+    "regulation",
+    "commercial_space_transportation"
+  ],
+  "summary": "U.S. regulator for commercial launch, reentry and licensed spaceport operations.",
+  "official_url": "https://www.faa.gov/space",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

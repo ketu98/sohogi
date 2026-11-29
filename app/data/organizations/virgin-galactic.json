@@ -1,0 +1,24 @@
+{
+  "id": "virgin-galactic",
+  "name": "Virgin Galactic Holdings, Inc.",
+  "short_name": "Virgin Galactic",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "development",
+  "founded": 2004,
+  "headquarters": "Orange County, California",
+  "roles": [
+    "human_spaceflight_operator",
+    "space_tourism_provider"
+  ],
+  "sectors": [
+    "suborbital_human_spaceflight",
+    "space_tourism"
+  ],
+  "summary": "Commercial suborbital human-spaceflight and research-flight company.",
+  "official_url": "https://www.virgingalactic.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

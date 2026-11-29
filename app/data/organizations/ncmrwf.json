@@ -1,0 +1,27 @@
+{
+  "id": "ncmrwf",
+  "name": "National Centre for Medium Range Weather Forecasting",
+  "short_name": "NCMRWF",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_research_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1988,
+  "headquarters": "Noida, India",
+  "roles": [
+    "numerical_weather_prediction",
+    "hpc_weather_modelling",
+    "satellite_data_assimilation"
+  ],
+  "sectors": [
+    "meteorology",
+    "high_performance_computing",
+    "earth_observation_data"
+  ],
+  "summary": "Research centre using HPC and satellite-data assimilation for numerical weather prediction.",
+  "official_url": "https://www.ncmrwf.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "enabling"
+}

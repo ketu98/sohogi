@@ -1,0 +1,17 @@
+{
+  "id": "vinci",
+  "name": "Vinci",
+  "agency_ids": [
+    "esa",
+    "cnes"
+  ],
+  "country": "Europe",
+  "type": "reignitable cryogenic upper-stage engine",
+  "cycle": "expander",
+  "propellant": "Liquid hydrogen / liquid oxygen",
+  "used_on": [
+    "ariane-6"
+  ],
+  "summary": "Reignitable Ariane 6 upper-stage engine supporting multiple payload deployments and controlled upper-stage disposal.",
+  "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane/Ariane_6_stands_tall_on_its_launch_pad"
+}

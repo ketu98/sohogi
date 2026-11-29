@@ -1,0 +1,26 @@
+{
+  "id": "maxar",
+  "name": "Maxar Technologies Inc.",
+  "short_name": "Maxar",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2017,
+  "headquarters": "Westminster, Colorado",
+  "roles": [
+    "satellite_manufacturer",
+    "earth_observation_provider",
+    "space_infrastructure_provider"
+  ],
+  "sectors": [
+    "earth_observation",
+    "spacecraft_manufacturing",
+    "geospatial_intelligence"
+  ],
+  "summary": "Provider of Earth imagery, geospatial intelligence and space systems.",
+  "official_url": "https://www.maxar.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

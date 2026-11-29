@@ -1,0 +1,28 @@
+{
+  "id": "iisu",
+  "name": "ISRO Inertial Systems Unit",
+  "short_name": "IISU",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Thiruvananthapuram, India",
+  "roles": [
+    "inertial_navigation",
+    "guidance_systems",
+    "avionics_components"
+  ],
+  "sectors": [
+    "navigation",
+    "guidance",
+    "avionics"
+  ],
+  "summary": "ISRO unit developing inertial sensors and systems for launch vehicles and spacecraft.",
+  "official_url": "https://www.isro.gov.in/IISU.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "supporting",
+  "parent_organization_id": "isro"
+}

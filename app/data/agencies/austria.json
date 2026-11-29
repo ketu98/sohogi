@@ -1,0 +1,15 @@
+{
+  "id": "austria",
+  "name": "Austrian Research Promotion Agency Space",
+  "short_name": "ALR",
+  "country": "Austria",
+  "founded": "1972-01-01",
+  "headquarters": "Vienna, Austria",
+  "type": "government programme",
+  "summary": "ALR is a space organisation serving Austria, supporting national or international space science, applications, technology and policy.",
+  "importance": "ALR contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.ffg.at/en/space",
+  "accent": "#6d91ca",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

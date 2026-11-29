@@ -1,0 +1,25 @@
+{
+  "id": "eumetsat",
+  "name": "European Organisation for the Exploitation of Meteorological Satellites",
+  "short_name": "EUMETSAT",
+  "country": "Intergovernmental",
+  "region": "Europe",
+  "organization_type": "intergovernmental_organization",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "weather_satellite_operator",
+    "climate_data_provider"
+  ],
+  "sectors": [
+    "meteorology",
+    "earth_observation"
+  ],
+  "summary": "Intergovernmental operator of European meteorological satellites.",
+  "official_url": "https://www.eumetsat.int/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "vtm-thruster",
+  "name": "Velocity Trimming Module Thruster",
+  "agency_ids": [
+    "isro"
+  ],
+  "country": "India",
+  "type": "liquid orbital insertion thruster",
+  "cycle": "liquid",
+  "propellant": "Liquid propulsion",
+  "used_on": [
+    "sslv"
+  ],
+  "summary": "Final velocity trimming and precise orbital-injection system for SSLV.",
+  "official_url": "https://www.isro.gov.in/SSLV.html"
+}

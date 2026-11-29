@@ -1,0 +1,25 @@
+{
+  "id": "esa-ecsat",
+  "name": "European Centre for Space Applications and Telecommunications",
+  "short_name": "ECSAT",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "telecommunications_research",
+    "applications_development"
+  ],
+  "sectors": [
+    "telecommunications",
+    "applications"
+  ],
+  "summary": "ESA centre for telecommunications and integrated applications.",
+  "official_url": "https://www.esa.int/About_Us/ECSAT",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "esa"
+}

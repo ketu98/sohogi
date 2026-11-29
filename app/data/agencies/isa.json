@@ -1,0 +1,15 @@
+{
+  "id": "isa",
+  "name": "Israel Space Agency",
+  "short_name": "ISA",
+  "country": "Israel",
+  "founded": "1983-01-01",
+  "headquarters": "Tel Aviv, Israel",
+  "type": "government",
+  "summary": "ISA is a space organisation serving Israel, supporting national or international space science, applications, technology and policy.",
+  "importance": "ISA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.space.gov.il/",
+  "accent": "#4f8fd8",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

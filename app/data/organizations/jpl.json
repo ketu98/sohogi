@@ -1,0 +1,27 @@
+{
+  "id": "jpl",
+  "name": "Jet Propulsion Laboratory",
+  "short_name": "JPL",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "research_laboratory",
+  "ownership": "government_funded",
+  "status": "active",
+  "founded": 1936,
+  "headquarters": "Pasadena, California",
+  "roles": [
+    "mission_design",
+    "spacecraft_development",
+    "deep_space_operations",
+    "scientific_research"
+  ],
+  "sectors": [
+    "planetary_science",
+    "earth_science",
+    "deep_space_network"
+  ],
+  "summary": "NASA research and mission center managed by Caltech, specialising in robotic exploration.",
+  "official_url": "https://www.jpl.nasa.gov/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "csa",
+  "name": "Canadian Space Agency",
+  "short_name": "CSA",
+  "country": "Canada",
+  "founded": "1989-03-01",
+  "headquarters": "Longueuil, Canada",
+  "type": "government",
+  "summary": "CSA is a space organisation serving Canada, supporting national or international space science, applications, technology and policy.",
+  "importance": "CSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.asc-csa.gc.ca/",
+  "accent": "#ed4c5c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

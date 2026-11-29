@@ -1,0 +1,29 @@
+{
+  "id": "nrsc",
+  "name": "National Remote Sensing Centre",
+  "short_name": "NRSC",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Hyderabad, India",
+  "roles": [
+    "earth_observation_data",
+    "remote_sensing_applications",
+    "geospatial_services",
+    "disaster_support"
+  ],
+  "sectors": [
+    "earth_observation",
+    "geospatial_data",
+    "disaster_management"
+  ],
+  "summary": "ISRO centre responsible for satellite remote-sensing data acquisition, processing, distribution and applications.",
+  "official_url": "https://www.isro.gov.in/NRSC.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

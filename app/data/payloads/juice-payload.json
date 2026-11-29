@@ -1,0 +1,23 @@
+{
+  "id": "juice-payload",
+  "mission_id": "juice",
+  "name": "JUICE spacecraft",
+  "type": "Jupiter icy-moons orbiter",
+  "mass_kg": 6070,
+  "launcher_id": "ariane-6",
+  "launcher_note": "Actually launched by Ariane 5; retained separately from current Ariane 6 family.",
+  "components": [],
+  "instruments": [
+    "3GM",
+    "GALA",
+    "JANUS",
+    "J-MAG",
+    "MAJIS",
+    "PEP",
+    "RIME",
+    "RPWI",
+    "SWI",
+    "UVS"
+  ],
+  "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Juice"
+}

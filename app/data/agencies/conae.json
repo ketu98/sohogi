@@ -1,0 +1,15 @@
+{
+  "id": "conae",
+  "name": "National Space Activities Commission",
+  "short_name": "CONAE",
+  "country": "Argentina",
+  "founded": "1991-05-28",
+  "headquarters": "Buenos Aires, Argentina",
+  "type": "government",
+  "summary": "CONAE is a space organisation serving Argentina, supporting national or international space science, applications, technology and policy.",
+  "importance": "CONAE contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.argentina.gob.ar/ciencia/conae",
+  "accent": "#68a4d6",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

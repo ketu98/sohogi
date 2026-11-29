@@ -1,0 +1,26 @@
+{
+  "id": "kasi",
+  "name": "Korea Astronomy and Space Science Institute",
+  "short_name": "KASI",
+  "country": "South Korea",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "astronomy_research",
+    "space_science",
+    "observatory_operations"
+  ],
+  "sectors": [
+    "astronomy",
+    "space_science"
+  ],
+  "summary": "South Korean national research institute for astronomy and space science.",
+  "official_url": "https://www.kasi.re.kr/eng/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": true,
+  "parent_organization_id": null
+}

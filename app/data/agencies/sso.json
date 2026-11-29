@@ -1,0 +1,15 @@
+{
+  "id": "sso",
+  "name": "Swiss Space Office",
+  "short_name": "SSO",
+  "country": "Switzerland",
+  "founded": "1998-01-01",
+  "headquarters": "Bern, Switzerland",
+  "type": "government office",
+  "summary": "SSO is a space organisation serving Switzerland, supporting national or international space science, applications, technology and policy.",
+  "importance": "SSO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.sbfi.admin.ch/",
+  "accent": "#718fc5",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

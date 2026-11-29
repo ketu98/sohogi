@@ -1,0 +1,15 @@
+{
+  "id": "ksa",
+  "name": "Korea AeroSpace Administration",
+  "short_name": "KASA",
+  "country": "South Korea",
+  "founded": "2024-05-27",
+  "headquarters": "Sacheon, South Korea",
+  "type": "government",
+  "summary": "KASA is a space organisation serving South Korea, supporting national or international space science, applications, technology and policy.",
+  "importance": "KASA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.kasa.go.kr/",
+  "accent": "#4b82d1",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

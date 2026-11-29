@@ -1,0 +1,28 @@
+{
+  "id": "mtar-technologies",
+  "name": "MTAR Technologies Limited",
+  "short_name": "MTAR",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 1970,
+  "headquarters": "Hyderabad, India",
+  "roles": [
+    "precision_manufacturing",
+    "rocket_engine_components",
+    "cryogenic_components",
+    "space_hardware"
+  ],
+  "sectors": [
+    "space_manufacturing",
+    "propulsion_components",
+    "precision_engineering"
+  ],
+  "summary": "Precision engineering company producing mission-critical assemblies for space, nuclear and clean-energy sectors.",
+  "official_url": "https://www.mtar.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "supporting"
+}

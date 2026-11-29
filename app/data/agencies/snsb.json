@@ -1,0 +1,15 @@
+{
+  "id": "snsb",
+  "name": "Swedish National Space Agency",
+  "short_name": "SNSA",
+  "country": "Sweden",
+  "founded": "1972-01-01",
+  "headquarters": "Solna, Sweden",
+  "type": "government",
+  "summary": "SNSA is a space organisation serving Sweden, supporting national or international space science, applications, technology and policy.",
+  "importance": "SNSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.rymdstyrelsen.se/",
+  "accent": "#639bd0",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

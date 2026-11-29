@@ -1,0 +1,30 @@
+{
+  "id": "iist",
+  "name": "Indian Institute of Space Science and Technology",
+  "short_name": "IIST",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "university",
+  "ownership": "government",
+  "status": "active",
+  "founded": 2007,
+  "headquarters": "Thiruvananthapuram, India",
+  "roles": [
+    "space_science_education",
+    "aerospace_research",
+    "payload_research",
+    "human_capital_development"
+  ],
+  "sectors": [
+    "space_science",
+    "aerospace_engineering",
+    "avionics",
+    "education"
+  ],
+  "summary": "Space-focused university under the Department of Space supporting research and workforce development.",
+  "official_url": "https://www.iist.ac.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "supporting",
+  "parent_organization_id": "dos-india"
+}

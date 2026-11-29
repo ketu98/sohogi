@@ -1,0 +1,15 @@
+{
+  "id": "rwanda",
+  "name": "Rwanda Space Agency",
+  "short_name": "RSA",
+  "country": "Rwanda",
+  "founded": "2020-05-18",
+  "headquarters": "Kigali, Rwanda",
+  "type": "government",
+  "summary": "RSA is a space organisation serving Rwanda, supporting national or international space science, applications, technology and policy.",
+  "importance": "RSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://space.gov.rw/",
+  "accent": "#62a17d",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "abe",
+  "name": "Bolivarian Agency for Space Activities",
+  "short_name": "ABAE",
+  "country": "Venezuela",
+  "founded": "2008-01-01",
+  "headquarters": "Caracas, Venezuela",
+  "type": "government",
+  "summary": "ABAE is a space organisation serving Venezuela, supporting national or international space science, applications, technology and policy.",
+  "importance": "ABAE contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "http://www.abae.gob.ve/",
+  "accent": "#54a27c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

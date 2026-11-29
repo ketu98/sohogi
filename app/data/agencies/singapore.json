@@ -1,0 +1,15 @@
+{
+  "id": "singapore",
+  "name": "Office for Space Technology & Industry",
+  "short_name": "OSTIn",
+  "country": "Singapore",
+  "founded": "2013-01-01",
+  "headquarters": "Singapore",
+  "type": "government office",
+  "summary": "OSTIn is a space organisation serving Singapore, supporting national or international space science, applications, technology and policy.",
+  "importance": "OSTIn contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.space.gov.sg/",
+  "accent": "#5d94bd",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

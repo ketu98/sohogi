@@ -1,0 +1,27 @@
+{
+  "id": "dlr-cologne",
+  "name": "DLR Cologne",
+  "short_name": "DLR Cologne",
+  "country": "Germany",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "aerospace_research",
+    "astronaut_training",
+    "propulsion_research"
+  ],
+  "sectors": [
+    "aeronautics",
+    "human_spaceflight",
+    "propulsion"
+  ],
+  "summary": "Major DLR site for aerospace research, astronaut training and propulsion.",
+  "official_url": "https://www.dlr.de/en/cologne",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "dlr"
+}

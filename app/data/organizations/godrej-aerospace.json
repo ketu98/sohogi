@@ -1,0 +1,27 @@
+{
+  "id": "godrej-aerospace",
+  "name": "Godrej Aerospace",
+  "short_name": "Godrej Aerospace",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Mumbai, India",
+  "roles": [
+    "rocket_engine_components",
+    "precision_manufacturing",
+    "aerospace_components"
+  ],
+  "sectors": [
+    "space_manufacturing",
+    "propulsion_components",
+    "precision_engineering"
+  ],
+  "summary": "Indian precision manufacturer producing aerospace and rocket-engine components for national programmes.",
+  "official_url": "https://www.godrejaerospace.com/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "supporting"
+}

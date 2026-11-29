@@ -1,0 +1,465 @@
+[
+  {
+    "id": "mars-odyssey",
+    "name": "2001 Mars Odyssey",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2001-04-07",
+    "status": "active",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Delta II",
+    "summary": "Long-lived Mars orbiter and communications relay.",
+    "importance": "Mapped minerals and near-surface water ice while supporting later missions.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2001-04-07",
+        "title": "Launch / planned launch",
+        "description": "2001 Mars Odyssey began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mars-express",
+    "name": "Mars Express",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2003-06-02",
+    "status": "active",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Soyuz-FG / Fregat",
+    "summary": "ESA’s first planetary mission.",
+    "importance": "Mapped Mars and investigated its subsurface and atmosphere.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2003-06-02",
+        "title": "Launch / planned launch",
+        "description": "Mars Express began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "spirit",
+    "name": "Spirit Rover",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2003-06-10",
+    "status": "completed",
+    "target": "Mars",
+    "category": "rover",
+    "launch_vehicle": "Delta II",
+    "summary": "Mars Exploration Rover at Gusev crater.",
+    "importance": "Found evidence of past water-altered environments.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2003-06-10",
+        "title": "Launch / planned launch",
+        "description": "Spirit Rover began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2010-03-22",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "opportunity",
+    "name": "Opportunity Rover",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2003-07-07",
+    "status": "completed",
+    "target": "Mars",
+    "category": "rover",
+    "launch_vehicle": "Delta II",
+    "summary": "Mars Exploration Rover at Meridiani Planum.",
+    "importance": "Operated for nearly 15 years and confirmed ancient watery conditions.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2003-07-07",
+        "title": "Launch / planned launch",
+        "description": "Opportunity Rover began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2018-06-10",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "hayabusa",
+    "name": "Hayabusa",
+    "agency_ids": [
+      "jaxa"
+    ],
+    "launch_date": "2003-05-09",
+    "status": "completed",
+    "target": "Asteroid Itokawa",
+    "category": "asteroid-sample-return",
+    "launch_vehicle": "M-V",
+    "summary": "First asteroid sample-return mission.",
+    "importance": "Demonstrated ion propulsion, asteroid proximity operations and sample return.",
+    "objectives": [
+      "Investigate Asteroid Itokawa",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2003-05-09",
+        "title": "Launch / planned launch",
+        "description": "Hayabusa began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2010-06-13",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "rosetta",
+    "name": "Rosetta",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2004-03-02",
+    "status": "completed",
+    "target": "Comet 67P/Churyumov–Gerasimenko",
+    "category": "comet-orbiter-lander",
+    "launch_vehicle": "Ariane 5G+",
+    "summary": "Orbited a comet and deployed the Philae lander.",
+    "importance": "Enabled prolonged close-up study of cometary evolution.",
+    "objectives": [
+      "Investigate Comet 67P/Churyumov–Gerasimenko",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2004-03-02",
+        "title": "Launch / planned launch",
+        "description": "Rosetta began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2016-09-30",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "deep-impact",
+    "name": "Deep Impact",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2005-01-12",
+    "status": "completed",
+    "target": "Comet Tempel 1",
+    "category": "comet-impact",
+    "launch_vehicle": "Delta II",
+    "summary": "Released an impactor into a comet nucleus.",
+    "importance": "Exposed subsurface comet material for direct observation.",
+    "objectives": [
+      "Investigate Comet Tempel 1",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2005-01-12",
+        "title": "Launch / planned launch",
+        "description": "Deep Impact began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2013-08-08",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mro",
+    "name": "Mars Reconnaissance Orbiter",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2005-08-12",
+    "status": "active",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Atlas V",
+    "summary": "High-resolution Mars imaging and relay orbiter.",
+    "importance": "Mapped Mars in unprecedented detail and supports surface missions.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2005-08-12",
+        "title": "Launch / planned launch",
+        "description": "Mars Reconnaissance Orbiter began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "venus-express",
+    "name": "Venus Express",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2005-11-09",
+    "status": "completed",
+    "target": "Venus",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Soyuz-FG / Fregat",
+    "summary": "Long-duration study of Venus’s atmosphere.",
+    "importance": "Established modern observations of Venusian atmospheric dynamics.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2005-11-09",
+        "title": "Launch / planned launch",
+        "description": "Venus Express began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2014-12-16",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "new-horizons",
+    "name": "New Horizons",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2006-01-19",
+    "status": "active",
+    "target": "Pluto and Kuiper Belt",
+    "category": "deep-space-probe",
+    "launch_vehicle": "Atlas V",
+    "summary": "First close exploration of Pluto and a Kuiper Belt object.",
+    "importance": "Revealed unexpectedly complex worlds in the outer Solar System.",
+    "objectives": [
+      "Investigate Pluto and Kuiper Belt",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2006-01-19",
+        "title": "Launch / planned launch",
+        "description": "New Horizons began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "hinode",
+    "name": "Hinode",
+    "agency_ids": [
+      "jaxa",
+      "nasa"
+    ],
+    "launch_date": "2006-09-22",
+    "status": "active",
+    "target": "Sun",
+    "category": "solar-observatory",
+    "launch_vehicle": "M-V",
+    "summary": "Solar magnetic-field and corona observatory.",
+    "importance": "Improved understanding of solar magnetism and coronal heating.",
+    "objectives": [
+      "Investigate Sun",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2006-09-22",
+        "title": "Launch / planned launch",
+        "description": "Hinode began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "nasa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "chandrayaan-1",
+    "name": "Chandrayaan-1",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2008-10-22",
+    "status": "completed",
+    "target": "Moon",
+    "category": "lunar-orbiter",
+    "launch_vehicle": "PSLV-XL",
+    "summary": "India’s first lunar mission.",
+    "importance": "Helped confirm water/hydroxyl signatures on the Moon.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2008-10-22",
+        "title": "Launch / planned launch",
+        "description": "Chandrayaan-1 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2009-08-28",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "kepler",
+    "name": "Kepler Space Telescope",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2009-03-07",
+    "status": "completed",
+    "target": "Exoplanets",
+    "category": "space-telescope",
+    "launch_vehicle": "Delta II",
+    "summary": "Transit survey for exoplanets.",
+    "importance": "Demonstrated that planets are common throughout the galaxy.",
+    "objectives": [
+      "Investigate Exoplanets",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2009-03-07",
+        "title": "Launch / planned launch",
+        "description": "Kepler Space Telescope began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2018-10-30",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "lro",
+    "name": "Lunar Reconnaissance Orbiter",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2009-06-18",
+    "status": "active",
+    "target": "Moon",
+    "category": "lunar-orbiter",
+    "launch_vehicle": "Atlas V",
+    "summary": "High-resolution lunar mapping mission.",
+    "importance": "Provides foundational maps for science and future exploration.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2009-06-18",
+        "title": "Launch / planned launch",
+        "description": "Lunar Reconnaissance Orbiter began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "wise",
+    "name": "WISE / NEOWISE",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2009-12-14",
+    "status": "completed",
+    "target": "Infrared sky / Near-Earth objects",
+    "category": "space-telescope",
+    "launch_vehicle": "Delta II",
+    "summary": "All-sky infrared survey later repurposed for asteroid detection.",
+    "importance": "Catalogued hundreds of millions of sources and many near-Earth objects.",
+    "objectives": [
+      "Investigate Infrared sky / Near-Earth objects",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2009-12-14",
+        "title": "Launch / planned launch",
+        "description": "WISE / NEOWISE began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2024-08-08",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "id": "lpsc",
+  "name": "Liquid Propulsion Systems Centre",
+  "short_name": "LPSC",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Valiamala and Bengaluru, India",
+  "roles": [
+    "liquid_propulsion",
+    "cryogenic_propulsion",
+    "propulsion_system_design"
+  ],
+  "sectors": [
+    "rocket_propulsion",
+    "spacecraft_propulsion",
+    "cryogenics"
+  ],
+  "summary": "ISRO centre responsible for liquid and cryogenic propulsion stages and spacecraft propulsion systems.",
+  "official_url": "https://www.isro.gov.in/LPSC.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

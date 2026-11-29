@@ -1,0 +1,27 @@
+{
+  "id": "nasa-goddard",
+  "name": "NASA Goddard Space Flight Center",
+  "short_name": "Goddard",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_development",
+    "earth_science",
+    "mission_operations"
+  ],
+  "sectors": [
+    "earth_observation",
+    "astrophysics",
+    "spacecraft"
+  ],
+  "summary": "NASA centre for Earth science, astrophysics, spacecraft and scientific mission operations.",
+  "official_url": "https://www.nasa.gov/goddard/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "nasa"
+}

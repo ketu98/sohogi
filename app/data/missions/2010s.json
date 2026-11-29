@@ -1,0 +1,513 @@
+[
+  {
+    "id": "akatsuki",
+    "name": "Akatsuki",
+    "agency_ids": [
+      "jaxa"
+    ],
+    "launch_date": "2010-05-20",
+    "status": "active",
+    "target": "Venus",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "H-IIA",
+    "summary": "Venus climate orbiter.",
+    "importance": "Studies global atmospheric circulation and weather on Venus.",
+    "objectives": [
+      "Investigate Venus",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2010-05-20",
+        "title": "Launch / planned launch",
+        "description": "Akatsuki began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "juno",
+    "name": "Juno",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2011-08-05",
+    "status": "active",
+    "target": "Jupiter",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Atlas V",
+    "summary": "Polar orbiter studying Jupiter\u2019s interior and atmosphere.",
+    "importance": "Reveals Jupiter\u2019s deep structure, magnetic field and polar cyclones.",
+    "objectives": [
+      "Investigate Jupiter",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2011-08-05",
+        "title": "Launch / planned launch",
+        "description": "Juno began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "curiosity",
+    "name": "Curiosity / Mars Science Laboratory",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2011-11-26",
+    "status": "active",
+    "target": "Mars",
+    "category": "rover",
+    "launch_vehicle": "Atlas V",
+    "summary": "Large nuclear-powered rover in Gale crater.",
+    "importance": "Established that ancient Mars had habitable environments.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2011-11-26",
+        "title": "Launch / planned launch",
+        "description": "Curiosity / Mars Science Laboratory began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "mangalyaan",
+    "name": "Mars Orbiter Mission",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2013-11-05",
+    "status": "completed",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "PSLV-XL",
+    "summary": "India\u2019s first interplanetary mission.",
+    "importance": "Demonstrated low-cost interplanetary navigation and Mars operations.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2013-11-05",
+        "title": "Launch / planned launch",
+        "description": "Mars Orbiter Mission began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2022-04-01",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "maven",
+    "name": "MAVEN",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2013-11-18",
+    "status": "active",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Atlas V",
+    "summary": "Studies Mars\u2019s upper atmosphere and atmospheric escape.",
+    "importance": "Explains how Mars lost much of its early atmosphere.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2013-11-18",
+        "title": "Launch / planned launch",
+        "description": "MAVEN began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "gaia",
+    "name": "Gaia",
+    "agency_ids": [
+      "esa"
+    ],
+    "launch_date": "2013-12-19",
+    "status": "active",
+    "target": "Milky Way",
+    "category": "space-observatory",
+    "launch_vehicle": "Soyuz-ST-B / Fregat",
+    "summary": "Precision astrometry mission mapping the Galaxy.",
+    "importance": "Created the most detailed multidimensional map of the Milky Way.",
+    "objectives": [
+      "Investigate Milky Way",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2013-12-19",
+        "title": "Launch / planned launch",
+        "description": "Gaia began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "hayabusa2",
+    "name": "Hayabusa2",
+    "agency_ids": [
+      "jaxa"
+    ],
+    "launch_date": "2014-12-03",
+    "status": "active",
+    "target": "Asteroid Ryugu / extended targets",
+    "category": "asteroid-sample-return",
+    "launch_vehicle": "H-IIA",
+    "summary": "Returned samples from carbon-rich asteroid Ryugu.",
+    "importance": "Delivered pristine material from the early Solar System.",
+    "objectives": [
+      "Investigate Asteroid Ryugu / extended targets",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2014-12-03",
+        "title": "Launch / planned launch",
+        "description": "Hayabusa2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "dscovr",
+    "name": "DSCOVR",
+    "agency_ids": [
+      "nasa",
+      "noaa"
+    ],
+    "launch_date": "2015-02-11",
+    "status": "active",
+    "target": "Sun\u2013Earth L1",
+    "category": "space-weather",
+    "launch_vehicle": "Falcon 9",
+    "summary": "Solar-wind monitor and full-disc Earth imager.",
+    "importance": "Supports space-weather warning and Earth observations.",
+    "objectives": [
+      "Investigate Sun\u2013Earth L1",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2015-02-11",
+        "title": "Launch / planned launch",
+        "description": "DSCOVR began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "exomars-tgo",
+    "name": "ExoMars Trace Gas Orbiter",
+    "agency_ids": [
+      "esa",
+      "roscosmos"
+    ],
+    "launch_date": "2016-03-14",
+    "status": "active",
+    "target": "Mars",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Proton-M / Briz-M",
+    "summary": "Studies trace gases and relays Mars surface communications.",
+    "importance": "Improves understanding of the Martian atmosphere and possible methane sources.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2016-03-14",
+        "title": "Launch / planned launch",
+        "description": "ExoMars Trace Gas Orbiter began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "osiris-rex",
+    "name": "OSIRIS-REx / OSIRIS-APEX",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2016-09-08",
+    "status": "active",
+    "target": "Asteroid Bennu and Apophis",
+    "category": "asteroid-sample-return",
+    "launch_vehicle": "Atlas V",
+    "summary": "Returned a sample from Bennu and continues toward Apophis.",
+    "importance": "Provides primitive asteroid material and extended planetary-defence science.",
+    "objectives": [
+      "Investigate Asteroid Bennu and Apophis",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2016-09-08",
+        "title": "Launch / planned launch",
+        "description": "OSIRIS-REx / OSIRIS-APEX began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "falcon-heavy-demo",
+    "name": "Falcon Heavy Demonstration Mission",
+    "agency_ids": [
+      "spacex"
+    ],
+    "partner_agency_ids": [],
+    "status": "completed",
+    "launch_date": "2018-02-06",
+    "launch_window": "",
+    "target": "Heliocentric orbit",
+    "category": "launch-vehicle-demonstration",
+    "summary": "The maiden Falcon Heavy mission demonstrated the heavy-lift launch system.",
+    "importance": "It validated clustered reusable booster operations and heavy-lift capability.",
+    "launch_vehicle": "Falcon Heavy",
+    "official_url": "https://www.spacex.com/launches/fhdemo",
+    "source": "SpaceX",
+    "source_id": "spacex-official",
+    "source_url": "https://www.spacex.com/launches/fhdemo",
+    "data_confidence": "official",
+    "trust_level": "official",
+    "last_verified_at_utc": "2026-08-02T08:32:00+00:00"
+  },
+  {
+    "id": "tess",
+    "name": "TESS",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2018-04-18",
+    "status": "active",
+    "target": "Exoplanets",
+    "category": "space-telescope",
+    "launch_vehicle": "Falcon 9",
+    "summary": "All-sky transit survey for nearby exoplanets.",
+    "importance": "Finds nearby worlds suitable for detailed follow-up.",
+    "objectives": [
+      "Investigate Exoplanets",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2018-04-18",
+        "title": "Launch / planned launch",
+        "description": "TESS began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "insight",
+    "name": "InSight",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2018-05-05",
+    "status": "completed",
+    "target": "Mars",
+    "category": "planetary-lander",
+    "launch_vehicle": "Atlas V",
+    "summary": "Geophysical lander measuring Marsquakes.",
+    "importance": "Revealed the interior structure of Mars.",
+    "objectives": [
+      "Investigate Mars",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2018-05-05",
+        "title": "Launch / planned launch",
+        "description": "InSight began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "end_date": "2022-12-21",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "parker-solar-probe",
+    "name": "Parker Solar Probe",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2018-08-12",
+    "status": "active",
+    "target": "Sun",
+    "category": "solar-probe",
+    "launch_vehicle": "Delta IV Heavy",
+    "summary": "Closest-ever spacecraft to the Sun.",
+    "importance": "Directly samples the solar corona and inner heliosphere.",
+    "objectives": [
+      "Investigate Sun",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2018-08-12",
+        "title": "Launch / planned launch",
+        "description": "Parker Solar Probe began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "bepicolombo",
+    "name": "BepiColombo",
+    "agency_ids": [
+      "esa",
+      "jaxa"
+    ],
+    "launch_date": "2018-10-20",
+    "status": "active",
+    "target": "Mercury",
+    "category": "planetary-orbiter",
+    "launch_vehicle": "Ariane 5 ECA",
+    "summary": "Joint ESA\u2013JAXA mission to Mercury.",
+    "importance": "Will investigate Mercury\u2019s surface, interior, exosphere and magnetosphere.",
+    "objectives": [
+      "Investigate Mercury",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2018-10-20",
+        "title": "Launch / planned launch",
+        "description": "BepiColombo began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "partner_agency_ids": [
+      "jaxa"
+    ],
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "change-4",
+    "name": "Chang\u2019e 4",
+    "agency_ids": [
+      "cnsa"
+    ],
+    "launch_date": "2018-12-07",
+    "status": "active",
+    "target": "Moon far side",
+    "category": "lunar-lander-rover",
+    "launch_vehicle": "Long March 3B",
+    "summary": "First soft landing on the Moon\u2019s far side.",
+    "importance": "Opened in-situ exploration of a previously inaccessible region.",
+    "objectives": [
+      "Investigate Moon far side",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2018-12-07",
+        "title": "Launch / planned launch",
+        "description": "Chang\u2019e 4 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  },
+  {
+    "id": "chandrayaan-2",
+    "name": "Chandrayaan-2",
+    "agency_ids": [
+      "isro"
+    ],
+    "launch_date": "2019-07-22",
+    "status": "active",
+    "target": "Moon",
+    "category": "lunar-orbiter",
+    "launch_vehicle": "GSLV Mk III",
+    "summary": "Lunar orbiter with attempted lander and rover.",
+    "importance": "The orbiter continues high-value lunar remote sensing.",
+    "objectives": [
+      "Investigate Moon",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2019-07-22",
+        "title": "Launch / planned launch",
+        "description": "Chandrayaan-2 began or is scheduled to begin its mission."
+      }
+    ],
+    "official_url": "",
+    "date_precision": "day",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

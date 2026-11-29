@@ -1,0 +1,27 @@
+{
+  "id": "cas",
+  "name": "Chinese Academy of Sciences",
+  "short_name": "CAS",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "scientific_research",
+    "space_science_missions",
+    "observatory_operations"
+  ],
+  "sectors": [
+    "space_science",
+    "astronomy",
+    "earth_science"
+  ],
+  "summary": "China’s national academy operating major scientific institutes and space-science programmes.",
+  "official_url": "https://english.cas.cn/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": true,
+  "parent_organization_id": null
+}

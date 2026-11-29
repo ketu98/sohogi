@@ -1,0 +1,25 @@
+{
+  "id": "stsci",
+  "name": "Space Telescope Science Institute",
+  "short_name": "STScI",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "research_institute",
+  "ownership": "nonprofit",
+  "status": "active",
+  "founded": 1981,
+  "headquarters": "Baltimore, Maryland",
+  "roles": [
+    "observatory_operations",
+    "science_data_archive",
+    "scientific_research"
+  ],
+  "sectors": [
+    "space_astronomy",
+    "data_archives"
+  ],
+  "summary": "Science operations center for major space telescopes including Hubble and Webb.",
+  "official_url": "https://www.stsci.edu/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

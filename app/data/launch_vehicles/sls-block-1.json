@@ -1,0 +1,62 @@
+{
+  "id": "sls-block-1",
+  "name": "Space Launch System Block 1",
+  "short_name": "SLS Block 1",
+  "agency_ids": [
+    "nasa"
+  ],
+  "country": "United States",
+  "status": "active",
+  "first_flight": "2022-11-16",
+  "height_m": 98,
+  "liftoff_mass_t": 2600,
+  "stages": 2,
+  "summary": "NASA's super-heavy-lift launch system for Orion and Artemis missions beyond low Earth orbit.",
+  "configurations": [
+    "Block 1",
+    "Block 1B",
+    "Block 2"
+  ],
+  "payload_capacity": [
+    {
+      "orbit": "Trans-lunar injection / Moon",
+      "mass_kg": 27000,
+      "qualifier": "Block 1, more than"
+    },
+    {
+      "orbit": "Deep space",
+      "mass_kg": 38000,
+      "qualifier": "Block 1B crew configuration"
+    }
+  ],
+  "stages_detail": [
+    {
+      "name": "Solid Rocket Boosters",
+      "type": "two five-segment solid boosters",
+      "engine_ids": [
+        "sls-solid-booster"
+      ],
+      "propellant": "Solid propellant"
+    },
+    {
+      "name": "Core Stage",
+      "type": "cryogenic core",
+      "engine_ids": [
+        "rs-25"
+      ],
+      "engine_count": 4,
+      "propellant": "Liquid hydrogen / liquid oxygen"
+    },
+    {
+      "name": "ICPS",
+      "type": "cryogenic upper stage",
+      "engine_ids": [
+        "rl10"
+      ],
+      "propellant": "Liquid hydrogen / liquid oxygen"
+    }
+  ],
+  "official_url": "https://www.nasa.gov/humans-in-space/space-launch-system/",
+  "launch_history_url": "",
+  "source_verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "calt",
+  "name": "China Academy of Launch Vehicle Technology",
+  "short_name": "CALT",
+  "country": "China",
+  "region": "Asia",
+  "organization_type": "government_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_vehicle_manufacturer",
+    "engine_development"
+  ],
+  "sectors": [
+    "launch_systems",
+    "propulsion"
+  ],
+  "summary": "Major Chinese organization developing Long March launch vehicles.",
+  "official_url": "http://www.calt.com/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": null
+}

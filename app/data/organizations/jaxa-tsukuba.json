@@ -1,0 +1,27 @@
+{
+  "id": "jaxa-tsukuba",
+  "name": "JAXA Tsukuba Space Center",
+  "short_name": "Tsukuba Space Center",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "spacecraft_development",
+    "astronaut_training",
+    "mission_operations"
+  ],
+  "sectors": [
+    "human_spaceflight",
+    "satellites",
+    "mission_control"
+  ],
+  "summary": "JAXA centre for spacecraft development, astronaut activity and mission operations.",
+  "official_url": "https://global.jaxa.jp/about/centers/tksc/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "jaxa"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mbrsc",
+  "name": "Mohammed Bin Rashid Space Centre",
+  "short_name": "MBRSC",
+  "country": "United Arab Emirates",
+  "founded": "2006-01-01",
+  "headquarters": "Dubai, UAE",
+  "type": "government centre",
+  "summary": "MBRSC is a space organisation serving United Arab Emirates, supporting national or international space science, applications, technology and policy.",
+  "importance": "MBRSC contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.mbrsc.ae/",
+  "accent": "#c08d52",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

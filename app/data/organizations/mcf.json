@@ -1,0 +1,28 @@
+{
+  "id": "mcf",
+  "name": "Master Control Facility",
+  "short_name": "MCF",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_space_centre",
+  "ownership": "government",
+  "status": "active",
+  "founded": null,
+  "headquarters": "Hassan and Bhopal, India",
+  "roles": [
+    "satellite_control",
+    "orbit_raising",
+    "station_keeping",
+    "spacecraft_health_monitoring"
+  ],
+  "sectors": [
+    "satellite_operations",
+    "ground_segment"
+  ],
+  "summary": "ISRO facility for post-launch control and in-orbit operations of geostationary and other satellites.",
+  "official_url": "https://www.isro.gov.in/MCF.html",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "direct",
+  "parent_organization_id": "isro"
+}

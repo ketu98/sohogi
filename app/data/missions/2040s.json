@@ -1,0 +1,33 @@
+[
+  {
+    "id": "hwo",
+    "name": "Habitable Worlds Observatory",
+    "agency_ids": [
+      "nasa"
+    ],
+    "launch_date": "2040-01-01",
+    "status": "proposed",
+    "target": "Exoplanets and universe",
+    "category": "space-telescope",
+    "launch_vehicle": "TBD",
+    "summary": "Proposed flagship observatory designed to directly image potentially habitable exoplanets.",
+    "importance": "Would search for atmospheric biosignatures while serving broad astrophysics.",
+    "objectives": [
+      "Investigate Exoplanets and universe",
+      "Return validated scientific and engineering data",
+      "Advance mission technologies and international knowledge"
+    ],
+    "milestones": [
+      {
+        "date": "2040-01-01",
+        "title": "Launch / planned launch",
+        "description": "Concept under development"
+      }
+    ],
+    "official_url": "",
+    "date_precision": "year",
+    "launch_window": "Concept under development",
+    "source_status": "curated-official-reference",
+    "last_reviewed": "2026-08-02"
+  }
+]

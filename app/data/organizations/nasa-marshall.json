@@ -1,0 +1,26 @@
+{
+  "id": "nasa-marshall",
+  "name": "NASA Marshall Space Flight Center",
+  "short_name": "Marshall",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_vehicle_development",
+    "propulsion_research",
+    "space_systems"
+  ],
+  "sectors": [
+    "launch_systems",
+    "propulsion"
+  ],
+  "summary": "NASA centre for launch vehicles, propulsion and exploration systems.",
+  "official_url": "https://www.nasa.gov/marshall/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "nasa"
+}

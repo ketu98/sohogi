@@ -1,0 +1,15 @@
+{
+  "id": "iran",
+  "name": "Iranian Space Agency",
+  "short_name": "ISA Iran",
+  "country": "Iran",
+  "founded": "2004-02-01",
+  "headquarters": "Tehran, Iran",
+  "type": "government",
+  "summary": "ISA Iran is a space organisation serving Iran, supporting national or international space science, applications, technology and policy.",
+  "importance": "ISA Iran contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://isa.ir/",
+  "accent": "#5d9c84",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

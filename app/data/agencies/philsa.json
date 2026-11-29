@@ -1,0 +1,15 @@
+{
+  "id": "philsa",
+  "name": "Philippine Space Agency",
+  "short_name": "PhilSA",
+  "country": "Philippines",
+  "founded": "2019-08-08",
+  "headquarters": "Quezon City, Philippines",
+  "type": "government",
+  "summary": "PhilSA is a space organisation serving Philippines, supporting national or international space science, applications, technology and policy.",
+  "importance": "PhilSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://philsa.gov.ph/",
+  "accent": "#4d91cc",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "esa-esrin",
+  "name": "ESA Centre for Earth Observation",
+  "short_name": "ESRIN",
+  "country": "Italy",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "earth_observation_operations",
+    "data_processing"
+  ],
+  "sectors": [
+    "earth_observation",
+    "data_systems"
+  ],
+  "summary": "ESA centre for Earth observation and associated data systems.",
+  "official_url": "https://www.esa.int/About_Us/ESRIN",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "esa"
+}

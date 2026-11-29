@@ -1,0 +1,15 @@
+{
+  "id": "brin",
+  "name": "National Research and Innovation Agency",
+  "short_name": "BRIN",
+  "country": "Indonesia",
+  "founded": "2021-04-28",
+  "headquarters": "Jakarta, Indonesia",
+  "type": "government",
+  "summary": "BRIN is a space organisation serving Indonesia, supporting national or international space science, applications, technology and policy.",
+  "importance": "BRIN contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://brin.go.id/",
+  "accent": "#579e8c",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

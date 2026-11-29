@@ -1,0 +1,15 @@
+{
+  "id": "sansa",
+  "name": "South African National Space Agency",
+  "short_name": "SANSA",
+  "country": "South Africa",
+  "founded": "2010-12-09",
+  "headquarters": "Pretoria, South Africa",
+  "type": "government",
+  "summary": "SANSA is a space organisation serving South Africa, supporting national or international space science, applications, technology and policy.",
+  "importance": "SANSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.sansa.org.za/",
+  "accent": "#4e9c7d",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

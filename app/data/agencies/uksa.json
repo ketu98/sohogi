@@ -1,0 +1,15 @@
+{
+  "id": "uksa",
+  "name": "UK Space Agency",
+  "short_name": "UKSA",
+  "country": "United Kingdom",
+  "founded": "2010-04-01",
+  "headquarters": "Swindon, United Kingdom",
+  "type": "government",
+  "summary": "UKSA is a space organisation serving United Kingdom, supporting national or international space science, applications, technology and policy.",
+  "importance": "UKSA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.gov.uk/government/organisations/uk-space-agency",
+  "accent": "#6f8cff",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

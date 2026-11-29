@@ -1,0 +1,17 @@
+{
+  "id": "vulcain-2-1",
+  "name": "Vulcain 2.1",
+  "agency_ids": [
+    "esa",
+    "cnes"
+  ],
+  "country": "Europe",
+  "type": "cryogenic core-stage engine",
+  "cycle": "gas generator",
+  "propellant": "Liquid hydrogen / liquid oxygen",
+  "used_on": [
+    "ariane-6"
+  ],
+  "summary": "Ariane 6 core-stage cryogenic engine.",
+  "official_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "artemis-i-payload",
+  "mission_id": "artemis-i",
+  "name": "Orion spacecraft and secondary payloads",
+  "type": "uncrewed lunar test flight",
+  "mass_kg": null,
+  "launcher_id": "sls-block-1",
+  "components": [
+    {
+      "name": "Orion",
+      "role": "Uncrewed spacecraft used to validate deep-space systems."
+    },
+    {
+      "name": "CubeSat secondary payloads",
+      "role": "Science and technology-demonstration spacecraft."
+    }
+  ],
+  "instruments": [],
+  "official_url": "https://www.nasa.gov/mission/artemis-i/"
+}

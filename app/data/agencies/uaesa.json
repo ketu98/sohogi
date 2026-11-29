@@ -1,0 +1,15 @@
+{
+  "id": "uaesa",
+  "name": "UAE Space Agency",
+  "short_name": "UAESA",
+  "country": "United Arab Emirates",
+  "founded": "2014-07-16",
+  "headquarters": "Abu Dhabi, UAE",
+  "type": "government",
+  "summary": "UAESA is a space organisation serving United Arab Emirates, supporting national or international space science, applications, technology and policy.",
+  "importance": "UAESA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://space.gov.ae/",
+  "accent": "#c08d52",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

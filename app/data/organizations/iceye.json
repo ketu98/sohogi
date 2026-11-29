@@ -1,0 +1,25 @@
+{
+  "id": "iceye",
+  "name": "ICEYE Oy",
+  "short_name": "ICEYE",
+  "country": "Finland",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2014,
+  "headquarters": "Espoo, Finland",
+  "roles": [
+    "satellite_operator",
+    "radar_imagery_provider",
+    "space_data_provider"
+  ],
+  "sectors": [
+    "synthetic_aperture_radar",
+    "earth_observation"
+  ],
+  "summary": "Operator of a commercial synthetic-aperture-radar satellite constellation.",
+  "official_url": "https://www.iceye.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

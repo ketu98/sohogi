@@ -1,0 +1,26 @@
+{
+  "id": "asi-matera",
+  "name": "Italian Space Agency Centre for Space Geodesy",
+  "short_name": "CGS Matera",
+  "country": "Italy",
+  "region": "Europe",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "laser_ranging",
+    "geodesy",
+    "ground_station_operations"
+  ],
+  "sectors": [
+    "geodesy",
+    "ground_segment"
+  ],
+  "summary": "ASI centre for space geodesy and satellite laser ranging.",
+  "official_url": "https://www.asi.it/en/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "asi"
+}

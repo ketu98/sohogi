@@ -1,0 +1,26 @@
+{
+  "id": "nrc-herzberg",
+  "name": "NRC Herzberg Astronomy and Astrophysics Research Centre",
+  "short_name": "NRC Herzberg",
+  "country": "Canada",
+  "region": "North America",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "astronomy_research",
+    "observatory_support",
+    "instrument_development"
+  ],
+  "sectors": [
+    "astronomy",
+    "instrumentation"
+  ],
+  "summary": "Canadian national astronomy research centre supporting observatories and instruments.",
+  "official_url": "https://nrc.canada.ca/en/research-development/nrc-facilities/herzberg-astronomy-astrophysics-research-centre",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

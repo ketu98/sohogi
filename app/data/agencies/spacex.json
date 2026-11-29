@@ -1,0 +1,15 @@
+{
+  "id": "spacex",
+  "name": "Space Exploration Technologies Corp.",
+  "short_name": "SpaceX",
+  "country": "United States",
+  "founded": "2002-03-14",
+  "headquarters": "Starbase, Texas",
+  "type": "commercial",
+  "summary": "Commercial aerospace company that develops reusable launch vehicles, Dragon spacecraft, Starlink satellites and the Starship transportation system.",
+  "importance": "SpaceX has advanced orbital-class booster reuse, commercial cargo and crew transportation, rideshare launch services and large-scale satellite deployment.",
+  "official_url": "https://www.spacex.com/",
+  "accent": "#a9b5c8",
+  "registry_source": "Official SpaceX website",
+  "is_featured": true
+}

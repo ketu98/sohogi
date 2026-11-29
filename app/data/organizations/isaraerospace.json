@@ -1,0 +1,24 @@
+{
+  "id": "isaraerospace",
+  "name": "Isar Aerospace SE",
+  "short_name": "Isar Aerospace",
+  "country": "Germany",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2018,
+  "headquarters": "Ottobrunn, Germany",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "small_launch",
+    "commercial_launch"
+  ],
+  "summary": "European launch company developing the Spectrum orbital rocket.",
+  "official_url": "https://www.isaraerospace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

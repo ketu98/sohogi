@@ -1,0 +1,15 @@
+{
+  "id": "aeb",
+  "name": "Brazilian Space Agency",
+  "short_name": "AEB",
+  "country": "Brazil",
+  "founded": "1994-02-10",
+  "headquarters": "Brasília, Brazil",
+  "type": "government",
+  "summary": "AEB is a space organisation serving Brazil, supporting national or international space science, applications, technology and policy.",
+  "importance": "AEB contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.gov.br/aeb/",
+  "accent": "#45a66e",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

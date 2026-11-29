@@ -1,0 +1,26 @@
+{
+  "id": "boeing-space",
+  "name": "Boeing Space, Intelligence & Weapon Systems",
+  "short_name": "Boeing Space",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public",
+  "status": "active",
+  "founded": 1916,
+  "headquarters": "Arlington, Virginia",
+  "roles": [
+    "spacecraft_manufacturer",
+    "satellite_manufacturer",
+    "human_spaceflight_provider"
+  ],
+  "sectors": [
+    "human_spaceflight",
+    "satellites",
+    "launch_systems"
+  ],
+  "summary": "Major aerospace contractor involved in crewed spacecraft, satellites and launch systems.",
+  "official_url": "https://www.boeing.com/space",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

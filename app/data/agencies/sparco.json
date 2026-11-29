@@ -1,0 +1,15 @@
+{
+  "id": "sparco",
+  "name": "Space & Upper Atmosphere Research Commission",
+  "short_name": "SUPARCO",
+  "country": "Pakistan",
+  "founded": "1961-09-16",
+  "headquarters": "Islamabad, Pakistan",
+  "type": "government",
+  "summary": "SUPARCO is a space organisation serving Pakistan, supporting national or international space science, applications, technology and policy.",
+  "importance": "SUPARCO contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://suparco.gov.pk/",
+  "accent": "#4fa27a",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

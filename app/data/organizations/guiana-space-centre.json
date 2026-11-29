@@ -1,0 +1,25 @@
+{
+  "id": "guiana-space-centre",
+  "name": "Guiana Space Centre",
+  "short_name": "CSG",
+  "country": "French Guiana",
+  "region": "South America",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "range_operations",
+    "payload_processing"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "European launch base in French Guiana.",
+  "official_url": "https://centrespatialguyanais.cnes.fr/en",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "cnes"
+}

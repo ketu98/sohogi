@@ -1,0 +1,15 @@
+{
+  "id": "jaxa-official-snapshot",
+  "name": "JAXA Mission Snapshot",
+  "organization": "JAXA",
+  "source_type": "mission_catalogue",
+  "official_url": "https://global.jaxa.jp/projects/",
+  "connector": "manifest",
+  "enabled": true,
+  "trust_level": "official",
+  "refresh_interval_hours": 168,
+  "snapshot_path": "app/data/source_snapshots/jaxa_missions.json",
+  "record_path": "missions",
+  "notes": "Curated JAXA project snapshot with official source links.",
+  "field_mapping": {}
+}

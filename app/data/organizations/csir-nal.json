@@ -1,0 +1,29 @@
+{
+  "id": "csir-nal",
+  "name": "CSIR-National Aerospace Laboratories",
+  "short_name": "CSIR-NAL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_r_and_d_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1959,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "aerospace_research",
+    "wind_tunnel_testing",
+    "materials_research",
+    "flight_systems"
+  ],
+  "sectors": [
+    "aerodynamics",
+    "aerospace",
+    "materials",
+    "testing"
+  ],
+  "summary": "India’s civil aerospace R&D laboratory with aerodynamics, structures, materials and testing capabilities relevant to launch and flight systems.",
+  "official_url": "https://www.nal.res.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "supporting"
+}

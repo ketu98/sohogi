@@ -1,0 +1,25 @@
+{
+  "id": "safran-aircraft-engines-space",
+  "name": "Safran Space Propulsion",
+  "short_name": "Safran Space",
+  "country": "France",
+  "region": "Europe",
+  "organization_type": "aerospace_contractor",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "engine_manufacturer",
+    "space_propulsion_supplier"
+  ],
+  "sectors": [
+    "propulsion",
+    "aerospace_manufacturing"
+  ],
+  "summary": "French industrial organization supplying rocket propulsion and space equipment.",
+  "official_url": "https://www.safran-group.com/markets/space",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": null
+}

@@ -1,0 +1,92 @@
+{
+  "apollo-11": {
+    "url": "https://www.nasa.gov/mission/apollo-11/",
+    "label": "Official NASA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218885+00:00"
+  },
+  "europa-clipper": {
+    "url": "https://science.nasa.gov/mission/europa-clipper/",
+    "label": "Official NASA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218898+00:00"
+  },
+  "rosetta": {
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta",
+    "label": "Official ESA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218900+00:00"
+  },
+  "chandrayaan-3": {
+    "url": "https://www.isro.gov.in/Chandrayaan3_Details.html",
+    "label": "Official ISRO mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218902+00:00"
+  },
+  "aditya-l1": {
+    "url": "https://www.isro.gov.in/Aditya_L1.html",
+    "label": "Official ISRO mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218904+00:00"
+  },
+  "slim": {
+    "url": "https://global.jaxa.jp/projects/sas/slim/",
+    "label": "Official JAXA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218905+00:00"
+  },
+  "hayabusa2": {
+    "url": "https://global.jaxa.jp/projects/sas/hayabusa2/",
+    "label": "Official JAXA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218907+00:00"
+  },
+  "mmx": {
+    "url": "https://global.jaxa.jp/projects/sas/mmx/",
+    "label": "Official JAXA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218908+00:00"
+  },
+  "juice": {
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice",
+    "label": "Official ESA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218910+00:00"
+  },
+  "plato": {
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Plato",
+    "label": "Official ESA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218911+00:00"
+  },
+  "dragonfly": {
+    "url": "https://science.nasa.gov/mission/dragonfly/",
+    "label": "Official NASA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218913+00:00"
+  },
+  "artemis-ii": {
+    "url": "https://www.nasa.gov/mission/artemis-ii/",
+    "label": "Official NASA mission page",
+    "verified_at_utc": "2026-08-02T07:46:23.218915+00:00"
+  },
+  "gaganyaan": {
+    "url": "https://www.isro.gov.in/Gaganyaan.html",
+    "label": "Official ISRO programme page",
+    "verified_at_utc": "2026-08-02T07:46:23.218916+00:00"
+  },
+  "mars-orbiter-mission": {
+    "url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html",
+    "label": "Official ISRO mission page",
+    "verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+  },
+  "artemis-i": {
+    "url": "https://www.nasa.gov/mission/artemis-i/",
+    "label": "Official NASA mission page",
+    "verified_at_utc": "2026-08-02T08:12:55.563952+00:00"
+  },
+  "falcon-heavy-demo": {
+    "url": "https://www.spacex.com/launches/fhdemo",
+    "label": "Official SpaceX mission page",
+    "verified_at_utc": "2026-08-02T08:32:00+00:00"
+  },
+  "crew-12": {
+    "url": "https://www.spacex.com/launches/crew12",
+    "label": "Official SpaceX mission page",
+    "verified_at_utc": "2026-08-02T08:32:00+00:00"
+  },
+  "transporter-16": {
+    "url": "https://www.spacex.com/launches/transporter16",
+    "label": "Official SpaceX mission page",
+    "verified_at_utc": "2026-08-02T08:32:00+00:00"
+  }
+}

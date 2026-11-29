@@ -1,0 +1,15 @@
+{
+  "id": "ptspace",
+  "name": "Portugal Space",
+  "short_name": "Portugal Space",
+  "country": "Portugal",
+  "founded": "2019-03-18",
+  "headquarters": "Santa Maria, Portugal",
+  "type": "government",
+  "summary": "Portugal Space is a space organisation serving Portugal, supporting national or international space science, applications, technology and policy.",
+  "importance": "Portugal Space contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://ptspace.pt/",
+  "accent": "#5d97cc",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

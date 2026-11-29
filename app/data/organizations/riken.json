@@ -1,0 +1,27 @@
+{
+  "id": "riken",
+  "name": "RIKEN",
+  "short_name": "RIKEN",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "scientific_research",
+    "high_performance_computing",
+    "instrument_development"
+  ],
+  "sectors": [
+    "hpc",
+    "astrophysics",
+    "materials"
+  ],
+  "summary": "Japanese research institute supporting advanced computing and space-related science.",
+  "official_url": "https://www.riken.jp/en/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

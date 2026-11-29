@@ -1,0 +1,26 @@
+{
+  "id": "csiro-space-astronomy",
+  "name": "CSIRO Space and Astronomy",
+  "short_name": "CSIRO Space",
+  "country": "Australia",
+  "region": "Oceania",
+  "organization_type": "research_institute",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "radio_astronomy",
+    "ground_station_operations",
+    "space_research"
+  ],
+  "sectors": [
+    "astronomy",
+    "ground_segment"
+  ],
+  "summary": "Australian national research capability for radio astronomy and space systems.",
+  "official_url": "https://www.csiro.au/en/about/challenges-missions/space",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": true,
+  "parent_organization_id": null
+}

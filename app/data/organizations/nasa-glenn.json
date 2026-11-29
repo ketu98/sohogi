@@ -1,0 +1,27 @@
+{
+  "id": "nasa-glenn",
+  "name": "NASA Glenn Research Center",
+  "short_name": "Glenn",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "propulsion_research",
+    "power_systems",
+    "communications_research"
+  ],
+  "sectors": [
+    "propulsion",
+    "space_power",
+    "communications"
+  ],
+  "summary": "NASA centre for propulsion, power, communications and microgravity research.",
+  "official_url": "https://www.nasa.gov/glenn/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "nasa"
+}

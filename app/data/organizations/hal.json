@@ -1,0 +1,28 @@
+{
+  "id": "hal",
+  "name": "Hindustan Aeronautics Limited",
+  "short_name": "HAL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_owned_company",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1940,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "aerospace_manufacturing",
+    "structures_manufacturing",
+    "engine_manufacturing",
+    "systems_integration"
+  ],
+  "sectors": [
+    "aerospace_manufacturing",
+    "propulsion",
+    "structures"
+  ],
+  "summary": "Major aerospace manufacturer whose precision manufacturing and systems capabilities support India’s broader aerospace and space supply chains.",
+  "official_url": "https://hal-india.co.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "supporting"
+}

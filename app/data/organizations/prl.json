@@ -1,0 +1,30 @@
+{
+  "id": "prl",
+  "name": "Physical Research Laboratory",
+  "short_name": "PRL",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "research_institute",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1947,
+  "headquarters": "Ahmedabad, India",
+  "roles": [
+    "planetary_science_research",
+    "space_physics_research",
+    "astronomy_research",
+    "instrument_development"
+  ],
+  "sectors": [
+    "planetary_science",
+    "astronomy",
+    "solar_physics",
+    "geosciences"
+  ],
+  "summary": "Department of Space research institute conducting planetary, space, atmospheric and astronomical science.",
+  "official_url": "https://www.prl.res.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct",
+  "parent_organization_id": "dos-india"
+}

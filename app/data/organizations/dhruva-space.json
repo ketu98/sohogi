@@ -1,0 +1,28 @@
+{
+  "id": "dhruva-space",
+  "name": "Dhruva Space Private Limited",
+  "short_name": "Dhruva Space",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2012,
+  "headquarters": "Hyderabad, India",
+  "roles": [
+    "satellite_platform_provider",
+    "satellite_manufacturer",
+    "ground_station_provider",
+    "mission_services"
+  ],
+  "sectors": [
+    "small_satellites",
+    "spacecraft_platforms",
+    "ground_segment"
+  ],
+  "summary": "Indian full-stack space engineering company providing satellite platforms, deployment systems and ground infrastructure.",
+  "official_url": "https://www.dhruvaspace.com/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

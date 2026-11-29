@@ -1,0 +1,27 @@
+{
+  "id": "ada-india",
+  "name": "Aeronautical Development Agency",
+  "short_name": "ADA",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_aerospace_design_agency",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1984,
+  "headquarters": "Bengaluru, India",
+  "roles": [
+    "aerospace_system_design",
+    "flight_control_development",
+    "systems_integration"
+  ],
+  "sectors": [
+    "aerospace",
+    "avionics",
+    "systems_engineering"
+  ],
+  "summary": "Government design agency for advanced aerospace systems, contributing capabilities in avionics, structures and systems integration.",
+  "official_url": "https://www.ada.gov.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": false,
+  "space_relevance": "supporting"
+}

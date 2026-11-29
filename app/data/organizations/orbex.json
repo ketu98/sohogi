@@ -1,0 +1,24 @@
+{
+  "id": "orbex",
+  "name": "Orbital Express Launch Ltd.",
+  "short_name": "Orbex",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "development",
+  "founded": 2015,
+  "headquarters": "Forres, Scotland",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer"
+  ],
+  "sectors": [
+    "small_launch",
+    "low_carbon_launch"
+  ],
+  "summary": "European company developing the Prime small-satellite launcher.",
+  "official_url": "https://orbex.space/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

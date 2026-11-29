@@ -1,0 +1,27 @@
+{
+  "id": "llnl",
+  "name": "Lawrence Livermore National Laboratory",
+  "short_name": "LLNL",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "government_laboratory",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "high_performance_computing",
+    "instrument_development",
+    "space_science"
+  ],
+  "sectors": [
+    "hpc",
+    "sensors",
+    "planetary_defense"
+  ],
+  "summary": "US national laboratory contributing computing, sensors and planetary-defense research.",
+  "official_url": "https://www.llnl.gov/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

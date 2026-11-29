@@ -1,0 +1,15 @@
+{
+  "id": "oman",
+  "name": "National Space Programme",
+  "short_name": "Oman Space",
+  "country": "Oman",
+  "founded": "2022-01-01",
+  "headquarters": "Muscat, Oman",
+  "type": "government programme",
+  "summary": "Oman Space is a space organisation serving Oman, supporting national or international space science, applications, technology and policy.",
+  "importance": "Oman Space contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.mtcit.gov.om/",
+  "accent": "#b28f5d",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": false
+}

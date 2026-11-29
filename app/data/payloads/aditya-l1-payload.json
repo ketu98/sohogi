@@ -1,0 +1,19 @@
+{
+  "id": "aditya-l1-payload",
+  "mission_id": "aditya-l1",
+  "name": "Aditya-L1 solar observatory",
+  "type": "solar and space-weather observatory",
+  "mass_kg": 1480.7,
+  "launcher_id": "pslv",
+  "components": [],
+  "instruments": [
+    "VELC",
+    "SUIT",
+    "SoLEXS",
+    "HEL1OS",
+    "ASPEX",
+    "PAPA",
+    "Advanced Tri-axial High Resolution Digital Magnetometers"
+  ],
+  "official_url": "https://www.isro.gov.in/Aditya_L1.html"
+}

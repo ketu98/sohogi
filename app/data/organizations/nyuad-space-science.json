@@ -1,0 +1,25 @@
+{
+  "id": "nyuad-space-science",
+  "name": "NYU Abu Dhabi Center for Space Science",
+  "short_name": "NYUAD CSS",
+  "country": "United Arab Emirates",
+  "region": "Middle East",
+  "organization_type": "university",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "space_science_research",
+    "education"
+  ],
+  "sectors": [
+    "space_science",
+    "astronomy"
+  ],
+  "summary": "Academic centre conducting space science and astrophysics research.",
+  "official_url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/center-for-space-science.html",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "enabling",
+  "featured": false,
+  "parent_organization_id": null
+}

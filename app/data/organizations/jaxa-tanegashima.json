@@ -1,0 +1,24 @@
+{
+  "id": "jaxa-tanegashima",
+  "name": "JAXA Tanegashima Space Center",
+  "short_name": "Tanegashima Space Center",
+  "country": "Japan",
+  "region": "Asia",
+  "organization_type": "launch_site",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "launch_site_operator",
+    "range_operations"
+  ],
+  "sectors": [
+    "launch_operations"
+  ],
+  "summary": "Japan’s principal orbital launch site.",
+  "official_url": "https://global.jaxa.jp/about/centers/tnsc/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": true,
+  "parent_organization_id": "jaxa"
+}

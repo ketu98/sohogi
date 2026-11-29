@@ -1,0 +1,15 @@
+{
+  "id": "esa-official-snapshot",
+  "name": "ESA Mission Navigator Snapshot",
+  "organization": "ESA",
+  "source_type": "mission_catalogue",
+  "official_url": "https://www.esa.int/Science_Exploration/Space_Science/Our_missions",
+  "connector": "manifest",
+  "enabled": true,
+  "trust_level": "official",
+  "refresh_interval_hours": 168,
+  "snapshot_path": "app/data/source_snapshots/esa_missions.json",
+  "record_path": "missions",
+  "notes": "Curated ESA mission snapshot with official source links.",
+  "field_mapping": {}
+}

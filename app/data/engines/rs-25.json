@@ -1,0 +1,16 @@
+{
+  "id": "rs-25",
+  "name": "RS-25",
+  "agency_ids": [
+    "nasa"
+  ],
+  "country": "United States",
+  "type": "cryogenic core-stage engine",
+  "cycle": "staged combustion",
+  "propellant": "Liquid hydrogen / liquid oxygen",
+  "used_on": [
+    "sls-block-1"
+  ],
+  "summary": "Four RS-25 engines power the SLS core stage.",
+  "official_url": "https://www.nasa.gov/reference/space-launch-system-rs-25-core-stage-engine/"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "blacksky",
+  "name": "BlackSky Technology Inc.",
+  "short_name": "BlackSky",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 2014,
+  "headquarters": "Herndon, Virginia",
+  "roles": [
+    "satellite_operator",
+    "earth_observation_provider",
+    "analytics_provider"
+  ],
+  "sectors": [
+    "earth_observation",
+    "real_time_intelligence"
+  ],
+  "summary": "Provider of high-revisit satellite imagery and geospatial analytics.",
+  "official_url": "https://www.blacksky.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

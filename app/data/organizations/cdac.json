@@ -1,0 +1,32 @@
+{
+  "id": "cdac",
+  "name": "Centre for Development of Advanced Computing",
+  "short_name": "C-DAC",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "government_r_and_d_organization",
+  "ownership": "government",
+  "status": "active",
+  "founded": 1988,
+  "headquarters": "Pune, India",
+  "roles": [
+    "high_performance_computing",
+    "ai_and_data_platforms",
+    "strategic_electronics",
+    "cybersecurity_provider",
+    "simulation_platform_provider"
+  ],
+  "sectors": [
+    "high_performance_computing",
+    "artificial_intelligence",
+    "strategic_electronics",
+    "cybersecurity",
+    "scientific_computing",
+    "geospatial_computing"
+  ],
+  "summary": "MeitY research and development organization whose HPC, AI, strategic electronics, cybersecurity and scientific-computing capabilities can support space research, mission simulation and large-scale Earth-observation data processing.",
+  "official_url": "https://www.cdac.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "enabling"
+}

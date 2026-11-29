@@ -1,0 +1,27 @@
+{
+  "id": "firefly-aerospace",
+  "name": "Firefly Aerospace",
+  "short_name": "Firefly",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2017,
+  "headquarters": "Cedar Park, Texas",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer",
+    "lunar_lander_provider",
+    "orbital_vehicle_provider"
+  ],
+  "sectors": [
+    "small_launch",
+    "lunar_exploration",
+    "orbital_transfer"
+  ],
+  "summary": "Space transportation company developing Alpha launch vehicles, Blue Ghost lunar landers and Elytra orbital vehicles.",
+  "official_url": "https://fireflyspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": true
+}

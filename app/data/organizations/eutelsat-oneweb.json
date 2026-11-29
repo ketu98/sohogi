@@ -1,0 +1,24 @@
+{
+  "id": "eutelsat-oneweb",
+  "name": "Eutelsat Group",
+  "short_name": "Eutelsat OneWeb",
+  "country": "France / United Kingdom",
+  "region": "Europe",
+  "organization_type": "commercial_company",
+  "ownership": "public",
+  "status": "active",
+  "founded": 1977,
+  "headquarters": "Paris, France",
+  "roles": [
+    "satellite_operator",
+    "communications_provider"
+  ],
+  "sectors": [
+    "satellite_communications",
+    "broadband"
+  ],
+  "summary": "Operator of geostationary and low-Earth-orbit communications satellites.",
+  "official_url": "https://www.eutelsat.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

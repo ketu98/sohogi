@@ -1,0 +1,26 @@
+{
+  "id": "nasa-stennis",
+  "name": "NASA Stennis Space Center",
+  "short_name": "Stennis",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "space_agency_centre",
+  "ownership": "government",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "rocket_engine_testing",
+    "remote_sensing",
+    "shared_services"
+  ],
+  "sectors": [
+    "propulsion_testing",
+    "earth_observation"
+  ],
+  "summary": "NASA propulsion test centre and federal science campus.",
+  "official_url": "https://www.nasa.gov/stennis/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "direct",
+  "featured": false,
+  "parent_organization_id": "nasa"
+}

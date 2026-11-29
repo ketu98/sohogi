@@ -1,0 +1,16 @@
+{
+  "id": "le-5b",
+  "name": "LE-5B",
+  "agency_ids": [
+    "jaxa"
+  ],
+  "country": "Japan",
+  "type": "cryogenic upper-stage engine",
+  "cycle": "expander bleed",
+  "propellant": "Liquid hydrogen / liquid oxygen",
+  "used_on": [
+    "h-iia"
+  ],
+  "summary": "H-IIA second-stage engine.",
+  "official_url": "https://global.jaxa.jp/projects/rockets/h2a/"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "space-surveillance-telescope-australia",
+  "name": "Space Surveillance Telescope Australia",
+  "short_name": "SST Australia",
+  "country": "Australia",
+  "region": "Oceania",
+  "organization_type": "observatory",
+  "ownership": "public_or_private",
+  "status": "active",
+  "headquarters": "",
+  "roles": [
+    "space_domain_awareness",
+    "optical_tracking"
+  ],
+  "sectors": [
+    "space_tracking",
+    "space_sustainability"
+  ],
+  "summary": "Optical telescope supporting space-object tracking in Australia.",
+  "official_url": "https://www.space.gov.au/",
+  "source_verified_at_utc": "2026-08-02T11:22:40.682941+00:00",
+  "space_relevance": "supporting",
+  "featured": false,
+  "parent_organization_id": null
+}

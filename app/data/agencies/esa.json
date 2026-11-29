@@ -1,0 +1,15 @@
+{
+  "id": "esa",
+  "name": "European Space Agency",
+  "short_name": "ESA",
+  "country": "Europe / Intergovernmental",
+  "founded": "1975-05-30",
+  "headquarters": "Paris, France",
+  "type": "intergovernmental",
+  "summary": "Intergovernmental European agency coordinating science, Earth observation, launchers and exploration.",
+  "importance": "ESA contributes to the global space ecosystem through missions, research, infrastructure, applications, policy or international cooperation.",
+  "official_url": "https://www.esa.int/",
+  "accent": "#6aa9ff",
+  "registry_source": "UNOOSA-aligned global directory",
+  "is_featured": true
+}

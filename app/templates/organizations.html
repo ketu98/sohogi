@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space Ecosystem | Sohogi</title>
+<link rel="stylesheet" href="/static/knowledge.css?v=0.9.3">
+<link rel="stylesheet" href="/static/organizations.css?v=0.9.3">
+</head>
+<body class="organizations-page">
+<header class="knowledge-header">
+<a class="brand" href="/">
+<strong>SOHOGI</strong>
+<span>SPACE INTELLIGENCE PLATFORM</span>
+</a>
+<nav>
+<a href="/">Command Center</a><a href="/learning-hub">Learn Space</a><a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
+<a href="/agencies-view">Agencies</a>
+<a class="active" href="/organizations-view">Organizations</a>
+<a href="/missions-view">Missions</a>
+<a href="/launch-vehicles-view">Launch Vehicles</a>
+<a href="/engines-view">Engines</a>
+<a href="/spacecraft-view">Spacecraft</a>
+<a href="/docs">API</a>
+</nav>
+</header>
+
+<main class="knowledge-main">
+<section class="hero-card ecosystem-hero">
+<span class="eyebrow">GLOBAL SPACE ECOSYSTEM</span>
+<h1>Organizations</h1>
+<p class="summary">
+Organizations directly operating space missions, supporting launch and spacecraft systems, or enabling the sector through computing, electronics, weather, mapping, research, manufacturing and regulation.
+</p>
+<div class="stat-row">
+<div><strong>{{ statistics.organization_count }}</strong><span>organizations</span></div>
+<div><strong>{{ statistics.commercial_count }}</strong><span>commercial and industrial</span></div>
+<div><strong>{{ statistics.research_count }}</strong><span>research and academic</span></div>
+<div><strong>{{ statistics.role_count }}</strong><span>ecosystem roles</span></div>
+<div><strong>{{ statistics.india_count }}</strong><span>India ecosystem records</span></div>
+<div><strong>{{ statistics.enabling_count }}</strong><span>enabling organizations</span></div>
+</div>
+</section>
+
+<section class="organization-toolbar">
+<input id="organizationSearch" placeholder="Search C-DAC, VSSC, Skyroot, DRDO, IMD, SpaceX, JPL...">
+
+<select id="organizationType">
+<option value="">All organization types</option>
+{% for value in filters.types %}
+<option value="{{ value }}">{{ value|replace('_',' ')|title }}</option>
+{% endfor %}
+</select>
+
+<select id="organizationRole">
+<option value="">All roles</option>
+{% for value in filters.roles %}
+<option value="{{ value }}">{{ value|replace('_',' ')|title }}</option>
+{% endfor %}
+</select>
+
+<select id="organizationSector">
+<option value="">All sectors</option>
+{% for value in filters.sectors %}
+<option value="{{ value }}">{{ value|replace('_',' ')|title }}</option>
+{% endfor %}
+</select>
+
+<select id="organizationRelevance">
+<option value="">All connection levels</option>
+<option value="direct">Direct space activity</option>
+<option value="supporting">Supporting space activity</option>
+<option value="enabling">Enabling capabilities</option>
+</select>
+
+<select id="organizationCountry">
+<option value="">All countries</option>
+{% for value in filters.countries %}<option value="{{ value }}">{{ value }}</option>{% endfor %}
+</select>
+
+<select id="organizationRegion">
+<option value="">All regions</option>
+{% for value in filters.regions %}
+<option value="{{ value }}">{{ value }}</option>
+{% endfor %}
+</select>
+</section>
+
+<div class="catalog-summary-row">
+<p id="organizationResultCount" class="result-count">
+<strong>{{ organizations|length }}</strong> organizations shown
+</p>
+<span class="view-note">Select a card to view linked missions, vehicles, engines and spacecraft.</span>
+</div>
+
+<section id="organizationGrid" class="organization-grid">
+{% for organization in organizations %}
+<a class="organization-card"
+   href="/organizations-view/{{ organization.id }}"
+   data-search="{{ organization.name|lower }} {{ organization.short_name|lower }} {{ organization.country|lower }} {{ organization.summary|lower }} {{ organization.roles|join(' ')|lower }} {{ organization.sectors|join(' ')|lower }}"
+   data-type="{{ organization.organization_type }}"
+   data-roles="{{ organization.roles|join(',') }}"
+   data-sectors="{{ organization.sectors|join(',') }}"
+   data-region="{{ organization.region }}"
+   data-country="{{ organization.country }}"
+   data-relevance="{{ organization.space_relevance or 'direct' }}">
+<div class="organization-card-head">
+<div class="organization-identity">
+<span class="organization-mark">{{ organization.short_name[:2]|upper }}</span>
+<div class="identity-copy">
+<span class="ecosystem-type">{{ organization.organization_type|replace('_',' ') }}</span>
+<span class="relevance-badge relevance-{{ organization.space_relevance or 'direct' }}">{{ (organization.space_relevance or 'direct')|title }}</span>
+<h2>{{ organization.short_name }}</h2>
+</div>
+</div>
+<span class="status-chip status-{{ organization.status }}">{{ organization.status }}</span>
+</div>
+<p class="organization-name">{{ organization.name }}</p>
+<p class="summary">{{ organization.summary }}</p>
+<div class="organization-tags">
+{% for role in organization.roles[:3] %}
+<span>{{ role|replace('_',' ') }}</span>
+{% endfor %}
+</div>
+<div class="organization-location">
+<span>{{ organization.country }}</span>
+<span>{{ organization.region }}</span>
+</div>
+</a>
+{% endfor %}
+</section>
+<div id="organizationEmptyState" class="empty-organizations">
+<h2>No matching organizations</h2>
+<p>Try clearing one or more filters or using a broader search term.</p>
+</div>
+</main>
+
+<script>
+const orgCards = [...document.querySelectorAll(".organization-card")];
+const resultCount = document.getElementById("organizationResultCount");
+const emptyState = document.getElementById("organizationEmptyState");
+
+function applyOrganizationFilters() {
+    const q = document.getElementById("organizationSearch").value.toLowerCase();
+    const type = document.getElementById("organizationType").value;
+    const role = document.getElementById("organizationRole").value;
+    const sector = document.getElementById("organizationSector").value;
+    const region = document.getElementById("organizationRegion").value;
+    const country = document.getElementById("organizationCountry").value;
+    const relevance = document.getElementById("organizationRelevance").value;
+    let visible = 0;
+
+    orgCards.forEach(card => {
+        const show =
+            (!q || card.dataset.search.includes(q)) &&
+            (!type || card.dataset.type === type) &&
+            (!role || card.dataset.roles.split(",").includes(role)) &&
+            (!sector || card.dataset.sectors.split(",").includes(sector)) &&
+            (!region || card.dataset.region === region) &&
+            (!country || card.dataset.country === country) &&
+            (!relevance || card.dataset.relevance === relevance);
+
+        card.hidden = !show;
+        if (show) visible += 1;
+    });
+
+    resultCount.innerHTML = `<strong>${visible}</strong> organizations shown`;
+    emptyState.classList.toggle("visible", visible === 0);
+}
+
+[
+    "organizationSearch",
+    "organizationType",
+    "organizationRole",
+    "organizationSector",
+    "organizationRelevance",
+    "organizationCountry",
+    "organizationRegion",
+].forEach(id => {
+    document.getElementById(id)
+        .addEventListener("input", applyOrganizationFilters);
+});
+const initialCountry=new URLSearchParams(location.search).get("country");if(initialCountry){const el=document.getElementById("organizationCountry");if([...el.options].some(o=>o.value===initialCountry)){el.value=initialCountry;applyOrganizationFilters();}}
+</script>
+</body>
+</html>

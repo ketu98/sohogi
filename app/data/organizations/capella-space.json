@@ -1,0 +1,24 @@
+{
+  "id": "capella-space",
+  "name": "Capella Space Corp.",
+  "short_name": "Capella Space",
+  "country": "United States",
+  "region": "North America",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2016,
+  "headquarters": "San Francisco, California",
+  "roles": [
+    "satellite_operator",
+    "radar_imagery_provider"
+  ],
+  "sectors": [
+    "synthetic_aperture_radar",
+    "earth_observation"
+  ],
+  "summary": "Commercial provider of synthetic-aperture-radar Earth imagery.",
+  "official_url": "https://www.capellaspace.com/",
+  "source_verified_at_utc": "2026-08-02T08:42:45.171567+00:00",
+  "featured": false
+}

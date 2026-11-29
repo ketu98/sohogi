@@ -1,0 +1,28 @@
+{
+  "id": "agnikul",
+  "name": "Agnikul Cosmos Private Limited",
+  "short_name": "Agnikul",
+  "country": "India",
+  "region": "Asia",
+  "organization_type": "commercial_company",
+  "ownership": "private",
+  "status": "active",
+  "founded": 2017,
+  "headquarters": "Chennai, India",
+  "roles": [
+    "launch_provider",
+    "launch_vehicle_manufacturer",
+    "engine_manufacturer",
+    "private_launchpad_operator"
+  ],
+  "sectors": [
+    "commercial_launch",
+    "additive_manufacturing",
+    "rocket_propulsion"
+  ],
+  "summary": "Indian private launch company developing Agnibaan and semi-cryogenic engines with extensive additive manufacturing.",
+  "official_url": "https://agnikul.in/",
+  "source_verified_at_utc": "2026-08-02T11:15:32.120453+00:00",
+  "featured": true,
+  "space_relevance": "direct"
+}

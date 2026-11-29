@@ -1,0 +1,15 @@
+{
+  "id": "starlink",
+  "name": "Starlink",
+  "short_name": "Starlink",
+  "operator_ids": [
+    "spacex"
+  ],
+  "status": "active",
+  "type": "communications satellite constellation",
+  "launcher_ids": [
+    "falcon-9"
+  ],
+  "summary": "Large low-Earth-orbit broadband satellite constellation.",
+  "official_url": "https://www.starlink.com/"
+}
