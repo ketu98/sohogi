@@ -911,7 +911,7 @@ SOHOGI CONTEXT:
         )
 
         try:
-            with urlopen(request, timeout=75) as response:
+            with urlopen(request, timeout=int(os.getenv("SOHOGI_OLLAMA_TIMEOUT_SECONDS", "75"))) as response:
                 payload = json.loads(
                     response.read().decode("utf-8")
                 )

@@ -1,0 +1,10 @@
+# SOHOGI_DOMAIN (set in .env) gets a free HTTPS certificate automatically.
+# Set it to :80 to serve plain HTTP on the server IP address instead.
+{$SOHOGI_DOMAIN} {
+	encode gzip
+	reverse_proxy sohogi:7860 {
+		transport http {
+			read_timeout 10m
+		}
+	}
+}
