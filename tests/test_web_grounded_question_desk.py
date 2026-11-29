@@ -165,12 +165,12 @@ def test_source_list_is_capped_at_ten():
     assert len(result["grounding_sources"]) == 10
 
 
-def test_question_desk_assets_use_v11_version():
+def test_question_desk_assets_are_versioned():
     root = Path(__file__).resolve().parents[1]
     template = (
         root / "app/templates/space-question-desk.html"
     ).read_text(encoding="utf-8")
 
-    assert re.search(r"space-question-desk\.css\?v=1\.1\.\d+", template)
-    assert re.search(r"space-question-desk\.js\?v=1\.1\.\d+", template)
-    assert "FREE LOCAL WEB RESEARCH" in template
+    assert "/static/css/ask-space.css?v=" in template
+    assert "/static/js/space-question-desk.js?v=" in template
+    assert 'id="spaceQuestion"' in template and 'id="askButton"' in template

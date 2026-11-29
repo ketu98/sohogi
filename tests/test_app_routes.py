@@ -23,6 +23,10 @@ def test_every_page_renders(path):
     assert response.status_code == 200
     assert response.headers["content-type"].startswith("text/html")
     assert len(response.text) > 1500
+    # every page uses the shared layout: navigation, splash, design system
+    assert 'class="site-nav"' in response.text
+    assert 'id="splash"' in response.text
+    assert "/static/css/sohogi.css" in response.text
 
 
 def test_unknown_records_give_404():

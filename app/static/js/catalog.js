@@ -6,7 +6,7 @@
 //     <select data-filter="status">                      matches card data-status (space-separated lists allowed)
 //     <select data-sort="year">                          "asc" / "desc" on the card's data-year
 //     <button data-tab="era" data-value="past">          tab filter; matched with data-<tab>-groups below
-//     <span data-count></span>                           visible count
+//     <span data-visible-count></span>                   visible count
 //     <div data-grid> ...cards with data-* ... </div>
 //     <div data-empty hidden>No results</div>
 (() => {
@@ -26,7 +26,7 @@
     const search = root.querySelector("[data-search]");
     const filters = [...root.querySelectorAll("[data-filter]")];
     const sort = root.querySelector("[data-sort]");
-    const count = root.querySelector("[data-count]");
+    const count = root.querySelector("[data-visible-count]");
     const empty = root.querySelector("[data-empty]");
     const tabs = {};
 

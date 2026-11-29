@@ -1,0 +1,67 @@
+/* Star Explorer and Local Sky: big interactive sky maps with a glass info panel. */
+
+.sky-page .hero { margin-bottom: 18px; }
+.sky-toolbar { margin-bottom: 18px; align-items: end; }
+.sky-toolbar .control { display: grid; gap: 5px; }
+.sky-toolbar .control span, .slider-control span.label { font: 600 .62rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
+.sky-toolbar input[type="number"] { width: 130px; }
+.slider-control { display: grid; gap: 6px; color: var(--text-3); font: 600 .62rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.slider-control > span:last-child { font: 500 .76rem var(--font-mono); color: var(--cyan); letter-spacing: 0; text-transform: none; }
+.slider-control input { width: 150px; }
+.scrubber { display: grid; gap: 6px; flex: 1 1 320px; color: var(--text-3); font: 600 .62rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.scrubber input { width: 100%; }
+.scrubber > span:last-child { color: var(--cyan); font: 500 .76rem var(--font-mono); letter-spacing: 0; text-transform: none; }
+
+.sky-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 18px; align-items: start; }
+@media (max-width: 1050px) { .sky-layout { grid-template-columns: 1fr; } }
+.sky-map { padding: 14px; }
+#starCanvas, #localSkyCanvas { display: block; width: 100%; height: min(70vh, 760px); min-height: 480px; border-radius: var(--r-md); cursor: grab; touch-action: none; }
+#starCanvas.dragging, #localSkyCanvas.dragging { cursor: grabbing; }
+.map-hints { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 4px 4px; }
+.map-hints span { padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .04); border: 1px solid var(--line); color: var(--text-3); font-size: .74rem; }
+.map-controls { display: flex; gap: 14px; align-items: end; flex-wrap: wrap; padding: 12px 4px 2px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; padding: 10px 4px 0; color: var(--text-2); font-size: .8rem; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+.legend-dot.star-object { background: #e9e3ff; box-shadow: 0 0 8px #c4b5fd; }
+.legend-dot.planet-object { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+.legend-dot.moon-object { background: #e5e7eb; box-shadow: 0 0 8px #fff; }
+.constellation-line-sample { width: 22px; height: 2px; background: rgba(167, 139, 250, .7); }
+
+.sky-panel { display: grid; gap: 16px; position: sticky; top: calc(var(--nav-h) + 18px); max-height: calc(100vh - var(--nav-h) - 36px); overflow-y: auto; }
+.sky-panel h2 { margin: 6px 0 2px; font-size: 1.5rem; }
+.object-type { color: var(--text-3); font-size: .84rem; margin: 0; }
+.metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.metric-grid .stat { padding: 12px 14px; }
+.metric-grid .stat strong { font-size: 1.2rem; }
+.panel-section { padding-top: 14px; border-top: 1px solid var(--line); }
+dl.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+dl.facts div { padding: 10px 12px; border-radius: var(--r-sm); background: rgba(255, 255, 255, .035); border: 1px solid var(--line); }
+dl.facts dt { color: var(--text-3); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; }
+dl.facts dd { margin: 4px 0 0; font: 600 .88rem var(--font-mono); }
+.status-message { font: 500 .76rem var(--font-mono); color: var(--text-3); }
+
+.star-portrait-stage { display: grid; place-items: center; min-height: 150px; border-radius: var(--r-md); background: radial-gradient(circle, rgba(124, 58, 237, .18), transparent 70%); }
+.star-portrait { width: 86px; height: 86px; border-radius: 50%; background: radial-gradient(circle, #fff 0 8%, #e9e3ff 16%, #a78bfa 34%, rgba(124, 58, 237, .25) 56%, transparent 72%); opacity: .45; transition: all .4s; }
+.star-portrait.selected { opacity: 1; box-shadow: 0 0 60px rgba(167, 139, 250, .65); animation: twinkle 3s ease-in-out infinite; }
+@keyframes twinkle { 50% { transform: scale(1.08); filter: brightness(1.2); } }
+
+.star-results, .visible-object-list { display: grid; gap: 6px; max-height: 280px; overflow-y: auto; }
+.star-result-button, .visible-object-button { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; padding: 9px 12px; border-radius: var(--r-sm); border: 1px solid var(--line); background: rgba(255, 255, 255, .035); color: var(--text); font: 500 .84rem var(--font); text-align: left; cursor: pointer; transition: all .2s; }
+.star-result-button:hover, .visible-object-button:hover { border-color: rgba(167, 139, 250, .55); background: rgba(167, 139, 250, .1); }
+.visible-object-button small { color: var(--text-3); font-family: var(--font-mono); }
+
+/* magnify dialog */
+.magnify-dialog { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 20px; }
+.magnify-dialog[hidden] { display: none; }
+.magnify-backdrop { position: absolute; inset: 0; background: rgba(5, 3, 15, .78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.magnify-content { position: relative; width: min(560px, 100%); padding: 30px; border-radius: var(--r-xl); background: rgba(14, 10, 36, .92); border: 1px solid var(--line-strong); box-shadow: var(--shadow), var(--glow); animation: pop-in .35s cubic-bezier(.2, 1.2, .4, 1); }
+@keyframes pop-in { from { opacity: 0; transform: scale(.92); } }
+.magnify-content h2 { margin: 8px 0 4px; font-size: 1.8rem; }
+.magnify-content .description { color: var(--text-2); font-size: .9rem; }
+.close-button { position: absolute; right: 18px; top: 18px; }
+.magnified-stage { display: grid; place-items: center; min-height: 300px; margin: 18px 0; }
+.star-magnified-core, .local-object-visual { width: min(60vw, 260px); aspect-ratio: 1; border-radius: 50%; }
+.star-magnified-core, .local-object-visual.star { background: radial-gradient(circle, #fff 0 6%, #f1edff 11%, #c4b5fd 22%, rgba(124, 58, 237, .4) 44%, transparent 70%); box-shadow: 0 0 110px rgba(167, 139, 250, .6); animation: twinkle 4s ease-in-out infinite; }
+.local-object-visual.planet { background: radial-gradient(circle at 35% 30%, #f9e6b7, #d99f55 45%, #6d482c 75%); box-shadow: inset -40px -32px 50px rgba(0, 0, 0, .48), 0 0 65px rgba(230, 172, 92, .35); }
+.local-object-visual.moon { background: url("/static/img/textures/moon.jpg") center / 200% 100%; box-shadow: inset -40px -30px 45px rgba(0, 0, 0, .5), 0 0 55px rgba(230, 232, 240, .25); }

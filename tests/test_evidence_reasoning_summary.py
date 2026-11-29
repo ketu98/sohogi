@@ -89,7 +89,7 @@ def test_ollama_payload_disables_raw_thinking():
 def test_frontend_renders_reasoning_list():
     root = Path(__file__).resolve().parents[1]
     js = (
-        root / "app/static/space-question-desk.js"
+        root / "app/static/js/space-question-desk.js"
     ).read_text(encoding="utf-8")
 
     assert "renderReasoningSummary" in js

@@ -1,118 +1,62 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sohogi Star Explorer</title>
-    <link rel="stylesheet" href="/static/styles.css">
-</head>
-<body>
-<main class="page-shell explorer-shell">
-    <nav class="section-nav" aria-label="Sohogi sections">
-        <a href="/">Dashboard</a>
-        <a href="/solar-system-view">3D Solar System</a>
-        <a href="/earth-view">3D Earth</a>
-        <a href="/moon-view">3D Moon</a>
-        <a href="/moon-view">Moon Explorer</a>
-        <a class="active" href="/stars-view">Star Explorer</a>
-        <a href="/local-sky-view">Local Sky</a>
-        <a href="/docs">API</a>
-    </nav>
+{% extends "base.html" %}
+{% block title %}Star Explorer{% endblock %}
+{% block description %}Search the brightest stars in the sky, see where they sit on the celestial map and zoom in on each one.{% endblock %}
+{% block main_class %}page wide sky-page{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/sky.css?v={{ app_version }}">{% endblock %}
 
-    <header class="explorer-header">
-        <div>
-            <p class="eyebrow">SOHOGI STELLAR INTELLIGENCE</p>
-            <h1>Bright Star Explorer</h1>
-            <p class="subtitle">
-                Search the starter star catalogue, inspect labelled celestial coordinates
-                and magnify individual stars.
-            </p>
-        </div>
+{% block content %}
+<section class="hero reveal">
+  <div>
+    <span class="eyebrow">Star explorer</span>
+    <h1>Meet the <span class="grad-text">brightest stars</span></h1>
+    <p class="lead">Search the bright-star catalogue, find each star on the celestial map, and zoom in for a closer look.</p>
+  </div>
+  <div class="toolbar sky-toolbar" style="margin:0;align-self:end">
+    <label class="control" style="flex:1 1 220px"><span>Find a star</span><input id="starSearch" type="search" placeholder="Sirius, Vega, Betelgeuse…"></label>
+    <button id="starSearchButton" class="btn btn-sm btn-primary" type="button">Search</button>
+    <button id="showAllStarsButton" class="btn btn-sm" type="button">Show all</button>
+  </div>
+</section>
 
-        <div class="star-search-controls">
-            <label>
-                Search star
-                <input id="starSearch" type="search" placeholder="Sirius, Vega, Betelgeuse…">
-            </label>
-            <button id="starSearchButton" class="primary-button" type="button">Search</button>
-            <button id="showAllStarsButton" type="button">Show all</button>
-        </div>
-    </header>
+<section class="sky-layout">
+  <div class="panel sky-map reveal">
+    <canvas id="starCanvas" aria-label="Map of bright stars by right ascension and declination"></canvas>
+    <div class="map-controls">
+      <label class="slider-control">Point size<input id="starSizeSlider" type="range" min="0.7" max="3" step="0.1" value="1"><span id="starSizeLabel">1.0×</span></label>
+      <button id="resetStarViewButton" class="btn btn-sm" type="button">Reset map</button>
+    </div>
+    <div class="map-hints"><span>Click: select</span><span>Scroll: zoom</span><span>Drag: pan</span><span>Double-click: magnify</span></div>
+  </div>
 
-    <section class="star-layout">
-        <div class="star-map-panel">
-            <canvas id="starCanvas"
-                    aria-label="Labelled map of bright stars by right ascension and declination"></canvas>
-
-            <div class="canvas-toolbar">
-                <span>Click: select star</span>
-                <span>Mouse wheel: zoom</span>
-                <span>Drag: pan</span>
-                <span>Double-click: magnify</span>
-            </div>
-
-            <div class="star-map-controls">
-                <label class="slider-control">
-                    Point magnification
-                    <input id="starSizeSlider" type="range" min="0.7" max="3" step="0.1" value="1">
-                    <span id="starSizeLabel">1.0×</span>
-                </label>
-                <button id="resetStarViewButton" type="button">Reset map</button>
-            </div>
-        </div>
-
-        <aside class="info-panel star-info">
-            <p class="panel-label">SELECTED STAR</p>
-            <h2 id="selectedStarName">Select a star</h2>
-            <p id="selectedStarCatalogue" class="object-type"></p>
-
-            <div class="star-portrait-stage">
-                <div id="starPortrait" class="star-portrait"></div>
-            </div>
-
-            <dl class="facts">
-                <div>
-                    <dt>Right ascension</dt>
-                    <dd id="selectedStarRa">—</dd>
-                </div>
-                <div>
-                    <dt>Declination</dt>
-                    <dd id="selectedStarDec">—</dd>
-                </div>
-                <div>
-                    <dt>Map hemisphere</dt>
-                    <dd id="selectedStarHemisphere">—</dd>
-                </div>
-            </dl>
-
-            <button id="magnifyStarButton" class="primary-button" type="button" disabled>
-                Magnify star
-            </button>
-
-            <div id="starResults" class="star-results"></div>
-            <div id="starStatus" class="status-message">Loading star catalogue…</div>
-        </aside>
-    </section>
-</main>
+  <aside class="panel sky-panel reveal">
+    <div>
+      <span class="eyebrow">Selected star</span>
+      <h2 id="selectedStarName">Pick a star</h2>
+      <p id="selectedStarCatalogue" class="object-type"></p>
+    </div>
+    <div class="star-portrait-stage"><div id="starPortrait" class="star-portrait"></div></div>
+    <dl class="facts">
+      <div><dt>Right ascension</dt><dd id="selectedStarRa">—</dd></div>
+      <div><dt>Declination</dt><dd id="selectedStarDec">—</dd></div>
+      <div style="grid-column:1/-1"><dt>Hemisphere</dt><dd id="selectedStarHemisphere">—</dd></div>
+    </dl>
+    <button id="magnifyStarButton" class="btn btn-primary" type="button" disabled>Magnify star</button>
+    <div class="panel-section"><div id="starResults" class="star-results"></div></div>
+    <div id="starStatus" class="status-message">Loading star catalogue…</div>
+  </aside>
+</section>
 
 <div id="starDialog" class="magnify-dialog" hidden>
-    <div class="magnify-backdrop"></div>
-    <section class="magnify-content" role="dialog" aria-modal="true"
-             aria-labelledby="starDialogTitle">
-        <button id="closeStarDialog" class="close-button" type="button">Close</button>
-        <p class="panel-label">MAGNIFIED STELLAR VIEW</p>
-        <h2 id="starDialogTitle">Star</h2>
-        <p id="starDialogCoordinates" class="object-type"></p>
-        <div class="magnified-stage star-magnified-stage">
-            <div class="star-magnified-core"></div>
-        </div>
-        <p class="description">
-            This is a stylised educational magnification. Future versions can attach
-            telescope survey images, spectra, temperature, distance and stellar classification.
-        </p>
-    </section>
+  <div class="magnify-backdrop"></div>
+  <section class="magnify-content" role="dialog" aria-modal="true" aria-labelledby="starDialogTitle">
+    <button id="closeStarDialog" class="btn btn-sm close-button" type="button">Close</button>
+    <span class="eyebrow">Magnified view</span>
+    <h2 id="starDialogTitle">Star</h2>
+    <p id="starDialogCoordinates" class="object-type"></p>
+    <div class="magnified-stage"><div class="star-magnified-core"></div></div>
+    <p class="description">An artistic close-up for learning. Telescope images, spectra, temperature and distance are planned.</p>
+  </section>
 </div>
+{% endblock %}
 
-<script src="/static/stars.js"></script>
-</body>
-</html>
+{% block scripts %}<script src="/static/js/stars.js?v={{ app_version }}" defer></script>{% endblock %}

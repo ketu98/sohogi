@@ -1,28 +1,10 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Space Learning Hub | Sohogi</title>
-<link rel="stylesheet" href="/static/learning-hub.css?v=1.0.1">
-</head>
-<body>
-<header class="learning-header">
-<a class="learning-brand" href="/">
-<strong>SOHOGI</strong>
-<span>SPACE LEARNING HUB</span>
-</a>
-<nav>
-<a href="/">Command Center</a>
-<a class="active" href="/learning-hub">Learn Space</a>
-<a href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a><a href="/missions-view">Missions</a>
-<a href="/launch-vehicles-view">Rockets</a>
-<a href="/spacecraft-view">Spacecraft</a>
-<a href="/knowledge-graph-view">Knowledge Graph</a>
-</nav>
-</header>
+{% extends "base.html" %}
+{% block title %}Learn Space{% endblock %}
+{% block description %}Illustrated, beginner-friendly lessons on rockets, orbits, planets and more, with hands-on experiments.{% endblock %}
+{% block main_class %}page wide learn-page{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/learn.css?v={{ app_version }}">{% endblock %}
 
-<main>
+{% block content %}
 <section class="learning-hero">
 <div class="hero-copy">
 <span class="eyebrow">SPACE EXPLAINED FOR EVERYONE</span>
@@ -258,8 +240,6 @@ are ready.
 <small>Gravity and orbit</small>
 </div>
 </section>
-</main>
-
 <dialog id="topicDialog" class="topic-dialog">
 <button class="dialog-close" type="button" aria-label="Close lesson">×</button>
 <div class="dialog-visual" id="dialogVisual"></div>
@@ -297,8 +277,9 @@ are ready.
 <div id="dialogLinks" class="dialog-links"></div>
 </div>
 </dialog>
+{% endblock %}
 
+{% block scripts %}
 <script id="learningData" type="application/json">{{ topics|tojson }}</script>
-<script src="/static/learning-hub.js?v=1.0.1"></script>
-</body>
-</html>
+<script src="/static/js/learning-hub.js?v={{ app_version }}" defer></script>
+{% endblock %}

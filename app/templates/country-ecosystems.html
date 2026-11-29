@@ -24,7 +24,7 @@
 <div class="section" data-catalog="countries">
   <div class="section-head">
     <div><span class="eyebrow">Explore</span><h2>Choose a country</h2></div>
-    <p class="muted"><strong class="grad-text mono" data-count>{{ countries|length }}</strong> shown</p>
+    <p class="muted"><strong class="grad-text mono" data-visible-count>{{ countries|length }}</strong> shown</p>
   </div>
   <div class="toolbar">{{ search("Search a country") }}</div>
   {% set top = (countries|map(attribute='organization_count')|max) or 1 %}

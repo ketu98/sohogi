@@ -152,7 +152,7 @@ def test_stream_emits_research_events_and_complete_result():
 def test_frontend_uses_stream_endpoint():
     root = Path(__file__).resolve().parents[1]
     js = (
-        root / "app/static/space-question-desk.js"
+        root / "app/static/js/space-question-desk.js"
     ).read_text(encoding="utf-8")
     assert 'fetch("/space-question-stream"' in js
     assert "Model analysis notes" in js

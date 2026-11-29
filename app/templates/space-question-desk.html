@@ -1,33 +1,16 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Live Space Research Desk | Sohogi</title>
-<link rel="stylesheet" href="/static/space-question-desk.css?v=1.1.5">
-</head>
-<body>
-<header class="question-header">
-<a class="brand" href="/">
-<strong>SOHOGI</strong>
-<span>LIVE SPACE RESEARCH DESK</span>
-</a>
-<nav>
-<a href="/">Command Center</a>
-<a href="/learning-hub">Learning Hub</a>
-<a href="/advanced-space-academy">Advanced Space</a>
-<a class="active" href="/space-question-desk">Ask Space</a>
-<a href="/knowledge-graph-view">Knowledge Graph</a>
-</nav>
-</header>
+{% extends "base.html" %}
+{% block title %}Ask Space{% endblock %}
+{% block description %}Ask any space question and get a clear answer researched from trusted sources, with citations.{% endblock %}
+{% block main_class %}page wide ask-page{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/ask-space.css?v={{ app_version }}">{% endblock %}
 
-<main>
+{% block content %}
 <section class="question-hero">
 <div>
-<span class="eyebrow">FREE LOCAL WEB RESEARCH</span>
-<h1>Ask space questions.<br>See the evidence.</h1>
+<span class="eyebrow">Researched answers</span>
+<h1>Ask anything about space.<br><span class="grad-text">See the evidence.</span></h1>
 <p>
-Sohogi searches the live web using free metasearch, reads the strongest sources and asks an AI model (a local Ollama model, or Gemini on the online version) to answer only from that evidence.
+Sohogi searches the web, reads the most trustworthy sources it finds, and has an AI write an answer using only that evidence, with every claim linked to its source.
 </p>
 <div id="providerStatus" class="provider-status">
 <span class="status-dot"></span>
@@ -88,8 +71,9 @@ Watch the research activity live, see sources as they are collected, then review
 </div>
 </div>
 </section>
-</main>
 
-<script src="/static/space-question-desk.js?v=1.1.5"></script>
-</body>
-</html>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/space-question-desk.js?v={{ app_version }}" defer></script>
+{% endblock %}

@@ -62,8 +62,8 @@ function drawMap() {
     context.clearRect(0, 0, rect.width, rect.height);
 
     const bg = context.createLinearGradient(0, 0, 0, rect.height);
-    bg.addColorStop(0, "#040817");
-    bg.addColorStop(1, "#090d22");
+    bg.addColorStop(0, "#0d0926");
+    bg.addColorStop(1, "#05030f");
     context.fillStyle = bg;
     context.fillRect(0, 0, rect.width, rect.height);
 
@@ -99,8 +99,8 @@ function drawMap() {
             position.x, position.y, radius * 3
         );
         glow.addColorStop(0, "#ffffff");
-        glow.addColorStop(0.24, selected ? "#7cb7ff" : "#dbe8ff");
-        glow.addColorStop(1, "rgba(80,130,255,0)");
+        glow.addColorStop(0.24, selected ? "#c4b5fd" : "#ece8ff");
+        glow.addColorStop(1, "rgba(124,58,237,0)");
 
         context.beginPath();
         context.fillStyle = glow;
@@ -113,7 +113,7 @@ function drawMap() {
         context.fill();
 
         context.font = selected ? "bold 12px system-ui" : "11px system-ui";
-        context.fillStyle = selected ? "#9cc8ff" : "#eef3ff";
+        context.fillStyle = selected ? "#c4b5fd" : "#eef3ff";
         context.fillText(star.name, position.x + radius + 4, position.y - radius);
 
         star.renderedX = position.x;

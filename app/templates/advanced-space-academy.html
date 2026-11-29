@@ -1,25 +1,10 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Advanced Space Academy | Sohogi</title>
-<link rel="stylesheet" href="/static/advanced-academy.css?v=1.0.9">
-</head>
-<body>
-<header class="academy-header">
-<a class="brand" href="/"><strong>SOHOGI</strong><span>ADVANCED SPACE ACADEMY</span></a>
-<nav>
-<a href="/">Command Center</a>
-<a href="/learning-hub">Learning Hub</a>
-<a class="active" href="/advanced-space-academy">Advanced Space</a><a href="/space-question-desk">Ask Space</a>
-<a href="/launch-vehicles-view">Rockets</a>
-<a href="/engines-view">Engines</a>
-<a href="/missions-view">Missions</a>
-</nav>
-</header>
+{% extends "base.html" %}
+{% block title %}Space Academy{% endblock %}
+{% block description %}Multi-chapter courses on orbital mechanics, propulsion and mission design for serious learners.{% endblock %}
+{% block main_class %}page wide academy-page{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/academy.css?v={{ app_version }}">{% endblock %}
 
-<main>
+{% block content %}
 <section class="academy-hero">
 <div>
 <span class="eyebrow">ENGINEERING · ASTRONOMY · MISSION DESIGN</span>
@@ -126,8 +111,6 @@ Try an example
 <div class="planner-controls"><label>Destination<select id="destination"><option>Low Earth orbit</option><option>Moon</option><option>Mars</option><option>Outer planets</option><option>Asteroid</option></select></label><label>Priority<select id="priority"><option>Minimum travel time</option><option>Minimum propellant</option><option>High payload mass</option><option>Long-duration science</option></select></label><button id="planMission">Generate approach</button></div>
 <div id="missionRecommendation" class="recommendation"></div>
 </section>
-</main>
-
 <dialog id="moduleDialog" class="lesson-reader">
 <div class="reader-shell">
 <header class="reader-header">
@@ -202,8 +185,9 @@ Try an example
 </div>
 </div>
 </dialog>
+{% endblock %}
 
+{% block scripts %}
 <script id="advancedData" type="application/json">{{ modules|tojson }}</script>
-<script src="/static/advanced-academy.js?v=1.0.9"></script>
-</body>
-</html>
+<script src="/static/js/advanced-academy.js?v={{ app_version }}" defer></script>
+{% endblock %}

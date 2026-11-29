@@ -46,7 +46,7 @@ def test_reader_assets_reference_new_version():
         ROOT / "app/templates/advanced-space-academy.html"
     ).read_text(encoding="utf-8")
 
-    assert re.search(r"advanced-academy\.css\?v=\d+\.\d+\.\d+", template)
-    assert re.search(r"advanced-academy\.js\?v=\d+\.\d+\.\d+", template)
+    assert re.search(r"css/academy\.css\?v=", template)
+    assert re.search(r"js/advanced-academy\.js\?v=", template)
     assert 'class="lesson-reader"' in template
     assert 'id="dChapters"' in template

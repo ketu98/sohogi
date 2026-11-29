@@ -112,11 +112,11 @@ function drawBackground() {
     context.clearRect(0, 0, rect.width, rect.height);
 
     const background = context.createRadialGradient(cx, cy, 10, cx, cy, radius);
-    background.addColorStop(0, "#111a38");
-    background.addColorStop(0.72, "#070c20");
-    background.addColorStop(1, "#02050d");
+    background.addColorStop(0, "#1f1650");
+    background.addColorStop(0.72, "#0e0a2a");
+    background.addColorStop(1, "#05030f");
 
-    context.fillStyle = "#02040c";
+    context.fillStyle = "#05030f";
     context.fillRect(0, 0, rect.width, rect.height);
 
     context.beginPath();
@@ -157,7 +157,7 @@ function drawBackground() {
     ];
 
     context.font = "bold 13px system-ui";
-    context.fillStyle = "#9cc8ff";
+    context.fillStyle = "#c4b5fd";
     context.textAlign = "center";
 
     for (const [azimuth, label] of labels) {
@@ -178,7 +178,7 @@ function drawConstellations() {
     const byName = new Map(skyObjects.map(item => [item.name, item]));
 
     context.save();
-    context.strokeStyle = "rgba(122,168,255,.35)";
+    context.strokeStyle = "rgba(167,139,250,.45)";
     context.lineWidth = 1;
     context.setLineDash([5, 5]);
 
@@ -223,7 +223,7 @@ function drawObject(item) {
     );
     glow.addColorStop(0, "#ffffff");
     glow.addColorStop(0.25, color);
-    glow.addColorStop(1, "rgba(85,130,255,0)");
+    glow.addColorStop(1, "rgba(124,58,237,0)");
 
     context.beginPath();
     context.fillStyle = glow;
@@ -237,14 +237,14 @@ function drawObject(item) {
 
     if (isSelected) {
         context.beginPath();
-        context.strokeStyle = "#7cb7ff";
+        context.strokeStyle = "#c4b5fd";
         context.lineWidth = 2;
         context.arc(position.x, position.y, coreRadius + 7, 0, Math.PI * 2);
         context.stroke();
     }
 
     context.font = isSelected ? "bold 12px system-ui" : "11px system-ui";
-    context.fillStyle = isSelected ? "#9cc8ff" : "#eef3ff";
+    context.fillStyle = isSelected ? "#c4b5fd" : "#eef3ff";
     context.textAlign = "left";
     context.fillText(item.name, position.x + coreRadius + 5, position.y - coreRadius - 2);
 

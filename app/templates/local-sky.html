@@ -1,191 +1,107 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sohogi Local Sky Explorer</title>
-    <link rel="stylesheet" href="/static/styles.css">
-</head>
-<body>
-<main class="page-shell explorer-shell">
-    <nav class="section-nav" aria-label="Sohogi sections">
-        <a href="/">Dashboard</a>
-        <a href="/solar-system-view">3D Solar System</a>
-        <a href="/earth-view">3D Earth</a>
-        <a href="/moon-view">3D Moon</a>
-        <a href="/moon-view">Moon Explorer</a>
-        <a href="/stars-view">Star Explorer</a>
-        <a class="active" href="/local-sky-view">Local Sky</a>
-        <a href="/docs">API</a>
-    </nav>
+{% extends "base.html" %}
+{% block title %}Local Sky{% endblock %}
+{% block description %}See which stars, planets and the Moon are above your horizon right now, for any place and time.{% endblock %}
+{% block main_class %}page wide sky-page{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/sky.css?v={{ app_version }}">{% endblock %}
 
-    <header class="explorer-header">
-        <div>
-            <p class="eyebrow">SOHOGI LOCAL SKY INTELLIGENCE</p>
-            <h1>What is visible above you?</h1>
-            <p class="subtitle">
-                Enter a location and time to see the stars, Moon, and planets
-                currently above the local horizon.
-            </p>
-        </div>
+{% block content %}
+<section class="hero solo reveal" style="margin-bottom:18px">
+  <div>
+    <span class="eyebrow">Local sky</span>
+    <h1>What's <span class="grad-text">above you</span> right now?</h1>
+    <p class="lead" style="margin-bottom:0">Pick a place and time to see the stars, planets and Moon over your horizon. Animate the night to watch them move.</p>
+  </div>
+</section>
 
-        <div class="local-sky-inputs">
-            <label>
-                Latitude
-                <input id="latitudeInput" type="number" min="-90" max="90" step="0.0001" value="12.9716">
-            </label>
-            <label>
-                Longitude
-                <input id="longitudeInput" type="number" min="-180" max="180" step="0.0001" value="77.5946">
-            </label>
-            <label class="datetime-control">
-                Date and time
-                <input id="skyDateTime" type="datetime-local">
-            </label>
-            <button id="loadSkyButton" class="primary-button" type="button">Load sky</button>
-            <button id="skyNowButton" type="button">Now</button>
-        </div>
-    </header>
-
-    <section class="local-sky-controls">
-        <div class="animation-row">
-            <button id="skyPlayButton" type="button">▶ Animate night</button>
-
-            <label class="slider-control">
-                Time speed
-                <input id="skySpeedSlider" type="range" min="-4" max="4" step="1" value="1">
-                <span id="skySpeedLabel">1 hour/sec</span>
-            </label>
-
-            <label class="slider-control">
-                Sky magnification
-                <input id="skyZoomSlider" type="range" min="0.75" max="3" step="0.05" value="1">
-                <span id="skyZoomLabel">1.00×</span>
-            </label>
-
-            <label class="slider-control">
-                Minimum altitude
-                <input id="altitudeFilter" type="range" min="0" max="60" step="5" value="0">
-                <span id="altitudeFilterLabel">0°</span>
-            </label>
-        </div>
-
-        <label class="scrubber-control">
-            Time slider: −12 to +12 hours
-            <input id="skyTimeline" type="range" min="-12" max="12" step="0.25" value="0">
-            <span id="skyTimelineLabel">Reference time</span>
-        </label>
-    </section>
-
-    <section class="local-sky-layout">
-        <div class="local-sky-panel">
-            <canvas id="localSkyCanvas"
-                    aria-label="Local horizon sky map with stars, planets and Moon"></canvas>
-
-            <div class="canvas-toolbar">
-                <span>North at top</span>
-                <span>Horizon at outer edge</span>
-                <span>Zenith at centre</span>
-                <span>Click an object for details</span>
-                <span>Double-click to magnify</span>
-            </div>
-
-            <div class="visibility-legend">
-                <span><i class="legend-dot star-object"></i> Star</span>
-                <span><i class="legend-dot planet-object"></i> Planet</span>
-                <span><i class="legend-dot moon-object"></i> Moon</span>
-                <span><i class="constellation-line-sample"></i> Constellation guide</span>
-            </div>
-
-            <p class="scale-note">
-                Object positions are calculated for the selected latitude, longitude,
-                date and time. Constellation lines are a small educational starter set.
-            </p>
-        </div>
-
-        <aside class="info-panel">
-            <p class="panel-label">VISIBLE SKY SUMMARY</p>
-            <h2 id="visibleCount">Loading…</h2>
-            <p id="observationSummary" class="object-type"></p>
-
-            <div class="sky-summary-grid">
-                <div class="metric-card">
-                    <span>Stars visible</span>
-                    <strong id="visibleStarsCount">—</strong>
-                </div>
-                <div class="metric-card">
-                    <span>Planets visible</span>
-                    <strong id="visiblePlanetsCount">—</strong>
-                </div>
-                <div class="metric-card">
-                    <span>Moon visible</span>
-                    <strong id="moonVisibleValue">—</strong>
-                </div>
-                <div class="metric-card">
-                    <span>Highest object</span>
-                    <strong id="highestObject">—</strong>
-                </div>
-            </div>
-
-            <section class="selected-sky-object">
-                <p class="panel-label">SELECTED OBJECT</p>
-                <h3 id="selectedSkyObjectName">Select an object</h3>
-                <p id="selectedSkyObjectType" class="object-type"></p>
-
-                <dl class="facts">
-                    <div>
-                        <dt>Altitude</dt>
-                        <dd id="selectedAltitude">—</dd>
-                    </div>
-                    <div>
-                        <dt>Azimuth</dt>
-                        <dd id="selectedAzimuth">—</dd>
-                    </div>
-                    <div>
-                        <dt>Direction</dt>
-                        <dd id="selectedDirection">—</dd>
-                    </div>
-                    <div>
-                        <dt>Right ascension</dt>
-                        <dd id="selectedRa">—</dd>
-                    </div>
-                    <div>
-                        <dt>Declination</dt>
-                        <dd id="selectedDec">—</dd>
-                    </div>
-                </dl>
-
-                <button id="magnifySkyObjectButton"
-                        class="primary-button"
-                        type="button"
-                        disabled>
-                    Magnify object
-                </button>
-            </section>
-
-            <div id="visibleObjectList" class="visible-object-list"></div>
-            <div id="localSkyStatus" class="status-message">Ready</div>
-        </aside>
-    </section>
-</main>
-
-<div id="skyObjectDialog" class="magnify-dialog" hidden>
-    <div class="magnify-backdrop"></div>
-    <section class="magnify-content" role="dialog" aria-modal="true"
-             aria-labelledby="skyObjectDialogTitle">
-        <button id="closeSkyObjectDialog" class="close-button" type="button">Close</button>
-        <p class="panel-label">MAGNIFIED LOCAL SKY OBJECT</p>
-        <h2 id="skyObjectDialogTitle">Object</h2>
-        <p id="skyObjectDialogSubtitle" class="object-type"></p>
-
-        <div class="magnified-stage local-object-stage">
-            <div id="localObjectVisual" class="local-object-visual star"></div>
-        </div>
-
-        <p id="skyObjectDialogDetails" class="description"></p>
-    </section>
+<div class="toolbar sky-toolbar reveal">
+  <button id="useMyLocation" class="btn btn-sm" type="button" title="Use my location">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>
+    My location
+  </button>
+  <label class="control"><span>Latitude</span><input id="latitudeInput" type="number" min="-90" max="90" step="0.0001" value="12.9716"></label>
+  <label class="control"><span>Longitude</span><input id="longitudeInput" type="number" min="-180" max="180" step="0.0001" value="77.5946"></label>
+  <label class="control"><span>Date and time</span><input id="skyDateTime" type="datetime-local"></label>
+  <button id="loadSkyButton" class="btn btn-sm btn-primary" type="button">Show sky</button>
+  <button id="skyNowButton" class="btn btn-sm" type="button">Now</button>
 </div>
 
-<script src="/static/local-sky.js"></script>
-</body>
-</html>
+<div class="toolbar sky-toolbar reveal">
+  <button id="skyPlayButton" class="btn btn-sm" type="button">▶ Animate night</button>
+  <label class="slider-control">Time speed<input id="skySpeedSlider" type="range" min="-4" max="4" step="1" value="1"><span id="skySpeedLabel">1 hour/sec</span></label>
+  <label class="slider-control">Zoom<input id="skyZoomSlider" type="range" min="0.75" max="3" step="0.05" value="1"><span id="skyZoomLabel">1.00×</span></label>
+  <label class="slider-control">Min altitude<input id="altitudeFilter" type="range" min="0" max="60" step="5" value="0"><span id="altitudeFilterLabel">0°</span></label>
+  <label class="scrubber">Time (−12 to +12 hours)<input id="skyTimeline" type="range" min="-12" max="12" step="0.25" value="0"><span id="skyTimelineLabel">Reference time</span></label>
+</div>
+
+<section class="sky-layout">
+  <div class="panel sky-map reveal">
+    <canvas id="localSkyCanvas" aria-label="Sky map of your horizon with stars, planets and the Moon"></canvas>
+    <div class="legend">
+      <span><i class="legend-dot star-object"></i>Star</span>
+      <span><i class="legend-dot planet-object"></i>Planet</span>
+      <span><i class="legend-dot moon-object"></i>Moon</span>
+      <span><i class="constellation-line-sample"></i>Constellation</span>
+    </div>
+    <div class="map-hints"><span>North at top</span><span>Horizon at the edge</span><span>Overhead at the centre</span><span>Click an object</span><span>Double-click to magnify</span></div>
+  </div>
+
+  <aside class="panel sky-panel reveal">
+    <div>
+      <span class="eyebrow">Tonight's sky</span>
+      <h2 id="visibleCount">Loading…</h2>
+      <p id="observationSummary" class="object-type"></p>
+    </div>
+    <div class="metric-grid">
+      <div class="stat"><strong id="visibleStarsCount">—</strong><span>Stars</span></div>
+      <div class="stat"><strong id="visiblePlanetsCount">—</strong><span>Planets</span></div>
+      <div class="stat"><strong id="moonVisibleValue">—</strong><span>Moon</span></div>
+      <div class="stat"><strong id="highestObject" style="font-size:1rem">—</strong><span>Highest</span></div>
+    </div>
+    <section class="panel-section">
+      <span class="eyebrow">Selected</span>
+      <h3 id="selectedSkyObjectName" style="margin:8px 0 2px">Click an object</h3>
+      <p id="selectedSkyObjectType" class="object-type"></p>
+      <dl class="facts">
+        <div><dt>Altitude</dt><dd id="selectedAltitude">—</dd></div>
+        <div><dt>Azimuth</dt><dd id="selectedAzimuth">—</dd></div>
+        <div><dt>Direction</dt><dd id="selectedDirection">—</dd></div>
+        <div><dt>Right ascension</dt><dd id="selectedRa">—</dd></div>
+        <div style="grid-column:1/-1"><dt>Declination</dt><dd id="selectedDec">—</dd></div>
+      </dl>
+      <button id="magnifySkyObjectButton" class="btn btn-primary" type="button" disabled>Magnify object</button>
+    </section>
+    <div class="panel-section"><div id="visibleObjectList" class="visible-object-list"></div></div>
+    <div id="localSkyStatus" class="status-message">Ready</div>
+  </aside>
+</section>
+
+<div id="skyObjectDialog" class="magnify-dialog" hidden>
+  <div class="magnify-backdrop"></div>
+  <section class="magnify-content" role="dialog" aria-modal="true" aria-labelledby="skyObjectDialogTitle">
+    <button id="closeSkyObjectDialog" class="btn btn-sm close-button" type="button">Close</button>
+    <span class="eyebrow">Magnified view</span>
+    <h2 id="skyObjectDialogTitle">Object</h2>
+    <p id="skyObjectDialogSubtitle" class="object-type"></p>
+    <div class="magnified-stage"><div id="localObjectVisual" class="local-object-visual star"></div></div>
+    <p id="skyObjectDialogDetails" class="description"></p>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/local-sky.js?v={{ app_version }}" defer></script>
+<script>
+  // "My location": fill in the browser's position and load that sky.
+  document.getElementById("useMyLocation").addEventListener("click", function () {
+    var button = this;
+    if (!navigator.geolocation) { button.textContent = "Location unavailable"; return; }
+    button.disabled = true;
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      document.getElementById("latitudeInput").value = pos.coords.latitude.toFixed(4);
+      document.getElementById("longitudeInput").value = pos.coords.longitude.toFixed(4);
+      document.getElementById("loadSkyButton").click();
+      button.disabled = false;
+    }, function () { button.disabled = false; button.lastChild.textContent = " Location blocked"; }, { timeout: 10000 });
+  });
+</script>
+{% endblock %}

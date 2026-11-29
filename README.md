@@ -9,18 +9,48 @@ pinned: false
 short_description: Interactive space learning and intelligence platform
 ---
 
-# Sohogi Space Intelligence — V11.5 (relevance-guarded research)
+# Sohogi Space — V12 "deep-space glass"
 
-An interactive space learning and intelligence platform (FastAPI + Jinja templates + vanilla JS, Three.js/D3 from CDN).
+An interactive space learning platform: FastAPI + Jinja templates + vanilla JS, with Three.js and D3 bundled locally.
+Live at https://sohogi.onrender.com
 
 **What's inside**
-- **Command Center** dashboard with live 3D Solar System, Earth and Moon views, local sky, objects & tracking.
-- **Learn Space** hub (12 illustrated topics) and **Advanced Space Academy** (17 multi-chapter modules, 6 tracks).
-- **Ask Space**: free web-grounded Q&A — DuckDuckGo/Wikipedia evidence read by a local Ollama model (`qwen3:4b` by default),
-  with relevance guardrails, citations and a live research trace. No paid API keys.
-- **Knowledge base**: 107 missions, 174 organizations, agencies, launch vehicles, rocket engines, payloads,
-  country ecosystems and a knowledge graph, with an ingestion pipeline (normalize → dedupe → validate → apply) and official-link checks.
-- 99 automated tests (`pytest`).
+- **Home / Command Center**: animated orrery hero, live 3D Solar System and Moon, tonight's sky, asteroid and satellite tracking.
+- **3D explorers**: full-screen Solar System, Earth (NASA Blue Marble texture, city lights, atmosphere) and Moon (NASA LRO texture).
+- **Local Sky** (with "My location") and **Star Explorer**.
+- **Learn Space** (12 illustrated topics) and **Space Academy** (17 multi-chapter modules, 6 tracks).
+- **Ask Space**: web-researched answers with citations, from Wikipedia/DuckDuckGo evidence, written by Gemini (online) or a local Ollama model.
+- **Space database**: 107 missions, 66 agencies, 174 organizations, launch vehicles, engines, spacecraft, country ecosystems and a knowledge graph.
+- A space-themed splash screen (hyperspace warp) that plays once per visit; skip with a click, Esc or `?nosplash`.
+
+## Project structure
+
+```
+app/
+  main.py            builds the FastAPI app from the routers below
+  core.py            shared service instances, page renderer, navigation menu
+  routers/
+    pages.py         every HTML page
+    knowledge_api.py missions, agencies, organizations, rockets, spacecraft, learning content (JSON)
+    sky_api.py       planets, Moon, stars, local sky, asteroids (JSON)
+    ask_space.py     Ask Space endpoints, streaming, per-visitor hourly limit
+    system.py        /health and /research-diagnostics
+  services/          domain logic (astronomy, knowledge, research, ...)
+  templates/
+    base.html        shared layout: splash, starfield, navigation, footer
+    partials/        nav, footer, splash, logo, macros, 3D explorer layout
+    *.html           one template per page, all extending base.html
+  static/
+    css/sohogi.css   the design system (tokens, glass cards, buttons, nav, motion)
+    css/*.css        page styles (database, command-center, explorer, sky, learn, academy, ask-space, splash)
+    js/sohogi.js     starfield, menus, scroll reveal, number counters
+    js/catalog.js    shared search/filter/sort for every catalogue page
+    js/*.js          page scripts (3D scenes, sky maps, Ask Space, ...)
+    vendor/          Three.js 0.174, D3 7.9, Inter / Space Grotesk / JetBrains Mono fonts
+    img/textures/    Earth and Moon textures (NASA imagery via the three.js examples)
+deploy/oracle/       optional self-hosting on Oracle Cloud with Ollama
+render.yaml          Render free-plan blueprint (the live site)
+```
 
 ## Quick start
 
@@ -34,11 +64,11 @@ python -m venv .venv
 cp .env.example .env
 ollama pull qwen3:4b                               # only needed for Ask Space
 .venv/bin/python -m uvicorn app.main:app --reload
-.venv/bin/python -m pytest -q                      # 99 tests
+.venv/bin/python -m pytest -q                      # run the test suite
 ```
-Open http://127.0.0.1:8000 (API docs at `/docs`).
+Open http://127.0.0.1:8000 (API docs at `/docs`). Add `?nosplash` to any URL to skip the intro.
 
-**Needs internet for:** 3D views (Three.js) and the knowledge graph (D3) from jsDelivr, Ask Space web search, and the
+**Needs internet for:** Ask Space web search and the
 asteroid feed (NASA NeoWs; set `NASA_API_KEY`, default `DEMO_KEY` is rate-limited). Astronomy calculations run offline.
 
 **API notes:** `/solar-system/positions`, `/moon`, `/local-sky` and `/dashboard-data` need a `datetime` with a timezone offset

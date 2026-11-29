@@ -33,7 +33,7 @@ def service() -> SpaceQuestionService:
 
 def test_curriculum_hidden_rule_exists():
     css = (
-        ROOT / "app/static/advanced-academy.css"
+        ROOT / "app/static/css/academy.css"
     ).read_text(encoding="utf-8")
 
     assert ".module-card[hidden]" in css
