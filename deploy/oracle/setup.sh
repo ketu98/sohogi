@@ -35,7 +35,7 @@ if [ ! -f .env ]; then
   sed -i "s|^SOHOGI_DOMAIN=.*|SOHOGI_DOMAIN=${DOMAIN:-:80}|" .env
 fi
 
-echo "==> Building and starting (first time takes 15-30 minutes: it downloads the 2.5 GB AI model)"
+echo "==> Building and starting (first time takes 15-30 minutes: it downloads the AI model)"
 docker compose up -d --build
 
 IP="$(curl -fsS https://api.ipify.org || echo YOUR_SERVER_IP)"

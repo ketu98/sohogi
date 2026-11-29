@@ -1,8 +1,9 @@
 # Sohogi Space with its own Ollama, in one container.
 # Built for Hugging Face Spaces (Docker, free CPU: 2 vCPU / 16 GB RAM); also runs on any Docker host with >= 8 GB RAM.
 FROM python:3.13-slim
+ARG SOHOGI_OLLAMA_MODEL=qwen3:4b
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
-    SOHOGI_OLLAMA_URL=http://127.0.0.1:11434 SOHOGI_OLLAMA_MODEL=qwen3:4b SOHOGI_ASK_SPACE=on SOHOGI_ASK_LIMIT_PER_HOUR=10 \
+    SOHOGI_OLLAMA_URL=http://127.0.0.1:11434 SOHOGI_OLLAMA_MODEL=${SOHOGI_OLLAMA_MODEL} SOHOGI_ASK_SPACE=on SOHOGI_ASK_LIMIT_PER_HOUR=10 \
     OLLAMA_HOST=127.0.0.1:11434 OLLAMA_MODELS=/home/user/ollama-models HOME=/home/user PORT=7860
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates zstd && rm -rf /var/lib/apt/lists/* \
     && curl -fsSL https://ollama.com/install.sh | sh

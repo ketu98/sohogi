@@ -3,6 +3,9 @@ services:
   sohogi:
     build:
       context: ../..
+      args:
+        # The model baked into the image; set SOHOGI_OLLAMA_MODEL in .env.
+        SOHOGI_OLLAMA_MODEL: ${SOHOGI_OLLAMA_MODEL:-qwen3:1.7b}
     restart: unless-stopped
     env_file: .env
     environment:
