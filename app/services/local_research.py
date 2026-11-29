@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import logging
 import ipaddress
 import json
 import socket
@@ -43,6 +44,15 @@ LOW_QUALITY_DOMAINS = (
     "facebook.",
     "instagram.",
     "tiktok.",
+)
+
+LOG = logging.getLogger("sohogi.research")
+
+# Wikimedia asks automated clients for an honest, descriptive User-Agent; browser-looking
+# agents from cloud servers get refused.
+WIKIMEDIA_USER_AGENT = (
+    "SohogiSpace/11.5 (https://github.com/ketu98/sohogi; space-learning research) "
+    "Python-urllib"
 )
 
 USER_AGENT = (
@@ -482,8 +492,27 @@ class LocalResearchService:
             }
         ).encode("utf-8")
 
-        request = Request(
+        raw = self._duckduckgo_fetch(
             "https://html.duckduckgo.com/html/",
+            payload,
+        )
+        results = self._parse_duckduckgo_html(raw) if raw else []
+        if results:
+            return results
+
+        # Cloud servers are often refused by the main HTML endpoint; the lite page is more lenient.
+        raw = self._duckduckgo_fetch(
+            "https://lite.duckduckgo.com/lite/",
+            payload,
+        )
+        results = self._parse_duckduckgo_lite(raw) if raw else []
+        if not results:
+            LOG.warning("DuckDuckGo returned no results for %r", query)
+        return results
+
+    def _duckduckgo_fetch(self, url: str, payload: bytes) -> str:
+        request = Request(
+            url,
             data=payload,
             method="POST",
             headers={
@@ -491,21 +520,45 @@ class LocalResearchService:
                 "Content-Type": "application/x-www-form-urlencoded",
             },
         )
-
         try:
             with urlopen(
                 request,
                 timeout=self.settings.web_timeout_seconds,
             ) as response:
-                raw = response.read(
-                    1_500_000
-                ).decode(
+                return response.read(1_500_000).decode(
                     "utf-8",
                     errors="replace",
                 )
-        except Exception:
-            return []
+        except Exception as exc:
+            LOG.warning("DuckDuckGo request to %s failed: %r", url, exc)
+            return ""
 
+    def _parse_duckduckgo_lite(self, raw: str) -> list[dict[str, str]]:
+        soup = BeautifulSoup(raw, "html.parser")
+        results: list[dict[str, str]] = []
+        for anchor in soup.select("a.result-link"):
+            url = self._decode_duckduckgo_url(str(anchor.get("href", "")))
+            if not url.startswith(("http://", "https://")):
+                continue
+            snippet = ""
+            row = anchor.find_parent("tr")
+            for sibling in (row.find_next_siblings("tr") if row else [])[:2]:
+                cell = sibling.select_one("td.result-snippet")
+                if cell:
+                    snippet = cell.get_text(" ", strip=True)
+                    break
+            results.append(
+                {
+                    "title": anchor.get_text(" ", strip=True),
+                    "url": url,
+                    "snippet": html.unescape(snippet),
+                }
+            )
+            if len(results) >= self.settings.search_results:
+                break
+        return results
+
+    def _parse_duckduckgo_html(self, raw: str) -> list[dict[str, str]]:
         soup = BeautifulSoup(raw, "html.parser")
         results: list[dict[str, str]] = []
 
@@ -582,7 +635,8 @@ class LocalResearchService:
                 payload = json.loads(
                     response.read().decode("utf-8")
                 )
-        except Exception:
+        except Exception as exc:
+            LOG.warning("DuckDuckGo instant answer failed: %r", exc)
             return []
 
         results: list[dict[str, Any]] = []
@@ -675,7 +729,7 @@ class LocalResearchService:
         request = Request(
             search_url,
             headers={
-                "User-Agent": USER_AGENT,
+                "User-Agent": WIKIMEDIA_USER_AGENT,
                 "Accept": "application/json",
             },
         )
@@ -688,7 +742,8 @@ class LocalResearchService:
                 payload = json.loads(
                     response.read().decode("utf-8")
                 )
-        except Exception:
+        except Exception as exc:
+            LOG.warning("Wikipedia request failed: %r", exc)
             return []
 
         search_items = (
@@ -726,7 +781,7 @@ class LocalResearchService:
         request = Request(
             extract_url,
             headers={
-                "User-Agent": USER_AGENT,
+                "User-Agent": WIKIMEDIA_USER_AGENT,
                 "Accept": "application/json",
             },
         )
@@ -739,7 +794,8 @@ class LocalResearchService:
                 extract_payload = json.loads(
                     response.read().decode("utf-8")
                 )
-        except Exception:
+        except Exception as exc:
+            LOG.warning("Wikipedia request failed: %r", exc)
             return []
 
         pages = (

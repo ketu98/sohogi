@@ -116,3 +116,33 @@ def test_stalled_web_search_is_skipped_quickly():
         results = service.search("What is a black hole?")
     assert results == []
     assert time.monotonic() - started < 4
+
+
+LITE_HTML = """
+<table>
+<tr><td>1.&nbsp;</td><td><a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fscience.nasa.gov%2Funiverse%2Fblack-holes%2F&amp;rut=x" class='result-link'>Black Holes - NASA Science</a></td></tr>
+<tr><td>&nbsp;</td><td class='result-snippet'>A black hole is an astronomical object with gravity so strong nothing escapes.</td></tr>
+</table>
+"""
+
+
+def test_duckduckgo_lite_fallback_when_main_page_refuses():
+    service = gemini_service()
+    pages = {"https://html.duckduckgo.com/html/": "", "https://lite.duckduckgo.com/lite/": LITE_HTML}
+    with patch.object(service, "_duckduckgo_fetch", lambda url, payload: pages[url]):
+        results = service._duckduckgo_html_search("black hole")
+    assert results[0]["url"] == "https://science.nasa.gov/universe/black-holes/"
+    assert "nothing escapes" in results[0]["snippet"]
+
+
+def test_wikipedia_uses_descriptive_user_agent():
+    agents = []
+
+    def fake_urlopen(request, timeout):
+        agents.append(request.get_header("User-agent"))
+        return FakeResponse(json.dumps({"query": {"search": []}}).encode())
+
+    with patch("app.services.local_research.urlopen", fake_urlopen):
+        gemini_service()._wikipedia_search("What is a black hole?")
+    assert agents and agents[0].startswith("SohogiSpace/")
+    assert "Mozilla" not in agents[0]
