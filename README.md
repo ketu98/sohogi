@@ -1,3 +1,14 @@
+---
+title: Sohogi Space
+emoji: 🪐
+colorFrom: indigo
+colorTo: purple
+sdk: docker
+app_port: 7860
+pinned: false
+short_description: Interactive space learning and intelligence platform
+---
+
 # Sohogi Space Intelligence — V11.5 (relevance-guarded research)
 
 An interactive space learning and intelligence platform (FastAPI + Jinja templates + vanilla JS, Three.js/D3 from CDN).
