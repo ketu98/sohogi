@@ -863,28 +863,54 @@ def knowledge_official_links():
 
 @app.get("/research-diagnostics")
 def research_diagnostics() -> dict:
-    """Checks, from this server, whether Ask Space's free sources answer. Safe to expose: no keys shown."""
+    """Checks, from this server, how Ask Space's free sources respond. No keys are shown."""
+    import socket
     import time
+    from concurrent.futures import ThreadPoolExecutor, wait
+    from urllib.request import Request as _Request, urlopen as _urlopen
 
-    service = local_research_service
-    question = "What is a black hole?"
-    checks = {}
-    for name, run in (
-        ("wikipedia", lambda: service._wikipedia_search(question)),
-        ("duckduckgo_search", lambda: service._duckduckgo_html_search("black hole")),
-        ("duckduckgo_instant", lambda: service._duckduckgo_instant_answer(question)),
-    ):
+    hosts = ["en.wikipedia.org", "html.duckduckgo.com", "lite.duckduckgo.com", "api.duckduckgo.com"]
+
+    def tcp(host: str, family: int) -> str:
         started = time.monotonic()
         try:
-            results = run()
-            checks[name] = {"results": len(results), "error": ""}
-        except Exception as exc:  # noqa: BLE001 - report anything for diagnosis
-            checks[name] = {"results": 0, "error": repr(exc)[:300]}
-        checks[name]["seconds"] = round(time.monotonic() - started, 2)
+            info = socket.getaddrinfo(host, 443, family, socket.SOCK_STREAM)
+        except Exception as exc:  # noqa: BLE001
+            return f"no address ({type(exc).__name__})"
+        try:
+            with socket.socket(family, socket.SOCK_STREAM) as sock:
+                sock.settimeout(5)
+                sock.connect(info[0][4])
+            return f"ok in {time.monotonic() - started:.2f}s"
+        except Exception as exc:  # noqa: BLE001
+            return f"failed after {time.monotonic() - started:.2f}s ({type(exc).__name__})"
+
+    def https(host: str) -> str:
+        started = time.monotonic()
+        try:
+            request = _Request(f"https://{host}/", headers={"User-Agent": "SohogiSpace/11.5 diagnostics"})
+            with _urlopen(request, timeout=8) as response:
+                return f"HTTP {response.status} in {time.monotonic() - started:.2f}s"
+        except Exception as exc:  # noqa: BLE001
+            code = getattr(exc, "code", None)
+            label = f"HTTP {code}" if code else type(exc).__name__
+            return f"{label} after {time.monotonic() - started:.2f}s"
+
+    tasks = {}
+    pool = ThreadPoolExecutor(max_workers=12)
+    for host in hosts:
+        tasks[(host, "ipv4")] = pool.submit(tcp, host, socket.AF_INET)
+        tasks[(host, "ipv6")] = pool.submit(tcp, host, socket.AF_INET6)
+        tasks[(host, "https")] = pool.submit(https, host)
+    wait(tasks.values(), timeout=15)
+    pool.shutdown(wait=False, cancel_futures=True)
+
+    checks: dict = {host: {} for host in hosts}
+    for (host, kind), future in tasks.items():
+        checks[host][kind] = future.result() if future.done() else "still waiting after 15s"
     return {
         "commit": os.getenv("RENDER_GIT_COMMIT", "local")[:7],
-        "answer_engine": "gemini" if service.settings.uses_gemini else "ollama",
-        "web_timeout_seconds": service.settings.web_timeout_seconds,
+        "answer_engine": "gemini" if local_research_service.settings.uses_gemini else "ollama",
         "checks": checks,
     }
 
