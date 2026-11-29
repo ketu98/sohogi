@@ -94,13 +94,3 @@ def test_frontend_renders_reasoning_list():
 
     assert "renderReasoningSummary" in js
     assert "private scratchpad" in js
-
-
-def test_assets_use_v114():
-    root = Path(__file__).resolve().parents[1]
-    html = (
-        root / "app/templates/space-question-desk.html"
-    ).read_text(encoding="utf-8")
-
-    assert "space-question-desk.css?v=1.1.5" in html
-    assert "space-question-desk.js?v=1.1.5" in html

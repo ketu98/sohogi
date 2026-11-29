@@ -3,110 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sohogi Moon Explorer</title>
-    <link rel="stylesheet" href="/static/styles.css">
+    <title>V8 3D Moon</title>
+    <link rel="stylesheet" href="/static/v8.css">
 </head>
 <body>
-<main class="page-shell explorer-shell">
-    <nav class="section-nav" aria-label="Sohogi sections">
-        <a href="/">Solar System</a>
-        <a class="active" href="/moon-view">Moon Explorer</a>
-        <a href="/stars-view">Star Explorer</a>
-        <a href="/local-sky-view">Local Sky</a>
-        <a href="/docs">API</a>
-    </nav>
+<main class="v8-shell v8-fullscreen-shell">
 
-    <header class="explorer-header">
-        <div>
-            <p class="eyebrow">SOHOGI LUNAR INTELLIGENCE</p>
-            <h1>Moon Phase Explorer</h1>
-            <p class="subtitle">
-                View the calculated lunar phase, illumination, distance and sky coordinates
-                for any selected date and time.
-            </p>
-        </div>
+<nav class="v8-nav">
+    <a href="/">Dashboard</a>
+    <a href="/solar-system-view">3D Solar System</a>
+    <a href="/earth-view">3D Earth</a>
+    <a href="/moon-view">3D Moon</a>
+    <a href="/local-sky-view">Local Sky</a>
+    <a href="/stars-view">Stars</a>
+    <a href="/docs">API</a>
+</nav>
 
-        <div class="controls">
-            <label class="datetime-control">
-                Observation date and time
-                <input id="moonDateTime" type="datetime-local">
-            </label>
-            <button id="loadMoonButton" class="primary-button" type="button">Load Moon</button>
-            <button id="moonNowButton" type="button">Now</button>
-        </div>
-    </header>
+<header class="v8-page-header">
+    <div>
+        <p class="v8-eyebrow">3D LUNAR INTELLIGENCE</p>
+        <h1>Moon Explorer</h1>
+    </div>
+    <div class="v8-controls">
+        <label>Date and time<input id="moonDate" type="datetime-local"></label>
+        <button id="moonLoad">Load Moon</button>
+        <button id="moonPlay">▶ Animate</button>
+        <label>Speed<input id="moonSpeed" type="range" min="-4" max="4" step="1" value="1"></label>
+    </div>
+</header>
 
-    <section class="moon-layout">
-        <div class="moon-stage-panel">
-            <div class="moon-stage">
-                <canvas id="moonCanvas"
-                        aria-label="Calculated visual representation of the Moon phase"></canvas>
-                <div class="moon-direction" id="moonDirection">Illuminated limb</div>
-            </div>
-
-            <div class="animation-row moon-animation-controls">
-                <button id="moonPlayButton" type="button">▶ Animate</button>
-
-                <label class="slider-control">
-                    Animation rate
-                    <input id="moonSpeed" type="range" min="-4" max="4" step="1" value="1">
-                    <span id="moonSpeedLabel">1 day/sec</span>
-                </label>
-
-                <label class="slider-control">
-                    Magnification
-                    <input id="moonZoom" type="range" min="0.7" max="2.2" step="0.05" value="1">
-                    <span id="moonZoomLabel">1.00×</span>
-                </label>
-            </div>
-
-            <label class="scrubber-control">
-                Lunar-month timeline: −30 to +30 days
-                <input id="moonTimeline" type="range" min="-30" max="30" step="1" value="0">
-                <span id="moonTimelineLabel">Reference date</span>
-            </label>
-        </div>
-
-        <aside class="info-panel moon-info">
-            <p class="panel-label">CALCULATED LUNAR STATE</p>
-            <h2 id="moonPhaseName">Loading…</h2>
-            <p id="moonTimestamp" class="object-type"></p>
-
-            <div class="lunar-metrics">
-                <div class="metric-card">
-                    <span>Illumination</span>
-                    <strong id="moonIllumination">—</strong>
-                </div>
-                <div class="metric-card">
-                    <span>Distance from Earth</span>
-                    <strong id="moonDistance">—</strong>
-                </div>
-                <div class="metric-card">
-                    <span>Right ascension</span>
-                    <strong id="moonRa">—</strong>
-                </div>
-                <div class="metric-card">
-                    <span>Declination</span>
-                    <strong id="moonDec">—</strong>
-                </div>
-            </div>
-
-            <div class="illumination-meter">
-                <div class="meter-heading">
-                    <span>Illuminated surface</span>
-                    <span id="moonPercentLabel">0%</span>
-                </div>
-                <div class="meter-track">
-                    <div id="moonMeterFill" class="meter-fill"></div>
-                </div>
-            </div>
-
-            <p id="moonExplanation" class="description"></p>
-            <div id="moonStatus" class="status-message">Ready</div>
-        </aside>
-    </section>
+<section class="v8-three-layout">
+    <div id="moonScene" class="v8-three-stage"></div>
+    <aside class="v8-info-panel">
+        <p class="v8-eyebrow">CALCULATED LUNAR STATE</p>
+        <h2 id="moonPhase">Loading...</h2>
+        <dl>
+            <div><dt>Illumination</dt><dd id="moonIllumination">—</dd></div>
+            <div><dt>Distance</dt><dd id="moonDistance">—</dd></div>
+            <div><dt>Right ascension</dt><dd id="moonRa">—</dd></div>
+            <div><dt>Declination</dt><dd id="moonDec">—</dd></div>
+        </dl>
+        <p id="moonStatus" class="v8-muted"></p>
+        <p class="v8-note">
+            The lighting direction and intensity are driven by the calculated
+            lunar phase. The surface texture is procedural in this release.
+        </p>
+    </aside>
+</section>
 </main>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="/static/v8-moon.js"></script>
+<script>
+window.addEventListener("error", function (event) {
+    const stage =
+        document.querySelector(".v8-three-stage");
 
-<script src="/static/moon.js"></script>
+    if (!stage) {
+        return;
+    }
+
+    const message =
+        event.message ||
+        "The 3D renderer could not be loaded.";
+
+    stage.innerHTML =
+        '<div class="v8-render-error">' +
+        '<h2>3D renderer failed to load</h2>' +
+        '<p>' + message + '</p>' +
+        '<p>Confirm that the internet connection can access cdn.jsdelivr.net, then perform a hard refresh.</p>' +
+        '</div>';
+});
+</script>
 </body>
 </html>

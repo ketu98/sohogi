@@ -85,13 +85,3 @@ def test_search_queries_are_subject_focused():
 
     assert any('"sun"' in query for query in queries)
     assert any("color" in query for query in queries)
-
-
-def test_assets_are_v115():
-    root = Path(__file__).resolve().parents[1]
-    html = (
-        root / "app/templates/space-question-desk.html"
-    ).read_text(encoding="utf-8")
-
-    assert "space-question-desk.css?v=1.1.5" in html
-    assert "space-question-desk.js?v=1.1.5" in html

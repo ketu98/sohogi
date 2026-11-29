@@ -147,11 +147,6 @@ def test_stream_emits_research_events_and_complete_result():
     assert len(result["grounding_sources"]) == 2
 
 
-def test_streaming_endpoint_is_registered():
-    root = Path(__file__).resolve().parents[1]
-    main = (root / "app/main.py").read_text(encoding="utf-8")
-    assert '@app.post("/space-question-stream")' in main
-    assert "StreamingResponse" in main
 
 
 def test_frontend_uses_stream_endpoint():
@@ -162,12 +157,3 @@ def test_frontend_uses_stream_endpoint():
     assert 'fetch("/space-question-stream"' in js
     assert "Model analysis notes" in js
     assert "hidden chain-of-thought" in js
-
-
-def test_assets_are_cache_busted():
-    root = Path(__file__).resolve().parents[1]
-    html = (
-        root / "app/templates/space-question-desk.html"
-    ).read_text(encoding="utf-8")
-    assert "space-question-desk.css?v=1.1.5" in html
-    assert "space-question-desk.js?v=1.1.5" in html

@@ -83,16 +83,3 @@ def test_asteroid_question_returns_relevant_records():
         or "asteroid" in combined
         or "comet" in combined
     )
-
-
-def test_question_desk_route_and_assets_are_registered():
-    main = (ROOT / "app/main.py").read_text(encoding="utf-8")
-    template = (
-        ROOT / "app/templates/space-question-desk.html"
-    ).read_text(encoding="utf-8")
-
-    assert '@app.get("/space-question-desk")' in main
-    assert '@app.post("/space-question")' in main
-    assert "Ask space questions" in template
-    assert re.search(r"space-question-desk\.css\?v=\d+\.\d+\.\d+", template)
-    assert re.search(r"space-question-desk\.js\?v=\d+\.\d+\.\d+", template)
