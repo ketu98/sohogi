@@ -1,6 +1,8 @@
 """HTML pages. Every page is rendered through core.render so it gets the shared layout."""
 from __future__ import annotations
 
+from datetime import date
+
 from fastapi import APIRouter, Request
 from fastapi.responses import HTMLResponse
 
@@ -10,6 +12,17 @@ from app.core import found, render
 router = APIRouter(default_response_class=HTMLResponse, tags=["pages"])
 
 FEATURED_VEHICLES = ["pslv", "gslv-mk-ii", "lvm3", "sslv", "falcon-9", "falcon-heavy", "starship"]
+# Missions that rotate through the home page's "mission spotlight", one per day.
+SPOTLIGHT_MISSIONS = [
+    "chandrayaan-3", "apollo-11", "jwst", "perseverance", "mangalyaan",
+    "voyager-1", "aditya-l1", "hubble", "artemis-1", "cassini-huygens", "new-horizons",
+    "chandrayaan-1", "rosetta", "juno", "parker-solar-probe", "sputnik-1", "vostok-1", "chandrayaan-2",
+]
+
+
+def _daily(items: list, salt: int = 0):
+    """Pick the same item all day, a different one tomorrow."""
+    return items[(date.today().toordinal() + salt) % len(items)] if items else None
 
 
 # ---------------------------------------------------------------- home and 3D views
@@ -28,6 +41,8 @@ def home(request: Request):
         mission_statistics=core.knowledge.mission_statistics(),
         learning_statistics=core.learning.statistics(),
         academy_statistics=core.advanced_learning.statistics(),
+        lesson_of_the_day=_daily(core.learning.topics()),
+        spotlight_mission=_daily([m for i in SPOTLIGHT_MISSIONS if (m := core.knowledge.mission(i))], salt=3),
     )
 
 

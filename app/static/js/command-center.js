@@ -86,6 +86,8 @@ async function loadDashboardData(date = state.selectedDate) {
     updateMoonData(data.moon);
     updateSkyData(data.local_sky);
     updateTrackedObjects(data.tracked_objects);
+    // Let other parts of the page (the bento tiles) use the same data.
+    window.dispatchEvent(new CustomEvent("sohogi:dashboard", { detail: data }));
 
     document.getElementById("lastUpdated").textContent =
         `Updated ${new Date().toLocaleTimeString()}`;

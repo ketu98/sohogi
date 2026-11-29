@@ -67,3 +67,10 @@ def test_stream_returns_ndjson_events(monkeypatch):
 
 def test_health():
     assert client.get("/health").json()["status"] == "healthy"
+
+
+def test_home_shows_bento_at_a_glance():
+    html = client.get("/").text
+    for marker in ('class="bento"', 'action="/space-question-desk"', 'id="bentoMoonPhase"', 'id="bentoSkyList"',
+                   "Lesson of the day", "Mission spotlight", "/learning-hub?lesson="):
+        assert marker in html, marker

@@ -1,69 +1,95 @@
 {% extends "base.html" %}
 {% from "partials/macros.html" import stat, status_chip, arrow %}
+{% import "partials/lesson-visuals.html" as lv %}
 {% block title %}The universe, live{% endblock %}
 {% block main_class %}page wide home{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/command-center.css?v={{ app_version }}">{% endblock %}
 
 {% block content %}
-{# ------------------------------------------------------------ landing hero #}
-<section class="landing">
-  <div class="landing-copy reveal">
+{{ lv.defs() }}
+{# ------------------------------------------------------------ bento: the most important things at a glance #}
+<section class="bento" aria-label="Sohogi at a glance">
+
+  <div class="tile tile-hero">
     <span class="eyebrow">Sohogi space intelligence</span>
-    <h1>The universe,<br><span class="grad-text">live and explained.</span></h1>
-    <p class="lead">Watch the planets in their real positions right now, find out what's in your sky tonight, and learn how every rocket, mission and agency fits together.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#command-center">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-        Launch the live dashboard
-      </a>
-      <a class="btn" href="/space-question-desk">Ask a space question</a>
-    </div>
-    <div class="landing-stats">
-      {{ stat(mission_statistics.total, "Missions") }}
-      {{ stat(launch_statistics.launch_vehicle_count, "Rockets") }}
-      {{ stat(organization_statistics.organization_count, "Organizations") }}
-      {{ stat(learning_statistics.topic_count or 12, "Lessons") }}
+    <h1>The universe, <span class="grad-text">live and explained.</span></h1>
+    <form class="ask-box" action="/space-question-desk" method="get" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-5 3.6L16.8 20 12 16.4 7.2 20 9 13.6 4 10l6.1-1.2z"/></svg>
+      <input name="q" type="text" placeholder="Ask anything… e.g. Why is Mars red?" aria-label="Ask a space question" autocomplete="off" required>
+      <button class="btn btn-primary btn-sm" type="submit">Ask Space</button>
+    </form>
+    <div class="hero-mini-stats">
+      <a href="/missions-view"><strong data-count="{{ mission_statistics.total }}">{{ mission_statistics.total }}</strong><span>missions</span></a>
+      <a href="/learning-hub"><strong data-count="{{ learning_statistics.topic_count }}">{{ learning_statistics.topic_count }}</strong><span>lessons</span></a>
+      <a href="/launch-vehicles-view"><strong data-count="{{ launch_statistics.launch_vehicle_count }}">{{ launch_statistics.launch_vehicle_count }}</strong><span>rockets</span></a>
+      <a href="/organizations-view"><strong data-count="{{ organization_statistics.organization_count }}">{{ organization_statistics.organization_count }}</strong><span>organizations</span></a>
     </div>
   </div>
 
-  <div class="orrery reveal" aria-hidden="true" style="--d:.15s">
-    <div class="orrery-sun"></div>
-    {% for planet in [("mercury", 18, 6), ("venus", 27, 10), ("earth", 37, 15), ("mars", 47, 22), ("jupiter", 62, 38), ("saturn", 78, 56)] %}
-    <div class="orbit-ring" style="--size:{{ planet[1] }}%;--period:{{ planet[2] }}s"><span class="planet {{ planet[0] }}"></span></div>
-    {% endfor %}
-    <div class="orrery-label l1"><span class="live">LIVE</span> Real positions, every second</div>
-    <div class="orrery-label l2"><strong id="heroMoonPhase">Moon</strong><small>phase tonight</small></div>
-  </div>
-</section>
+  <a class="tile tile-moon" href="/moon-view">
+    <span class="tile-label">Moon tonight <span class="live">LIVE</span></span>
+    <div class="moon-phase-art" id="bentoMoonArt" style="--lit:.5;--side:1"><span></span></div>
+    <strong id="bentoMoonPhase">Loading…</strong>
+    <p><span id="bentoMoonIllum">—</span> lit · <span id="bentoMoonDist">—</span> away</p>
+  </a>
 
-{# ------------------------------------------------------------ explore #}
-<section class="section">
-  <div class="section-head reveal">
-    <div><span class="eyebrow">Start exploring</span><h2>Pick a corner of the cosmos</h2></div>
-  </div>
-  <div class="grid cols-4 explore-grid" data-stagger>
-    {% for item in [
-      ("/solar-system-view", "3D Solar System", "Fly around the planets in their true positions, today or any date.", "solar"),
-      ("/earth-view", "3D Earth", "Day and night, seasons and our place in orbit.", "earth"),
-      ("/moon-view", "3D Moon", "Tonight's phase, distance and lunar geometry.", "moon"),
-      ("/local-sky-view", "Local Sky", "What's above your head right now, wherever you are.", "sky"),
-      ("/learning-hub", "Learn Space", "Illustrated lessons from 'what is a rocket?' up.", "learn"),
-      ("/advanced-space-academy", "Space Academy", "Deep, multi-chapter courses on orbital mechanics and more.", "academy"),
-      ("/missions-view", "Missions", "Every landmark mission from Sputnik to Artemis.", "missions"),
-      ("/space-question-desk", "Ask Space", "Ask anything. Get a researched answer with sources.", "ask"),
-    ] %}
-    <a class="card explore-card reveal" href="{{ item[0] }}">
-      <span class="explore-icon icon-{{ item[3] }}"></span>
-      <h3>{{ item[1] }}</h3>
-      <p>{{ item[2] }}</p>
-      <div class="card-foot">{{ arrow() }}</div>
-    </a>
+  <a class="tile tile-solar" href="/solar-system-view">
+    <span class="tile-label">Solar System <span class="live">LIVE</span></span>
+    <div class="mini-orrery" aria-hidden="true">
+      <div class="mo-sun"></div>
+      {% for name, size, period, color in [("Mercury", 22, 5, "#b8aca2"), ("Venus", 34, 9, "#e3b16a"), ("Earth", 47, 14, "#38bdf8"), ("Mars", 60, 21, "#e0673f"), ("Jupiter", 78, 40, "#e8c39a"), ("Saturn", 96, 60, "#f0dcae")] %}
+      <div class="mo-ring" style="--s:{{ size }}%;--p:{{ period }}s"><i style="background:{{ color }}"></i></div>
+      {% endfor %}
+    </div>
+    <p class="tile-cta">Fly through it in 3D →</p>
+  </a>
+
+  <a class="tile tile-sky" href="/local-sky-view">
+    <span class="tile-label">Your sky tonight <span class="live">LIVE</span></span>
+    <div class="sky-numbers">
+      <div><strong id="bentoSkyPlanets">—</strong><span>planets up</span></div>
+      <div><strong id="bentoSkyStars">—</strong><span>bright stars</span></div>
+    </div>
+    <ul class="sky-list" id="bentoSkyList"><li class="dim">Calculating…</li></ul>
+    <p class="dim small" id="bentoSkyPlace">From Bengaluru</p>
+  </a>
+
+  {% if lesson_of_the_day %}
+  <a class="tile tile-lesson" href="/learning-hub?lesson={{ lesson_of_the_day.id }}">
+    <span class="tile-label">Lesson of the day</span>
+    <div class="tile-lesson-art">{{ lv.visual(lesson_of_the_day.visual, lesson_of_the_day.visual_color) }}</div>
+    <span class="chip violet">{{ lesson_of_the_day.category }}</span>
+    <h3>{{ lesson_of_the_day.title }}</h3>
+    <p>{{ lesson_of_the_day.summary|truncate(110) }}</p>
+  </a>
+  {% endif %}
+
+  {% if spotlight_mission %}
+  <a class="tile tile-mission" href="/missions-view/{{ spotlight_mission.id }}">
+    <img class="tile-mission-img" src="/media/mission/{{ spotlight_mission.id }}" alt="" loading="lazy" onerror="this.remove()">
+    <div class="tile-mission-body">
+      <span class="tile-label">Mission spotlight</span>
+      <h3>{{ spotlight_mission.name }}</h3>
+      <div class="chips">
+        {{ status_chip(spotlight_mission.status) }}
+        <span class="chip mono">{{ spotlight_mission.launch_date[:4] }}</span>
+        <span class="chip cyan">{{ spotlight_mission.target }}</span>
+        {% for agency in spotlight_mission.agencies %}<span class="chip">{{ agency.short_name }}</span>{% endfor %}
+      </div>
+      <p>{{ spotlight_mission.summary }}</p>
+    </div>
+  </a>
+  {% endif %}
+
+  <nav class="tile tile-links" aria-label="Explore Sohogi">
+    {% for href, label, icon in [("/earth-view", "3D Earth", "earth"), ("/launch-vehicles-view", "Rockets", "missions"), ("/missions-view", "Missions", "sky"), ("/advanced-space-academy", "Academy", "academy"), ("/agencies-view", "Agencies", "solar"), ("/knowledge-graph-view", "Graph", "learn")] %}
+    <a href="{{ href }}"><span class="explore-icon icon-{{ icon }}"></span>{{ label }}</a>
     {% endfor %}
-  </div>
+  </nav>
 </section>
 
 {# ------------------------------------------------------------ live command center #}
-<section class="section" id="command-center">
+<section class="section" id="command-center" style="margin-top:56px">
   <div class="section-head reveal">
     <div><span class="eyebrow">Command center</span><h2>Live from the Solar System</h2><p>Calculated positions for the moment and place you choose. Rewind or fast-forward with the timelines.</p></div>
     <span class="chip green" id="lastUpdated"><span class="dot"></span>Waiting for data</span>
@@ -272,4 +298,32 @@
 { "imports": { "three": "/static/vendor/three/three.module.min.js", "three/addons/": "/static/vendor/three/addons/" } }
 </script>
 <script type="module" src="/static/js/command-center.js?v={{ app_version }}"></script>
+<script>
+  // Fill the bento tiles from the dashboard's live data.
+  window.addEventListener("sohogi:dashboard", function (event) {
+    var d = event.detail, moon = d.moon || {}, sky = d.local_sky || {};
+    var illum = Number(moon.illumination_percent);
+    document.getElementById("bentoMoonPhase").textContent = moon.phase_name || "—";
+    document.getElementById("bentoMoonIllum").textContent = isFinite(illum) ? illum.toFixed(0) + "%" : "—";
+    var km = Number(moon.distance_from_earth_km);
+    document.getElementById("bentoMoonDist").textContent = isFinite(km) ? Math.round(km).toLocaleString() + " km" : "—";
+    var art = document.getElementById("bentoMoonArt");
+    if (isFinite(illum)) {
+      art.style.setProperty("--lit", (illum / 100).toFixed(3));
+      art.style.setProperty("--side", moon.waxing === false ? "-1" : "1");
+    }
+    var up = (sky.objects || []).filter(function (o) { return o.altitude_degrees > 0; });
+    var planets = up.filter(function (o) { return o.category === "planet"; });
+    var stars = up.filter(function (o) { return o.category === "star"; });
+    document.getElementById("bentoSkyPlanets").textContent = planets.length;
+    document.getElementById("bentoSkyStars").textContent = stars.length;
+    var show = planets.concat(up.filter(function (o) { return o.category === "moon"; }), stars)
+      .sort(function (a, b) { return b.altitude_degrees - a.altitude_degrees; }).slice(0, 4);
+    document.getElementById("bentoSkyList").innerHTML = show.length
+      ? show.map(function (o) { return "<li><span>" + o.name + "</span><b>" + Math.round(o.altitude_degrees) + "° up</b></li>"; }).join("")
+      : '<li class="dim">Nothing bright above the horizon right now.</li>';
+    var place = document.getElementById("locationPreset");
+    document.getElementById("bentoSkyPlace").textContent = "From " + (place ? place.options[place.selectedIndex].text : "your location");
+  });
+</script>
 {% endblock %}

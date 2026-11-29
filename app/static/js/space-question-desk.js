@@ -427,3 +427,13 @@ if (initialQuestion) {
 }
 
 loadProviderStatus();
+
+// Questions sent from the home page's Ask box arrive as ?q=… and start straight away.
+(() => {
+    const incoming = new URLSearchParams(location.search).get("q");
+    if (!incoming) return;
+    const box = document.getElementById("spaceQuestion");
+    box.value = incoming.slice(0, 500);
+    history.replaceState(null, "", location.pathname);
+    setTimeout(() => askButton.click(), 400);
+})();
