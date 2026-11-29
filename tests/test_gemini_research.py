@@ -98,3 +98,21 @@ def test_rate_limit_gives_friendly_message():
     with patch("app.services.local_research.urlopen", fake_urlopen):
         with pytest.raises(LocalResearchError, match="free question limit"):
             gemini_service()._model_answer("Q?", EVIDENCE, [])
+
+
+def test_stalled_web_search_is_skipped_quickly():
+    import time
+    from dataclasses import replace
+
+    service = gemini_service()
+    service.settings = replace(service.settings, web_timeout_seconds=1)
+
+    def stalled(query):
+        time.sleep(8)
+        return [{"title": "late", "url": "https://example.org", "snippet": "late"}]
+
+    started = time.monotonic()
+    with patch.object(service, "_duckduckgo_html_search", stalled):
+        results = service.search("What is a black hole?")
+    assert results == []
+    assert time.monotonic() - started < 4

@@ -6,6 +6,7 @@ import json
 import socket
 import os
 import re
+from concurrent.futures import ThreadPoolExecutor, wait
 from dataclasses import dataclass
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -61,6 +62,9 @@ class LocalResearchSettings:
     timeout_seconds: int
     # When a Gemini API key is set, answers come from Google's Gemini API instead of a local Ollama.
     gemini_api_key: str = ""
+    # Limit for each web request (search, page read, Wikipedia). Cloud servers often get slow
+    # replies from search engines, so this stays short; the model call keeps timeout_seconds.
+    web_timeout_seconds: int = 12
     gemini_model: str = "gemini-flash-latest"
 
     @property
@@ -111,6 +115,10 @@ class LocalResearchSettings:
                 ),
             ),
             gemini_api_key=os.getenv("GEMINI_API_KEY", "").strip(),
+            web_timeout_seconds=max(
+                3,
+                int(os.getenv("SOHOGI_WEB_TIMEOUT_SECONDS", "12")),
+            ),
             gemini_model=os.getenv(
                 "SOHOGI_GEMINI_MODEL",
                 "gemini-flash-latest",
@@ -487,7 +495,7 @@ class LocalResearchService:
         try:
             with urlopen(
                 request,
-                timeout=self.settings.timeout_seconds,
+                timeout=self.settings.web_timeout_seconds,
             ) as response:
                 raw = response.read(
                     1_500_000
@@ -569,7 +577,7 @@ class LocalResearchService:
         try:
             with urlopen(
                 request,
-                timeout=self.settings.timeout_seconds,
+                timeout=self.settings.web_timeout_seconds,
             ) as response:
                 payload = json.loads(
                     response.read().decode("utf-8")
@@ -675,7 +683,7 @@ class LocalResearchService:
         try:
             with urlopen(
                 request,
-                timeout=self.settings.timeout_seconds,
+                timeout=self.settings.web_timeout_seconds,
             ) as response:
                 payload = json.loads(
                     response.read().decode("utf-8")
@@ -726,7 +734,7 @@ class LocalResearchService:
         try:
             with urlopen(
                 request,
-                timeout=self.settings.timeout_seconds,
+                timeout=self.settings.web_timeout_seconds,
             ) as response:
                 extract_payload = json.loads(
                     response.read().decode("utf-8")
@@ -843,10 +851,16 @@ class LocalResearchService:
         search_results = self.search(question)
         fully_read: list[dict[str, Any]] = []
 
-        for source in search_results[
-            : self.settings.pages_to_read
-        ]:
-            page = self._read_page(source)
+        pages = self._run_parallel(
+            self._read_page,
+            search_results[: self.settings.pages_to_read],
+            lambda source: {
+                **source,
+                "content": source.get("snippet", ""),
+                "read_success": False,
+            },
+        )
+        for page in pages:
             if page.get("content"):
                 page["source_type"] = (
                     "Authoritative / primary"
@@ -860,8 +874,14 @@ class LocalResearchService:
                 )
                 fully_read.append(page)
 
-        instant = self._duckduckgo_instant_answer(question)
-        wikipedia = self._wikipedia_search(question)
+        instant, wikipedia = self._run_parallel(
+            lambda task: task(question),
+            [
+                self._duckduckgo_instant_answer,
+                self._wikipedia_search,
+            ],
+            [],
+        )
         snippets = self._snippet_evidence(search_results)
 
         combined = self._deduplicate_evidence(
@@ -905,9 +925,11 @@ class LocalResearchService:
         collected: list[dict[str, Any]] = []
         seen: set[str] = set()
 
-        for query in queries:
-            results = self._duckduckgo_html_search(query)
-
+        for results in self._run_parallel(
+            self._duckduckgo_html_search,
+            list(queries),
+            [],
+        ):
             for result in results:
                 url = str(result.get("url", "")).strip()
 
@@ -1034,10 +1056,7 @@ class LocalResearchService:
         try:
             with urlopen(
                 request,
-                timeout=min(
-                    20,
-                    self.settings.timeout_seconds,
-                ),
+                timeout=self.settings.web_timeout_seconds,
             ) as response:
                 content_type = response.headers.get(
                     "Content-Type",
@@ -1205,6 +1224,31 @@ WEB EVIDENCE:
                 "The local model returned an unexpected response."
             )
         return result
+
+    def _run_parallel(
+        self,
+        func: Any,
+        items: list[Any],
+        default: Any,
+    ) -> list[Any]:
+        """Run func on every item at once and keep the order.
+
+        Anything still running after twice the web timeout is skipped (its result
+        becomes ``default``), so one slow site can't hold up the whole answer.
+        """
+        if not items:
+            return []
+        pool = ThreadPoolExecutor(max_workers=min(6, len(items)))
+        futures = [pool.submit(func, item) for item in items]
+        wait(futures, timeout=self.settings.web_timeout_seconds * 2)
+        pool.shutdown(wait=False, cancel_futures=True)
+        results = []
+        for item, future in zip(items, futures):
+            if future.done() and future.exception() is None:
+                results.append(future.result())
+            else:
+                results.append(default(item) if callable(default) else default)
+        return results
 
     def _model_answer(
         self,
@@ -1641,8 +1685,9 @@ WEB EVIDENCE:
             "question": question,
             "answer": answer_text,
             "answer_mode": (
-                f"Free web search + local Ollama "
-                f"({self.settings.ollama_model})"
+                f"Free web search + Gemini ({self.settings.gemini_model})"
+                if self.settings.uses_gemini
+                else f"Free web search + local Ollama ({self.settings.ollama_model})"
             ),
             "confidence": confidence,
             "confidence_note": (
