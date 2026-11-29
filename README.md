@@ -801,3 +801,9 @@ Evidence is gathered from:
 The request stops only when no usable evidence exists. A blocked web page can
 still contribute its search snippet, while Wikipedia and instant-answer
 sources provide additional fallback coverage.
+
+## Copyright
+
+© 2025–2026 Aniket Ghosh. All rights reserved. Sohogi is a vision by [Aniket Ghosh](https://aniketghosh98.netlify.app/).
+The design, code and original text may not be copied or redistributed without permission.
+Photos shown on the site come from Wikimedia Commons under their own licences (each links to its credit page); planet textures are from NASA.

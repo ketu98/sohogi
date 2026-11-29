@@ -45,3 +45,5 @@ html:not(.no-splash) body { overflow: hidden; }
 @keyframes sp-exit { 0% { clip-path: circle(150% at 50% 50%); } 100% { clip-path: circle(0% at 50% 50%); opacity: .4; } }
 @keyframes sp-zoom { to { transform: scale(2.6); opacity: 0; filter: blur(8px); } }
 .splash.gone { display: none; }
+.splash-by { margin: 16px 0 0; font: 500 .8rem/1.2 "Inter", system-ui, sans-serif; color: #9aa0c7; opacity: 0; animation: sp-fade .8s ease 1.6s forwards; }
+.splash-by b { color: #fff; font-weight: 600; }

@@ -6,6 +6,8 @@
   <title>{% block title %}Sohogi Space{% endblock %} · Sohogi</title>
   <meta name="description" content="{% block description %}Explore the Solar System in 3D, see tonight's sky, learn how spaceflight works and browse every major space mission.{% endblock %}">
   <meta name="theme-color" content="#05030f">
+  <meta name="author" content="{{ author }}">
+  <meta name="copyright" content="© {{ copyright_years }} {{ author }}. All rights reserved.">
   <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/static/vendor/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/vendor/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,7 +25,7 @@
     })();
   </script>
 </head>
-<body class="{% block body_class %}{% endblock %}">
+<body class="{% if current_path == '/' %}is-home {% endif %}{% block body_class %}{% endblock %}">
   {% include "partials/splash.html" %}
 
   <div class="cosmos" aria-hidden="true">
@@ -38,6 +40,7 @@
   </main>
 
   {% block footer %}{% include "partials/footer.html" %}{% endblock %}
+  {% if mobile_tabs %}{% include "partials/tabbar.html" %}{% endif %}
 
   <script src="/static/js/sohogi.js?v={{ app_version }}" defer></script>
   <script src="/static/js/splash.js?v={{ app_version }}" defer></script>

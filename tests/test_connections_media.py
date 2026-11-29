@@ -125,3 +125,11 @@ def test_media_network_failure_is_not_cached(tmp_path):
 def test_media_route_unknown_subject_404():
     assert client.get("/media/rocket/not-a-rocket", follow_redirects=False).status_code == 404
     assert client.get("/media/planet/earth", follow_redirects=False).status_code == 404
+
+
+def test_every_page_has_phone_tabs_and_credit():
+    for path in ("/", "/missions-view", "/learning-hub", "/engines-view/f-1"):
+        page = client.get(path).text
+        assert 'class="tabbar"' in page
+        assert "Aniket Ghosh" in page and "All rights reserved" in page
+    assert 'class="on" aria-current="page"' in client.get("/missions-view/apollo-11").text

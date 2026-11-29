@@ -6,6 +6,7 @@
         <span class="brand-name"><strong>SOHOGI</strong><small>Space, explained</small></span>
       </a>
       <p>Real planet positions, tonight's sky, every major mission and the science behind them, in one place.</p>
+      <p class="footer-credit">A vision by <a href="{{ author_url }}" target="_blank" rel="noopener">{{ author }}</a></p>
     </div>
     {% for item in navigation if item.children %}
       <div>
@@ -15,6 +16,10 @@
         </ul>
       </div>
     {% endfor %}
+  </div>
+  <div class="footer-base footer-legal">
+    <span>© {{ copyright_years }} {{ author }}. All rights reserved. Sohogi's design, code and original text may not be copied without permission.</span>
+    <span>Photos belong to their authors and are used under their Wikimedia Commons licences (each one links to its credit page). Planet textures: NASA.</span>
   </div>
   <div class="footer-base">
     <span>Astronomy calculated with Skyfield and Astropy · mission data from NASA, ESA, ISRO, JAXA and other official sources</span>

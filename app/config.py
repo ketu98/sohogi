@@ -11,4 +11,7 @@ CACHE_DIR.mkdir(exist_ok=True)
 OUTPUT_DIR.mkdir(exist_ok=True)
 
 APP_NAME = "Sohogi Space Intelligence"
-APP_VERSION = "12.1.0"
+APP_VERSION = "12.2.0"
+AUTHOR = "Aniket Ghosh"
+AUTHOR_URL = "https://aniketghosh98.netlify.app/"
+COPYRIGHT_START = 2025

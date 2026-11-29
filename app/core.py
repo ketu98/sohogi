@@ -11,7 +11,7 @@ from typing import Any
 from fastapi import HTTPException, Request
 from fastapi.templating import Jinja2Templates
 
-from app.config import APP_NAME, APP_VERSION, TEMPLATE_DIR
+from app.config import APP_NAME, APP_VERSION, AUTHOR, AUTHOR_URL, COPYRIGHT_START, TEMPLATE_DIR
 from app.services.advanced_learning import AdvancedLearningService
 from app.services.astronomy import AstronomyService
 from app.services.knowledge import SpaceKnowledgeService
@@ -70,7 +70,26 @@ _register_media()
 
 # ---------------------------------------------------------------- pages
 templates = Jinja2Templates(directory=TEMPLATE_DIR)
-templates.env.globals.update(app_name=APP_NAME, app_version=APP_VERSION, entity_link=connections.entity)
+templates.env.globals.update(
+    app_name=APP_NAME,
+    app_version=APP_VERSION,
+    entity_link=connections.entity,
+    author=AUTHOR,
+    author_url=AUTHOR_URL,
+    copyright_years=f"{COPYRIGHT_START}–{datetime.now().year}" if datetime.now().year > COPYRIGHT_START else str(COPYRIGHT_START),
+)
+
+# Bottom tab bar on phones. "match" lists the URL prefixes that light up each tab.
+MOBILE_TABS: list[dict[str, Any]] = [
+    {"label": "Home", "href": "/", "icon": "home", "match": ["/"]},
+    {"label": "Explore", "href": "/solar-system-view", "icon": "orbit",
+     "match": ["/solar-system-view", "/earth-view", "/moon-view", "/local-sky-view", "/stars-view"]},
+    {"label": "Learn", "href": "/learning-hub", "icon": "book", "match": ["/learning-hub", "/advanced-space-academy"]},
+    {"label": "Database", "href": "/missions-view", "icon": "rocket",
+     "match": ["/missions-view", "/agencies-view", "/organizations-view", "/launch-vehicles-view", "/engines-view",
+               "/spacecraft-view", "/knowledge-graph-view", "/country-ecosystems-view"]},
+    {"label": "Ask", "href": "/space-question-desk", "icon": "spark", "match": ["/space-question-desk"]},
+]
 
 # Main navigation, shown on every page. "match" lists the URL prefixes that light up each item.
 NAVIGATION: list[dict[str, Any]] = [
@@ -116,6 +135,12 @@ def _is_active(item: dict[str, Any], path: str) -> bool:
     return path == "/" if href == "/" else path == href or path.startswith(href + "/")
 
 
+def _mobile_tabs(path: str) -> list[dict[str, Any]]:
+    def on(tab: dict[str, Any]) -> bool:
+        return any(path == "/" if m == "/" else path == m or path.startswith(m + "/") for m in tab["match"])
+    return [{**tab, "active": on(tab)} for tab in MOBILE_TABS]
+
+
 def render(request: Request, template: str, **context: Any):
     """Render a page with the shared navigation and the current path marked active."""
     path = request.url.path
@@ -133,7 +158,7 @@ def render(request: Request, template: str, **context: Any):
     return templates.TemplateResponse(
         request=request,
         name=template,
-        context={"navigation": navigation, "current_path": path, **context},
+        context={"navigation": navigation, "mobile_tabs": _mobile_tabs(path), "current_path": path, **context},
     )
 
 

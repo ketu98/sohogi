@@ -300,3 +300,42 @@ tbody tr:hover td { background: rgba(167, 139, 250, .05); color: var(--text); }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------------------------------------------------------------- credits */
+.footer-credit { color: var(--text-2) !important; }
+.footer-credit a { color: var(--text); font-weight: 600; }
+.footer-legal { border-top: 1px solid var(--line); flex-direction: column; gap: 6px; padding-bottom: 12px; }
+.footer-legal + .footer-base { border-top: 0; padding-top: 6px; }
+
+/* ---------------------------------------------------------------- phones: minimal layout */
+.tabbar { display: none; }
+@media (max-width: 640px) {
+  body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+  .tabbar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; justify-content: space-around;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+    background: rgba(5, 3, 15, .88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-top: 1px solid var(--line);
+  }
+  .tabbar a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 0; border-radius: 12px; color: var(--text-3); font: 600 .62rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+  .tabbar svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar a.on { color: #fff; }
+  .tabbar a.on svg { stroke: var(--cyan); filter: drop-shadow(0 0 6px rgba(34, 211, 238, .6)); }
+
+  /* lighter home: the at-a-glance tiles, then straight to the call to action */
+  .is-home .m-hide { display: none; }
+
+  /* catalogue cards become compact rows: picture on the left, title and chips on the right */
+  [data-grid] { gap: 10px !important; }
+  [data-grid] > .card { padding: 14px 14px 14px 16px; min-height: 96px; }
+  [data-grid] > .card:has(.card-media) { padding-left: 114px; }
+  [data-grid] > .card .card-media { position: absolute; left: 8px; top: 8px; bottom: 8px; width: 96px; margin: 0; aspect-ratio: auto; border-radius: 12px; }
+  [data-grid] > .card h3 { font-size: 1.02rem; margin: 6px 0 0; line-height: 1.3; }
+  [data-grid] > .card p, [data-grid] > .card .card-foot, [data-grid] > .card .mission-why { display: none; }
+  [data-grid] > .card .chips { gap: 4px; }
+  [data-grid] > .card .chip { font-size: .66rem; padding: 3px 8px; }
+  [data-grid] > .card:hover { transform: none; }
+
+  /* footer: credits only, the tab bar does the navigating */
+  .footer-inner { grid-template-columns: 1fr; padding-top: 32px; padding-bottom: 16px; }
+  .footer-inner > div:not(:first-child) { display: none; }
+}
