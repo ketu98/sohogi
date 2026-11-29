@@ -861,6 +861,34 @@ def knowledge_official_links():
 
 
 
+@app.get("/research-diagnostics")
+def research_diagnostics() -> dict:
+    """Checks, from this server, whether Ask Space's free sources answer. Safe to expose: no keys shown."""
+    import time
+
+    service = local_research_service
+    question = "What is a black hole?"
+    checks = {}
+    for name, run in (
+        ("wikipedia", lambda: service._wikipedia_search(question)),
+        ("duckduckgo_search", lambda: service._duckduckgo_html_search("black hole")),
+        ("duckduckgo_instant", lambda: service._duckduckgo_instant_answer(question)),
+    ):
+        started = time.monotonic()
+        try:
+            results = run()
+            checks[name] = {"results": len(results), "error": ""}
+        except Exception as exc:  # noqa: BLE001 - report anything for diagnosis
+            checks[name] = {"results": 0, "error": repr(exc)[:300]}
+        checks[name]["seconds"] = round(time.monotonic() - started, 2)
+    return {
+        "commit": os.getenv("RENDER_GIT_COMMIT", "local")[:7],
+        "answer_engine": "gemini" if service.settings.uses_gemini else "ollama",
+        "web_timeout_seconds": service.settings.web_timeout_seconds,
+        "checks": checks,
+    }
+
+
 @app.get("/health")
 def health() -> dict[str, str]:
     return {
