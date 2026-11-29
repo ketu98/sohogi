@@ -302,6 +302,13 @@ async function loadProviderStatus() {
     try {
         const response = await fetch("/space-question-provider-status");
         const status = await response.json();
+        if (status.disabled) {
+            providerStatus.classList.add("not-ready");
+            providerStatus.querySelector("span:last-child").textContent = "Coming soon online";
+            errorPanel.textContent = status.message;
+            askButton.disabled = true;
+            return;
+        }
         const ready = status.ollama_ready && status.model_ready;
 
         providerStatus.classList.toggle("ready", ready);

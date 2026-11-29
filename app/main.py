@@ -3,6 +3,7 @@ from __future__ import annotations
 from datetime import date, datetime
 from pathlib import Path
 import json
+import os
 
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, StreamingResponse
@@ -301,8 +302,37 @@ def space_question_desk(request: Request):
     )
 
 
+# On the public web deployment Ask Space can be switched off (no local Ollama there): SOHOGI_ASK_SPACE=off
+ASK_SPACE_ENABLED = os.getenv("SOHOGI_ASK_SPACE", "on").lower() not in ("off", "0", "false", "no")
+ASK_SPACE_OFF_MESSAGE = "Ask Space is coming soon to the online version. Everything else on Sohogi is live."
+# Public deployments: limit questions per visitor per hour (0 = no limit), so one visitor can't tie up the shared model.
+ASK_LIMIT_PER_HOUR = int(os.getenv("SOHOGI_ASK_LIMIT_PER_HOUR", "0") or 0)
+_ask_log: dict[str, list[float]] = {}
+
+
+def _ask_allowed(request: Request) -> bool:
+    if ASK_LIMIT_PER_HOUR <= 0:
+        return True
+    import time
+    ip = (request.headers.get("x-forwarded-for") or (request.client.host if request.client else "?")).split(",")[0].strip()
+    now = time.time()
+    recent = [t for t in _ask_log.get(ip, []) if now - t < 3600]
+    if len(recent) >= ASK_LIMIT_PER_HOUR:
+        _ask_log[ip] = recent
+        return False
+    _ask_log[ip] = recent + [now]
+    return True
+
+
+ASK_LIMIT_MESSAGE = "You've reached this hour's limit for Ask Space questions. Please try again a little later."
+
+
 @app.post("/space-question")
-def space_question(payload: SpaceQuestionRequest):
+def space_question(payload: SpaceQuestionRequest, request: Request):
+    if not ASK_SPACE_ENABLED:
+        raise HTTPException(status_code=503, detail=ASK_SPACE_OFF_MESSAGE)
+    if not _ask_allowed(request):
+        raise HTTPException(status_code=429, detail=ASK_LIMIT_MESSAGE)
     try:
         return local_research_service.answer(
             payload.question,
@@ -324,8 +354,14 @@ def space_question(payload: SpaceQuestionRequest):
 
 
 @app.post("/space-question-stream")
-def space_question_stream(payload: SpaceQuestionRequest):
+def space_question_stream(payload: SpaceQuestionRequest, request: Request):
+    allowed = ASK_SPACE_ENABLED and _ask_allowed(request)
+
     def generate():
+        if not allowed:
+            message = ASK_SPACE_OFF_MESSAGE if not ASK_SPACE_ENABLED else ASK_LIMIT_MESSAGE
+            yield json.dumps({"type": "error", "message": message}) + "\n"
+            return
         try:
             for event in local_research_service.stream_answer(
                 payload.question,
@@ -376,6 +412,8 @@ def space_question_stream(payload: SpaceQuestionRequest):
 
 @app.get("/space-question-provider-status")
 def space_question_provider_status():
+    if not ASK_SPACE_ENABLED:
+        return {"disabled": True, "message": ASK_SPACE_OFF_MESSAGE, "ollama_ready": False, "model_ready": False}
     return local_research_service.status()
 
 
