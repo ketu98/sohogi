@@ -103,7 +103,7 @@ function createStreamingShell(question) {
     answerPanel.innerHTML = `
         <header class="answer-header live-header">
             <div>
-                <span class="answer-mode">Free search + local Ollama</span>
+                <span class="answer-mode">Free web search + AI</span>
                 <h2>${escapeHtml(question)}</h2>
             </div>
             <span class="live-badge">LIVE</span>

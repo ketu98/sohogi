@@ -1,0 +1,29 @@
+# Render Blueprint: deploys Sohogi on Render's free plan (no Docker, no Ollama).
+# Ask Space answers with Google's Gemini API; add GEMINI_API_KEY in the Render dashboard when asked.
+services:
+  - type: web
+    name: sohogi
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.18"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SOHOGI_GEMINI_MODEL
+        value: gemini-flash-latest
+      - key: SOHOGI_ASK_SPACE
+        value: "on"
+      - key: SOHOGI_ASK_LIMIT_PER_HOUR
+        value: "5"
+      - key: SOHOGI_PAGES_TO_READ
+        value: "4"
+      - key: SOHOGI_PAGE_CHARACTER_LIMIT
+        value: "5000"
+      - key: NASA_API_KEY
+        value: DEMO_KEY

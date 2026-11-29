@@ -59,6 +59,13 @@ class LocalResearchSettings:
     pages_to_read: int
     page_character_limit: int
     timeout_seconds: int
+    # When a Gemini API key is set, answers come from Google's Gemini API instead of a local Ollama.
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-flash-latest"
+
+    @property
+    def uses_gemini(self) -> bool:
+        return bool(self.gemini_api_key)
 
     @classmethod
     def from_environment(cls) -> "LocalResearchSettings":
@@ -103,6 +110,11 @@ class LocalResearchSettings:
                     )
                 ),
             ),
+            gemini_api_key=os.getenv("GEMINI_API_KEY", "").strip(),
+            gemini_model=os.getenv(
+                "SOHOGI_GEMINI_MODEL",
+                "gemini-flash-latest",
+            ).strip(),
         )
 
 
@@ -182,6 +194,17 @@ class LocalResearchService:
         ]
 
     def status(self) -> dict[str, Any]:
+        if self.settings.uses_gemini:
+            return {
+                "web_grounding_configured": True,
+                "search_provider": "DuckDuckGo HTML search",
+                "ollama_ready": True,
+                "model_ready": True,
+                "ollama_model": self.settings.gemini_model,
+                "installed_models": [self.settings.gemini_model],
+                "provider": "Free Search + Gemini",
+                "error": "",
+            }
         try:
             models = self._ollama_tags()
             ollama_ready = True
@@ -1234,6 +1257,9 @@ WEB EVIDENCE:
             ],
         }
 
+        if self.settings.uses_gemini:
+            return self._gemini_answer(question, evidence, local_matches)
+
         payload = {
             "model": self.settings.ollama_model,
             "stream": False,
@@ -1272,6 +1298,92 @@ WEB EVIDENCE:
         )
         content = str(
             response.get("message", {}).get("content", "")
+        )
+        return self._parse_model_json(content)
+
+    def _gemini_answer(
+        self,
+        question: str,
+        evidence: list[dict[str, Any]],
+        local_matches: list[dict[str, Any]],
+    ) -> dict[str, Any]:
+        payload = {
+            "systemInstruction": {
+                "parts": [
+                    {
+                        "text": (
+                            "You are a cautious scientific research assistant. "
+                            "Use only the supplied evidence. Never reveal hidden "
+                            "chain-of-thought. Return only the requested JSON object."
+                        )
+                    }
+                ]
+            },
+            "contents": [
+                {
+                    "role": "user",
+                    "parts": [
+                        {
+                            "text": self._evidence_prompt(
+                                question,
+                                evidence,
+                                local_matches,
+                            )
+                        }
+                    ],
+                }
+            ],
+            "generationConfig": {
+                "temperature": 0.1,
+                "maxOutputTokens": 2048,
+                "responseMimeType": "application/json",
+            },
+        }
+        request = Request(
+            "https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{self.settings.gemini_model}:generateContent",
+            data=json.dumps(payload).encode("utf-8"),
+            method="POST",
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": self.settings.gemini_api_key,
+            },
+        )
+        try:
+            with urlopen(
+                request,
+                timeout=self.settings.timeout_seconds,
+            ) as response:
+                body = json.loads(response.read().decode("utf-8"))
+        except HTTPError as exc:
+            if exc.code == 429:
+                raise LocalResearchError(
+                    "Ask Space has reached its free question limit for now. "
+                    "Please try again a little later."
+                ) from exc
+            detail = exc.read().decode("utf-8", errors="replace")
+            raise LocalResearchError(
+                f"Gemini returned HTTP {exc.code}: {detail[:350]}"
+            ) from exc
+        except URLError as exc:
+            raise LocalResearchError(
+                "The Gemini API is not reachable right now."
+            ) from exc
+        except json.JSONDecodeError as exc:
+            raise LocalResearchError(
+                "Gemini returned invalid JSON."
+            ) from exc
+
+        try:
+            parts = body["candidates"][0]["content"]["parts"]
+        except (KeyError, IndexError, TypeError) as exc:
+            raise LocalResearchError(
+                "Gemini did not return an answer for this question."
+            ) from exc
+        content = "".join(
+            str(part.get("text", ""))
+            for part in parts
+            if not part.get("thought")
         )
         return self._parse_model_json(content)
 
