@@ -1,10 +1,12 @@
 {% extends "base.html" %}
+{% import "partials/lesson-visuals.html" as lv %}
 {% block title %}Learn Space{% endblock %}
 {% block description %}Illustrated, beginner-friendly lessons on rockets, orbits, planets and more, with hands-on experiments.{% endblock %}
 {% block main_class %}page wide learn-page{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/css/learn.css?v={{ app_version }}">{% endblock %}
 
 {% block content %}
+{{ lv.defs() }}
 <section class="learning-hero">
 <div class="hero-copy">
 <span class="eyebrow">SPACE EXPLAINED FOR EVERYONE</span>
@@ -19,7 +21,7 @@ are ready.
 <button type="button" class="secondary" data-scroll="#rocketLab">Build a rocket</button>
 </div>
 <div class="hero-stats">
-<div><strong>{{ statistics.topic_count }}</strong><span>illustrated topics</span></div>
+<div><strong>{{ statistics.topic_count }}</strong><span>lessons</span></div>
 <div><strong>{{ statistics.category_count }}</strong><span>learning categories</span></div>
 <div><strong>{{ statistics.beginner_count }}</strong><span>beginner lessons</span></div>
 <div><strong>{{ statistics.explorer_count }}</strong><span>deeper lessons</span></div>
@@ -69,9 +71,9 @@ are ready.
 <h2>One subject, multiple levels</h2>
 </div>
 <div class="mode-buttons">
-<button class="active" data-mode="story">Story mode</button>
-<button data-mode="explorer">Explorer mode</button>
-<button data-mode="all">Show everything</button>
+<button class="active" data-mode="all">All lessons</button>
+<button data-mode="story">Beginner</button>
+<button data-mode="explorer">Go deeper</button>
 </div>
 </section>
 
@@ -92,39 +94,20 @@ are ready.
 </div>
 </header>
 
+<div class="category-chips" role="tablist" aria-label="Lesson categories">
+<button class="cat-chip active" type="button" data-cat="">All <b>{{ topics|length }}</b></button>
+{% for category in categories %}<button class="cat-chip" type="button" data-cat="{{ category }}">{{ category }} <b>{{ topics|selectattr("category", "equalto", category)|list|length }}</b></button>{% endfor %}
+</div>
+<p class="topic-count"><strong id="topicCount">{{ topics|length }}</strong> lessons</p>
 <div id="topicGrid" class="topic-grid">
 {% for topic in topics %}
 <article class="topic-card"
          data-topic="{{ topic.id }}"
          data-category="{{ topic.category }}"
          data-audience="{{ topic.audience }}"
-         data-search="{{ topic.title|lower }} {{ topic.summary|lower }} {{ topic.analogy|lower }}">
+         data-search="{{ topic.title|lower }} {{ topic.summary|lower }} {{ topic.analogy|lower }} {{ topic.category|lower }} {{ topic.real_example|lower }}">
 <div class="topic-visual visual-{{ topic.visual }}">
-{% if topic.visual == "rocket" %}
-<div class="mini-rocket"><i></i><b></b></div>
-{% elif topic.visual == "stages" %}
-<div class="stage-stack"><i></i><i></i><i></i><i></i></div>
-{% elif topic.visual == "orbit" %}
-<div class="orbit-visual"><i></i><b></b></div>
-{% elif topic.visual == "satellite" %}
-<div class="satellite-visual"><i></i><b></b><b></b></div>
-{% elif topic.visual == "moon" %}
-<div class="moon-visual"></div>
-{% elif topic.visual == "eclipse" %}
-<div class="eclipse-visual"><i></i><b></b><em></em></div>
-{% elif topic.visual == "spacecraft" %}
-<div class="spacecraft-visual"><i></i><b></b></div>
-{% elif topic.visual == "astronaut" %}
-<div class="astronaut-visual">👨‍🚀</div>
-{% elif topic.visual == "mars" %}
-<div class="mars-visual"></div>
-{% elif topic.visual == "star" %}
-<div class="star-visual">✦</div>
-{% elif topic.visual == "blackhole" %}
-<div class="blackhole-visual"></div>
-{% else %}
-<div class="sun-visual"></div>
-{% endif %}
+{{ lv.visual(topic.visual, topic.visual_color) }}
 </div>
 <div class="topic-card-body">
 <div class="topic-meta">
@@ -143,6 +126,7 @@ are ready.
 {% endfor %}
 </div>
 <p id="noTopics" class="empty-state" hidden>No lessons match those filters.</p>
+<div class="show-more-wrap"><button id="showMoreTopics" class="btn" type="button" hidden>Show more lessons</button></div>
 </section>
 
 <section id="rocketLab" class="interactive-lab">
@@ -272,6 +256,13 @@ are ready.
 <div id="deepDiveContent" hidden>
 <p id="dialogDeepDive"></p>
 </div>
+</section>
+
+<section class="lesson-layer quiz-layer">
+<span>CHECK YOURSELF</span>
+<p id="dialogQuizQuestion"></p>
+<div id="dialogQuizOptions" class="quiz-answers"></div>
+<p id="dialogQuizFeedback" class="quiz-feedback"></p>
 </section>
 
 <div id="dialogLinks" class="dialog-links"></div>

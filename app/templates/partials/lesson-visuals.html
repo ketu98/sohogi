@@ -1,0 +1,140 @@
+{# Illustrations for Learn Space lessons: one shared set of gradients, then a macro per visual key.
+   Every illustration uses the same 200x140 canvas. Planets take their colour from `color` (CSS currentColor). #}
+
+{% macro defs() -%}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="lv-shade" cx=".32" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#05030f" stop-opacity=".75"/></radialGradient>
+    <radialGradient id="lv-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffbe0"/><stop offset=".45" stop-color="#fbbf24"/><stop offset=".8" stop-color="#f97316"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lv-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".9"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lv-earth" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#2563eb"/><stop offset="1" stop-color="#172554"/></radialGradient>
+    <radialGradient id="lv-moon" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f5f5f4"/><stop offset=".6" stop-color="#a8a29e"/><stop offset="1" stop-color="#44403c"/></radialGradient>
+    <radialGradient id="lv-mars" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fdba74"/><stop offset=".55" stop-color="#c2410c"/><stop offset="1" stop-color="#431407"/></radialGradient>
+    <linearGradient id="lv-flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7c2"/><stop offset=".4" stop-color="#fb923c"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+    <linearGradient id="lv-hull" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a5a1c9"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#8f8ab8"/></linearGradient>
+    <linearGradient id="lv-panel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4338ca"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <linearGradient id="lv-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <radialGradient id="lv-galaxy" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff7ed"/><stop offset=".2" stop-color="#fde68a" stop-opacity=".9"/><stop offset=".55" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lv-nebula" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f472b6" stop-opacity=".85"/><stop offset=".5" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  </defs>
+</svg>
+{%- endmacro %}
+
+{% macro stars() -%}
+<g fill="#fff"><circle cx="18" cy="20" r="1"/><circle cx="182" cy="26" r="1.2"/><circle cx="40" cy="118" r=".9"/><circle cx="168" cy="112" r="1"/><circle cx="96" cy="12" r=".8"/><circle cx="150" cy="70" r=".7" opacity=".7"/><circle cx="30" cy="70" r=".7" opacity=".6"/></g>
+{%- endmacro %}
+
+{% macro visual(key, color=None) -%}
+<svg class="lesson-svg" viewBox="0 0 200 140" role="img" aria-hidden="true"{% if color %} style="color:{{ color }}"{% endif %}>
+{{ stars() }}
+{% if key == "rocket" or key == "isro" %}
+  <g transform="rotate(12 100 70)">
+    <path d="M100 16c14 12 20 32 20 56v20H80V72c0-24 6-44 20-56z" fill="url(#lv-hull)"/>
+    <circle cx="100" cy="52" r="8" fill="#1e1b4b" stroke="#818cf8" stroke-width="3"/>
+    <path d="M80 78l-16 22h16zM120 78l16 22h-16z" fill="{{ '#f97316' if key == 'isro' else '#f472b6' }}"/>
+    {% if key == "isro" %}<rect x="80" y="64" width="40" height="5" fill="#f97316"/><rect x="80" y="69" width="40" height="5" fill="#fff"/><rect x="80" y="74" width="40" height="5" fill="#16a34a"/>{% endif %}
+    <path d="M86 92h28l-6 40H92z" fill="url(#lv-flame)"><animate attributeName="opacity" values="1;.6;1" dur=".5s" repeatCount="indefinite"/></path>
+  </g>
+{% elif key == "stages" %}
+  <path d="M100 12c9 8 13 18 13 30H87c0-12 4-22 13-30z" fill="#e9e5ff"/>
+  <rect x="87" y="44" width="26" height="22" rx="3" fill="#a78bfa"/><rect x="84" y="68" width="32" height="24" rx="3" fill="#7c3aed"/>
+  <rect x="80" y="94" width="40" height="28" rx="3" fill="#f472b6"/><path d="M90 124h20l-4 14h-12z" fill="url(#lv-flame)"/>
+  <path d="M126 60l14-6M126 82l18 2" stroke="#c4b5fd" stroke-dasharray="3 3"/>
+{% elif key == "orbit" %}
+  <ellipse cx="100" cy="72" rx="78" ry="30" fill="none" stroke="url(#lv-grad)" stroke-width="2" transform="rotate(-12 100 72)"/>
+  <circle cx="100" cy="72" r="26" fill="url(#lv-earth)"/>
+  <circle cx="172" cy="52" r="5" fill="#fbbf24"><animateMotion dur="8s" repeatCount="indefinite" path="M0 0c-20 30-120 54-150 30S-10-20 0 0" /></circle>
+{% elif key == "satellite" %}
+  <g transform="rotate(-15 100 70)">
+    <rect x="22" y="58" width="56" height="24" fill="url(#lv-panel)" stroke="#c7d2fe" stroke-width=".6"/><path d="M36 58v24M50 58v24M64 58v24" stroke="#c7d2fe" stroke-width=".5"/>
+    <rect x="122" y="58" width="56" height="24" fill="url(#lv-panel)" stroke="#c7d2fe" stroke-width=".6"/><path d="M136 58v24M150 58v24M164 58v24" stroke="#c7d2fe" stroke-width=".5"/>
+    <rect x="80" y="52" width="40" height="36" rx="4" fill="#fbbf24"/><rect x="80" y="52" width="40" height="36" rx="4" fill="url(#lv-shade)"/>
+    <path d="M100 52V40" stroke="#e5e7eb" stroke-width="2"/><path d="M90 40a10 6 0 0 0 20 0z" fill="#e5e7eb"/>
+  </g>
+{% elif key == "moon" %}
+  <circle cx="100" cy="70" r="46" fill="url(#lv-moon)"/>
+  <g fill="#57534e" opacity=".55"><circle cx="84" cy="58" r="9"/><circle cx="114" cy="84" r="12"/><circle cx="118" cy="52" r="5"/><circle cx="86" cy="92" r="5"/></g>
+{% elif key == "lander" %}
+  <path d="M10 118q90-22 180 0v22H10z" fill="#a8a29e"/><path d="M10 118q90-22 180 0" fill="none" stroke="#e7e5e4" stroke-width="1.2"/>
+  <rect x="80" y="62" width="40" height="28" rx="3" fill="#fbbf24"/><rect x="80" y="62" width="40" height="28" rx="3" fill="url(#lv-shade)"/>
+  <path d="M84 90l-14 24M116 90l14 24M100 90v20" stroke="#d6d3d1" stroke-width="3"/><path d="M64 114h12M124 114h12" stroke="#d6d3d1" stroke-width="3"/>
+  <rect x="88" y="48" width="24" height="14" rx="2" fill="url(#lv-panel)"/><circle cx="170" cy="30" r="12" fill="url(#lv-earth)"/>
+{% elif key == "eclipse" %}
+  <circle cx="100" cy="70" r="40" fill="url(#lv-sun)" opacity=".9"/><circle cx="100" cy="70" r="34" fill="#05030f"/>
+  <circle cx="100" cy="70" r="34" fill="none" stroke="#fde68a" stroke-width="2" opacity=".9"/>
+{% elif key == "spacecraft" %}
+  <g transform="rotate(-20 100 70)">
+    <rect x="76" y="48" width="48" height="44" rx="6" fill="#e5e7eb"/><rect x="76" y="48" width="48" height="44" rx="6" fill="url(#lv-shade)"/>
+    <rect x="20" y="62" width="54" height="16" fill="url(#lv-panel)"/><rect x="126" y="62" width="54" height="16" fill="url(#lv-panel)"/>
+    <circle cx="100" cy="40" r="14" fill="none" stroke="#e5e7eb" stroke-width="3"/><path d="M100 40v8" stroke="#e5e7eb" stroke-width="2"/>
+    <circle cx="100" cy="70" r="7" fill="#7c3aed"/>
+  </g>
+{% elif key == "astronaut" %}
+  <g class="float-slow">
+    <rect x="76" y="64" width="48" height="46" rx="14" fill="#f5f5f4"/><rect x="66" y="70" width="14" height="32" rx="7" fill="#e7e5e4"/><rect x="120" y="70" width="14" height="32" rx="7" fill="#e7e5e4"/>
+    <circle cx="100" cy="48" r="22" fill="#f5f5f4"/><ellipse cx="100" cy="50" rx="15" ry="12" fill="url(#lv-grad)"/><ellipse cx="94" cy="45" rx="5" ry="3" fill="#fff" opacity=".7"/>
+    <rect x="86" y="80" width="28" height="12" rx="3" fill="#818cf8"/><rect x="84" y="108" width="12" height="18" rx="5" fill="#e7e5e4"/><rect x="104" y="108" width="12" height="18" rx="5" fill="#e7e5e4"/>
+  </g>
+{% elif key == "mars" %}
+  <circle cx="100" cy="70" r="46" fill="url(#lv-mars)"/><path d="M62 60q20-8 40 2t38-2" stroke="#7c2d12" stroke-width="4" fill="none" opacity=".6"/><ellipse cx="100" cy="28" rx="14" ry="4" fill="#fff" opacity=".8"/>
+{% elif key == "sun" %}
+  <circle cx="100" cy="70" r="58" fill="url(#lv-sun)" opacity=".55"/><circle cx="100" cy="70" r="38" fill="url(#lv-sun)"/>
+  <g fill="#c2410c" opacity=".55"><circle cx="88" cy="62" r="3"/><circle cx="112" cy="78" r="4"/></g>
+{% elif key == "earth" %}
+  <circle cx="100" cy="70" r="52" fill="url(#lv-glow)" opacity=".5"/><circle cx="100" cy="70" r="44" fill="url(#lv-earth)"/>
+  <path d="M76 44q14 4 12 18t10 16q-8 10-18 4t-12-20q2-12 8-18zM112 38q16 2 22 16-6 4-14 0t-12-8zM110 84q14-6 20 6-6 14-16 12t-4-18z" fill="#22c55e" opacity=".85"/>
+{% elif key == "planet" %}
+  <circle cx="100" cy="70" r="46" fill="currentColor"/><path d="M58 58q42-10 84 0M56 76q44 8 88 0" stroke="#fff" stroke-opacity=".18" stroke-width="5" fill="none"/>
+  <circle cx="100" cy="70" r="46" fill="url(#lv-shade)"/>
+{% elif key == "jupiter" %}
+  <circle cx="100" cy="70" r="48" fill="#e8c39a"/>
+  <g opacity=".9"><path d="M54 52h92" stroke="#b7794a" stroke-width="7"/><path d="M52 68h96" stroke="#f3dcc0" stroke-width="6"/><path d="M54 84h92" stroke="#c98f5d" stroke-width="8"/><path d="M62 100h76" stroke="#a96a3f" stroke-width="5"/></g>
+  <ellipse cx="118" cy="86" rx="10" ry="6" fill="#b91c1c" opacity=".8"/><circle cx="100" cy="70" r="48" fill="url(#lv-shade)"/>
+{% elif key == "saturn" %}
+  <ellipse cx="100" cy="72" rx="86" ry="20" fill="none" stroke="#e7d3a6" stroke-width="7" opacity=".75" transform="rotate(-14 100 72)"/>
+  <circle cx="100" cy="70" r="36" fill="#f0dcae"/><path d="M66 62h68M64 78h72" stroke="#d6b77a" stroke-width="5"/><circle cx="100" cy="70" r="36" fill="url(#lv-shade)"/>
+  <path d="M30 86a86 20 0 0 0 140-34" fill="none" stroke="#e7d3a6" stroke-width="7" transform="rotate(-14 100 72)" opacity=".9"/>
+{% elif key == "galaxy" %}
+  <g transform="rotate(-20 100 70)"><ellipse cx="100" cy="70" rx="82" ry="34" fill="url(#lv-galaxy)"/>
+  <path d="M100 70c30-24 70-8 74 6M100 70c-30 24-70 8-74-6" stroke="#ddd6fe" stroke-width="3" fill="none" opacity=".6"/></g>
+  <circle cx="100" cy="70" r="7" fill="#fff"/>
+{% elif key == "nebula" %}
+  <ellipse cx="88" cy="66" rx="70" ry="46" fill="url(#lv-nebula)"/><ellipse cx="122" cy="80" rx="52" ry="34" fill="url(#lv-nebula)" opacity=".7"/>
+  <circle cx="104" cy="70" r="3" fill="#fff"/><circle cx="104" cy="70" r="10" fill="url(#lv-glow)"/>
+{% elif key == "star" %}
+  <circle cx="100" cy="70" r="44" fill="url(#lv-glow)"/><path d="M100 22l9 38 38 10-38 10-9 38-9-38-38-10 38-10z" fill="#fff7ed"/><circle cx="100" cy="70" r="9" fill="#fff"/>
+{% elif key == "blackhole" %}
+  <ellipse cx="100" cy="72" rx="80" ry="20" fill="none" stroke="#fb923c" stroke-width="6" opacity=".85"/><circle cx="100" cy="70" r="30" fill="#000"/>
+  <circle cx="100" cy="70" r="33" fill="none" stroke="#fde68a" stroke-width="3"/><path d="M22 72a80 20 0 0 0 156 0" fill="none" stroke="#fdba74" stroke-width="6"/>
+{% elif key == "station" %}
+  <rect x="28" y="40" width="40" height="20" fill="url(#lv-panel)"/><rect x="28" y="80" width="40" height="20" fill="url(#lv-panel)"/>
+  <rect x="132" y="40" width="40" height="20" fill="url(#lv-panel)"/><rect x="132" y="80" width="40" height="20" fill="url(#lv-panel)"/>
+  <path d="M48 60v20M152 60v20M48 70h104" stroke="#d6d3d1" stroke-width="4"/>
+  <rect x="82" y="58" width="36" height="24" rx="6" fill="#e7e5e4"/><rect x="92" y="46" width="16" height="48" rx="5" fill="#d6d3d1"/>
+{% elif key == "asteroid" %}
+  <path d="M70 52l24-14 32 6 18 22-6 28-30 14-30-6-14-24z" fill="#78716c"/><path d="M70 52l24-14 32 6 18 22-6 28-30 14-30-6-14-24z" fill="url(#lv-shade)"/>
+  <circle cx="96" cy="64" r="6" fill="#44403c"/><circle cx="118" cy="84" r="4" fill="#44403c"/><circle cx="40" cy="40" r="5" fill="#a8a29e"/><circle cx="162" cy="108" r="6" fill="#78716c"/>
+{% elif key == "comet" %}
+  <path d="M136 40L30 110l14-6 6 8z" fill="url(#lv-grad)" opacity=".55"/><path d="M136 40L40 122l10-2z" fill="#a5f3fc" opacity=".45"/>
+  <circle cx="138" cy="40" r="14" fill="url(#lv-glow)"/><circle cx="138" cy="40" r="6" fill="#fff"/>
+{% elif key == "meteor" %}
+  <path d="M40 120q50-10 120 0v20H40z" fill="#1e1b4b"/>
+  <path d="M170 18L80 90" stroke="url(#lv-grad)" stroke-width="4" stroke-linecap="round"/><path d="M140 14L96 50" stroke="#fde68a" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <circle cx="80" cy="90" r="5" fill="#fff"/>
+{% elif key == "aurora" %}
+  <path d="M10 120q90-24 180 0v20H10z" fill="#1e1b4b"/>
+  <path d="M16 96q30-70 60-30t60-30 60 10" stroke="#34d399" stroke-width="16" fill="none" opacity=".5"/>
+  <path d="M20 104q40-60 70-24t60-36 44 8" stroke="#a78bfa" stroke-width="10" fill="none" opacity=".45"/>
+{% elif key == "constellation" %}
+  <path d="M40 92L70 60 102 70 130 40 160 56M102 70l20 40" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+  <g fill="#fff"><circle cx="40" cy="92" r="3"/><circle cx="70" cy="60" r="4"/><circle cx="102" cy="70" r="3.5"/><circle cx="130" cy="40" r="4.5"/><circle cx="160" cy="56" r="3"/><circle cx="122" cy="110" r="3"/></g>
+{% elif key == "telescope" %}
+  <g transform="rotate(-18 100 70)">
+    <rect x="50" y="52" width="100" height="34" rx="6" fill="#e5e7eb"/><rect x="50" y="52" width="100" height="34" rx="6" fill="url(#lv-shade)"/>
+    <ellipse cx="150" cy="69" rx="6" ry="17" fill="#fbbf24"/><rect x="30" y="58" width="22" height="22" fill="url(#lv-panel)"/>
+  </g>
+{% else %}
+  <circle cx="100" cy="70" r="40" fill="url(#lv-glow)"/>
+{% endif %}
+</svg>
+{%- endmacro %}

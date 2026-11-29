@@ -1,254 +1,3357 @@
 [
-  {
-    "id": "rocket-liftoff",
-    "title": "How does a rocket leave Earth?",
-    "category": "Rockets",
-    "audience": "Beginner",
-    "summary": "A rocket pushes hot gas downward, and the gas pushes the rocket upward.",
-    "analogy": "It is like releasing an inflated balloon—the air rushes one way and the balloon moves the other way.",
-    "real_example": "Falcon 9, PSLV and Saturn V all use the same basic action–reaction principle.",
-    "deep_dive": "Rocket engines burn propellant and accelerate exhaust through a nozzle. The equal and opposite reaction produces thrust. To climb, thrust must exceed the rocket's weight; to reach orbit, the rocket must also build enormous sideways speed.",
-    "links": [
-      {
-        "label": "Explore launch vehicles",
-        "url": "/launch-vehicles-view"
-      },
-      {
-        "label": "Explore rocket engines",
-        "url": "/engines-view"
-      }
-    ],
-    "visual": "rocket"
-  },
-  {
-    "id": "rocket-stages",
-    "title": "Why do rockets have stages?",
-    "category": "Rockets",
-    "audience": "Beginner",
-    "summary": "Empty tanks and engines become dead weight, so rockets drop them when they are no longer needed.",
-    "analogy": "Imagine climbing a mountain while throwing away empty water bottles instead of carrying them forever.",
-    "real_example": "PSLV uses four stages; Falcon 9 uses two; LVM3 uses large boosters, a liquid core and a cryogenic upper stage.",
-    "deep_dive": "Staging improves the mass ratio. Each stage accelerates the remaining vehicle, then separates after consuming its propellant. Upper stages operate where the atmosphere is thin and can use engines optimized for vacuum.",
-    "links": [
-      {
-        "label": "See PSLV",
-        "url": "/launch-vehicles-view/pslv"
-      },
-      {
-        "label": "See Falcon 9",
-        "url": "/launch-vehicles-view/falcon-9"
-      }
-    ],
-    "visual": "stages"
-  },
-  {
-    "id": "orbit",
-    "title": "What is an orbit?",
-    "category": "Space Basics",
-    "audience": "Beginner",
-    "summary": "An orbit is continuous falling while moving sideways fast enough to keep missing the ground.",
-    "analogy": "Throw a ball: it curves down. Throw it much faster and Earth curves away beneath it.",
-    "real_example": "The ISS circles Earth roughly every 90 minutes because it is falling around Earth, not floating without gravity.",
-    "deep_dive": "Gravity constantly bends the spacecraft's path. Orbital speed and altitude determine the shape and period of the orbit. A spacecraft in orbit still experiences gravity strongly; astronauts feel weightless because everything around them is falling together.",
-    "links": [
-      {
-        "label": "Open Local Sky",
-        "url": "/local-sky-view"
-      },
-      {
-        "label": "Tracked objects",
-        "url": "/#objects-panel"
-      }
-    ],
-    "visual": "orbit"
-  },
-  {
-    "id": "satellites",
-    "title": "What do satellites do?",
-    "category": "Spacecraft",
-    "audience": "Beginner",
-    "summary": "Satellites observe, communicate, navigate, measure weather and perform science.",
-    "analogy": "They are like towers, cameras, weather stations and laboratories placed high above Earth.",
-    "real_example": "GPS helps phones navigate; weather satellites track cyclones; Earth-observation satellites map farms and floods.",
-    "deep_dive": "Different missions use different orbits. Low Earth orbit suits detailed imaging and human spaceflight; geostationary orbit lets a satellite remain over the same region; navigation constellations use multiple orbital planes for global coverage.",
-    "links": [
-      {
-        "label": "Explore spacecraft",
-        "url": "/spacecraft-view"
-      },
-      {
-        "label": "Explore organizations",
-        "url": "/organizations-view"
-      }
-    ],
-    "visual": "satellite"
-  },
-  {
-    "id": "moon-phases",
-    "title": "Why does the Moon change shape?",
-    "category": "Moon",
-    "audience": "Beginner",
-    "summary": "The Moon is always round. We see different portions of its sunlit half as it moves around Earth.",
-    "analogy": "Hold a ball near a lamp and walk around it—the bright part you see changes with your viewing angle.",
-    "real_example": "A full Moon occurs when Earth is roughly between the Sun and Moon; a new Moon occurs when the Moon is near the Sun's direction.",
-    "deep_dive": "Moon phases are caused by geometry, not Earth's shadow. Earth's shadow causes a lunar eclipse, which is a separate event. The phase cycle lasts about 29.5 days.",
-    "links": [
-      {
-        "label": "Open 3D Moon",
-        "url": "/moon-view"
-      },
-      {
-        "label": "Moon data",
-        "url": "/moon"
-      }
-    ],
-    "visual": "moon"
-  },
-  {
-    "id": "eclipses",
-    "title": "How do eclipses happen?",
-    "category": "Sky Events",
-    "audience": "Beginner",
-    "summary": "An eclipse happens when the Sun, Earth and Moon line up closely.",
-    "analogy": "A small coin held near your eye can cover a distant lamp because apparent size matters.",
-    "real_example": "A solar eclipse occurs when the Moon's shadow crosses Earth; a lunar eclipse occurs when the Moon passes through Earth's shadow.",
-    "deep_dive": "The Moon's orbit is tilted, so perfect alignment does not happen every month. Solar eclipses have narrow paths of totality, while lunar eclipses can be visible from much of Earth's night side.",
-    "links": [
-      {
-        "label": "Explore the Moon",
-        "url": "/moon-view"
-      },
-      {
-        "label": "Explore the Solar System",
-        "url": "/solar-system-view"
-      }
-    ],
-    "visual": "eclipse"
-  },
-  {
-    "id": "spacecraft",
-    "title": "What is inside a spacecraft?",
-    "category": "Spacecraft",
-    "audience": "Explorer",
-    "summary": "A spacecraft combines power, communication, computers, structure, temperature control and mission instruments.",
-    "analogy": "It is like a robot, a laboratory, a phone tower and a survival system packed into one machine.",
-    "real_example": "Chandrayaan-3 included a propulsion module, Vikram lander and Pragyan rover, each with different jobs.",
-    "deep_dive": "Core subsystems include avionics, guidance, navigation and control, power generation and storage, telecommunications, thermal control, propulsion and the payload. Reliability matters because repairs are usually impossible.",
-    "links": [
-      {
-        "label": "Spacecraft catalogue",
-        "url": "/spacecraft-view"
-      },
-      {
-        "label": "Mission catalogue",
-        "url": "/missions-view"
-      }
-    ],
-    "visual": "spacecraft"
-  },
-  {
-    "id": "astronaut-weightless",
-    "title": "Why do astronauts float?",
-    "category": "Human Spaceflight",
-    "audience": "Beginner",
-    "summary": "Astronauts float because their spacecraft and everything inside it are falling together.",
-    "analogy": "For a moment on a descending amusement-park ride, you feel lighter because you and the ride move together.",
-    "real_example": "Astronauts aboard the ISS are still affected by most of Earth's surface gravity, but they continuously free-fall around Earth.",
-    "deep_dive": "The condition is called microgravity rather than zero gravity. Small forces remain from air drag, vibrations and gravity gradients. Long exposure affects muscles, bones, fluids and balance.",
-    "links": [
-      {
-        "label": "Human-spaceflight organizations",
-        "url": "/organizations-view?role=human_spaceflight_operator"
-      },
-      {
-        "label": "Spacecraft",
-        "url": "/spacecraft-view"
-      }
-    ],
-    "visual": "astronaut"
-  },
-  {
-    "id": "mars",
-    "title": "Why is travelling to Mars difficult?",
-    "category": "Planetary Travel",
-    "audience": "Explorer",
-    "summary": "Mars is far away, launch windows are limited and humans need protection, food, air, water and a safe return plan.",
-    "analogy": "It is like crossing an ocean with no rescue nearby—but the ocean is radiation-filled space and the trip lasts months.",
-    "real_example": "Robotic Mars missions use carefully timed transfer orbits; crews would also face radiation, isolation and landing heavy equipment.",
-    "deep_dive": "Key challenges include propulsion, radiation exposure, life support, communication delay, entry and landing, surface power, dust, medical care and Earth-return capability. Mars launch opportunities occur roughly every 26 months.",
-    "links": [
-      {
-        "label": "Mars missions",
-        "url": "/missions-view?target=Mars"
-      },
-      {
-        "label": "3D Solar System",
-        "url": "/solar-system-view"
-      }
-    ],
-    "visual": "mars"
-  },
-  {
-    "id": "stars",
-    "title": "What is a star?",
-    "category": "Universe",
-    "audience": "Beginner",
-    "summary": "A star is a huge glowing sphere of hot gas and plasma powered by nuclear fusion.",
-    "analogy": "The Sun is a nearby star; other stars look tiny only because they are enormously farther away.",
-    "real_example": "Sunlight reaches Earth in about eight minutes, while light from the nearest stars takes years.",
-    "deep_dive": "In a star's core, extreme pressure and temperature allow light nuclei to fuse, releasing energy. A star's mass largely determines its temperature, lifetime and final state.",
-    "links": [
-      {
-        "label": "Stars Explorer",
-        "url": "/stars-view"
-      },
-      {
-        "label": "Local Sky",
-        "url": "/local-sky-view"
-      }
-    ],
-    "visual": "star"
-  },
-  {
-    "id": "black-holes",
-    "title": "What is a black hole?",
-    "category": "Universe",
-    "audience": "Explorer",
-    "summary": "A black hole is a region where gravity is so strong that beyond its event horizon, even light cannot escape.",
-    "analogy": "Think of a river flowing toward a waterfall: beyond a certain point, no swimmer can move upstream fast enough.",
-    "real_example": "Scientists detect black holes through orbiting stars, hot accretion disks, gravitational waves and images of their shadows.",
-    "deep_dive": "A black hole is not a cosmic vacuum cleaner. From far away, its gravity acts like that of any object with the same mass. The event horizon marks a boundary in spacetime, while the surrounding matter can become extremely bright.",
-    "links": [
-      {
-        "label": "Space knowledge graph",
-        "url": "/knowledge-graph-view"
-      },
-      {
-        "label": "Stars Explorer",
-        "url": "/stars-view"
-      }
-    ],
-    "visual": "blackhole"
-  },
-  {
-    "id": "space-weather",
-    "title": "What is space weather?",
-    "category": "Sun",
-    "audience": "Explorer",
-    "summary": "Space weather describes changing conditions caused mainly by the Sun's radiation, solar wind and eruptions.",
-    "analogy": "It is weather for the space around Earth—except the storms are made of particles and magnetic fields.",
-    "real_example": "Strong solar activity can create auroras and can disturb radio, navigation, satellites and power systems.",
-    "deep_dive": "Solar flares release electromagnetic radiation, while coronal mass ejections launch magnetized plasma. Their effects depend on speed, direction and how their magnetic field interacts with Earth's magnetosphere.",
-    "links": [
-      {
-        "label": "Aditya-L1 mission",
-        "url": "/missions-view/aditya-l1"
-      },
-      {
-        "label": "Solar System",
-        "url": "/solar-system-view"
-      }
-    ],
-    "visual": "sun"
+ {
+  "id": "rocket-liftoff",
+  "title": "How does a rocket leave Earth?",
+  "category": "Rockets",
+  "audience": "Beginner",
+  "summary": "A rocket pushes hot gas downward, and the gas pushes the rocket upward.",
+  "analogy": "It is like releasing an inflated balloon—the air rushes one way and the balloon moves the other way.",
+  "real_example": "Falcon 9, PSLV and Saturn V all use the same basic action–reaction principle.",
+  "deep_dive": "Rocket engines burn propellant and accelerate exhaust through a nozzle. The equal and opposite reaction produces thrust. To climb, thrust must exceed the rocket's weight; to reach orbit, the rocket must also build enormous sideways speed.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "What pushes a rocket upward?",
+   "options": [
+    "Air pushing under it",
+    "Hot gas pushed out of the nozzle pushes back on the rocket",
+    "Magnets on the launch pad"
+   ],
+   "answer": 1,
+   "explanation": "Action and reaction: the rocket pushes exhaust down, the exhaust pushes the rocket up."
   }
+ },
+ {
+  "id": "rocket-stages",
+  "title": "Why do rockets have stages?",
+  "category": "Rockets",
+  "audience": "Beginner",
+  "summary": "Empty tanks and engines become dead weight, so rockets drop them when they are no longer needed.",
+  "analogy": "Imagine climbing a mountain while throwing away empty water bottles instead of carrying them forever.",
+  "real_example": "PSLV uses four stages; Falcon 9 uses two; LVM3 uses large boosters, a liquid core and a cryogenic upper stage.",
+  "deep_dive": "Staging improves the mass ratio. Each stage accelerates the remaining vehicle, then separates after consuming its propellant. Upper stages operate where the atmosphere is thin and can use engines optimized for vacuum.",
+  "links": [
+   {
+    "label": "See PSLV",
+    "url": "/launch-vehicles-view/pslv"
+   },
+   {
+    "label": "See Falcon 9",
+    "url": "/launch-vehicles-view/falcon-9"
+   }
+  ],
+  "visual": "stages",
+  "quiz": {
+   "question": "Why do rockets drop stages?",
+   "options": [
+    "To make noise",
+    "To get rid of empty tanks and engines that are now dead weight",
+    "To slow down"
+   ],
+   "answer": 1,
+   "explanation": "Shedding empty hardware means the remaining fuel accelerates less mass."
+  }
+ },
+ {
+  "id": "orbit",
+  "title": "What is an orbit?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "An orbit is continuous falling while moving sideways fast enough to keep missing the ground.",
+  "analogy": "Throw a ball: it curves down. Throw it much faster and Earth curves away beneath it.",
+  "real_example": "The ISS circles Earth roughly every 90 minutes because it is falling around Earth, not floating without gravity.",
+  "deep_dive": "Gravity constantly bends the spacecraft's path. Orbital speed and altitude determine the shape and period of the orbit. A spacecraft in orbit still experiences gravity strongly; astronauts feel weightless because everything around them is falling together.",
+  "links": [
+   {
+    "label": "Open Local Sky",
+    "url": "/local-sky-view"
+   },
+   {
+    "label": "Tracked objects",
+    "url": "/#objects-panel"
+   }
+  ],
+  "visual": "orbit",
+  "quiz": {
+   "question": "What is an orbit, really?",
+   "options": [
+    "Floating with no gravity",
+    "Falling around a planet while moving sideways fast enough to keep missing it",
+    "Hovering on engines"
+   ],
+   "answer": 1,
+   "explanation": "An orbit is continuous free fall with enough sideways speed to miss the ground."
+  }
+ },
+ {
+  "id": "satellites",
+  "title": "What do satellites do?",
+  "category": "Spacecraft",
+  "audience": "Beginner",
+  "summary": "Satellites observe, communicate, navigate, measure weather and perform science.",
+  "analogy": "They are like towers, cameras, weather stations and laboratories placed high above Earth.",
+  "real_example": "GPS helps phones navigate; weather satellites track cyclones; Earth-observation satellites map farms and floods.",
+  "deep_dive": "Different missions use different orbits. Low Earth orbit suits detailed imaging and human spaceflight; geostationary orbit lets a satellite remain over the same region; navigation constellations use multiple orbital planes for global coverage.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Explore organizations",
+    "url": "/organizations-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "Which of these do satellites help with?",
+   "options": [
+    "Weather forecasts, navigation and TV",
+    "Growing crops directly",
+    "Making it rain"
+   ],
+   "answer": 0,
+   "explanation": "Satellites support weather, navigation, communications and Earth observation."
+  }
+ },
+ {
+  "id": "moon-phases",
+  "title": "Why does the Moon change shape?",
+  "category": "Moon",
+  "audience": "Beginner",
+  "summary": "The Moon is always round. We see different portions of its sunlit half as it moves around Earth.",
+  "analogy": "Hold a ball near a lamp and walk around it—the bright part you see changes with your viewing angle.",
+  "real_example": "A full Moon occurs when Earth is roughly between the Sun and Moon; a new Moon occurs when the Moon is near the Sun's direction.",
+  "deep_dive": "Moon phases are caused by geometry, not Earth's shadow. Earth's shadow causes a lunar eclipse, which is a separate event. The phase cycle lasts about 29.5 days.",
+  "links": [
+   {
+    "label": "Open 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Moon data",
+    "url": "/moon"
+   }
+  ],
+  "visual": "moon",
+  "quiz": {
+   "question": "What causes the Moon's phases?",
+   "options": [
+    "Earth's shadow",
+    "Seeing different amounts of the Moon's sunlit half as it orbits",
+    "Clouds on the Moon"
+   ],
+   "answer": 1,
+   "explanation": "Phases come from our changing view of the sunlit half; Earth's shadow only matters during eclipses."
+  }
+ },
+ {
+  "id": "eclipses",
+  "title": "How do eclipses happen?",
+  "category": "Sky Events",
+  "audience": "Beginner",
+  "summary": "An eclipse happens when the Sun, Earth and Moon line up closely.",
+  "analogy": "A small coin held near your eye can cover a distant lamp because apparent size matters.",
+  "real_example": "A solar eclipse occurs when the Moon's shadow crosses Earth; a lunar eclipse occurs when the Moon passes through Earth's shadow.",
+  "deep_dive": "The Moon's orbit is tilted, so perfect alignment does not happen every month. Solar eclipses have narrow paths of totality, while lunar eclipses can be visible from much of Earth's night side.",
+  "links": [
+   {
+    "label": "Explore the Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Explore the Solar System",
+    "url": "/solar-system-view"
+   }
+  ],
+  "visual": "eclipse",
+  "quiz": {
+   "question": "What happens during a solar eclipse?",
+   "options": [
+    "Earth blocks sunlight from the Moon",
+    "The Moon blocks the Sun from part of Earth",
+    "The Sun turns off"
+   ],
+   "answer": 1,
+   "explanation": "In a solar eclipse the Moon passes between the Sun and Earth."
+  }
+ },
+ {
+  "id": "spacecraft",
+  "title": "What is inside a spacecraft?",
+  "category": "Spacecraft",
+  "audience": "Explorer",
+  "summary": "A spacecraft combines power, communication, computers, structure, temperature control and mission instruments.",
+  "analogy": "It is like a robot, a laboratory, a phone tower and a survival system packed into one machine.",
+  "real_example": "Chandrayaan-3 included a propulsion module, Vikram lander and Pragyan rover, each with different jobs.",
+  "deep_dive": "Core subsystems include avionics, guidance, navigation and control, power generation and storage, telecommunications, thermal control, propulsion and the payload. Reliability matters because repairs are usually impossible.",
+  "links": [
+   {
+    "label": "Spacecraft catalogue",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Mission catalogue",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "spacecraft",
+  "quiz": {
+   "question": "What does a spacecraft's heat shield do?",
+   "options": [
+    "Keeps food warm",
+    "Protects it from intense heat when entering an atmosphere",
+    "Blocks radio signals"
+   ],
+   "answer": 1,
+   "explanation": "Entering an atmosphere at high speed creates extreme heat that the shield absorbs or carries away."
+  }
+ },
+ {
+  "id": "astronaut-weightless",
+  "title": "Why do astronauts float?",
+  "category": "Human Spaceflight",
+  "audience": "Beginner",
+  "summary": "Astronauts float because their spacecraft and everything inside it are falling together.",
+  "analogy": "For a moment on a descending amusement-park ride, you feel lighter because you and the ride move together.",
+  "real_example": "Astronauts aboard the ISS are still affected by most of Earth's surface gravity, but they continuously free-fall around Earth.",
+  "deep_dive": "The condition is called microgravity rather than zero gravity. Small forces remain from air drag, vibrations and gravity gradients. Long exposure affects muscles, bones, fluids and balance.",
+  "links": [
+   {
+    "label": "Human-spaceflight organizations",
+    "url": "/organizations-view?role=human_spaceflight_operator"
+   },
+   {
+    "label": "Spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "astronaut",
+  "quiz": {
+   "question": "Why do astronauts float on the ISS?",
+   "options": [
+    "There is no gravity in space",
+    "They and the station are falling together",
+    "Air pushes them up"
+   ],
+   "answer": 1,
+   "explanation": "They are in continuous free fall with the station, so they feel weightless."
+  }
+ },
+ {
+  "id": "mars",
+  "title": "Why is travelling to Mars difficult?",
+  "category": "Planetary Travel",
+  "audience": "Explorer",
+  "summary": "Mars is far away, launch windows are limited and humans need protection, food, air, water and a safe return plan.",
+  "analogy": "It is like crossing an ocean with no rescue nearby—but the ocean is radiation-filled space and the trip lasts months.",
+  "real_example": "Robotic Mars missions use carefully timed transfer orbits; crews would also face radiation, isolation and landing heavy equipment.",
+  "deep_dive": "Key challenges include propulsion, radiation exposure, life support, communication delay, entry and landing, surface power, dust, medical care and Earth-return capability. Mars launch opportunities occur roughly every 26 months.",
+  "links": [
+   {
+    "label": "Mars missions",
+    "url": "/missions-view?target=Mars"
+   },
+   {
+    "label": "3D Solar System",
+    "url": "/solar-system-view"
+   }
+  ],
+  "visual": "mars",
+  "quiz": {
+   "question": "Roughly how long does a trip to Mars take with today's rockets?",
+   "options": [
+    "About 3 days",
+    "About 6–9 months",
+    "About 10 years"
+   ],
+   "answer": 1,
+   "explanation": "Efficient transfer orbits take roughly six to nine months."
+  }
+ },
+ {
+  "id": "stars",
+  "title": "What is a star?",
+  "category": "Universe",
+  "audience": "Beginner",
+  "summary": "A star is a huge glowing sphere of hot gas and plasma powered by nuclear fusion.",
+  "analogy": "The Sun is a nearby star; other stars look tiny only because they are enormously farther away.",
+  "real_example": "Sunlight reaches Earth in about eight minutes, while light from the nearest stars takes years.",
+  "deep_dive": "In a star's core, extreme pressure and temperature allow light nuclei to fuse, releasing energy. A star's mass largely determines its temperature, lifetime and final state.",
+  "links": [
+   {
+    "label": "Stars Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Local Sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "star",
+  "quiz": {
+   "question": "What powers a star like the Sun?",
+   "options": [
+    "Burning wood",
+    "Nuclear fusion in its core",
+    "Electricity"
+   ],
+   "answer": 1,
+   "explanation": "Stars shine by fusing light elements into heavier ones in their cores."
+  }
+ },
+ {
+  "id": "black-holes",
+  "title": "What is a black hole?",
+  "category": "Universe",
+  "audience": "Explorer",
+  "summary": "A black hole is a region where gravity is so strong that beyond its event horizon, even light cannot escape.",
+  "analogy": "Think of a river flowing toward a waterfall: beyond a certain point, no swimmer can move upstream fast enough.",
+  "real_example": "Scientists detect black holes through orbiting stars, hot accretion disks, gravitational waves and images of their shadows.",
+  "deep_dive": "A black hole is not a cosmic vacuum cleaner. From far away, its gravity acts like that of any object with the same mass. The event horizon marks a boundary in spacetime, while the surrounding matter can become extremely bright.",
+  "links": [
+   {
+    "label": "Space knowledge graph",
+    "url": "/knowledge-graph-view"
+   },
+   {
+    "label": "Stars Explorer",
+    "url": "/stars-view"
+   }
+  ],
+  "visual": "blackhole",
+  "quiz": {
+   "question": "What is the event horizon of a black hole?",
+   "options": [
+    "Its bright outer glow",
+    "The boundary beyond which not even light can escape",
+    "A ring of planets"
+   ],
+   "answer": 1,
+   "explanation": "Inside the event horizon, escape would require going faster than light."
+  }
+ },
+ {
+  "id": "space-weather",
+  "title": "What is space weather?",
+  "category": "Sun",
+  "audience": "Explorer",
+  "summary": "Space weather describes changing conditions caused mainly by the Sun's radiation, solar wind and eruptions.",
+  "analogy": "It is weather for the space around Earth—except the storms are made of particles and magnetic fields.",
+  "real_example": "Strong solar activity can create auroras and can disturb radio, navigation, satellites and power systems.",
+  "deep_dive": "Solar flares release electromagnetic radiation, while coronal mass ejections launch magnetized plasma. Their effects depend on speed, direction and how their magnetic field interacts with Earth's magnetosphere.",
+  "links": [
+   {
+    "label": "Aditya-L1 mission",
+    "url": "/missions-view/aditya-l1"
+   },
+   {
+    "label": "Solar System",
+    "url": "/solar-system-view"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "What can strong space weather affect?",
+   "options": [
+    "Satellites, GPS and power grids",
+    "Ocean tides",
+    "The colour of the sky at noon"
+   ],
+   "answer": 0,
+   "explanation": "Solar storms can disrupt technology in orbit and on the ground."
+  }
+ },
+ {
+  "id": "where-space-begins",
+  "title": "Where does space begin?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "There is no sharp edge, but most people use the Kármán line, 100 km above sea level, as the start of space.",
+  "analogy": "It is like the shore of a beach: the sea gets shallower gradually, but we still agree on a line where 'the water starts'.",
+  "real_example": "Suborbital tourist flights are planned to cross 100 km so passengers can say they have been to space.",
+  "deep_dive": "Earth's atmosphere thins out smoothly with height. Around 100 km the air is so thin that a wing would need to fly at orbital speed to get any lift, which is why Theodore von Kármán's line became a convenient boundary. The US Air Force and NASA have sometimes used 80 km (50 miles) instead, and traces of atmosphere reach far higher, slowly dragging on satellites in low orbit.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "What is the Kármán line?",
+   "options": [
+    "The edge of the Solar System",
+    "A widely used boundary of space at 100 km altitude",
+    "The height where gravity stops"
+   ],
+   "answer": 1,
+   "explanation": "The Kármán line at 100 km is the most widely used, though informal, start of space. Gravity certainly does not stop there."
+  }
+ },
+ {
+  "id": "gravity-everywhere",
+  "title": "Is there gravity in space?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "Yes. Gravity reaches across the whole universe; it just gets weaker with distance.",
+  "analogy": "Gravity is like the light from a lamp: the further away you stand, the dimmer it gets, but it never switches off.",
+  "real_example": "At the International Space Station, about 400 km up, Earth's gravity is still roughly 90% as strong as on the ground.",
+  "deep_dive": "Every mass pulls on every other mass. Newton showed the pull falls with the square of distance: twice as far, a quarter as strong. It is gravity that keeps the Moon orbiting Earth and Earth orbiting the Sun. Astronauts feel weightless not because gravity vanishes but because they are in free fall along with their spacecraft.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "orbit",
+  "quiz": {
+   "question": "Why does the ISS stay in orbit?",
+   "options": [
+    "Because there is no gravity at that height",
+    "Because it moves sideways so fast that it keeps falling around Earth",
+    "Because its engines push it up all the time"
+   ],
+   "answer": 1,
+   "explanation": "Gravity is still strong at the ISS. The station is constantly falling, but its huge sideways speed means it keeps missing the ground."
+  }
+ },
+ {
+  "id": "no-sound-in-space",
+  "title": "Why is space silent?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "Sound needs something to travel through, like air or water. Space is almost empty, so sound cannot travel.",
+  "analogy": "Sound is like a ripple passed from person to person in a crowd. With nobody standing there, the ripple has nothing to pass along.",
+  "real_example": "Astronauts on a spacewalk talk to each other by radio; radio waves are light, which does not need air.",
+  "deep_dive": "Sound is a pressure wave: molecules bump into their neighbours. In the near-vacuum between planets there are only a few atoms per cubic centimetre, far too few to carry a wave we could hear. Light and radio, by contrast, are electromagnetic waves and cross empty space easily. Explosions in space films are dramatic, but in reality they would be silent.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "star",
+  "quiz": {
+   "question": "How do astronauts on a spacewalk talk to each other?",
+   "options": [
+    "They shout loudly",
+    "By radio",
+    "By touching helmets only"
+   ],
+   "answer": 1,
+   "explanation": "Radio waves travel through a vacuum. Touching helmets can pass a little sound through the solid suits, but radio is how they normally talk."
+  }
+ },
+ {
+  "id": "light-year",
+  "title": "What is a light-year?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "A light-year is a distance, not a time: how far light travels in one year, about 9.46 trillion kilometres.",
+  "analogy": "It is like saying a town is 'two hours away by car'; we describe distance using travel time at a fixed speed.",
+  "real_example": "Proxima Centauri, the nearest star to the Sun, is about 4.2 light-years away, so the light we see left it over four years ago.",
+  "deep_dive": "Light travels at about 300,000 km every second. Multiply that by the seconds in a year and you get roughly 9.46 × 10¹² km. Because light takes time to reach us, looking at distant objects means looking into the past: we see the Andromeda Galaxy as it was about 2.5 million years ago.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "galaxy",
+  "quiz": {
+   "question": "A light-year measures…",
+   "options": [
+    "Time",
+    "Distance",
+    "Brightness"
+   ],
+   "answer": 1,
+   "explanation": "Despite the word 'year', a light-year is the distance light covers in one year."
+  }
+ },
+ {
+  "id": "scale-of-solar-system",
+  "title": "How big is the Solar System?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "Enormous and mostly empty: if the Sun were a football, Earth would be a peppercorn about 25 metres away.",
+  "analogy": "It is like a few grains of sand scattered across a whole city.",
+  "real_example": "Voyager 1, launched in 1977 and one of the fastest objects ever sent out, took 35 years to leave the Sun's bubble of solar wind.",
+  "deep_dive": "Astronomers use the astronomical unit (AU), the average Earth–Sun distance of about 150 million km. Mars averages 1.5 AU, Jupiter 5.2 AU and Neptune 30 AU. Beyond Neptune lies the Kuiper Belt, and far beyond that the hypothesised Oort Cloud of comets may stretch more than a light-year away. Pictures of the Solar System squash these distances so everything fits on a page.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "orbit",
+  "quiz": {
+   "question": "What is an astronomical unit (AU)?",
+   "options": [
+    "The diameter of the Sun",
+    "The average distance between Earth and the Sun",
+    "The distance to the nearest star"
+   ],
+   "answer": 1,
+   "explanation": "1 AU is about 150 million km, the average Earth–Sun distance."
+  }
+ },
+ {
+  "id": "why-planets-are-round",
+  "title": "Why are planets round?",
+  "category": "Space Basics",
+  "audience": "Explorer",
+  "summary": "Once something is big enough, its own gravity pulls it into the most compact shape: a sphere.",
+  "analogy": "It is like a crowd all trying to get as close as possible to one person in the middle; they end up in a round huddle.",
+  "real_example": "Small moons and asteroids such as Phobos or Bennu are lumpy, because their gravity is too weak to crush them into a ball.",
+  "deep_dive": "Gravity pulls every bit of material towards the centre. In a large body this pull is stronger than the strength of rock, so high places sink and low places fill until the surface is roughly equally distant from the centre. Rocky bodies need to be a few hundred kilometres across for this; icy ones a bit less. Spinning bodies bulge slightly at the equator; Earth is about 43 km wider across the equator than pole to pole.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "Why is a small asteroid often potato-shaped?",
+   "options": [
+    "It spins too fast",
+    "Its gravity is too weak to pull it into a sphere",
+    "It is made of metal"
+   ],
+   "answer": 1,
+   "explanation": "Small bodies don't have enough gravity to overcome the strength of their rock."
+  },
+  "visual_color": "#38bdf8"
+ },
+ {
+  "id": "freefall-and-microgravity",
+  "title": "What does 'microgravity' mean?",
+  "category": "Space Basics",
+  "audience": "Explorer",
+  "summary": "Microgravity is the floating feeling of free fall; gravity is still there, but everything falls together.",
+  "analogy": "Think of a lift whose cable snaps: you, the floor and your phone all fall at the same rate, so your phone seems to float.",
+  "real_example": "Scientists use parabolic 'zero-g' flights, drop towers and the ISS to study fire, fluids and biology in microgravity.",
+  "deep_dive": "When you and your surroundings accelerate together under gravity alone, nothing pushes on you, so you feel weightless. Tiny leftover forces (air drag, the station's rotation, people moving) remain, which is why scientists say 'micro'gravity rather than zero gravity. Flames become spherical, bubbles stop rising and crystals can grow more evenly, which makes orbit a unique laboratory.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "station",
+  "quiz": {
+   "question": "Why do things float inside an orbiting spacecraft?",
+   "options": [
+    "Gravity is switched off",
+    "Everything is falling together",
+    "The air pressure holds them up"
+   ],
+   "answer": 1,
+   "explanation": "Free fall makes everything move together, so nothing presses on anything else."
+  }
+ },
+ {
+  "id": "temperature-in-space",
+  "title": "Is space hot or cold?",
+  "category": "Space Basics",
+  "audience": "Explorer",
+  "summary": "Both. Empty space has almost no matter to be hot or cold, but sunlit surfaces get very hot and shaded ones very cold.",
+  "analogy": "It is like standing by a campfire on a winter night: the side facing the fire roasts while your back freezes.",
+  "real_example": "The ISS's outer surfaces can swing between roughly +120 °C in sunlight and −150 °C in shadow, so it uses radiators and insulation.",
+  "deep_dive": "Temperature measures how fast particles move, and space has very few particles. Objects in space gain heat by absorbing sunlight and lose it by radiating infrared. With no air to spread heat around, the difference between sunny and shady sides becomes extreme. The faint glow left over from the Big Bang sets the background temperature of the universe at about 2.7 K (−270 °C).",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "Why do spacecraft use shiny blankets and radiators?",
+   "options": [
+    "To look nice in photos",
+    "To control extreme heating and cooling without air",
+    "To block sound"
+   ],
+   "answer": 1,
+   "explanation": "Without air, heat only moves by radiation and conduction, so spacecraft carefully manage it."
+  }
+ },
+ {
+  "id": "lagrange-points",
+  "title": "What are Lagrange points?",
+  "category": "Space Basics",
+  "audience": "Explorer",
+  "summary": "Lagrange points are five special spots where a small spacecraft can keep pace with two big bodies, like the Sun and Earth.",
+  "analogy": "Imagine a merry-go-round where a ball placed in just the right spot stays put while everything spins around.",
+  "real_example": "India's Aditya-L1 studies the Sun from the Sun–Earth L1 point, while the James Webb Space Telescope works near L2.",
+  "deep_dive": "In a system like the Sun and Earth, gravity from both bodies and the motion of orbiting combine. At L1, about 1.5 million km sunward of Earth, a spacecraft circles the Sun in step with Earth and has an uninterrupted view of the Sun. L2 lies the same distance on the night side, ideal for cold, stable telescopes. L1, L2 and L3 are unstable, so spacecraft fly 'halo' orbits around them and use small thrusters to stay put.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "orbit",
+  "quiz": {
+   "question": "Which Indian mission studies the Sun from the L1 point?",
+   "options": [
+    "Chandrayaan-3",
+    "Aditya-L1",
+    "Mangalyaan"
+   ],
+   "answer": 1,
+   "explanation": "Aditya-L1 reached a halo orbit around Sun–Earth L1 in January 2024."
+  }
+ },
+ {
+  "id": "orbital-speed",
+  "title": "How fast do satellites move?",
+  "category": "Space Basics",
+  "audience": "Beginner",
+  "summary": "A satellite in low Earth orbit travels at about 7.8 km per second, circling the planet in roughly 90 minutes.",
+  "analogy": "It is like swinging a ball on a string: the faster it moves, the more 'pull' it needs to stay on its circle, and gravity is the string.",
+  "real_example": "Astronauts on the ISS see about 16 sunrises and 16 sunsets every day because they orbit so quickly.",
+  "deep_dive": "The closer a satellite is to Earth, the faster it must go to stay in orbit. At about 400 km, that is around 28,000 km/h. Higher orbits are slower and take longer: at 35,786 km a satellite takes exactly one day, matching Earth's spin, which is why geostationary satellites seem to hang still in the sky.",
+  "links": [
+   {
+    "label": "Explore the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "How long does the ISS take to orbit Earth once?",
+   "options": [
+    "About 90 minutes",
+    "About 24 hours",
+    "About a week"
+   ],
+   "answer": 0,
+   "explanation": "At roughly 7.7 km/s, the ISS goes around Earth about every 90 minutes."
+  }
+ },
+ {
+  "id": "rocket-fuels",
+  "title": "What do rockets burn?",
+  "category": "Rockets",
+  "audience": "Beginner",
+  "summary": "Rockets carry both their fuel and the oxygen to burn it, because there is no air in space.",
+  "analogy": "A car breathes air to burn petrol; a rocket is like a car that must carry its own giant air tank.",
+  "real_example": "Falcon 9 burns kerosene with liquid oxygen; LVM3's core stage burns UH25 with nitrogen tetroxide; its upper stage burns liquid hydrogen and oxygen.",
+  "deep_dive": "The two ingredients are called the fuel and the oxidiser. Common pairs include kerosene and liquid oxygen, liquid hydrogen and liquid oxygen (very efficient but bulky and extremely cold), liquid methane and liquid oxygen (used by newer engines such as Raptor), and storable chemicals like hydrazine and nitrogen tetroxide that ignite on contact. Solid rocket motors mix fuel and oxidiser into a rubbery block that burns from the inside.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "Why must rockets carry an oxidiser?",
+   "options": [
+    "To keep the fuel cold",
+    "Because there is no air in space to burn the fuel",
+    "To make the rocket heavier"
+   ],
+   "answer": 1,
+   "explanation": "Burning needs an oxidiser, and space has no oxygen to supply it."
+  }
+ },
+ {
+  "id": "solid-vs-liquid",
+  "title": "Solid vs liquid rockets",
+  "category": "Rockets",
+  "audience": "Explorer",
+  "summary": "Solid rocket motors are simple and powerful but can't be switched off; liquid engines can be throttled, stopped and often restarted.",
+  "analogy": "A solid motor is like a firework: once lit it burns to the end. A liquid engine is like a gas stove you can turn up, down or off.",
+  "real_example": "PSLV mixes both: solid first and third stages, and liquid-fuelled second and fourth stages.",
+  "deep_dive": "Solid motors store well for years and give huge thrust, which is why they are used as strap-on boosters. Their downside is control: thrust is set by the shape of the propellant grain when it is made. Liquid engines pump propellants from tanks into a combustion chamber, so their thrust can be adjusted and they can often be shut down and reignited, which is vital for precise orbit insertion.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "stages",
+  "quiz": {
+   "question": "Which statement about solid rocket motors is true?",
+   "options": [
+    "They are easy to switch off and restart",
+    "Once ignited they burn until the propellant runs out",
+    "They only work in space"
+   ],
+   "answer": 1,
+   "explanation": "A solid motor normally burns until it is used up, which is why upper stages that need restarts are usually liquid."
+  }
+ },
+ {
+  "id": "rocket-nozzle",
+  "title": "Why do rocket nozzles look like bells?",
+  "category": "Rockets",
+  "audience": "Explorer",
+  "summary": "The bell shape speeds the hot gas up even more as it expands, turning heat and pressure into thrust.",
+  "analogy": "It is like putting your thumb over a garden hose: shaping the opening changes how fast the water shoots out.",
+  "real_example": "Upper-stage engines such as Vinci or the CE-20 have very large bells, because in a vacuum the exhaust can expand much more.",
+  "deep_dive": "A rocket nozzle first narrows to a throat, where the gas reaches the speed of sound, then widens so the gas keeps accelerating to several kilometres per second. The best nozzle size depends on outside pressure: near the ground a big bell would let the exhaust over-expand, so first-stage engines use shorter nozzles, while vacuum engines use long ones.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "Why do upper-stage engines often have bigger nozzle bells?",
+   "options": [
+    "They need to look different",
+    "In a vacuum the exhaust can expand more, giving more thrust",
+    "To carry extra fuel"
+   ],
+   "answer": 1,
+   "explanation": "With no air pressure outside, a larger bell extracts more push from the exhaust."
+  }
+ },
+ {
+  "id": "escape-velocity",
+  "title": "What is escape velocity?",
+  "category": "Rockets",
+  "audience": "Explorer",
+  "summary": "Escape velocity is the speed needed to break free of a planet's gravity without further pushing: about 11.2 km/s from Earth.",
+  "analogy": "It is like kicking a ball up a never-ending hill: kick hard enough and it never rolls back down.",
+  "real_example": "Missions to Mars and beyond, such as Mangalyaan, raised their speed step by step until they escaped Earth.",
+  "deep_dive": "To orbit Earth a spacecraft needs about 7.8 km/s; to escape completely it needs about 11.2 km/s from the surface (ignoring air drag). In practice, rockets don't fire straight up at escape speed; they reach orbit first, then fire again to climb away. Smaller bodies have much lower escape speeds: about 2.4 km/s for the Moon and 5 km/s for Mars, which is why returning from Mars is easier than leaving Earth.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "Roughly what is Earth's escape velocity?",
+   "options": [
+    "1.1 km/s",
+    "11.2 km/s",
+    "112 km/s"
+   ],
+   "answer": 1,
+   "explanation": "About 11.2 km/s, compared with about 7.8 km/s needed for low orbit."
+  }
+ },
+ {
+  "id": "reusable-rockets",
+  "title": "How do reusable rockets land?",
+  "category": "Rockets",
+  "audience": "Beginner",
+  "summary": "Some boosters turn around, relight their engines to slow down, steer with grid fins and land upright on legs.",
+  "analogy": "Imagine throwing a pencil into the air and making it land standing on its tip, while it's on fire.",
+  "real_example": "SpaceX first landed a Falcon 9 booster in December 2015 and now reuses boosters many times.",
+  "deep_dive": "After separating, the booster flips, may fire a 'boostback' burn to head home, then an entry burn to slow down as it falls through the thicker atmosphere. Grid fins steer it, and a final landing burn brings it to a gentle touchdown on a pad or a drone ship. Reusing the most expensive part of a rocket lowers launch costs, and other countries, including India, are developing their own reusable designs.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "What do grid fins do on a landing booster?",
+   "options": [
+    "Provide extra thrust",
+    "Steer the booster as it falls",
+    "Store fuel"
+   ],
+   "answer": 1,
+   "explanation": "Grid fins act like steering surfaces in the airflow as the booster comes down."
+  }
+ },
+ {
+  "id": "launch-near-equator",
+  "title": "Why launch towards the east?",
+  "category": "Rockets",
+  "audience": "Explorer",
+  "summary": "Earth spins eastward, so launching east gives a free speed boost of up to about 0.46 km/s at the equator.",
+  "analogy": "It is like jumping off a moving bus in the direction it is travelling: you start with the bus's speed.",
+  "real_example": "India's Sriharikota launch site lies on the east coast, so rockets fly east over the Bay of Bengal, away from people.",
+  "deep_dive": "A point on the equator moves at about 465 m/s because of Earth's rotation. Launching eastward adds this to the rocket's speed, saving fuel, and the benefit is largest near the equator. Coastal sites also let rockets drop spent stages over the sea. For polar or sun-synchronous orbits, rockets fly north or south instead and miss out on the boost.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "Why do many launch sites sit on east coasts?",
+   "options": [
+    "To launch over the sea in the direction of Earth's spin",
+    "Because it is less windy",
+    "To be closer to the Moon"
+   ],
+   "answer": 0,
+   "explanation": "Rockets launch eastward to gain Earth's rotation, and a coast means stages fall into the sea."
+  }
+ },
+ {
+  "id": "ion-engines",
+  "title": "What is an ion engine?",
+  "category": "Rockets",
+  "audience": "Explorer",
+  "summary": "Ion engines use electricity to fire charged particles out at very high speed: tiny push, incredible fuel efficiency.",
+  "analogy": "An ion engine is like a tortoise that never stops walking: very slow to start, but it keeps going for years.",
+  "real_example": "NASA's Dawn used ion engines to orbit two different worlds, the asteroid Vesta and the dwarf planet Ceres.",
+  "deep_dive": "Electric propulsion strips electrons from a gas such as xenon and accelerates the ions with electric fields to tens of kilometres per second, roughly ten times faster than chemical rocket exhaust. The thrust is about the weight of a sheet of paper, so ion engines can't lift a rocket off the ground, but run for months or years they can change a spacecraft's speed enormously. Many communication satellites now use electric thrusters to reach and hold their orbits.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "spacecraft",
+  "quiz": {
+   "question": "What is the main strength of an ion engine?",
+   "options": [
+    "Huge thrust for launch",
+    "Very high fuel efficiency over long periods",
+    "It needs no electricity"
+   ],
+   "answer": 1,
+   "explanation": "Ion engines are very efficient but push gently, so they work best over long periods."
+  }
+ },
+ {
+  "id": "what-is-a-payload-fairing",
+  "title": "What is a payload fairing?",
+  "category": "Rockets",
+  "audience": "Beginner",
+  "summary": "The fairing is the rocket's nose cone: a shell that protects the satellite from air, heat and noise during launch.",
+  "analogy": "It is like the box that protects a new phone in your bag on a bumpy ride, then gets thrown away once you arrive.",
+  "real_example": "PSLV's fairing opens a few minutes after launch, once the rocket is high enough that the air is thin.",
+  "deep_dive": "During the climb, air pressure, friction heating and loud vibrations would damage delicate satellites. The fairing shields them and gives the rocket a smooth, pointed shape. Once the rocket is above most of the atmosphere, usually around 100–120 km, the two halves split apart and fall away, shedding weight. Some companies now catch or recover fairings to reuse them.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "When is a payload fairing usually thrown off?",
+   "options": [
+    "Before launch",
+    "Once the rocket is above most of the atmosphere",
+    "After the satellite reaches its final orbit"
+   ],
+   "answer": 1,
+   "explanation": "Once the air is thin enough, the fairing is just dead weight, so it is jettisoned."
+  }
+ },
+ {
+  "id": "countdown-and-launch-window",
+  "title": "What is a launch window?",
+  "category": "Rockets",
+  "audience": "Beginner",
+  "summary": "A launch window is the period when a rocket can take off and still reach the right orbit or meet its target.",
+  "analogy": "It is like catching a train: you have to be at the platform when it leaves, or wait for the next one.",
+  "real_example": "Missions to the ISS often have an 'instantaneous' window of a single moment each day, because the station's orbit passes over the launch site.",
+  "deep_dive": "Launch times depend on where the target will be. A rendezvous with the ISS requires the launch site to rotate under the station's orbital plane. Missions to Mars have windows that open only about every 26 months, when Earth and Mars line up for an efficient transfer. Weather, rocket checks and range safety can all force a 'scrub' to the next window.",
+  "links": [
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   },
+   {
+    "label": "Explore rocket engines",
+    "url": "/engines-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "How often do efficient launch windows to Mars open?",
+   "options": [
+    "Every month",
+    "About every 26 months",
+    "Every 10 years"
+   ],
+   "answer": 1,
+   "explanation": "Earth and Mars line up for efficient transfers roughly every 26 months."
+  }
+ },
+ {
+  "id": "mercury",
+  "title": "Mercury: the speedy little planet",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Mercury is the smallest planet and closest to the Sun, racing around it in just 88 days.",
+  "analogy": "Mercury is like the runner on the inside lane of a track: the shortest lap, and the fastest.",
+  "real_example": "NASA's MESSENGER orbited Mercury from 2011 to 2015, and the European–Japanese BepiColombo mission is on its way there.",
+  "deep_dive": "With almost no atmosphere to hold heat, Mercury's surface swings from about 430 °C in the day to −180 °C at night. Its surface is heavily cratered, like our Moon, yet ice may hide in permanently shadowed craters near its poles. A day on Mercury, sunrise to sunrise, lasts about 176 Earth days, longer than its year.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "Why does Mercury get so cold at night despite being close to the Sun?",
+   "options": [
+    "It is made of ice",
+    "It has almost no atmosphere to trap heat",
+    "It is far from the Sun at night"
+   ],
+   "answer": 1,
+   "explanation": "Without a blanket of air, heat escapes to space as soon as the Sun sets."
+  },
+  "visual_color": "#a8a29e"
+ },
+ {
+  "id": "venus",
+  "title": "Venus: the hottest planet",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Venus is about the size of Earth but hidden under thick clouds, with a surface hot enough to melt lead.",
+  "analogy": "Venus is like a car left in the sun with the windows shut, but far, far worse.",
+  "real_example": "Soviet Venera landers reached the surface in the 1970s and 80s, sending back photos before the heat destroyed them.",
+  "deep_dive": "Venus's atmosphere is mostly carbon dioxide and about 90 times denser than Earth's. It traps heat in a runaway greenhouse effect, keeping the surface near 465 °C, hotter than Mercury. Clouds of sulphuric acid reflect sunlight, making Venus the brightest planet in our sky. It also spins backwards and very slowly: a Venus day is longer than its year.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "Why is Venus hotter than Mercury?",
+   "options": [
+    "It is closer to the Sun",
+    "Its thick carbon dioxide atmosphere traps heat",
+    "It has volcanoes erupting everywhere"
+   ],
+   "answer": 1,
+   "explanation": "A runaway greenhouse effect makes Venus the hottest planet, even though Mercury is closer to the Sun."
+  },
+  "visual_color": "#f2c46d"
+ },
+ {
+  "id": "earth-special",
+  "title": "What makes Earth special?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Earth is the only planet known to have liquid water on its surface and life.",
+  "analogy": "Earth sits in the 'Goldilocks zone': not too hot, not too cold, just right for liquid water.",
+  "real_example": "Photos like 'Earthrise' from Apollo 8 and the 'Pale Blue Dot' from Voyager 1 changed how people see our planet.",
+  "deep_dive": "Earth's distance from the Sun, its atmosphere and its magnetic field work together: the air keeps temperatures mild and spreads heat, the ozone layer blocks harmful ultraviolet light, and the magnetic field deflects much of the solar wind. Plate tectonics recycles carbon over millions of years, helping keep the climate stable. About 71% of the surface is covered by oceans.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "Which feature lets Earth keep liquid water on its surface?",
+   "options": [
+    "Its distance from the Sun and its atmosphere",
+    "Its rings",
+    "Its many moons"
+   ],
+   "answer": 0,
+   "explanation": "Earth's distance from the Sun plus its atmosphere keep temperatures in the range where water stays liquid."
+  }
+ },
+ {
+  "id": "mars-red-planet",
+  "title": "Why is Mars red?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Mars is red because its dust contains iron oxide, which is basically rust.",
+  "analogy": "It is like an old bicycle left in the rain: the iron slowly rusts and turns reddish-brown.",
+  "real_example": "NASA's rovers and India's Mangalyaan have photographed the red, dusty landscape and giant dust storms.",
+  "deep_dive": "Over billions of years, iron in Martian rocks reacted with small amounts of oxygen and water, forming fine reddish iron-oxide dust that winds spread everywhere. Mars also has the tallest volcano in the Solar System, Olympus Mons, about 22 km high, and a canyon system, Valles Marineris, that would stretch across India. Its thin air is mostly carbon dioxide.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "mars",
+  "quiz": {
+   "question": "What gives Mars its red colour?",
+   "options": [
+    "Hot lava",
+    "Iron oxide (rust) in its dust",
+    "Red plants"
+   ],
+   "answer": 1,
+   "explanation": "Rusty iron oxide dust covers much of Mars."
+  }
+ },
+ {
+  "id": "jupiter",
+  "title": "Jupiter: the giant planet",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Jupiter is the biggest planet: more than 1,300 Earths could fit inside it.",
+  "analogy": "Jupiter is like the big brother of the planets, so heavy that its gravity shapes the whole neighbourhood.",
+  "real_example": "NASA's Juno spacecraft has orbited Jupiter since 2016, studying its storms, magnetic field and interior.",
+  "deep_dive": "Jupiter is a gas giant made mostly of hydrogen and helium, with no solid surface to stand on. Its colourful bands are clouds pulled into stripes by fast winds, and the Great Red Spot is a storm wider than Earth that has been raging for centuries. Jupiter has dozens of known moons, including the four large Galilean moons discovered by Galileo in 1610.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "jupiter",
+  "quiz": {
+   "question": "What is the Great Red Spot?",
+   "options": [
+    "A volcano",
+    "A giant storm",
+    "A crater"
+   ],
+   "answer": 1,
+   "explanation": "The Great Red Spot is a huge, long-lived storm in Jupiter's atmosphere."
+  }
+ },
+ {
+  "id": "saturn-rings",
+  "title": "What are Saturn's rings made of?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Saturn's rings are made of countless chunks of ice and rock, from dust grains to pieces as big as houses.",
+  "analogy": "From far away they look like a solid disc, like a crowd in a stadium looks solid until you zoom in on each person.",
+  "real_example": "NASA's Cassini spacecraft studied the rings for 13 years before diving into Saturn in 2017.",
+  "deep_dive": "The rings stretch hundreds of thousands of kilometres across but are mostly only tens of metres thick. Their bright ice suggests they may be relatively young, though scientists still debate their age. Saturn itself is a gas giant so light for its size that it would float in water, if you could find a big enough bathtub. All four giant planets have rings, but Saturn's are by far the brightest.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "saturn",
+  "quiz": {
+   "question": "Saturn's rings are mostly made of…",
+   "options": [
+    "Solid gold",
+    "Ice and rock pieces",
+    "Gas"
+   ],
+   "answer": 1,
+   "explanation": "Billions of icy and rocky pieces orbit Saturn to make up the rings."
+  }
+ },
+ {
+  "id": "uranus-neptune",
+  "title": "Uranus and Neptune: the ice giants",
+  "category": "Solar System",
+  "audience": "Explorer",
+  "summary": "Uranus and Neptune are 'ice giants', rich in water, ammonia and methane, which gives them their blue colour.",
+  "analogy": "Uranus is like a ball rolling on its side around the Sun, while Neptune is the windiest place we know.",
+  "real_example": "Voyager 2 is the only spacecraft to have visited them, flying past Uranus in 1986 and Neptune in 1989.",
+  "deep_dive": "Methane in their atmospheres absorbs red light, making both planets look blue. Uranus is tipped over by about 98°, so each pole gets around 42 years of continuous sunlight then 42 years of darkness, perhaps because of an ancient collision. Neptune has supersonic winds of about 2,000 km/h. Neptune was found in 1846 by mathematics: astronomers predicted where it must be from tiny wobbles in Uranus's orbit.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "Why do Uranus and Neptune look blue?",
+   "options": [
+    "They are covered in oceans",
+    "Methane in their atmospheres absorbs red light",
+    "They reflect Earth's colour"
+   ],
+   "answer": 1,
+   "explanation": "Methane absorbs red light, leaving the blue to bounce back."
+  },
+  "visual_color": "#67e8f9"
+ },
+ {
+  "id": "pluto-dwarf",
+  "title": "Why is Pluto a dwarf planet?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "In 2006 astronomers decided a full planet must clear its orbit of other objects. Pluto shares its zone with many icy bodies, so it became a dwarf planet.",
+  "analogy": "Pluto is like one big player in a crowded team, rather than the only player on its own field.",
+  "real_example": "NASA's New Horizons flew past Pluto in 2015, revealing a heart-shaped plain of nitrogen ice and mountains of water ice.",
+  "deep_dive": "The International Astronomical Union defined a planet as a body that orbits the Sun, is massive enough to be round, and has cleared its orbital neighbourhood. Pluto passes the first two tests but not the third: it lives in the Kuiper Belt among many similar icy worlds such as Eris, Haumea and Makemake. Ceres, in the asteroid belt, is also a dwarf planet.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "Which test does Pluto fail to be a full planet?",
+   "options": [
+    "It isn't round",
+    "It hasn't cleared its orbital neighbourhood",
+    "It doesn't orbit the Sun"
+   ],
+   "answer": 1,
+   "explanation": "Pluto shares its region of space with many other Kuiper Belt objects."
+  },
+  "visual_color": "#e7c9a9"
+ },
+ {
+  "id": "asteroid-belt",
+  "title": "What is the asteroid belt?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Between Mars and Jupiter, millions of rocky leftovers from the Solar System's birth orbit the Sun.",
+  "analogy": "It is like the leftover building blocks after a big construction project, scattered but never used.",
+  "real_example": "NASA's Dawn mission orbited Vesta and the dwarf planet Ceres, the largest object in the belt.",
+  "deep_dive": "Jupiter's strong gravity likely stopped this material from forming a planet. Despite films showing crowded rocks, the belt is mostly empty space: spacecraft fly through it easily, with asteroids typically far apart. Its total mass is only a few percent of our Moon's. Studying asteroids tells us what the early Solar System was made of.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "asteroid",
+  "quiz": {
+   "question": "Why didn't the asteroid belt form a planet?",
+   "options": [
+    "It is too cold",
+    "Jupiter's gravity stirred it up",
+    "The asteroids are made of metal"
+   ],
+   "answer": 1,
+   "explanation": "Jupiter's gravity kept the material from clumping into a planet."
+  }
+ },
+ {
+  "id": "comets",
+  "title": "What are comets?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "Comets are 'dirty snowballs' of ice and dust. Near the Sun they heat up and grow glowing tails.",
+  "analogy": "A comet is like an ice cube with grit inside: in the sunshine it starts to melt and leaves a trail.",
+  "real_example": "Europe's Rosetta mission orbited Comet 67P and even landed a small probe, Philae, on it in 2014.",
+  "deep_dive": "Comets come from the cold outer Solar System: the Kuiper Belt and the distant Oort Cloud. As a comet nears the Sun, ice turns straight into gas, releasing dust that forms a fuzzy coma and long tails. The tails always point away from the Sun, pushed by sunlight and the solar wind, so a comet can travel tail-first. Halley's Comet returns about every 76 years and is next due in 2061.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "comet",
+  "quiz": {
+   "question": "Which way does a comet's tail point?",
+   "options": [
+    "Always behind the comet",
+    "Always away from the Sun",
+    "Always towards Earth"
+   ],
+   "answer": 1,
+   "explanation": "Sunlight and the solar wind push the tail away from the Sun."
+  }
+ },
+ {
+  "id": "kuiper-belt-oort-cloud",
+  "title": "The Kuiper Belt and Oort Cloud",
+  "category": "Solar System",
+  "audience": "Explorer",
+  "summary": "Beyond Neptune lies the Kuiper Belt of icy worlds, and much further out, the hypothesised Oort Cloud of comets.",
+  "analogy": "If the Solar System were a city, the Kuiper Belt would be the suburbs and the Oort Cloud a ring of distant villages.",
+  "real_example": "After Pluto, New Horizons flew past the Kuiper Belt object Arrokoth in 2019, the most distant object ever visited.",
+  "deep_dive": "The Kuiper Belt stretches from about 30 to 50 AU and holds Pluto, other dwarf planets and many short-period comets. The Oort Cloud has never been seen directly; it is inferred from long-period comets that fall in from all directions, and may extend more than a light-year from the Sun. Both are frozen leftovers from the Solar System's formation.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "comet",
+  "quiz": {
+   "question": "How do we know about the Oort Cloud?",
+   "options": [
+    "We have photographed it",
+    "From long-period comets arriving from all directions",
+    "Voyager flew through it"
+   ],
+   "answer": 1,
+   "explanation": "The Oort Cloud is inferred from where long-period comets come from."
+  }
+ },
+ {
+  "id": "moons-of-the-solar-system",
+  "title": "Moons beyond our Moon",
+  "category": "Solar System",
+  "audience": "Explorer",
+  "summary": "The Solar System has hundreds of moons, and some, like Europa and Enceladus, hide oceans under their ice.",
+  "analogy": "Moons are like the planets' own mini solar systems, each with its own family.",
+  "real_example": "Saturn's moon Titan has lakes of liquid methane; ESA's JUICE and NASA's Europa Clipper are on their way to Jupiter's icy moons.",
+  "deep_dive": "Jupiter's Io is the most volcanic place known, squeezed by tides. Europa likely has a salty ocean beneath its ice, and Saturn's Enceladus sprays water plumes into space, which Cassini flew through. Titan, larger than Mercury, has a thick nitrogen atmosphere; NASA's Dragonfly helicopter is planned to explore it. These hidden oceans make icy moons prime places to search for life.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "jupiter",
+  "quiz": {
+   "question": "Which moon sprays water plumes into space?",
+   "options": [
+    "Phobos",
+    "Enceladus",
+    "Our Moon"
+   ],
+   "answer": 1,
+   "explanation": "Saturn's moon Enceladus has geysers of water from an underground ocean."
+  }
+ },
+ {
+  "id": "meteor-meteorite",
+  "title": "Meteor, meteoroid or meteorite?",
+  "category": "Solar System",
+  "audience": "Beginner",
+  "summary": "A meteoroid is a space rock; a meteor is the streak of light when it burns in our air; a meteorite is what survives to the ground.",
+  "analogy": "It is like a ball's journey: in the air it's a throw, when it lands it's a catch. Same object, different moments.",
+  "real_example": "The Chelyabinsk meteor exploded over Russia in 2013, shattering windows, and fragments were found as meteorites.",
+  "deep_dive": "Most meteors come from grains smaller than a pea, burning up 70–100 km above us at tens of kilometres per second. Larger pieces can survive and land as meteorites, which can be stony, iron or a mix. Some meteorites even come from Mars or the Moon, blasted off by impacts, giving scientists free samples of other worlds.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse planetary missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "meteor",
+  "quiz": {
+   "question": "What is a meteorite?",
+   "options": [
+    "A rock that reaches the ground",
+    "The streak of light in the sky",
+    "A small moon"
+   ],
+   "answer": 0,
+   "explanation": "A meteorite is a space rock that survives its fiery fall and lands."
+  }
+ },
+ {
+  "id": "what-is-the-sun",
+  "title": "What is the Sun?",
+  "category": "Sun",
+  "audience": "Beginner",
+  "summary": "The Sun is a star: a huge ball of hot gas that shines by fusing hydrogen into helium in its core.",
+  "analogy": "The Sun is like a gigantic, steady furnace, so big that about a million Earths could fit inside it.",
+  "real_example": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so we always see the Sun as it was 8 minutes ago.",
+  "deep_dive": "In the Sun's core, temperatures of about 15 million °C squeeze hydrogen nuclei together to form helium, releasing energy as described by E = mc². That energy takes many thousands of years to work its way out to the surface, which glows at about 5,500 °C. The Sun holds about 99.8% of the Solar System's mass and is about 4.6 billion years old.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space about the Sun",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "How does the Sun produce its energy?",
+   "options": [
+    "Burning coal",
+    "Nuclear fusion of hydrogen into helium",
+    "Chemical reactions with oxygen"
+   ],
+   "answer": 1,
+   "explanation": "The Sun fuses hydrogen into helium in its core, releasing enormous energy."
+  }
+ },
+ {
+  "id": "sunspots-and-solar-cycle",
+  "title": "Sunspots and the solar cycle",
+  "category": "Sun",
+  "audience": "Explorer",
+  "summary": "Sunspots are cooler, darker patches caused by tangled magnetic fields; their numbers rise and fall in roughly an 11-year cycle.",
+  "analogy": "Sunspots are like knots in a rope: twisted magnetic field lines that block some heat from flowing up.",
+  "real_example": "Around solar maximum, more sunspots mean more flares and auroras, as seen in the strong displays of 2024.",
+  "deep_dive": "The Sun's gas spins faster at the equator than near the poles, winding up its magnetic field. Where bundles of field poke through the surface they slow the flow of heat, making spots that are about 1,500 °C cooler than their surroundings and so look dark. Every 11 years or so the Sun's magnetic field flips, and the cycle of activity starts again.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space about the Sun",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "Why do sunspots look dark?",
+   "options": [
+    "They are holes in the Sun",
+    "They are cooler than the surrounding surface",
+    "They are shadows from planets"
+   ],
+   "answer": 1,
+   "explanation": "Strong magnetic fields slow the flow of heat, so sunspots are cooler and look darker."
+  }
+ },
+ {
+  "id": "solar-flares-cme",
+  "title": "Solar flares and storms",
+  "category": "Sun",
+  "audience": "Explorer",
+  "summary": "Solar flares are sudden bursts of energy; coronal mass ejections fling billions of tonnes of charged gas into space.",
+  "analogy": "A flare is like a camera flash from the Sun; a coronal mass ejection is like it throwing a giant magnetic cloud.",
+  "real_example": "In 1989 a solar storm caused a blackout across Quebec, Canada, and strong storms can disrupt satellites and GPS.",
+  "deep_dive": "When twisted magnetic fields above sunspots suddenly snap and reconnect, they release a flare of X-rays and light within minutes. Coronal mass ejections travel more slowly, reaching Earth in one to three days, where they can shake our magnetic field, causing geomagnetic storms, auroras, satellite drag and power-grid currents. Missions like Aditya-L1 and SOHO watch the Sun to give early warning.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space about the Sun",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "Why do we monitor solar storms?",
+   "options": [
+    "They can affect satellites, GPS and power grids",
+    "They change the seasons",
+    "They make the Sun bigger"
+   ],
+   "answer": 0,
+   "explanation": "Solar storms can disrupt technology on and around Earth."
+  }
+ },
+ {
+  "id": "solar-wind-and-magnetosphere",
+  "title": "Earth's invisible shield",
+  "category": "Sun",
+  "audience": "Beginner",
+  "summary": "The Sun constantly blows out charged particles, the solar wind. Earth's magnetic field deflects most of it.",
+  "analogy": "Earth's magnetic field is like an umbrella in a rainstorm, turning most of the drops aside.",
+  "real_example": "Mars lost its global magnetic field long ago, and the solar wind has stripped away much of its atmosphere.",
+  "deep_dive": "The solar wind streams out at hundreds of kilometres per second. Earth's magnetic field, generated by molten iron flowing in its outer core, carves out a protective bubble called the magnetosphere. Some particles are funnelled down near the poles, where they create auroras. Without this shield, our atmosphere and life would be much more exposed.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space about the Sun",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "aurora",
+  "quiz": {
+   "question": "What protects Earth from most of the solar wind?",
+   "options": [
+    "The ozone layer",
+    "Earth's magnetic field",
+    "The Moon"
+   ],
+   "answer": 1,
+   "explanation": "Earth's magnetosphere deflects most solar wind particles."
+  }
+ },
+ {
+  "id": "sun-future",
+  "title": "What will happen to the Sun?",
+  "category": "Sun",
+  "audience": "Explorer",
+  "summary": "In about 5 billion years the Sun will swell into a red giant, then shrink into a small, dim white dwarf.",
+  "analogy": "The Sun is a middle-aged star: steady for now, but it will grow large and puffy in old age before quietly cooling down.",
+  "real_example": "The Ring Nebula in Lyra shows what our Sun may look like after it sheds its outer layers.",
+  "deep_dive": "When the Sun runs out of hydrogen in its core, the core will contract and heat up while the outer layers expand hugely, possibly swallowing Mercury and Venus. It will then shed its outer layers as a glowing planetary nebula, leaving a hot, Earth-sized white dwarf that slowly cools over billions of years. The Sun is not massive enough to explode as a supernova.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space about the Sun",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "How will the Sun end its life?",
+   "options": [
+    "As a supernova",
+    "As a white dwarf after a red-giant phase",
+    "As a black hole"
+   ],
+   "answer": 1,
+   "explanation": "The Sun is too light to explode or become a black hole; it will end as a white dwarf."
+  }
+ },
+ {
+  "id": "parker-solar-probe",
+  "title": "Touching the Sun",
+  "category": "Sun",
+  "audience": "Explorer",
+  "summary": "NASA's Parker Solar Probe flies through the Sun's outer atmosphere, the corona, closer than any spacecraft before.",
+  "analogy": "It is like reaching your hand into the heat above a candle flame, protected by a high-tech oven glove.",
+  "real_example": "In December 2024 Parker passed about 6.1 million km from the Sun's surface, moving at roughly 690,000 km/h.",
+  "deep_dive": "Parker carries a carbon-composite heat shield about 11 cm thick that faces temperatures around 1,400 °C while keeping the instruments near room temperature. Venus flybys gradually tightened its orbit. It is helping solve puzzles such as why the corona is millions of degrees, much hotter than the visible surface, and how the solar wind is accelerated.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Ask Space about the Sun",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "spacecraft",
+  "quiz": {
+   "question": "What protects Parker Solar Probe's instruments?",
+   "options": [
+    "A thick heat shield facing the Sun",
+    "Water cooling from Earth",
+    "It only flies at night"
+   ],
+   "answer": 0,
+   "explanation": "A carbon-composite heat shield keeps the instruments cool."
+  }
+ },
+ {
+  "id": "moon-formation",
+  "title": "How did the Moon form?",
+  "category": "Moon",
+  "audience": "Explorer",
+  "summary": "The leading idea is that a Mars-sized body crashed into the young Earth, and the debris came together to form the Moon.",
+  "analogy": "It is like a huge splash: the crash threw material into orbit, which slowly gathered into one ball.",
+  "real_example": "Moon rocks brought back by Apollo astronauts are chemically very similar to Earth's mantle, supporting the giant-impact idea.",
+  "deep_dive": "This 'giant impact hypothesis' proposes that about 4.5 billion years ago a protoplanet often called Theia struck Earth. Molten and vaporised rock formed a disc around Earth that clumped into the Moon. The idea explains why the Moon has a small iron core and why its rocks match Earth's in many isotopes. Scientists are still refining the details with computer simulations and new samples.",
+  "links": [
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Browse Moon missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "moon",
+  "quiz": {
+   "question": "What is the leading explanation for the Moon's origin?",
+   "options": [
+    "It was captured passing by",
+    "A giant impact on the young Earth",
+    "It split off because Earth spun too fast"
+   ],
+   "answer": 1,
+   "explanation": "The giant-impact hypothesis best fits the evidence from Moon rocks."
+  }
+ },
+ {
+  "id": "same-side-of-moon",
+  "title": "Why do we always see the same side of the Moon?",
+  "category": "Moon",
+  "audience": "Beginner",
+  "summary": "The Moon spins exactly once for every orbit around Earth, so the same face always points at us.",
+  "analogy": "Walk around a chair while always facing it: you turn once yourself in one lap, and the chair only ever sees your front.",
+  "real_example": "The far side was first photographed by the Soviet Luna 3 in 1959, and China's Chang'e 4 made the first landing there in 2019.",
+  "deep_dive": "Long ago the Moon spun faster, but Earth's gravity raised tidal bulges in it and slowed its spin until rotation and orbit matched. This is called tidal locking, and many moons in the Solar System are locked to their planets. The far side isn't permanently dark (it gets as much sunlight as the near side), so 'dark side of the Moon' really means the side we never see.",
+  "links": [
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Browse Moon missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "moon",
+  "quiz": {
+   "question": "Is the far side of the Moon always dark?",
+   "options": [
+    "Yes, it never sees the Sun",
+    "No, it gets sunlight too; we just never see it from Earth",
+    "Only during eclipses"
+   ],
+   "answer": 1,
+   "explanation": "The far side has day and night like the near side; it is only hidden from Earth."
+  }
+ },
+ {
+  "id": "tides",
+  "title": "How does the Moon cause tides?",
+  "category": "Moon",
+  "audience": "Beginner",
+  "summary": "The Moon's gravity pulls on Earth's oceans, creating bulges of water that we see as high tides.",
+  "analogy": "It is like gently tugging a water balloon: it stretches into a slightly longer shape.",
+  "real_example": "Most coasts get two high tides and two low tides roughly every 24 hours and 50 minutes.",
+  "deep_dive": "The Moon pulls hardest on the side of Earth facing it and weakest on the far side, stretching the oceans into two bulges, one towards the Moon and one away. As Earth rotates through these bulges, coasts see high and low tides. When the Sun and Moon line up at new and full Moon, their effects add up to bigger 'spring' tides; at quarter phases they partly cancel, giving smaller 'neap' tides.",
+  "links": [
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Browse Moon missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "moon",
+  "quiz": {
+   "question": "Why are there two high tides a day?",
+   "options": [
+    "The Sun and Moon each make one",
+    "The oceans bulge both towards and away from the Moon",
+    "The wind changes direction"
+   ],
+   "answer": 1,
+   "explanation": "Tidal stretching creates two bulges, and Earth turns through both each day."
+  }
+ },
+ {
+  "id": "water-on-the-moon",
+  "title": "Is there water on the Moon?",
+  "category": "Moon",
+  "audience": "Explorer",
+  "summary": "Yes. Water ice hides in very cold, permanently shadowed craters near the Moon's poles, and small amounts are bound in the soil.",
+  "analogy": "Shadowed polar craters are like the back of a freezer that never defrosts.",
+  "real_example": "In 2009, NASA's Moon Mineralogy Mapper on India's Chandrayaan-1 detected signs of water molecules across the lunar surface.",
+  "deep_dive": "Some craters near the poles have not seen sunlight for billions of years and stay below about −200 °C, trapping ice delivered by comets or formed from the solar wind. Water ice could be turned into drinking water, oxygen and rocket fuel for future explorers, which is why the south polar region is the target of missions such as Chandrayaan-3 and NASA's Artemis programme.",
+  "links": [
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Browse Moon missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "lander",
+  "quiz": {
+   "question": "Why is the Moon's south pole a popular landing target?",
+   "options": [
+    "It is the warmest region",
+    "It may hold water ice in shadowed craters",
+    "It faces the Sun all the time"
+   ],
+   "answer": 1,
+   "explanation": "Ice in permanently shadowed craters could support future explorers."
+  }
+ },
+ {
+  "id": "apollo-moon-landings",
+  "title": "How did humans land on the Moon?",
+  "category": "Moon",
+  "audience": "Beginner",
+  "summary": "Between 1969 and 1972, NASA's Apollo missions landed 12 astronauts on the Moon and brought them home.",
+  "analogy": "Apollo was like a relay: a giant rocket, a mothership to orbit the Moon, and a small lander to go down and back up.",
+  "real_example": "Apollo 11's Neil Armstrong and Buzz Aldrin landed on 20 July 1969 while Michael Collins orbited above.",
+  "deep_dive": "Each mission launched on a Saturn V, the most powerful rocket of its era. Three astronauts flew to the Moon in the Command and Service Module; two descended in the Lunar Module while one stayed in orbit. The lander's top half later lifted off and docked with the mothership for the trip home. Six Apollo missions landed (11, 12 and 14–17); Apollo 13 had to abort after an oxygen tank exploded, but its crew returned safely.",
+  "links": [
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Browse Moon missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "lander",
+  "quiz": {
+   "question": "How many astronauts have walked on the Moon?",
+   "options": [
+    "2",
+    "12",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "Twelve astronauts walked on the Moon across six Apollo landings."
+  }
+ },
+ {
+  "id": "artemis",
+  "title": "Going back: the Artemis programme",
+  "category": "Moon",
+  "audience": "Explorer",
+  "summary": "NASA's Artemis programme aims to return astronauts to the Moon, this time near the south pole, and build a lasting presence.",
+  "analogy": "If Apollo was a series of quick visits, Artemis is about building a base camp.",
+  "real_example": "Artemis I flew the uncrewed Orion capsule around the Moon in 2022 on the Space Launch System rocket.",
+  "deep_dive": "Artemis uses the Space Launch System (SLS) rocket and the Orion crew capsule, with commercial landers to carry astronauts to the surface. Partners include ESA, which supplies Orion's service module, plus Japan, Canada and others; India signed the Artemis Accords in 2023. Crewed flights follow the uncrewed test, and schedules shift as hardware is tested, so check NASA for the latest dates.",
+  "links": [
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   },
+   {
+    "label": "Browse Moon missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "Which part of Orion does ESA supply?",
+   "options": [
+    "The heat shield",
+    "The service module",
+    "The launch tower"
+   ],
+   "answer": 1,
+   "explanation": "ESA's European Service Module provides Orion's power, propulsion and life-support supplies."
+  }
+ },
+ {
+  "id": "star-colours",
+  "title": "Why are stars different colours?",
+  "category": "Stars",
+  "audience": "Beginner",
+  "summary": "A star's colour shows its temperature: blue stars are hottest, red stars are coolest.",
+  "analogy": "It is like a heated metal rod in a forge: dull red at first, then orange, yellow and finally blue-white as it gets hotter.",
+  "real_example": "Look at Orion: red Betelgeuse and blue-white Rigel are easy to tell apart with your own eyes.",
+  "deep_dive": "Every hot object glows, and the peak colour of its light depends on its temperature. Red stars have surfaces around 3,000 °C, our yellow-white Sun about 5,500 °C, and blue stars 10,000 to over 30,000 °C. Astronomers sort stars into types O, B, A, F, G, K and M from hottest to coolest; the Sun is a G-type star.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "star",
+  "quiz": {
+   "question": "Which star is hotter: a blue star or a red star?",
+   "options": [
+    "Red",
+    "Blue",
+    "They are the same"
+   ],
+   "answer": 1,
+   "explanation": "Blue stars are much hotter than red ones."
+  }
+ },
+ {
+  "id": "star-life-cycle",
+  "title": "How are stars born and how do they die?",
+  "category": "Stars",
+  "audience": "Explorer",
+  "summary": "Stars form in clouds of gas and dust. How they die depends on their mass: gently as white dwarfs, or explosively as supernovae.",
+  "analogy": "A star's life is like a candle: big candles burn brighter and faster, small ones glow dimly for a very long time.",
+  "real_example": "The Orion Nebula is a nearby stellar nursery where new stars are forming right now.",
+  "deep_dive": "Gravity pulls a gas cloud together until its core is hot enough for hydrogen fusion. Sun-like stars live about 10 billion years, swell into red giants and end as white dwarfs. Stars more than about eight times the Sun's mass burn through fuel in only millions of years, then their cores collapse in a supernova, leaving a neutron star or black hole. The smallest red dwarfs may shine for trillions of years.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "nebula",
+  "quiz": {
+   "question": "What decides how a star will die?",
+   "options": [
+    "Its colour at birth",
+    "Its mass",
+    "How far it is from Earth"
+   ],
+   "answer": 1,
+   "explanation": "Mass controls a star's whole life story, including its ending."
+  }
+ },
+ {
+  "id": "supernova",
+  "title": "What is a supernova?",
+  "category": "Stars",
+  "audience": "Explorer",
+  "summary": "A supernova is the explosion of a star, so bright it can outshine its entire galaxy for a while.",
+  "analogy": "It is like a building collapsing and then bouncing back as a gigantic blast.",
+  "real_example": "Astronomers in China recorded the supernova of 1054 CE; its remains are the Crab Nebula.",
+  "deep_dive": "When a massive star's iron core can no longer support itself, it collapses in under a second and rebounds, blasting the outer layers into space. Another type happens when a white dwarf in a binary system gains too much mass and detonates. Supernovae forge and scatter heavy elements; much of the material in your body, from calcium in bones to iron in blood, came from ancient stellar explosions.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "nebula",
+  "quiz": {
+   "question": "Where did many of the heavy elements in your body come from?",
+   "options": [
+    "The Moon",
+    "Ancient exploding stars",
+    "Earth's core only"
+   ],
+   "answer": 1,
+   "explanation": "Supernovae and other stellar events created and spread heavier elements."
+  }
+ },
+ {
+  "id": "neutron-stars-pulsars",
+  "title": "Neutron stars and pulsars",
+  "category": "Stars",
+  "audience": "Explorer",
+  "summary": "A neutron star is the crushed core left after a supernova: city-sized but heavier than the Sun.",
+  "analogy": "Imagine squeezing a mountain into a sugar cube: a teaspoon of neutron star would weigh about a billion tonnes.",
+  "real_example": "Jocelyn Bell Burnell discovered the first pulsar in 1967, a neutron star sweeping beams across Earth like a lighthouse.",
+  "deep_dive": "Gravity squeezes protons and electrons together into neutrons, packing more than a Sun's mass into a ball about 20 km wide. Neutron stars can spin hundreds of times a second and have intense magnetic fields. Pulsars send beams of radio waves that sweep past Earth with clock-like regularity. Colliding neutron stars, detected by gravitational waves in 2017, produce heavy elements such as gold.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "star",
+  "quiz": {
+   "question": "Why do pulsars 'pulse'?",
+   "options": [
+    "They grow and shrink",
+    "Their beams sweep past Earth as they spin",
+    "Clouds pass in front of them"
+   ],
+   "answer": 1,
+   "explanation": "A pulsar is a spinning neutron star whose beams sweep across us like a lighthouse."
+  }
+ },
+ {
+  "id": "why-stars-twinkle",
+  "title": "Why do stars twinkle?",
+  "category": "Stars",
+  "audience": "Beginner",
+  "summary": "Stars twinkle because their light is bent this way and that by moving pockets of air in our atmosphere.",
+  "analogy": "It is like looking at a coin at the bottom of a swimming pool: the moving water makes it shimmer.",
+  "real_example": "Planets usually twinkle less than stars, which is a handy way to spot them in the night sky.",
+  "deep_dive": "Stars are so far away that they appear as single points of light. Turbulent air with different temperatures acts like moving lenses, shifting and flickering that tiny point. Planets show a small disc, so the flickering averages out. Telescopes in space, like Hubble, avoid twinkling entirely, and big ground telescopes use adaptive optics to correct it.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "constellation",
+  "quiz": {
+   "question": "Why do planets twinkle less than stars?",
+   "options": [
+    "They are hotter",
+    "They appear as small discs, not points",
+    "They are closer to the Moon"
+   ],
+   "answer": 1,
+   "explanation": "A disc of light averages out the atmosphere's flickering."
+  }
+ },
+ {
+  "id": "constellations",
+  "title": "What are constellations?",
+  "category": "Stars",
+  "audience": "Beginner",
+  "summary": "Constellations are patterns of stars that people have named; today astronomers use 88 official regions of the sky.",
+  "analogy": "Like joining dots in a puzzle book, cultures connected bright stars into pictures and stories.",
+  "real_example": "Orion, the Big Dipper (Saptarishi in India) and the zodiac constellations are among the best known.",
+  "deep_dive": "The stars in a constellation usually lie at very different distances and only look close together from Earth. Different cultures drew different pictures: Indian astronomy uses 27 nakshatras along the Moon's path. In 1922 the International Astronomical Union fixed 88 constellations with official boundaries, so every star belongs to exactly one, like countries on a map of the sky.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "constellation",
+  "quiz": {
+   "question": "Are the stars in a constellation always close to each other in space?",
+   "options": [
+    "Yes, always",
+    "No, they often lie at very different distances",
+    "Only in the zodiac"
+   ],
+   "answer": 1,
+   "explanation": "Constellations are patterns as seen from Earth; the stars can be very far apart."
+  }
+ },
+ {
+  "id": "north-star",
+  "title": "How does the Pole Star help navigation?",
+  "category": "Stars",
+  "audience": "Beginner",
+  "summary": "Polaris sits almost directly above Earth's North Pole, so it barely moves and always marks north.",
+  "analogy": "Polaris is like the hub of a spinning wheel; the other stars circle around it.",
+  "real_example": "For centuries sailors found north and their latitude by measuring Polaris's height above the horizon.",
+  "deep_dive": "Because Earth's axis points close to Polaris, the star stays nearly fixed while the rest of the sky turns. Its angle above the horizon roughly equals your latitude: about 13° from Bengaluru, 28° from Delhi. It is visible only from the Northern Hemisphere. Over thousands of years Earth's axis slowly wobbles, so the pole star changes; in about 12,000 years Vega will be close to the pole.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   }
+  ],
+  "visual": "constellation",
+  "quiz": {
+   "question": "From Delhi, roughly how high above the horizon is Polaris?",
+   "options": [
+    "About 28°",
+    "About 90°",
+    "It is not visible"
+   ],
+   "answer": 0,
+   "explanation": "Polaris's height roughly matches your latitude, about 28° for Delhi."
+  }
+ },
+ {
+  "id": "milky-way",
+  "title": "What is the Milky Way?",
+  "category": "Universe",
+  "audience": "Beginner",
+  "summary": "The Milky Way is our home galaxy: a spiral of hundreds of billions of stars, about 100,000 light-years across.",
+  "analogy": "If the Milky Way were the size of India, our whole Solar System would be smaller than a coin.",
+  "real_example": "From a dark site, the Milky Way appears as a pale band across the sky: you are seeing our galaxy edge-on from inside.",
+  "deep_dive": "Our Sun sits in a spiral arm about 26,000 light-years from the centre and takes around 230 million years to orbit once. At the centre is a supermassive black hole, Sagittarius A*, about four million times the Sun's mass, imaged by the Event Horizon Telescope in 2022. The galaxy is also wrapped in an invisible halo of dark matter.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "galaxy",
+  "quiz": {
+   "question": "What is at the centre of the Milky Way?",
+   "options": [
+    "The Sun",
+    "A supermassive black hole",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "explanation": "Sagittarius A*, a supermassive black hole, sits at the galaxy's centre."
+  }
+ },
+ {
+  "id": "galaxies",
+  "title": "How many galaxies are there?",
+  "category": "Universe",
+  "audience": "Explorer",
+  "summary": "The observable universe holds hundreds of billions to perhaps two trillion galaxies.",
+  "analogy": "Each galaxy is like a city of stars, and the universe is a vast map with countless cities.",
+  "real_example": "The Hubble Deep Field photographed a tiny patch of 'empty' sky and found thousands of galaxies in it.",
+  "deep_dive": "Galaxies come in spirals, ellipticals and irregular shapes, and from small dwarfs to giants with trillions of stars. They gather in groups and clusters linked by vast filaments, forming a 'cosmic web'. The nearest large galaxy, Andromeda, is about 2.5 million light-years away and visible to the naked eye from dark skies. Telescopes such as JWST now see galaxies formed only a few hundred million years after the Big Bang.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "galaxy",
+  "quiz": {
+   "question": "What did the Hubble Deep Field reveal?",
+   "options": [
+    "An empty patch of sky",
+    "Thousands of galaxies in a tiny area",
+    "A new planet"
+   ],
+   "answer": 1,
+   "explanation": "Even a tiny dark patch of sky is full of distant galaxies."
+  }
+ },
+ {
+  "id": "big-bang",
+  "title": "What was the Big Bang?",
+  "category": "Universe",
+  "audience": "Explorer",
+  "summary": "The Big Bang is the theory that the universe began about 13.8 billion years ago in a hot, dense state and has been expanding ever since.",
+  "analogy": "It is like dots on a balloon being blown up: every dot moves away from every other, with no single centre.",
+  "real_example": "The cosmic microwave background, discovered in 1965, is faint leftover heat from the early universe and strongly supports the theory.",
+  "deep_dive": "The Big Bang was not an explosion into empty space; space itself has been stretching. Evidence includes the redshift of distant galaxies (they move away faster the further they are), the cosmic microwave background and the amounts of light elements like hydrogen and helium. What happened at the very first moment, or 'before', remains an open question in physics.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "galaxy",
+  "quiz": {
+   "question": "Which discovery strongly supports the Big Bang?",
+   "options": [
+    "The rings of Saturn",
+    "The cosmic microwave background",
+    "The Moon's craters"
+   ],
+   "answer": 1,
+   "explanation": "The cosmic microwave background is leftover radiation from the hot early universe."
+  }
+ },
+ {
+  "id": "dark-matter-energy",
+  "title": "Dark matter and dark energy",
+  "category": "Universe",
+  "audience": "Explorer",
+  "summary": "Ordinary matter is only about 5% of the universe; the rest is mysterious dark matter (about 27%) and dark energy (about 68%).",
+  "analogy": "Dark matter is like invisible scaffolding holding galaxies together; dark energy is like a gentle push spreading everything apart.",
+  "real_example": "Galaxies spin so fast that their visible stars alone couldn't hold them together, which first hinted at dark matter.",
+  "deep_dive": "Dark matter does not emit or absorb light but has gravity, shaping galaxies and bending light from distant objects. Its nature is unknown; experiments are searching for new particles. Dark energy was proposed after astronomers found in 1998 that the universe's expansion is speeding up. Europe's Euclid telescope is mapping billions of galaxies to study both.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "galaxy",
+  "quiz": {
+   "question": "Roughly how much of the universe is ordinary matter?",
+   "options": [
+    "About 5%",
+    "About 50%",
+    "About 95%"
+   ],
+   "answer": 0,
+   "explanation": "Only about 5% is ordinary matter; dark matter and dark energy make up the rest."
+  }
+ },
+ {
+  "id": "exoplanets",
+  "title": "Planets around other stars",
+  "category": "Universe",
+  "audience": "Beginner",
+  "summary": "Exoplanets are planets orbiting other stars. Astronomers have confirmed more than 6,000 of them.",
+  "analogy": "Finding an exoplanet is like spotting a mosquito flying in front of a distant lighthouse.",
+  "real_example": "NASA's Kepler and TESS telescopes found thousands by watching stars dim slightly as planets passed in front.",
+  "deep_dive": "The 'transit' method looks for tiny dips in starlight; the 'wobble' method detects a star being tugged back and forth by an orbiting planet. Exoplanets include hot Jupiters, super-Earths and worlds in their star's habitable zone, where liquid water could exist. JWST can now study some exoplanet atmospheres for water, carbon dioxide and other molecules.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "How does the transit method find planets?",
+   "options": [
+    "By photographing them directly",
+    "By detecting a star dimming as a planet passes in front",
+    "By listening for radio signals"
+   ],
+   "answer": 1,
+   "explanation": "A planet crossing its star blocks a little light, causing a tiny, regular dip."
+  },
+  "visual_color": "#34d399"
+ },
+ {
+  "id": "search-for-life",
+  "title": "Is there life elsewhere?",
+  "category": "Universe",
+  "audience": "Explorer",
+  "summary": "We don't know yet. Scientists search Mars, icy moons and exoplanet atmospheres for signs of life.",
+  "analogy": "It is like searching a huge house room by room for a friend who may or may not be home.",
+  "real_example": "Perseverance is collecting Martian rock samples, and Europa Clipper will study whether Jupiter's moon Europa could support life.",
+  "deep_dive": "Life as we know it needs liquid water, energy and certain chemicals. Mars once had rivers and lakes, so rovers look for ancient microbial traces. Ocean moons like Europa and Enceladus have water and possibly energy from their interiors. For exoplanets, astronomers look for 'biosignatures', such as particular gas combinations, in their atmospheres. Radio astronomers in SETI listen for technological signals.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "telescope",
+  "quiz": {
+   "question": "Which of these is a target in the search for life?",
+   "options": [
+    "Europa's hidden ocean",
+    "The Sun's core",
+    "Saturn's rings"
+   ],
+   "answer": 0,
+   "explanation": "Europa likely has a salty ocean under its ice, making it a prime target."
+  }
+ },
+ {
+  "id": "gravitational-waves",
+  "title": "What are gravitational waves?",
+  "category": "Universe",
+  "audience": "Explorer",
+  "summary": "Gravitational waves are ripples in space-time, made when huge masses such as black holes crash together.",
+  "analogy": "They are like the ripples that spread when two heavy balls roll and collide on a stretched trampoline.",
+  "real_example": "LIGO first detected gravitational waves in 2015 from two black holes merging over a billion light-years away.",
+  "deep_dive": "Einstein's general relativity predicted these waves in 1916. By the time they reach Earth they stretch and squeeze space by less than a thousandth of a proton's width, so detectors use laser beams in kilometres-long tunnels to measure the change. India is building LIGO-India in Maharashtra to join this worldwide network.",
+  "links": [
+   {
+    "label": "Open the Star Explorer",
+    "url": "/stars-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "blackhole",
+  "quiz": {
+   "question": "Who first predicted gravitational waves?",
+   "options": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Galileo"
+   ],
+   "answer": 1,
+   "explanation": "Einstein's general theory of relativity predicted them in 1916."
+  }
+ },
+ {
+  "id": "first-humans-in-space",
+  "title": "The first humans in space",
+  "category": "Human Spaceflight",
+  "audience": "Beginner",
+  "summary": "Yuri Gagarin became the first human in space on 12 April 1961, orbiting Earth once in 108 minutes.",
+  "analogy": "Gagarin's flight was like the first person crossing an ocean: it proved the journey was possible.",
+  "real_example": "Valentina Tereshkova became the first woman in space in 1963, and Rakesh Sharma the first Indian in 1984.",
+  "deep_dive": "Gagarin flew aboard Vostok 1, launched by the Soviet Union. Weeks later Alan Shepard made the first American spaceflight, and in 1962 John Glenn orbited Earth. Tereshkova spent almost three days in orbit on Vostok 6. Rakesh Sharma flew to the Salyut 7 space station aboard Soyuz T-11 in a joint Soviet–Indian mission.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "astronaut",
+  "quiz": {
+   "question": "Who was the first human in space?",
+   "options": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Rakesh Sharma"
+   ],
+   "answer": 1,
+   "explanation": "Yuri Gagarin flew on Vostok 1 on 12 April 1961."
+  }
+ },
+ {
+  "id": "spacesuits",
+  "title": "Why do astronauts need spacesuits?",
+  "category": "Human Spaceflight",
+  "audience": "Beginner",
+  "summary": "A spacesuit is a personal spacecraft: it gives air and pressure, controls temperature and blocks radiation and tiny meteoroids.",
+  "analogy": "A spacesuit is like a wearable submarine that also works as a fridge and a heater.",
+  "real_example": "Spacewalk suits on the ISS have their own life-support backpacks and can keep an astronaut alive for more than eight hours.",
+  "deep_dive": "Without pressure, the fluids in the body would start to boil and bubble, and there's no oxygen to breathe. Suits are pressurised with oxygen, cooled by water flowing through tubes in an undergarment, and layered to resist punctures and extreme heat and cold. Gloves are among the hardest parts to design, since astronauts need to work with their hands.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "astronaut",
+  "quiz": {
+   "question": "Which of these is a job of a spacesuit?",
+   "options": [
+    "Providing pressure and oxygen",
+    "Making astronauts lighter",
+    "Producing gravity"
+   ],
+   "answer": 0,
+   "explanation": "Suits keep the body pressurised and supplied with oxygen."
+  }
+ },
+ {
+  "id": "life-on-the-iss",
+  "title": "Daily life on the space station",
+  "category": "Human Spaceflight",
+  "audience": "Beginner",
+  "summary": "Astronauts on the ISS work on experiments, exercise about two hours a day, eat packaged food and sleep in small cabins.",
+  "analogy": "Living on the ISS is like camping in a floating laboratory with a view of the whole Earth.",
+  "real_example": "The station has been continuously occupied since November 2000, with crews from many countries.",
+  "deep_dive": "Food comes in pouches and tins; liquids are sipped through straws so droplets don't float away. Astronauts sleep in sleeping bags tied to walls. Water from sweat, breath and urine is recycled into drinking water. Exercise on a treadmill, bike and resistance machine protects bones and muscles. Toilets use airflow instead of gravity.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "station",
+  "quiz": {
+   "question": "Why do ISS astronauts exercise every day?",
+   "options": [
+    "To stay warm",
+    "To protect bones and muscles in microgravity",
+    "To make the station move"
+   ],
+   "answer": 1,
+   "explanation": "Without gravity, bones and muscles weaken unless astronauts exercise."
+  }
+ },
+ {
+  "id": "body-in-space",
+  "title": "What happens to the body in space?",
+  "category": "Human Spaceflight",
+  "audience": "Explorer",
+  "summary": "In microgravity, bones and muscles weaken, fluids shift towards the head, and astronauts grow a few centimetres taller.",
+  "analogy": "Without gravity's daily squeeze, the body is like a spring that relaxes and stretches out.",
+  "real_example": "NASA's Twins Study compared astronaut Scott Kelly after nearly a year in space with his twin brother on Earth.",
+  "deep_dive": "Astronauts can lose around 1–1.5% of their bone mass per month in some bones without exercise. Fluids shift upwards, causing puffy faces and sometimes changes to the eyes. The spine lengthens because discs are no longer compressed. Radiation outside Earth's thick atmosphere is a major concern for long missions to the Moon and Mars, along with isolation and distance from home.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "astronaut",
+  "quiz": {
+   "question": "Why do astronauts get slightly taller in space?",
+   "options": [
+    "They eat special food",
+    "Their spines stretch without gravity compressing them",
+    "Their bones grow faster"
+   ],
+   "answer": 1,
+   "explanation": "The discs between vertebrae expand when gravity isn't pressing down."
+  }
+ },
+ {
+  "id": "indian-astronauts",
+  "title": "Indians in space",
+  "category": "Human Spaceflight",
+  "audience": "Beginner",
+  "summary": "Rakesh Sharma flew in 1984, Kalpana Chawla and Sunita Williams flew with NASA, and Shubhanshu Shukla visited the ISS in 2025.",
+  "analogy": "Each flight opened the door a little wider, like relay runners passing the baton.",
+  "real_example": "Group Captain Shubhanshu Shukla flew to the ISS on the Axiom-4 mission in 2025, the first Indian aboard the station.",
+  "deep_dive": "Rakesh Sharma spent about eight days on the Soviet Salyut 7 station. India-born Kalpana Chawla flew on the Space Shuttle in 1997 and 2003 and died in the Columbia accident. Sunita Williams, of Indian heritage, has spent many months on the ISS. Shukla is also one of the astronaut-designates trained for ISRO's Gaganyaan human spaceflight programme.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "astronaut",
+  "quiz": {
+   "question": "Who was the first Indian citizen in space?",
+   "options": [
+    "Kalpana Chawla",
+    "Rakesh Sharma",
+    "Sunita Williams"
+   ],
+   "answer": 1,
+   "explanation": "Rakesh Sharma flew in 1984 aboard Soyuz T-11."
+  }
+ },
+ {
+  "id": "gaganyaan",
+  "title": "Gaganyaan: India's human spaceflight",
+  "category": "Human Spaceflight",
+  "audience": "Explorer",
+  "summary": "Gaganyaan is ISRO's programme to launch Indian astronauts, called gaganyatris, into low Earth orbit on an Indian rocket.",
+  "analogy": "Gaganyaan is like learning to drive with an instructor: first uncrewed test flights, then the crew takes the wheel.",
+  "real_example": "The crew module will fly on a human-rated version of the LVM3 rocket, with a crew escape system for emergencies.",
+  "deep_dive": "A human-rated rocket needs extra safety margins, redundant systems and a crew escape system that can pull the capsule away in an emergency. ISRO has tested the escape system in flight (TV-D1, 2023) and plans uncrewed orbital flights, including one carrying a humanoid robot called Vyommitra, before crewed missions. The crew will orbit at about 400 km for a few days and splash down at sea.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "isro",
+  "quiz": {
+   "question": "What is the crew escape system for?",
+   "options": [
+    "To steer the rocket",
+    "To pull the crew capsule to safety in an emergency",
+    "To land on the Moon"
+   ],
+   "answer": 1,
+   "explanation": "The crew escape system can carry the capsule away from a failing rocket."
+  }
+ },
+ {
+  "id": "space-stations",
+  "title": "Space stations past and present",
+  "category": "Human Spaceflight",
+  "audience": "Explorer",
+  "summary": "Space stations are long-term homes in orbit. Today the ISS and China's Tiangong are crewed, and India plans its own.",
+  "analogy": "A space station is like a research base in Antarctica: crews rotate in and out while the base stays.",
+  "real_example": "The ISS, built by the US, Russia, Europe, Japan and Canada, is about the size of a football field including its solar arrays.",
+  "deep_dive": "The Soviet Salyut stations and the US Skylab came first, followed by the long-lived Mir. The ISS was assembled in orbit from 1998 using dozens of launches. China's Tiangong has been permanently crewed since 2022. ISRO has announced plans for the Bharatiya Antariksh Station, with the first module planned for later this decade.",
+  "links": [
+   {
+    "label": "Browse crewed missions",
+    "url": "/missions-view"
+   },
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "station",
+  "quiz": {
+   "question": "Which space station did China build?",
+   "options": [
+    "Mir",
+    "Tiangong",
+    "Skylab"
+   ],
+   "answer": 1,
+   "explanation": "Tiangong is China's space station, crewed since 2022."
+  }
+ },
+ {
+  "id": "geostationary-orbit",
+  "title": "Satellites that hover in place",
+  "category": "Spacecraft",
+  "audience": "Beginner",
+  "summary": "A geostationary satellite orbits once a day above the equator, so it seems to hang still over one spot.",
+  "analogy": "It is like two people walking around a circular track side by side: to each other, neither seems to move.",
+  "real_example": "TV, weather and communication satellites like India's INSAT and GSAT series use geostationary orbit.",
+  "deep_dive": "At 35,786 km above the equator, an orbit takes exactly as long as Earth's rotation. A dish on the ground can stay pointed at the satellite without tracking. One geostationary satellite can see about a third of Earth, so three can cover most of the planet. Because the slots are valuable, they are allocated internationally.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "Why do satellite TV dishes not need to move?",
+   "options": [
+    "The satellite stays over the same spot",
+    "The dish follows the Sun",
+    "TV signals bend around Earth"
+   ],
+   "answer": 0,
+   "explanation": "Geostationary satellites match Earth's spin, so they appear fixed in the sky."
+  }
+ },
+ {
+  "id": "how-gps-works",
+  "title": "How does satellite navigation work?",
+  "category": "Spacecraft",
+  "audience": "Explorer",
+  "summary": "Your phone measures how long signals from several satellites take to arrive and works out where you are.",
+  "analogy": "It is like knowing how far you are from three friends shouting at once; with those distances you can pinpoint your spot.",
+  "real_example": "GPS (USA), GLONASS (Russia), Galileo (Europe), BeiDou (China) and India's NavIC all work this way.",
+  "deep_dive": "Each satellite broadcasts its position and a precise time from an atomic clock. A receiver compares signal arrival times from at least four satellites to solve for its position and correct its own clock. Timing is so critical that Einstein's relativity must be accounted for: without corrections, positions would drift by kilometres within a day.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "How many satellites does a receiver need at minimum for a 3D position?",
+   "options": [
+    "One",
+    "Four",
+    "Ten"
+   ],
+   "answer": 1,
+   "explanation": "Four satellites let the receiver solve for position and correct its clock."
+  }
+ },
+ {
+  "id": "hubble-telescope",
+  "title": "The Hubble Space Telescope",
+  "category": "Spacecraft",
+  "audience": "Beginner",
+  "summary": "Launched in 1990, Hubble orbits above the atmosphere and has taken some of the most famous pictures in history.",
+  "analogy": "Hubble is like taking a window seat above the clouds: the view is clear because there's no air in the way.",
+  "real_example": "Astronauts visited Hubble five times on Space Shuttle missions to repair and upgrade it.",
+  "deep_dive": "Hubble's 2.4-metre mirror was famously ground slightly wrong, blurring early images; a 1993 servicing mission added corrective optics. It has measured the expansion rate of the universe, photographed deep fields with thousands of galaxies, and studied planets, nebulae and black holes. It sees mainly visible and ultraviolet light from about 540 km up.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "telescope",
+  "quiz": {
+   "question": "Why are space telescopes like Hubble so sharp?",
+   "options": [
+    "They are bigger than ground telescopes",
+    "There is no atmosphere blurring the view",
+    "They are closer to stars"
+   ],
+   "answer": 1,
+   "explanation": "Above the atmosphere there's no twinkling or haze."
+  }
+ },
+ {
+  "id": "james-webb",
+  "title": "The James Webb Space Telescope",
+  "category": "Spacecraft",
+  "audience": "Explorer",
+  "summary": "JWST is the most powerful space telescope ever launched, seeing in infrared light from a spot 1.5 million km away.",
+  "analogy": "Infrared is like heat vision: it sees warm objects and peers through dust that blocks visible light.",
+  "real_example": "Launched on 25 December 2021 on an Ariane 5, JWST has spotted some of the earliest galaxies ever seen.",
+  "deep_dive": "Its 6.5-metre gold-coated mirror of 18 hexagonal segments unfolded in space, as did a tennis-court-sized sunshield that keeps the instruments below −220 °C. Light from the most distant galaxies has been stretched into the infrared by the expanding universe, which is why Webb was built to see it. It is a partnership between NASA, ESA and the Canadian Space Agency.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "telescope",
+  "quiz": {
+   "question": "Why does JWST observe in infrared?",
+   "options": [
+    "Infrared light is the brightest",
+    "Distant galaxies' light is stretched into infrared, and it sees through dust",
+    "Visible light doesn't exist in space"
+   ],
+   "answer": 1,
+   "explanation": "Infrared reveals the most distant galaxies and objects hidden behind dust."
+  }
+ },
+ {
+  "id": "space-debris",
+  "title": "Space junk",
+  "category": "Spacecraft",
+  "audience": "Explorer",
+  "summary": "Tens of thousands of tracked pieces of debris, from dead satellites to tiny fragments, orbit Earth at high speed.",
+  "analogy": "Orbit is like a motorway where broken-down cars are never towed away, and every crash scatters more pieces.",
+  "real_example": "In 2009 the active Iridium 33 satellite collided with the dead Russian satellite Cosmos 2251, creating thousands of fragments.",
+  "deep_dive": "Even a paint flake can damage a spacecraft at about 7–8 km/s. Space agencies track larger objects and move satellites out of the way when needed; the ISS has dodged debris many times. The fear of a chain reaction of collisions is called the Kessler syndrome. Solutions include designing satellites to deorbit at end of life and missions to capture old debris.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "What is the Kessler syndrome?",
+   "options": [
+    "A disease astronauts get",
+    "A runaway chain reaction of debris collisions",
+    "A type of orbit"
+   ],
+   "answer": 1,
+   "explanation": "It describes collisions creating debris that causes even more collisions."
+  }
+ },
+ {
+  "id": "cubesats",
+  "title": "Tiny satellites: CubeSats",
+  "category": "Spacecraft",
+  "audience": "Beginner",
+  "summary": "CubeSats are small satellites built from 10-cm cubes, cheap enough for universities and students to build and launch.",
+  "analogy": "CubeSats are like Lego for space: standard-sized blocks that fit standard launchers.",
+  "real_example": "Many Indian student satellites have flown as co-passengers on PSLV launches.",
+  "deep_dive": "A basic '1U' CubeSat is a 10 cm cube weighing about 1–2 kg; bigger ones join units together (3U, 6U, 12U). Standard sizes mean they can ride along with larger satellites. They carry cameras, radio experiments and scientific instruments, and even reached Mars when NASA's MarCO CubeSats flew alongside the InSight lander in 2018.",
+  "links": [
+   {
+    "label": "Explore spacecraft",
+    "url": "/spacecraft-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "What makes CubeSats affordable?",
+   "options": [
+    "Standard small sizes and shared launches",
+    "They don't need power",
+    "They never leave Earth"
+   ],
+   "answer": 0,
+   "explanation": "Standard sizes let many CubeSats ride along on bigger launches."
+  }
+ },
+ {
+  "id": "isro-story",
+  "title": "The story of ISRO",
+  "category": "Indian Space",
+  "audience": "Beginner",
+  "summary": "ISRO, founded in 1969, grew from launching rockets carried on bicycles to landing on the Moon.",
+  "analogy": "ISRO's story is like a startup that began in a garage and became a world leader by doing more with less.",
+  "real_example": "In the early 1960s, rocket parts at Thumba near Thiruvananthapuram were famously carried by bicycle and bullock cart.",
+  "deep_dive": "Inspired by Vikram Sarabhai, India's space programme focused on using space for development: communication, weather, mapping and education. India launched its first satellite, Aryabhata, in 1975 on a Soviet rocket, and its own SLV-3 reached orbit in 1980. Today ISRO's PSLV, GSLV and LVM3 rockets launch Indian and foreign satellites, and missions have reached the Moon, Mars and the Sun–Earth L1 point.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "isro",
+  "quiz": {
+   "question": "Who is called the father of India's space programme?",
+   "options": [
+    "APJ Abdul Kalam",
+    "Vikram Sarabhai",
+    "Homi Bhabha"
+   ],
+   "answer": 1,
+   "explanation": "Vikram Sarabhai founded India's space programme; ISRO's main rocket centre (VSSC) is named after him."
+  }
+ },
+ {
+  "id": "aryabhata",
+  "title": "Aryabhata: India's first satellite",
+  "category": "Indian Space",
+  "audience": "Beginner",
+  "summary": "Aryabhata, India's first satellite, was launched on 19 April 1975 aboard a Soviet rocket.",
+  "analogy": "Aryabhata was like India's first step onto the field: small, but it showed the team could play.",
+  "real_example": "The satellite was named after the 5th-century Indian mathematician and astronomer Aryabhata.",
+  "deep_dive": "Built by ISRO, the 360 kg satellite was designed for experiments in X-ray astronomy, solar physics and the upper atmosphere. A power problem ended the experiments after a few days, but the satellite taught Indian engineers how to design, build and operate a spacecraft, laying the foundation for everything that followed.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "Who launched Aryabhata?",
+   "options": [
+    "India's own SLV-3",
+    "The Soviet Union",
+    "NASA"
+   ],
+   "answer": 1,
+   "explanation": "Aryabhata was launched on a Soviet rocket in 1975."
+  }
+ },
+ {
+  "id": "pslv-workhorse",
+  "title": "PSLV: India's workhorse rocket",
+  "category": "Indian Space",
+  "audience": "Beginner",
+  "summary": "The Polar Satellite Launch Vehicle has launched dozens of missions, including a record 104 satellites in one go in 2017.",
+  "analogy": "PSLV is like a dependable delivery van: not the biggest, but reliable and able to drop parcels in different places.",
+  "real_example": "PSLV launched Chandrayaan-1 in 2008, the Mars Orbiter Mission in 2013 and Aditya-L1 in 2023.",
+  "deep_dive": "PSLV has four stages that alternate solid and liquid propulsion, and can add strap-on boosters for heavier loads. Its fourth stage can restart, letting it place satellites in different orbits on one flight. On 15 February 2017, PSLV-C37 deployed 104 satellites, mostly small foreign ones, a world record at the time.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "isro",
+  "quiz": {
+   "question": "How many satellites did PSLV-C37 launch in 2017?",
+   "options": [
+    "14",
+    "40",
+    "104"
+   ],
+   "answer": 2,
+   "explanation": "PSLV-C37 launched 104 satellites on 15 February 2017."
+  }
+ },
+ {
+  "id": "chandrayaan-1",
+  "title": "Chandrayaan-1: India reaches the Moon",
+  "category": "Indian Space",
+  "audience": "Explorer",
+  "summary": "Launched in 2008, Chandrayaan-1 orbited the Moon and helped discover evidence of water molecules on its surface.",
+  "analogy": "Chandrayaan-1 was like a scout sent ahead to map the land before anyone settles.",
+  "real_example": "Its Moon Impact Probe, carrying the Indian flag, deliberately struck the Moon near the south pole in November 2008.",
+  "deep_dive": "The orbiter carried instruments from India, NASA, ESA and others. NASA's Moon Mineralogy Mapper detected the signature of water and hydroxyl across the surface, published in 2009. The mission operated for about ten months before contact was lost, but it put India among the few nations to reach the Moon.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "moon",
+  "quiz": {
+   "question": "What major finding is Chandrayaan-1 known for?",
+   "options": [
+    "Discovering a new moon",
+    "Evidence of water molecules on the Moon",
+    "Landing a rover"
+   ],
+   "answer": 1,
+   "explanation": "Data from Chandrayaan-1 provided evidence of water molecules on the lunar surface."
+  }
+ },
+ {
+  "id": "chandrayaan-3",
+  "title": "Chandrayaan-3: landing near the south pole",
+  "category": "Indian Space",
+  "audience": "Beginner",
+  "summary": "On 23 August 2023, Chandrayaan-3's Vikram lander touched down near the Moon's south polar region, a world first.",
+  "analogy": "After Chandrayaan-2's lander crashed in 2019, Chandrayaan-3 was like a second, better-prepared attempt at a tricky exam.",
+  "real_example": "The Pragyan rover rolled out, confirmed sulphur in the soil and travelled about 100 m.",
+  "deep_dive": "Launched on an LVM3 in July 2023, Chandrayaan-3 used a propulsion module to reach lunar orbit. Vikram had stronger legs, more fuel, a larger landing zone and improved sensors compared with Chandrayaan-2. India became the fourth country to soft-land on the Moon and the first near the south pole, at about 69° south. 23 August is now celebrated as National Space Day in India.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "lander",
+  "quiz": {
+   "question": "What was Chandrayaan-3's rover called?",
+   "options": [
+    "Vikram",
+    "Pragyan",
+    "Aditya"
+   ],
+   "answer": 1,
+   "explanation": "Pragyan was the rover; Vikram was the lander."
+  }
+ },
+ {
+  "id": "mangalyaan",
+  "title": "Mangalyaan: India at Mars",
+  "category": "Indian Space",
+  "audience": "Beginner",
+  "summary": "The Mars Orbiter Mission reached Mars orbit on 24 September 2014, making India the first country to succeed on its first attempt.",
+  "analogy": "Mangalyaan was like completing a marathon on your first try, and on a tight budget.",
+  "real_example": "Launched on a PSLV in November 2013, it used Earth orbit-raising burns before heading to Mars.",
+  "deep_dive": "Because PSLV couldn't send the craft directly towards Mars, ISRO raised its orbit step by step and then fired its engine to escape Earth, a slow but fuel-efficient route. The mission was famous for its low cost. It carried instruments to study the Martian surface and atmosphere and operated for years beyond its planned six months.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "mars",
+  "quiz": {
+   "question": "What was special about Mangalyaan?",
+   "options": [
+    "First mission to land on Mars",
+    "India reached Mars orbit on its first attempt",
+    "It brought back Martian soil"
+   ],
+   "answer": 1,
+   "explanation": "India was the first nation to reach Mars orbit on its first try."
+  }
+ },
+ {
+  "id": "aditya-l1",
+  "title": "Aditya-L1: India's Sun observatory",
+  "category": "Indian Space",
+  "audience": "Explorer",
+  "summary": "Aditya-L1 watches the Sun non-stop from the Sun–Earth L1 point, 1.5 million km from Earth.",
+  "analogy": "Aditya-L1 is like a weather station placed on the road between Earth and the Sun to see storms coming.",
+  "real_example": "Launched on PSLV on 2 September 2023, it reached its halo orbit around L1 on 6 January 2024.",
+  "deep_dive": "From L1 the Sun is never hidden by Earth or eclipses. Aditya-L1 carries seven instruments, including VELC, a coronagraph that blocks the bright solar disc to study the corona, and SUIT, an ultraviolet imager, plus instruments that sample the solar wind directly. It helps scientists understand flares, coronal mass ejections and space weather.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "sun",
+  "quiz": {
+   "question": "Why was the L1 point chosen for Aditya-L1?",
+   "options": [
+    "It is closest to the Sun",
+    "It gives an uninterrupted view of the Sun",
+    "It is easy to land there"
+   ],
+   "answer": 1,
+   "explanation": "From L1 the Sun is visible all the time, with no eclipses or night."
+  }
+ },
+ {
+  "id": "navic",
+  "title": "NavIC: India's own navigation system",
+  "category": "Indian Space",
+  "audience": "Explorer",
+  "summary": "NavIC is India's regional satellite navigation system, covering India and about 1,500 km around it.",
+  "analogy": "Instead of borrowing someone else's map, India built its own, with the area it cares about most in sharp focus.",
+  "real_example": "Many newer phones sold in India support NavIC signals alongside GPS.",
+  "deep_dive": "NavIC (Navigation with Indian Constellation) uses satellites in geostationary and inclined geosynchronous orbits, so they always stay over the region. India built it so that navigation for transport, disaster management and defence would not depend entirely on foreign systems. ISRO continues to launch replacement and next-generation NavIC satellites.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "What area does NavIC mainly serve?",
+   "options": [
+    "The whole world",
+    "India and the surrounding region",
+    "Only the oceans"
+   ],
+   "answer": 1,
+   "explanation": "NavIC is a regional system covering India and roughly 1,500 km beyond."
+  }
+ },
+ {
+  "id": "sriharikota",
+  "title": "Sriharikota: India's spaceport",
+  "category": "Indian Space",
+  "audience": "Beginner",
+  "summary": "Satish Dhawan Space Centre on Sriharikota island, Andhra Pradesh, is where ISRO launches its rockets.",
+  "analogy": "Sriharikota is like India's main airport for space: every Indian orbital rocket so far has taken off from here.",
+  "real_example": "Chandrayaan-3, Aditya-L1 and Mangalyaan all lifted off from Sriharikota.",
+  "deep_dive": "The site on the east coast lets rockets fly east over the Bay of Bengal, gaining Earth's rotation and dropping spent stages safely at sea. It is close enough to the equator for a useful speed boost. It has two launch pads, and a third is planned. A new launch complex at Kulasekarapattinam in Tamil Nadu is being built for small rockets like SSLV.",
+  "links": [
+   {
+    "label": "Visit ISRO's profile",
+    "url": "/agencies-view/isro"
+   },
+   {
+    "label": "Explore Indian rockets",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "isro",
+  "quiz": {
+   "question": "Why is Sriharikota a good launch site?",
+   "options": [
+    "It is in the mountains",
+    "It lets rockets fly east over the sea, close to the equator",
+    "It is far from the coast"
+   ],
+   "answer": 1,
+   "explanation": "East-coast, near-equator sites give a speed boost and a safe sea for falling stages."
+  }
+ },
+ {
+  "id": "indian-private-space",
+  "title": "India's private space companies",
+  "category": "Indian Space",
+  "audience": "Explorer",
+  "summary": "Since 2020 India has opened its space sector to private companies, which now build rockets and satellites.",
+  "analogy": "It is like a big public bus company welcoming new private operators onto the same roads.",
+  "real_example": "Skyroot Aerospace launched Vikram-S, India's first privately built rocket, in November 2022; Agnikul flew a 3D-printed engine in 2024.",
+  "deep_dive": "IN-SPACe authorises and supports private space activity, and NewSpace India Limited handles ISRO's commercial work. Startups such as Skyroot and Agnikul build small launch vehicles, while others like Pixxel make Earth-observation satellites. Long-time industry partners, including HAL, L&T, Godrej and many smaller firms, already supply parts for ISRO's rockets.",
+  "links": [
+   {
+    "label": "Explore Indian organizations",
+    "url": "/organizations-view?country=India"
+   },
+   {
+    "label": "Explore launch vehicles",
+    "url": "/launch-vehicles-view"
+   }
+  ],
+  "visual": "rocket",
+  "quiz": {
+   "question": "Which company launched India's first private rocket?",
+   "options": [
+    "Skyroot Aerospace",
+    "SpaceX",
+    "HAL"
+   ],
+   "answer": 0,
+   "explanation": "Skyroot's Vikram-S launched in November 2022."
+  }
+ },
+ {
+  "id": "meteor-showers",
+  "title": "Meteor showers",
+  "category": "Sky Events",
+  "audience": "Beginner",
+  "summary": "A meteor shower happens when Earth passes through dust left by a comet, causing many shooting stars.",
+  "analogy": "It is like driving through a cloud of insects: the bugs seem to fly at you from one point ahead.",
+  "real_example": "The Perseids in August and the Geminids in December are among the best yearly showers.",
+  "deep_dive": "Comets shed dust along their orbits. When Earth crosses that stream on the same dates each year, the grains burn up in our atmosphere as meteors. They all appear to come from one point in the sky, the radiant, which gives the shower its name: the Perseids seem to come from Perseus. For the best view, find a dark place, let your eyes adapt for 20 minutes and look up broadly.",
+  "links": [
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   },
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   }
+  ],
+  "visual": "meteor",
+  "quiz": {
+   "question": "Where does the dust in a meteor shower come from?",
+   "options": [
+    "Mostly from comets",
+    "From the Moon",
+    "From satellites"
+   ],
+   "answer": 0,
+   "explanation": "Most meteor showers come from dust trails left by comets."
+  }
+ },
+ {
+  "id": "seasons",
+  "title": "What causes the seasons?",
+  "category": "Sky Events",
+  "audience": "Beginner",
+  "summary": "Seasons happen because Earth's axis is tilted by about 23.4°, not because Earth gets closer to the Sun.",
+  "analogy": "It is like holding your hands over a fire: tilted straight on, they get hotter than at a slant.",
+  "real_example": "Earth is actually closest to the Sun in early January, during the northern winter.",
+  "deep_dive": "As Earth orbits, first one hemisphere and then the other leans towards the Sun. The leaning hemisphere gets more direct sunlight and longer days, so it has summer. Near the equator the change is small, which is why tropical places have weaker seasons and often wet and dry seasons instead. Solstices and equinoxes mark the turning points.",
+  "links": [
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   },
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "What mainly causes the seasons?",
+   "options": [
+    "Earth's distance from the Sun",
+    "The tilt of Earth's axis",
+    "The Moon"
+   ],
+   "answer": 1,
+   "explanation": "The 23.4° tilt changes how directly sunlight falls on each hemisphere."
+  }
+ },
+ {
+  "id": "auroras",
+  "title": "Northern and southern lights",
+  "category": "Sky Events",
+  "audience": "Beginner",
+  "summary": "Auroras are glowing curtains of light made when particles from the Sun hit gases high in our atmosphere.",
+  "analogy": "Auroras are like a giant neon sign: charged particles make atmospheric gases glow, just as electricity makes neon glow.",
+  "real_example": "During strong solar storms in 2024, auroras were seen much further from the poles than usual, even from Ladakh.",
+  "deep_dive": "Earth's magnetic field guides solar wind particles towards the polar regions. When they strike oxygen and nitrogen 100–300 km up, the gases give off light: oxygen glows green and sometimes red, nitrogen gives blue and purple. Auroras appear in ovals around the magnetic poles, so they are most often seen from places like Norway, Canada and Antarctica.",
+  "links": [
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   },
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   }
+  ],
+  "visual": "aurora",
+  "quiz": {
+   "question": "What colour does oxygen usually give in auroras?",
+   "options": [
+    "Green",
+    "Orange",
+    "White"
+   ],
+   "answer": 0,
+   "explanation": "Oxygen around 100–200 km up produces the common green glow."
+  }
+ },
+ {
+  "id": "planets-in-the-night-sky",
+  "title": "Spotting planets with your eyes",
+  "category": "Sky Events",
+  "audience": "Beginner",
+  "summary": "Venus, Mars, Jupiter, Saturn and Mercury are visible without a telescope; they look like bright, steady stars.",
+  "analogy": "Planets are like visitors who wander slowly through the fixed pattern of stars.",
+  "real_example": "Venus is often the brightest object after the Moon, shining as the 'evening star' or 'morning star'.",
+  "deep_dive": "Planets stay near the ecliptic, the same path the Sun and Moon follow across the sky. They shine by reflected sunlight and usually don't twinkle much. Over weeks they move against the background stars; the word 'planet' comes from the Greek for 'wanderer'. Use Sohogi's Local Sky to see which planets are up tonight from your location.",
+  "links": [
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   },
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   }
+  ],
+  "visual": "planet",
+  "quiz": {
+   "question": "Why are planets sometimes called 'wanderers'?",
+   "options": [
+    "They move against the background stars over time",
+    "They change colour",
+    "They disappear every night"
+   ],
+   "answer": 0,
+   "explanation": "Planets slowly shift position against the fixed stars."
+  },
+  "visual_color": "#fbbf24"
+ },
+ {
+  "id": "solar-eclipse-safety",
+  "title": "Watching a solar eclipse safely",
+  "category": "Sky Events",
+  "audience": "Beginner",
+  "summary": "Never look directly at the Sun. Use certified eclipse glasses or a pinhole projector to watch a solar eclipse.",
+  "analogy": "Looking at the Sun is like staring into a welding torch: the damage happens before you feel pain.",
+  "real_example": "During a partial eclipse, the shadows of leaves under a tree turn into hundreds of tiny crescent Suns.",
+  "deep_dive": "Even when most of the Sun is covered, the remaining sliver can burn the retina. Proper solar filters meet the ISO 12312-2 standard; sunglasses are not safe. A pinhole projector, simply a small hole in card, projects a safe image onto paper. Only during the brief totality of a total eclipse is it safe to look without protection.",
+  "links": [
+   {
+    "label": "See tonight's sky",
+    "url": "/local-sky-view"
+   },
+   {
+    "label": "Open the 3D Moon",
+    "url": "/moon-view"
+   }
+  ],
+  "visual": "eclipse",
+  "quiz": {
+   "question": "Are ordinary sunglasses safe for watching a solar eclipse?",
+   "options": [
+    "Yes",
+    "No, only certified solar filters are safe",
+    "Only if they are dark"
+   ],
+   "answer": 1,
+   "explanation": "Sunglasses don't block enough light; use certified eclipse glasses."
+  }
+ },
+ {
+  "id": "hohmann-transfer",
+  "title": "How do spacecraft travel to Mars?",
+  "category": "Planetary Travel",
+  "audience": "Explorer",
+  "summary": "Most missions use a Hohmann transfer: an efficient, oval path that touches Earth's orbit and Mars's orbit.",
+  "analogy": "It is like throwing a ball to a friend running around a track: you throw to where they will be, not where they are.",
+  "real_example": "The trip typically takes about six to nine months, as with Mangalyaan and NASA's Perseverance.",
+  "deep_dive": "A spacecraft leaving Earth already moves with Earth around the Sun. A burn speeds it up so its orbit stretches outward until it meets Mars's orbit, timed so Mars arrives there at the same moment. Because the planets must be in the right positions, these windows come roughly every 26 months. Faster paths are possible but need much more fuel.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "orbit",
+  "quiz": {
+   "question": "Why do Mars missions launch only at certain times?",
+   "options": [
+    "Mars is only visible sometimes",
+    "Earth and Mars must line up for an efficient path",
+    "Rockets can't launch in winter"
+   ],
+   "answer": 1,
+   "explanation": "Efficient transfers need the planets in the right relative positions."
+  }
+ },
+ {
+  "id": "gravity-assist",
+  "title": "Slingshots: gravity assists",
+  "category": "Planetary Travel",
+  "audience": "Explorer",
+  "summary": "A gravity assist uses a planet's gravity and motion to speed up or redirect a spacecraft without using fuel.",
+  "analogy": "It is like a skateboarder grabbing a passing bus for a moment to borrow some of its speed.",
+  "real_example": "Voyager 2 used Jupiter, Saturn and Uranus to reach Neptune, a 'grand tour' possible only once every 175 years.",
+  "deep_dive": "As a spacecraft swings around a moving planet, it borrows or lends a tiny amount of the planet's orbital energy. Passing behind a planet in its orbit speeds the craft up; passing in front slows it down. Missions to Mercury and the Sun, like Parker Solar Probe and BepiColombo, use Venus flybys to lose speed and fall inward.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "orbit",
+  "quiz": {
+   "question": "Where does the extra speed in a gravity assist come from?",
+   "options": [
+    "Burning extra fuel",
+    "The planet's motion around the Sun",
+    "Solar wind"
+   ],
+   "answer": 1,
+   "explanation": "The spacecraft borrows a little of the planet's orbital momentum."
+  }
+ },
+ {
+  "id": "landing-on-mars",
+  "title": "Seven minutes of terror",
+  "category": "Planetary Travel",
+  "audience": "Explorer",
+  "summary": "Landing on Mars takes about seven minutes from the top of the atmosphere to the ground, and it must happen automatically.",
+  "analogy": "It is like trying to park a car blindfolded while it's falling from the sky; there is no time to phone for help.",
+  "real_example": "NASA's Perseverance used a 'sky crane' that lowered the rover on cables in February 2021.",
+  "deep_dive": "Signals take several minutes to travel between Earth and Mars, so engineers can only watch after the fact. A heat shield slows the spacecraft from about 20,000 km/h, a supersonic parachute slows it further, then rockets or airbags handle the last stage. Mars's thin air is the tricky part: too thin to slow you fully, but thick enough to heat you up.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "lander",
+  "quiz": {
+   "question": "Why must Mars landings be fully automatic?",
+   "options": [
+    "The rovers don't have radios",
+    "Radio signals take minutes to travel between Earth and Mars",
+    "Mars has no gravity"
+   ],
+   "answer": 1,
+   "explanation": "Communication delays make real-time control from Earth impossible."
+  }
+ },
+ {
+  "id": "voyager",
+  "title": "Voyager: the farthest travellers",
+  "category": "Planetary Travel",
+  "audience": "Beginner",
+  "summary": "Voyager 1 and 2, launched in 1977, have left the Sun's bubble and are travelling through interstellar space.",
+  "analogy": "The Voyagers are like messages in a bottle drifting across the ocean of space.",
+  "real_example": "Each carries a Golden Record with sounds, music and greetings from Earth in case anyone ever finds it.",
+  "deep_dive": "The twin spacecraft flew past Jupiter and Saturn, and Voyager 2 also visited Uranus and Neptune. Voyager 1 crossed into interstellar space in 2012 and Voyager 2 in 2018. Powered by slowly decaying plutonium, they are switching off instruments one by one to keep going. Radio signals from Voyager 1 take more than 22 hours to reach Earth.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "spacecraft",
+  "quiz": {
+   "question": "What do the Voyagers carry for anyone who might find them?",
+   "options": [
+    "A map of the Moon",
+    "A Golden Record of sounds and images from Earth",
+    "Seeds from Earth plants"
+   ],
+   "answer": 1,
+   "explanation": "Each Voyager carries a Golden Record of greetings, music and sounds."
+  }
+ },
+ {
+  "id": "ingenuity",
+  "title": "Flying on Mars",
+  "category": "Planetary Travel",
+  "audience": "Beginner",
+  "summary": "NASA's small helicopter Ingenuity made the first powered flight on another planet on 19 April 2021.",
+  "analogy": "Ingenuity was like the Wright brothers' first flight, but on another planet.",
+  "real_example": "Ingenuity rode to Mars under the Perseverance rover and went on to make 72 flights before its mission ended in 2024.",
+  "deep_dive": "Mars's air is only about 1% as dense as Earth's at the surface, so Ingenuity's two rotors spun very fast, around 2,400 revolutions per minute. Weighing about 1.8 kg, it flew on its own using cameras and sensors. It was meant as a technology demonstration of five flights but kept working for almost three years, scouting routes for the rover.",
+  "links": [
+   {
+    "label": "Open the 3D Solar System",
+    "url": "/solar-system-view"
+   },
+   {
+    "label": "Browse missions",
+    "url": "/missions-view"
+   }
+  ],
+  "visual": "spacecraft",
+  "quiz": {
+   "question": "Why did Ingenuity's rotors need to spin so fast?",
+   "options": [
+    "Mars has very thin air",
+    "Mars has strong gravity",
+    "To keep it warm"
+   ],
+   "answer": 0,
+   "explanation": "Thin air means rotors must spin very fast to generate lift."
+  }
+ },
+ {
+  "id": "earth-observation",
+  "title": "Watching Earth from space",
+  "category": "Earth from Space",
+  "audience": "Beginner",
+  "summary": "Earth-observation satellites photograph and measure our planet to track crops, forests, floods, cities and climate.",
+  "analogy": "They are like a doctor's check-ups for the planet, taken again and again to spot changes.",
+  "real_example": "India's Cartosat and Resourcesat satellites map land and crops, and the NISAR radar mission was built jointly by NASA and ISRO.",
+  "deep_dive": "Many observation satellites use sun-synchronous orbits, passing over each place at the same local time, so lighting is consistent for comparisons. Different sensors see visible light, infrared (vegetation health, heat) and radar (which works through clouds and at night). The data help with farming advice, disaster response, urban planning and climate science.",
+  "links": [
+   {
+    "label": "Open the 3D Earth",
+    "url": "/earth-view"
+   },
+   {
+    "label": "Explore satellites",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "Why can radar satellites see through clouds?",
+   "options": [
+    "They use radio waves that pass through clouds",
+    "They fly below the clouds",
+    "They only work in summer"
+   ],
+   "answer": 0,
+   "explanation": "Radar uses microwaves that pass through clouds and work at night."
+  }
+ },
+ {
+  "id": "weather-satellites",
+  "title": "How satellites help forecast the weather",
+  "category": "Earth from Space",
+  "audience": "Beginner",
+  "summary": "Weather satellites watch clouds, storms, temperatures and moisture from space, feeding forecasts every few minutes.",
+  "analogy": "They are like lifeguards on a tall chair, seeing a storm forming far out at sea before anyone on the beach.",
+  "real_example": "India's INSAT-3D series tracks cyclones over the Bay of Bengal and Arabian Sea for the India Meteorological Department.",
+  "deep_dive": "Geostationary weather satellites stare at the same region continuously, ideal for following cyclones as they develop. Polar-orbiting satellites pass closer to Earth and measure temperature and humidity at different heights. Combined with ground stations, balloons and computer models, they make modern forecasts and cyclone warnings far more accurate, saving many lives.",
+  "links": [
+   {
+    "label": "Open the 3D Earth",
+    "url": "/earth-view"
+   },
+   {
+    "label": "Explore satellites",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "satellite",
+  "quiz": {
+   "question": "Which type of orbit lets a weather satellite watch one region all the time?",
+   "options": [
+    "Polar orbit",
+    "Geostationary orbit",
+    "Lunar orbit"
+   ],
+   "answer": 1,
+   "explanation": "Geostationary satellites stay over one area and can watch it continuously."
+  }
+ },
+ {
+  "id": "ozone-and-atmosphere",
+  "title": "Earth's protective atmosphere",
+  "category": "Earth from Space",
+  "audience": "Explorer",
+  "summary": "Earth's thin atmosphere gives us air, keeps us warm and, through the ozone layer, blocks harmful ultraviolet light.",
+  "analogy": "From space the atmosphere looks like the skin of an apple: astonishingly thin compared with the planet.",
+  "real_example": "Satellites discovered and monitor the Antarctic 'ozone hole', which is slowly recovering after harmful chemicals were banned.",
+  "deep_dive": "Most of the air lies within about 12 km of the surface, where weather happens. The ozone layer, about 15–35 km up, absorbs most of the Sun's dangerous UV-B and UV-C radiation. In the 1980s scientists found chemicals called CFCs were thinning it; the 1987 Montreal Protocol phased them out, and satellite measurements show the ozone layer healing.",
+  "links": [
+   {
+    "label": "Open the 3D Earth",
+    "url": "/earth-view"
+   },
+   {
+    "label": "Explore satellites",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "What does the ozone layer protect us from?",
+   "options": [
+    "Meteors",
+    "Harmful ultraviolet light",
+    "Solar wind"
+   ],
+   "answer": 1,
+   "explanation": "Ozone absorbs most of the Sun's harmful ultraviolet radiation."
+  }
+ },
+ {
+  "id": "city-lights",
+  "title": "Earth at night",
+  "category": "Earth from Space",
+  "audience": "Beginner",
+  "summary": "Photos of Earth at night show glowing cities, roads and coastlines, revealing where people live and how they use energy.",
+  "analogy": "Night-time Earth is like a map drawn in light, with every bright cluster a town or city.",
+  "real_example": "Open Sohogi's 3D Earth and watch India's cities light up on the night side as the globe turns.",
+  "deep_dive": "Satellites such as NASA's Suomi NPP capture faint night lights. Researchers use the images to study population, electricity access, economic activity and recovery after disasters like floods or power cuts. They also reveal light pollution, which hides the stars from most city dwellers and affects wildlife.",
+  "links": [
+   {
+    "label": "Open the 3D Earth",
+    "url": "/earth-view"
+   },
+   {
+    "label": "Ask Space a question",
+    "url": "/space-question-desk"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "What can night-time satellite images help study?",
+   "options": [
+    "Where people live and how energy is used",
+    "The temperature of the Sun",
+    "Ocean depth"
+   ],
+   "answer": 0,
+   "explanation": "Night lights reveal population, energy use and economic activity."
+  }
+ },
+ {
+  "id": "climate-from-space",
+  "title": "Tracking climate change from space",
+  "category": "Earth from Space",
+  "audience": "Explorer",
+  "summary": "Satellites measure sea level, ice sheets, temperatures and greenhouse gases across the whole planet.",
+  "analogy": "It is like weighing yourself every day on very precise scales: small changes become clear over years.",
+  "real_example": "Satellite altimeters have recorded global sea level rising by roughly 10 cm since 1993.",
+  "deep_dive": "Radar altimeters time signals bouncing off the ocean to measure sea level to within centimetres. Gravity missions like GRACE weigh ice sheets by sensing tiny changes in Earth's gravity. Other satellites measure carbon dioxide and methane, forest loss and sea-ice extent. These global, long-term records are a key part of climate science.",
+  "links": [
+   {
+    "label": "Open the 3D Earth",
+    "url": "/earth-view"
+   },
+   {
+    "label": "Explore satellites",
+    "url": "/spacecraft-view"
+   }
+  ],
+  "visual": "earth",
+  "quiz": {
+   "question": "How do altimeter satellites measure sea level?",
+   "options": [
+    "By timing radar signals reflected off the ocean",
+    "By counting waves",
+    "By photographing beaches"
+   ],
+   "answer": 0,
+   "explanation": "They time radar pulses bouncing off the sea surface."
+  }
+ }
 ]

@@ -28,11 +28,17 @@ const search = document.getElementById("topicSearch");
 const category = document.getElementById("categoryFilter");
 const cards = [...document.querySelectorAll(".topic-card")];
 
-function applyTopicFilters() {
+const PAGE_SIZE = 24;
+let shownLimit = PAGE_SIZE;
+const showMore = document.getElementById("showMoreTopics");
+const chips = [...document.querySelectorAll(".cat-chip")];
+
+function applyTopicFilters(resetPaging = true) {
+    if (resetPaging) shownLimit = PAGE_SIZE;
     const query = search.value.trim().toLowerCase();
     const selectedCategory = category.value;
     const mode = document.body.dataset.mode || "all";
-    let visible = 0;
+    let matched = 0;
 
     cards.forEach(card => {
         const matchesSearch =
@@ -45,17 +51,28 @@ function applyTopicFilters() {
             (mode === "story" && card.dataset.audience === "Beginner") ||
             (mode === "explorer" && card.dataset.audience === "Explorer");
 
-        const show =
-            matchesSearch &&
-            matchesCategory &&
-            matchesMode;
-
-        card.hidden = !show;
-        if (show) visible += 1;
+        const show = matchesSearch && matchesCategory && matchesMode;
+        if (show) matched += 1;
+        // show matching lessons a page at a time
+        card.hidden = !show || matched > shownLimit;
     });
 
-    document.getElementById("noTopics").hidden = visible !== 0;
+    chips.forEach(chip => chip.classList.toggle("active", chip.dataset.cat === selectedCategory));
+    document.getElementById("topicCount").textContent = matched;
+    document.getElementById("noTopics").hidden = matched !== 0;
+    showMore.hidden = matched <= shownLimit;
+    showMore.textContent = `Show more lessons (${matched - shownLimit} left)`;
 }
+
+chips.forEach(chip => chip.addEventListener("click", () => {
+    category.value = chip.dataset.cat;
+    applyTopicFilters();
+}));
+showMore.addEventListener("click", () => {
+    shownLimit += PAGE_SIZE;
+    applyTopicFilters(false);
+});
+applyTopicFilters();
 
 search.addEventListener("input", applyTopicFilters);
 category.addEventListener("input", applyTopicFilters);
@@ -91,6 +108,9 @@ function openTopic(topicId) {
             `<a href="${link.url}">${link.label} →</a>`
         )).join("");
 
+    renderLessonQuiz(topic);
+    history.replaceState(null, "", `?lesson=${encodeURIComponent(topic.id)}`);
+
     document.getElementById("deepDiveContent").hidden = true;
     document.querySelector("#toggleDeepDive b").textContent = "+";
     dialog.showModal();
@@ -101,6 +121,40 @@ document.querySelectorAll(".open-topic").forEach(button => {
         openTopic(button.closest(".topic-card").dataset.topic);
     });
 });
+
+function renderLessonQuiz(topic) {
+    const quiz = topic.quiz;
+    const box = document.getElementById("dialogQuizOptions");
+    const feedback = document.getElementById("dialogQuizFeedback");
+    const layer = box.closest(".quiz-layer");
+    layer.hidden = !quiz;
+    if (!quiz) return;
+    document.getElementById("dialogQuizQuestion").textContent = quiz.question;
+    feedback.textContent = "";
+    box.innerHTML = "";
+    quiz.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = option;
+        button.addEventListener("click", () => {
+            box.querySelectorAll("button").forEach((b, i) => {
+                b.disabled = true;
+                if (i === quiz.answer) b.classList.add("correct");
+            });
+            if (index !== quiz.answer) button.classList.add("wrong");
+            feedback.textContent = (index === quiz.answer ? "Correct! " : "Not quite. ") + quiz.explanation;
+        });
+        box.appendChild(button);
+    });
+}
+
+dialog.addEventListener("close", () => history.replaceState(null, "", location.pathname));
+
+// Open a lesson straight from a link such as /learning-hub?lesson=what-is-the-sun
+const requestedLesson = new URLSearchParams(location.search).get("lesson");
+if (requestedLesson && topicById.has(requestedLesson)) {
+    setTimeout(() => openTopic(requestedLesson), 300);
+}
 
 document.querySelector(".dialog-close").addEventListener("click", () => {
     dialog.close();
@@ -244,5 +298,5 @@ document.querySelectorAll("#quizAnswers button").forEach(button => {
     });
 });
 
-document.body.dataset.mode = "story";
+document.body.dataset.mode = "";
 applyTopicFilters();
