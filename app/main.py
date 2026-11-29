@@ -897,7 +897,10 @@ def research_diagnostics() -> dict:
             return f"{label} after {time.monotonic() - started:.2f}s"
 
     tasks = {}
-    pool = ThreadPoolExecutor(max_workers=12)
+    pool = ThreadPoolExecutor(max_workers=13)
+    tasks[("ask_space", "wikipedia_results")] = pool.submit(
+        lambda: f"{len(local_research_service._wikipedia_search('What is a black hole?'))} extract(s)"
+    )
     for host in hosts:
         tasks[(host, "ipv4")] = pool.submit(tcp, host, socket.AF_INET)
         tasks[(host, "ipv6")] = pool.submit(tcp, host, socket.AF_INET6)
@@ -905,7 +908,7 @@ def research_diagnostics() -> dict:
     wait(tasks.values(), timeout=15)
     pool.shutdown(wait=False, cancel_futures=True)
 
-    checks: dict = {host: {} for host in hosts}
+    checks: dict = {host: {} for host in hosts + ["ask_space"]}
     for (host, kind), future in tasks.items():
         checks[host][kind] = future.result() if future.done() else "still waiting after 15s"
     return {

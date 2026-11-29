@@ -48,6 +48,22 @@ LOW_QUALITY_DOMAINS = (
 
 LOG = logging.getLogger("sohogi.research")
 
+# Some hosts (e.g. Render) can't reach DuckDuckGo at all. After a failed connection,
+# skip DuckDuckGo for a while instead of waiting on it for every question.
+_DDG_RETRY_AFTER_SECONDS = 600
+_ddg_unreachable_until = 0.0
+
+
+def _ddg_available() -> bool:
+    import time
+    return time.monotonic() >= _ddg_unreachable_until
+
+
+def _mark_ddg_unreachable() -> None:
+    import time
+    global _ddg_unreachable_until
+    _ddg_unreachable_until = time.monotonic() + _DDG_RETRY_AFTER_SECONDS
+
 # Wikimedia asks automated clients for an honest, descriptive User-Agent; browser-looking
 # agents from cloud servers get refused.
 WIKIMEDIA_USER_AGENT = (
@@ -511,6 +527,8 @@ class LocalResearchService:
         return results
 
     def _duckduckgo_fetch(self, url: str, payload: bytes) -> str:
+        if not _ddg_available():
+            return ""
         request = Request(
             url,
             data=payload,
@@ -529,8 +547,12 @@ class LocalResearchService:
                     "utf-8",
                     errors="replace",
                 )
+        except HTTPError as exc:
+            LOG.warning("DuckDuckGo request to %s refused: HTTP %s", url, exc.code)
+            return ""
         except Exception as exc:
             LOG.warning("DuckDuckGo request to %s failed: %r", url, exc)
+            _mark_ddg_unreachable()
             return ""
 
     def _parse_duckduckgo_lite(self, raw: str) -> list[dict[str, str]]:
@@ -627,6 +649,8 @@ class LocalResearchService:
             },
         )
 
+        if not _ddg_available():
+            return []
         try:
             with urlopen(
                 request,
@@ -635,8 +659,12 @@ class LocalResearchService:
                 payload = json.loads(
                     response.read().decode("utf-8")
                 )
+        except HTTPError as exc:
+            LOG.warning("DuckDuckGo instant answer refused: HTTP %s", exc.code)
+            return []
         except Exception as exc:
             LOG.warning("DuckDuckGo instant answer failed: %r", exc)
+            _mark_ddg_unreachable()
             return []
 
         results: list[dict[str, Any]] = []
